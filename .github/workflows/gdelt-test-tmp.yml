@@ -10,4 +10,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci
-      - run: node scripts/test-gdelt.mjs
+      - run: node scripts/test-gdelt-files.mjs
