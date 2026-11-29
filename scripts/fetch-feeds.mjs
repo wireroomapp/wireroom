@@ -1,5 +1,6 @@
 ﻿import { writeFileSync, readFileSync, mkdirSync } from "fs";
 import { COUNTRY_INFO, fetchAllForCountry, hasVerifiedOfficialSource, fetchWorldwideCyber } from "../lib/feeds.mjs";
+import { dedupeReports } from "../lib/dedupe.mjs";
 
 const CACHE_FILE = "data/cache.json";
 const MAX_HISTORY_PER_TYPE = 500;
@@ -52,7 +53,9 @@ async function main() {
 
       countries[countryId] = {
         official: mergeHistory(previousEntry.official, result.official),
-        independent: mergeHistory(previousEntry.independent, result.independent),
+        // A story saved earlier through Google News and now found in the publisher's own feed is
+        // kept once, with the publisher's link (lib/dedupe.mjs).
+        independent: dedupeReports(mergeHistory(previousEntry.independent, result.independent)),
         officialVerified: result.officialVerified,
         officialStatus: result.officialStatus,
         officialLastOkAt:
