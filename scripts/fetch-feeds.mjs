@@ -1,5 +1,7 @@
 ﻿import { writeFileSync, readFileSync, mkdirSync } from "fs";
-import { COUNTRY_INFO, fetchAllForCountry, hasVerifiedOfficialSource, fetchWorldwideCyber } from "../lib/feeds.mjs";
+import { COUNTRY_INFO, fetchAllForCountry, hasVerifiedOfficialSource, fetchWorldwideCyber, toResultItem } from "../lib/feeds.mjs";
+import { fetchGdeltAll } from "../lib/gdelt.mjs";
+import { dedupeReports } from "../lib/dedupe.mjs";
 
 const CACHE_FILE = "data/cache.json";
 const MAX_HISTORY_PER_TYPE = 500;
@@ -89,6 +91,25 @@ async function main() {
             : hasVerifiedOfficialSource(countryId),
       };
     }
+  }
+
+  // NEWS from GDELT (lib/gdelt.mjs), alongside the Google News searches above. When both find the
+  // same story, the copy with the publisher's own link is kept (lib/dedupe.mjs).
+  // WIREROOM_GDELT=0 turns it off.
+  if (process.env.WIREROOM_GDELT !== "0") {
+    console.log("\n=== GDELT news ===");
+    const ids = Object.keys(countries);
+    const found = await fetchGdeltAll(ids);
+    const failed = [];
+    for (const id of ids) {
+      const r = found[id];
+      if (r.error) { failed.push(id); console.log(`${id}: failed (${r.error})`); continue; }
+      const fresh = r.items.map((item) => toResultItem(item, id, "independent", item.sourceName));
+      const before = countries[id].independent.length;
+      countries[id].independent = dedupeReports(mergeHistory(countries[id].independent, fresh));
+      console.log(`${id}: new=${fresh.length} cached=${countries[id].independent.length} (was ${before})`);
+    }
+    if (failed.length) console.log(`::warning::GDELT failed for: ${failed.join(", ")} (Google News results still used)`);
   }
 
   console.log("\n=== Official source health ===");
