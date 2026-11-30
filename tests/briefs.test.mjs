@@ -58,7 +58,7 @@ test("sentences that cite nothing, cite unknown ids, invent numbers or copy word
 test("a sentence may name an outlet only if it cites that outlet", () => {
   const reply = { briefs: [{ title: "Kharkiv strike", sentences: [
     { text: "Reuters said a drone attack damaged a Kharkiv power plant overnight.", cite: ["r2"] },
-    { text: "Per Reuters, a drone attack damaged a Kharkiv power plant overnight.", cite: ["r3"] },
+    { text: "Per Reuters, a drone attack damaged a Kharkiv power plant overnight.", cite: ["r2", "r3"] },
   ] }] };
   const { briefs, dropped } = validateBriefs(reply, items, { now });
   assert.deepEqual(dropped.map((d) => d.why), ["names Reuters, which it doesn't cite"]);
@@ -73,6 +73,15 @@ test("a topic only one outlet reported gets one sentence and a label", () => {
   const { briefs } = validateBriefs(reply, items, { now });
   assert.equal(briefs[0].sentences.length, 1);
   assert.equal(briefs[0].note, "Only Meduza has reported this so far");
+});
+
+test("a one-outlet brief whose main sentence was cut is dropped, not shown with a leftover", () => {
+  const { briefs, dropped } = validateBriefs({ briefs: [{ title: "Moscow airport drone alert", sentences: [
+    { text: "A Moscow airport closed briefly after a drone alert.", cite: [] },
+    { text: "Flights resumed later in the day.", cite: ["r4"] },
+  ] }] }, items, { now });
+  assert.equal(briefs.length, 0);
+  assert.ok(dropped.some((d) => /lost its main sentence/.test(d.why)));
 });
 
 test("a title with an invented number, or a brief with nothing left, is dropped", () => {

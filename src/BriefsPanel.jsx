@@ -10,6 +10,17 @@ const when = (iso) => {
   return h < 1 ? "less than an hour ago" : h < 48 ? `${h} h ago` : new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric" });
 };
 
+// One entry per outlet; a second or third report from the same outlet gets its own small
+// numbered link.
+function byOutlet(sources) {
+  const groups = [];
+  for (const src of sources || []) {
+    const g = groups.find((x) => x.outlet === src.outlet);
+    if (g) g.list.push(src); else groups.push({ outlet: src.outlet, list: [src] });
+  }
+  return groups;
+}
+
 export default function BriefsPanel({ apiBase, onClose }) {
   const [data, setData] = useState(null);
   const [state, setState] = useState("loading"); // loading | ok | none | error
@@ -73,12 +84,15 @@ export default function BriefsPanel({ apiBase, onClose }) {
               <p key={k} className="brief-line">
                 {s.text}{" "}
                 <span className="brief-cites">
-                  ({s.sources.map((src, n) => (
+                  ({byOutlet(s.sources).map((g, n) => (
                     <span key={n}>
                       {n > 0 && ", "}
-                      <a href={src.url} target="_blank" rel="noopener noreferrer" title={src.headline}>
-                        {src.type === "official" ? `${src.outlet} (official)` : src.outlet}
+                      <a href={g.list[0].url} target="_blank" rel="noopener noreferrer" title={g.list[0].headline}>
+                        {g.list[0].type === "official" ? `${g.outlet} (official)` : g.outlet}
                       </a>
+                      {g.list.slice(1).map((src, k) => (
+                        <a key={k} className="brief-more" href={src.url} target="_blank" rel="noopener noreferrer" title={src.headline}>{k + 2}</a>
+                      ))}
                     </span>
                   ))})
                 </span>

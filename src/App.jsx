@@ -2100,7 +2100,7 @@ const CSS = `
 .feed-tabs .feed-hide{margin-left:auto;font-size:17px;padding:4px 8px}
 .ai-tag{display:inline-block;font:600 10px var(--font);letter-spacing:.04em;text-transform:uppercase;color:var(--analyst);background:var(--analyst-soft);border-radius:999px;padding:2px 7px;vertical-align:middle;margin-left:4px}.card-meta .ai-tag{margin-left:0}
 .brief-regions{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.brief-regions button{background:var(--surface);border:1px solid var(--line-2);color:var(--text-2);font:12px var(--font);padding:6px 10px;border-radius:999px;cursor:pointer}.brief-regions button.on{border-color:var(--accent);color:var(--text)}
-.card.brief .brief-line{font-size:13px;line-height:1.55;color:var(--text)}.brief-cites{color:var(--muted);font-size:12px}.brief-cites a{font-size:12px}.brief-note{font-style:italic;color:var(--muted)!important}
+.card.brief .brief-line{font-size:13px;line-height:1.55;color:var(--text)}.brief-cites{color:var(--muted);font-size:12px}.brief-more{margin-left:4px;font-size:10px!important;vertical-align:super}.brief-cites a{font-size:12px}.brief-note{font-style:italic;color:var(--muted)!important}
 @media(max-width:800px){.fab-row{flex-direction:column}.panel.open.peek{transform:translateX(100%)}.layout:has(.panel.open:not(.peek)) .shared-banner{display:none !important}}
 .tag.analyst{color:var(--analyst);background:var(--analyst-soft)}
 .map-note{font:12px var(--font);color:var(--muted)}
