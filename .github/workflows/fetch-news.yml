@@ -105,10 +105,11 @@ jobs:
           if [ -f data/translations.json ]; then git add data/translations.json; fi
           for f in data/conflict.json data/advisories.json data/context-state.json data/incidents.json data/war-intel.json data/ai-verdicts.json data/hidden-reports.json data/history/incidents.json data/briefs.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet || git commit -m "chore: update cached news feeds"
-          # If someone pushed code while this job ran, rebase onto it and try again instead of
-          # losing the hour's data.
+          # If someone pushed code (or another run pushed data) while this job ran, rebase onto it
+          # and try again instead of losing the hour's data. This commit only holds data files, so
+          # where both changed the same file, this run's newer data wins (-X theirs, in a rebase).
           for attempt in 1 2 3; do
             if git push; then exit 0; fi
-            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
           done
           exit 1
