@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:32:11.198Z",
+  "generatedAt": "2026-11-30T21:44:29.426Z",
   "model": "claude-haiku-5-5",
   "label": "AI-generated",
   "regions": [
@@ -10,286 +10,63 @@
         "ua",
         "ru"
       ],
-      "reportsRead": 81,
+      "reportsRead": 140,
       "briefs": [
         {
-          "title": "Russian strikes hit cities including Kharkiv, Vinnytsia and Odesa",
+          "title": "Russian strikes hit energy sites in six Ukrainian regions",
           "sentences": [
             {
-              "text": "On 29 November, Russian missile and drone attacks on Kharkiv wounded 13 residents, among them a girl just under two years old and a boy aged five, while also harming a post office, retail outlets and transit vehicles.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065201/",
-                  "headline": "Russia strikes Kharkiv, injuring 13 people, including one-year-old child",
-                  "publishedAt": "2026-11-29T14:43:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "A separate Russian drone strike on a Kharkiv district set fires at a post office and two cars, injuring at least 11 people.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91536",
-                  "headline": "Russian Drone Strike Hits Kharkiv Post Office, Injuring 11",
-                  "publishedAt": "2026-11-29T11:55:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/13-injured-as-russia-terrorizes-kharkiv-in-daytime-attacks/",
-                  "headline": "13 injured as Russia terrorizes Kharkiv in daytime attacks",
-                  "publishedAt": "2026-11-29T16:05:13.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "In Vinnytsia Oblast, a Russian strike killed two people and sparked a fire in two minibuses.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065224/",
-                  "headline": "Two killed in Russian strike on Vinnytsia Oblast",
-                  "publishedAt": "2026-11-29T14:49:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Later in the evening, a Russian attack on Vinnytsia hurt two workers at a hospital and compelled staff to move patients elsewhere.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065250/",
-                  "headline": "Two hospital staff injured in Russian attack on Vinnytsia",
-                  "publishedAt": "2026-11-29T18:12:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Russian bombardments in Odesa claimed one life and left five others hurt, while a daily count recorded 3 dead and 25 wounded across the previous twenty-four hours.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/",
-                  "headline": "Russian attacks kill 3, injure 25 over past day",
-                  "publishedAt": "2026-11-29T12:44:26.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/",
-                  "headline": "Elderly woman killed, others injured in Russian attack on Odesa",
-                  "publishedAt": "2026-11-29T05:08:50.000Z",
-                  "country": "ua"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Ukrainska Pravda",
-            "Kyiv Post",
-            "The Kyiv Independent"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ua"
-          ]
-        },
-        {
-          "title": "Air attack volumes and drone claims on 29 November",
-          "sentences": [
-            {
-              "text": "Zelensky said Russian forces fired more than 3,500 drones, bombs and missiles at Ukraine over the past week.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/",
-                  "headline": "Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says",
-                  "publishedAt": "2026-11-29T21:03:24.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Ukraine's military headquarters reported that its air defenders shot down or electronically disrupted close to 1,600 of the over 1,900 Russian drones sent out between 22 and 28 November.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065226/",
-                  "headline": "Ukraine brought down or jammed 77% of Russian jet-powered Shaheds this week – General Staff",
-                  "publishedAt": "2026-11-29T15:19:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Moscow's defence department asserted that 1,017 drones launched by Ukraine were intercepted during the night of 29 November over 20 regions.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
-                  "headline": "Russia claims over 1,000 Ukrainian drones downed in one night as fires rage across industrial towns",
-                  "publishedAt": "2026-11-29T09:03:22.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
-                  "headline": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones - AP News",
-                  "publishedAt": "2026-11-29T16:02:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "AP reported that attacks in Ukraine and Russia killed at least six people on the same day.",
+              "text": "Officials reported attacks on power infrastructure across six Ukrainian regions, ahead of a visit to Kyiv by EU and NATO officials.",
               "sources": [
                 {
                   "outlet": "AP",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
-                  "headline": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones - AP News",
-                  "publishedAt": "2026-11-29T16:02:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "The Kyiv Independent",
-            "Ukrainska Pravda",
-            "AP"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ua"
-          ]
-        },
-        {
-          "title": "Ukraine strike on Russian drone unit base reportedly kills over 30",
-          "sentences": [
-            {
-              "text": "Ukraine's Southern Defense Forces reported that a strike on a Russian-occupied base used by Russia's Rubicon drone unit killed more than 30 servicemen and wounded up to 70.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91539",
-                  "headline": "Deadly Blow to Putin’s Drone Army as Ukraine Strike on Elite unit Claims 30 Killed",
-                  "publishedAt": "2026-11-29T14:10:00.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE1sTmczM29KOThqVlkteHhLUDc5eDVYLWFfenp1QUg0QXdUVXUzTVVaTHY2RW5zRlpONDBVZzMycWNmZHNMVERUaU1hVzk4Zjc1T21QTVZvTHQxVDd4cDhxbkhnb3ZaOXROT2pPRFBVYmJBMF94U0hDM1JDLW1vR0ZCSzhhM0cyRWxpMUs4aExaanJVaDZydw?oc=5",
+                  "headline": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv - AP News",
+                  "publishedAt": "2026-11-30T18:59:00.000Z",
                   "country": "ua"
                 },
                 {
-                  "outlet": "The Kyiv Independent",
+                  "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-                  "headline": "'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-                  "publishedAt": "2026-11-28T18:29:30.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "According to the same report, the strike also hit members of the unit's leadership.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91539",
-                  "headline": "Deadly Blow to Putin’s Drone Army as Ukraine Strike on Elite unit Claims 30 Killed",
-                  "publishedAt": "2026-11-29T14:10:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Kyiv Independent reporting describes the base as located in occupied Zaporizhzhia Oblast.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-                  "headline": "Ukraine war latest: Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-                  "publishedAt": "2026-11-29T17:56:34.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-                  "headline": "'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-                  "publishedAt": "2026-11-28T18:29:30.000Z",
-                  "country": "ua"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Kyiv Post",
-            "The Kyiv Independent"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ua"
-          ]
-        },
-        {
-          "title": "Ukraine intelligence says it struck Samara region chemical plant",
-          "sentences": [
-            {
-              "text": "Ukraine's military intelligence (HUR) said long-range drone operators struck the KuibyshevAzot chemical enterprise in Tolyatti, Samara region, overnight into 29 November.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91537",
-                  "headline": "Ukraine’s Military Intelligence Strikes KuibyshevAzot Chemical Plant in Tolyatti",
-                  "publishedAt": "2026-11-29T11:48:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Moscow Times",
-                  "type": "news",
-                  "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403",
-                  "headline": "Ukraine Claims Strike on Chemical Plant in Samara Region",
-                  "publishedAt": "2026-11-29T12:54:46.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcTR4UjZJN010NmpMOG5PYmdRMlRvVHVTd05UQmMwX3VvWDMycnphY3NPcTQzMzN3V0V5TXZzMXFhemNlLS1YRk9uUGxsWnc5QU1CU3o0anpLN2NhVVhFbDFqOE9GR3VqengxOEd1dlZ0c1F5bGxOaHVUVTFJMjhoX0FfMmN1c2R6cTJkM1o5REwwYUdlUGY1Zjd1QU9yWGJ4eVlMTlozZDZRcU5DVWNFck9n?oc=5",
+                  "headline": "Russia hits energy sites in six Ukrainian regions, officials say - Reuters",
+                  "publishedAt": "2026-11-30T13:20:15.000Z",
                   "country": "ru"
                 }
               ]
             },
             {
-              "text": "Kyiv Post reported numerous explosions and a large-scale fire at the plant after the strike.",
+              "text": "A Kyiv hospital said it was working to keep its power on as the strikes intensified.",
               "sources": [
                 {
-                  "outlet": "Kyiv Post",
+                  "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://www.kyivpost.com/post/91537",
-                  "headline": "Ukraine’s Military Intelligence Strikes KuibyshevAzot Chemical Plant in Tolyatti",
-                  "publishedAt": "2026-11-29T11:48:00.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWdmOWw4MkVLWVVHdnNmR1BZOGRXYTZ1blhpRlpLUDhUZXFSOFNuMmdYNXNNYlZWRW9KRTJUWDZfVG4zbWJ6S0JKbURSTEY4QWVtN1dFUTZRa3h4MjJLNGhndWp3WDBXSW1GRW05WHIxOFpEQ1R3eHhDYk9oSUh2TFZpUVNJSGhiT0pmVjNFQ08wMXBmT0NhWWFPRQ?oc=5",
+                  "headline": "Kyiv hospital races to keep lights on as Russia strikes worsen - Reuters",
+                  "publishedAt": "2026-11-30T20:52:57.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Some Kyiv firms have moved their operations into hotel rooms as outages continue and attacks step up.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/kyiv-hotels-become-wartime-offices-as-businesses-face-another-winter-without-power/",
+                  "headline": "Kyiv hotels become wartime offices as businesses face another winter without power",
+                  "publishedAt": "2026-11-30T16:17:55.000Z",
                   "country": "ua"
                 }
               ]
             }
           ],
           "outlets": [
-            "Kyiv Post",
-            "The Moscow Times"
+            "AP",
+            "Reuters",
+            "The Kyiv Independent"
           ],
           "singleSource": false,
           "countries": [
@@ -298,80 +75,313 @@
           ]
         },
         {
-          "title": "Zelensky warns of new strikes, presses partners on air defence",
+          "title": "Estonia closes land border crossings with Russia",
           "sentences": [
             {
-              "text": "Zelensky warned that Moscow is preparing new strikes after a briefing on Russian missile production and stockpiling.",
+              "text": "Estonia closed its land border crossings with Russia on Monday under a decision by its government.",
               "sources": [
                 {
-                  "outlet": "Kyiv Post",
+                  "outlet": "Meduza",
                   "type": "news",
-                  "url": "https://www.kyivpost.com/post/91545",
-                  "headline": "Russia Preparing New Attacks on Ukraine, Zelensky Warns",
-                  "publishedAt": "2026-11-29T14:17:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065220/",
-                  "headline": "Zelenskyy on Kostiantynivka: \"We must do everything possible to continue destroying the occupiers\"",
-                  "publishedAt": "2026-11-29T14:17:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "He ordered officials to press international partners over delayed air defence aid and to confirm interceptor missile delivery dates.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91545",
-                  "headline": "Russia Preparing New Attacks on Ukraine, Zelensky Warns",
-                  "publishedAt": "2026-11-29T14:17:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065218/",
-                  "headline": "Zelenskyy orders officials to contact Kyiv's partners over unfulfilled air defence pledges",
-                  "publishedAt": "2026-11-29T14:00:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Zelensky characterized the situation at the front as hard to manage yet holding steady.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065220/",
-                  "headline": "Zelenskyy on Kostiantynivka: \"We must do everything possible to continue destroying the occupiers\"",
-                  "publishedAt": "2026-11-29T14:17:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Zelensky also imposed limits on reporting about vital infrastructure hit in Russian assaults.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/",
-                  "headline": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks",
-                  "publishedAt": "2026-11-28T17:26:38.000Z",
-                  "country": "ua"
+                  "url": "https://meduza.io/en/news/2026/11/30/estonia-shuts-its-border-with-russia-closing-moscow-s-main-overland-route-to-europe",
+                  "headline": "Estonia officially shuts its border with Russia, closing the main overland route between Moscow and Europe",
+                  "publishedAt": "2026-11-30T19:58:05.000Z",
+                  "country": "ru"
                 },
                 {
                   "outlet": "The Kyiv Independent",
                   "type": "news",
-                  "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-                  "headline": "Ukraine war latest: Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-                  "publishedAt": "2026-11-29T17:56:34.000Z",
+                  "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
+                  "headline": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+                  "publishedAt": "2026-11-30T17:45:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Estonia's foreign minister said the closure sends Russia a political message that its border would shut if aggressive behaviour against Europe continues.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
+                  "headline": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+                  "publishedAt": "2026-11-30T17:45:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "The Kremlin said the closure would cause suffering for people living on both sides of the border.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeDR6aGY0YTJDOHF4WWpXc3Zwb0Y1VlZ6eE5DakhZLUVPY18zTG9rUTlRQmM3THFuVUhBd3BseTdVbHJZTHIyMGlrTld4WkhxV0xLc1FiY2ZGak1jSjlwV0c1MVZqRl9rNVc3S2JtVWJ6M0NTV1Vja2JRYlppczVydXBjVnMtODdRdDBER0RlTVlOTTU2VkRvTHRsdnBiUWpEaHZKa3EyU19hdFMzdFNuQmJXd3lia25GQjZ0bVJOemdVaEk?oc=5",
+                  "headline": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides - Reuters",
+                  "publishedAt": "2026-11-30T12:14:51.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "The Moscow Times",
+                  "type": "news",
+                  "url": "https://www.themoscowtimes.com/2026/11/30/kremlin-warns-of-suffering-ahead-of-estonian-border-closure-a812407",
+                  "headline": "Kremlin Warns of ‘Suffering’ Ahead of Estonian Border Closure",
+                  "publishedAt": "2026-11-30T11:11:35.000Z",
+                  "country": "ru"
+                }
+              ]
+            },
+            {
+              "text": "Ukraine's foreign minister backed Estonia's move and urged other European countries to take firmer action against Russian sabotage.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065405/",
+                  "headline": "Ukrainian foreign minister urges European countries to follow Estonia's example and take decisive action against Russia",
+                  "publishedAt": "2026-11-30T18:16:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Meduza",
+            "The Kyiv Independent",
+            "Reuters",
+            "The Moscow Times",
+            "Ukrainska Pravda"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ru",
+            "ua"
+          ]
+        },
+        {
+          "title": "Poland detains Ukrainians over pro-UPA graffiti allegedly ordered by Russia",
+          "sentences": [
+            {
+              "text": "Polish authorities detained five Ukrainians, aged 17 to 21, on suspicion of writing slogans praising the UPA on monuments.",
+              "sources": [
+                {
+                  "outlet": "Meduza",
+                  "type": "news",
+                  "url": "https://meduza.io/en/news/2026/11/30/poland-detains-five-ukrainians-over-nationalist-graffiti-security-officials-say-they-acted-on-russian-orders",
+                  "headline": "Poland detains five Ukrainians over nationalist graffiti. Security officials say they acted on Russian orders.",
+                  "publishedAt": "2026-11-30T19:44:24.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/poland-detains-ukrainians-suspected-of-vandalizing-monuments-on-russias-behalf/",
+                  "headline": "Poland detains Ukrainians suspected of vandalizing monuments on Russia's behalf",
+                  "publishedAt": "2026-11-30T12:56:11.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91636",
+                  "headline": "Russian Graffiti Plot Included Arson Offers, Poland Says",
+                  "publishedAt": "2026-11-30T16:11:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Poland's coordinator of intelligence services, Tomasz Siemoniak, said the suspects acted on Russian orders, and Poland confirmed this.",
+              "sources": [
+                {
+                  "outlet": "Meduza",
+                  "type": "news",
+                  "url": "https://meduza.io/en/news/2026/11/30/poland-detains-five-ukrainians-over-nationalist-graffiti-security-officials-say-they-acted-on-russian-orders",
+                  "headline": "Poland detains five Ukrainians over nationalist graffiti. Security officials say they acted on Russian orders.",
+                  "publishedAt": "2026-11-30T19:44:24.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065311/",
+                  "headline": "Poland confirms \"Glory to UPA\" graffiti on monuments was left by Ukrainians on Russian orders",
+                  "publishedAt": "2026-11-30T09:55:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Siemoniak said the assignments reportedly also included offers of arson and assault.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91636",
+                  "headline": "Russian Graffiti Plot Included Arson Offers, Poland Says",
+                  "publishedAt": "2026-11-30T16:11:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Meduza",
+            "The Kyiv Independent",
+            "Kyiv Post",
+            "Ukrainska Pravda"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ru",
+            "ua"
+          ]
+        },
+        {
+          "title": "Ukrainian media outlet faces pressure and loses mobilization protections",
+          "sentences": [
+            {
+              "text": "The change came days after the outlet's editor alleged political intimidation.",
+              "sources": [
+                {
+                  "outlet": "Meduza",
+                  "type": "news",
+                  "url": "https://meduza.io/en/news/2026/11/30/ukraine-strips-investigative-news-outlet-of-draft-protections-days-after-its-editor-alleges-political-intimidation",
+                  "headline": "Ukraine strips investigative news outlet of draft protections days after its editor alleges political intimidation",
+                  "publishedAt": "2026-11-30T19:02:44.000Z",
+                  "country": "ru"
+                }
+              ]
+            },
+            {
+              "text": "An OSINT group said it found a coordinated Telegram campaign against the outlet, with negative posts reaching 57% in November 2026.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065353/",
+                  "headline": "OSINT community reveals how Ukrainska Pravda was targeted on Telegram",
+                  "publishedAt": "2026-11-30T13:50:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Davyd Arakhamia, a Servant of the People faction leader, denied involvement in surveillance or smear posts about the outlet.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065357/",
+                  "headline": "Ukrainian MP Arakhamiia denies involvement in surveillance or smear posts about Ukrainska Pravda and its journalist",
+                  "publishedAt": "2026-11-30T14:28:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Media and human rights groups called for an investigation, and Germany's ambassador met the outlet's executives on press freedom.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065389/",
+                  "headline": "Ukrainian NGOs protecting journalists' rights call for investigation into pressure on Ukrainska Pravda and other media",
+                  "publishedAt": "2026-11-30T16:47:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065396/",
+                  "headline": "German ambassador visits Ukrainska Pravda newsroom after outlet reported pressure",
+                  "publishedAt": "2026-11-30T17:17:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Meduza",
+            "Ukrainska Pravda"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ru",
+            "ua"
+          ]
+        },
+        {
+          "title": "EU and NATO officials meet Zelensky in Kyiv on security guarantees",
+          "sentences": [
+            {
+              "text": "On Monday, a high-level European Union team along with NATO's leading military figure for Europe, General Alexus Grynkewich, travelled to Kyiv to talk about safeguards for Ukraine's security and rebuilding the country after the war.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91643",
+                  "headline": "EU, NATO Officials Discuss Security Guarantees, Peace Talks in Kyiv Visit",
+                  "publishedAt": "2026-11-30T16:20:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/high-level-eu-and-nato-delegations-arrive-in-kyiv-to-discuss-prosperity-post-war-plans/",
+                  "headline": "Zelensky meets NATO commander, EU officials in Kyiv to discuss security guarantees",
+                  "publishedAt": "2026-11-30T16:11:07.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Office of the President",
+                  "type": "official",
+                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDdUN1pwMkRnazdqd0pXdzZSN1ZobUpUQTZ4Q2FwemlHYk50c1B5S1lsTFZURFJaQmUtbkxfRDg2SjFLZEluMGg1eXZEMDNncUE4dy1mOGVfTm5pWHMwa096LWYwMHVPUDR1NlpmaGlFa1I4dkdVVEVDN1JfUlNwWmZrdkZpRFFXakZqbW9WdnJuV1dVZHpEY0ZUNnMtLVRDWWVr?oc=5",
+                  "headline": "Президент обговорив з Алексусом Гринкевичем і зовнішньополітичними радниками Євросоюзу роботу над надійними гарантіями безпеки та повоєнною відбудовою України - Офіційне інтернет-представництво Президента України",
+                  "publishedAt": "2026-11-30T20:33:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Zelensky said his teams must work through these issues in the coming weeks and prepare a high-level Ukraine–US meeting.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/high-level-eu-and-nato-delegations-arrive-in-kyiv-to-discuss-prosperity-post-war-plans/",
+                  "headline": "Zelensky meets NATO commander, EU officials in Kyiv to discuss security guarantees",
+                  "publishedAt": "2026-11-30T16:11:07.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065412/",
+                  "headline": "Zelenskyy: Preparations for top-level Ukraine-US meeting to be made in coming weeks",
+                  "publishedAt": "2026-11-30T18:39:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Davyd Arakhamia, a Ukrainian negotiator, announced that representatives from Europe and Russia would have a video conference prior to the upcoming round of discussions in Abu Dhabi.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065415/",
+                  "headline": "Ukrainian negotiator says Europeans and Russians will hold video call ahead of Abu Dhabi peace talks",
+                  "publishedAt": "2026-11-30T19:11:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91664",
+                  "headline": "Europe, Russia to Hold Talks Ahead of Next Abu Dhabi Meeting",
+                  "publishedAt": "2026-11-30T19:52:49.000Z",
                   "country": "ua"
                 }
               ]
@@ -379,8 +389,9 @@
           ],
           "outlets": [
             "Kyiv Post",
-            "Ukrainska Pravda",
-            "The Kyiv Independent"
+            "The Kyiv Independent",
+            "Office of the President",
+            "Ukrainska Pravda"
           ],
           "singleSource": false,
           "countries": [
@@ -403,488 +414,396 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Israel approves pilot deployment of Gaza stabilization force",
+          "title": "Houthi drone strike causes fire at Saudi gas facility",
           "sentences": [
             {
-              "text": "According to the foreign ministry, Israel's cabinet has greenlit a trial run of a multinational stabilization force entering Gaza, intended to disarm Hamas.",
+              "text": "The Saudi-led coalition said a fire broke out at a gas facility in the kingdom's south after a drone attack it attributed to Yemen's Houthis.",
               "sources": [
                 {
-                  "outlet": "Arab News",
+                  "outlet": "Daily Sabah",
                   "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
-                  "headline": "Israel approves ‘pilot’ deployment of Gaza stabilization force",
-                  "publishedAt": "2026-11-29T20:14:57.000Z",
-                  "country": "sa"
+                  "url": "https://www.dailysabah.com/world/mid-east/saudi-led-coalition-reports-fire-at-gas-plant-after-houthi-drone-attack",
+                  "headline": "Saudi-led coalition reports fire at gas plant after Houthi drone attack",
+                  "publishedAt": "2026-11-30T19:57:00.000Z",
+                  "country": "tr"
                 },
                 {
-                  "outlet": "Reuters",
+                  "outlet": "Al Arabiya",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
-                  "headline": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza - Reuters",
-                  "publishedAt": "2026-11-29T20:24:14.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/article-916523",
-                  "headline": "Israel's Security Cabinet approves International Stabilization Force to enter Gaza, disarm Hamas",
-                  "publishedAt": "2026-11-29T22:05:53.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "The security cabinet said reconstruction in Gaza cannot begin until Hamas is disarmed and the territory is demilitarized.",
-              "sources": [
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/article-916523",
-                  "headline": "Israel's Security Cabinet approves International Stabilization Force to enter Gaza, disarm Hamas",
-                  "publishedAt": "2026-11-29T22:05:53.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Nickolay Mladenov, the lead envoy for the Board of Peace, has threatened to withdraw from his Gaza role if Israel does not meet its ceasefire obligations.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/board-of-peace-threatens-to-quit-gaza-role-over-israeli-delays-3014537",
-                  "headline": "Board of Peace threatens to quit Gaza role over Israeli delays",
-                  "publishedAt": "2026-11-29T23:12:23.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYWF4VEx6MUZjWFlEQlJvdWdIeVpKLVByQ296NklDNUgtVlhZb2gzS0dJVldVcjE0T3RqalZ2RjFob2FZeEttcnNodHF3VFRDcHVWZDQwaHNOR19IOEFER1FFdWJQNG5VWXhTR0k5ZTZpYlQtOVNrY3Q5dDd4N0lGRmJRX2ZHVE5JUjZDNmVjZHg1R05Qbm55VHB6b2Z4VUZBeTFIdG1KbkwtaGJpMElRZzd4SU9BUEQ5VlRiQmJWN1NmQkg0NHpSdk5maE5TdGVZQl9NdmlPdkdPTms5SFhYS9IB5gFBVV95cUxPT3BZS3NwQ2tFaU83R1hzMlJLV18xYjlnMFVuZ0hLcWRlZ3gyRGhITXlIbERkU2NWTE9ZUGlXZUFLbE9tWE5mQkIyOWtCbDZnY1lJZTNWTjlYeXdSeTBzeUdKNzFPM215cnZ0bFhYaFM4VXFsdGk2eVNORnltamlGa1JtRlFBNERrZTVkUmxHU3FnZ0FaUWVZUFAwTExMb0hURVFzaTh5RXlKU2VuUW55X3g1dGxqQ0FwZHNMT0FEbUFkalduMC1NT1dQaU1CODBfN2RzZGNpVy10VlozNkc2MEZzaC1jUQ?oc=5",
+                  "headline": "Saudi-led coalition says gas facility attacked by Yemen’s Houthis, no impact on operations - Al Arabiya English",
+                  "publishedAt": "2026-11-30T19:25:00.000Z",
                   "country": "sa"
                 }
               ]
             },
             {
-              "text": "Board of Peace leaders are scheduled to meet to brief Trump on the stalled Gaza plan.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNWxfZTJsOFNxc2ttc0EwU1UyNnFjMC1LTnI2SFFfc01FNjJRQnNKbHpkbHJEMmVNLUloWU5IX0pUYlBHVkc2LWktNnhnN09oX0N3cXM1YzEtaFdYcjE4SURKX2VSZlRhZzN5bHRSOVo0SUIwMDNnZjBPWGF0REpTU0xpRGMwQm85OE4tNF9DVWhYVUV0YWczbEVKbmF6cFYyeFpaT2FkbXRWcGJmaWFLSmNyMXZqdmpMVU9iekFPT2x5Q2FKVnJV?oc=5",
-                  "headline": "Board of Peace leaders to meet to brief Trump on stalled Gaza plan - The Times of Israel",
-                  "publishedAt": "2026-11-29T16:36:07.000Z",
-                  "country": "il"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Arab News",
-            "Reuters",
-            "The Jerusalem Post",
-            "The Times of Israel"
-          ],
-          "singleSource": false,
-          "countries": [
-            "sa",
-            "il"
-          ]
-        },
-        {
-          "title": "Saudi-led coalition and Houthis trade strikes in Yemen",
-          "sentences": [
-            {
-              "text": "The Saudi-led coalition said it destroyed 19 Houthi targets in Yemen, which it said were used to launch ballistic missiles and drones, in response to attempts to target civilians.",
+              "text": "The coalition's spokesperson said the drone hit a civilian gas plant in Khamis Mushait, causing a small fire and no injuries.",
               "sources": [
                 {
                   "outlet": "Arab News",
                   "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/coalition-says-it-hit-19-houthi-targets-in-response-to-attempted-attacks-on-civilians-3014523",
-                  "headline": "Coalition says it hit 19 Houthi targets in response to attempted attacks on civilians",
-                  "publishedAt": "2026-11-29T19:44:39.000Z",
-                  "country": "sa"
-                },
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/coalition-says-it-struck-houthi-targets-in-yemen-after-attempted-attacks-on-civilians-3014523",
-                  "headline": "Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians",
-                  "publishedAt": "2026-11-29T19:44:39.000Z",
+                  "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
+                  "headline": "Houthi drone attack sparks fire at Saudi gas plant",
+                  "publishedAt": "2026-11-30T19:40:52.000Z",
                   "country": "sa"
                 }
               ]
             },
             {
-              "text": "A separate coalition statement said it had destroyed 24 Houthi targets in Yemen.",
+              "text": "The coalition said the attack had no impact on operations at the facility.",
               "sources": [
                 {
                   "outlet": "Al Arabiya",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWZkMUJvXzNHX3dyTGZzekJKNHVIR19zd01VdVlfT2c0cml5Slc0UEJiQ1YtOXUtRG9qQU1CYVVLcXBNOFVoR0RUb2tYcWRRV3lFRTNfQms2UTNyakxiSzdRbFNOZG5pSE1nZ1ZfY25hSGMxOEp4bTZKMDhnbFRlNTVqU3BWVk1Vb3NBQk53QW9Nb2NSMlp2a20yUklrR0Q5cnpTd1BzSjVTSEpNUTJ4T012NW5xUlRrNGd1aWJwZDRsNXE2THBhcW9R0gHPAUFVX3lxTE5mSkZ4c2Z2RlVIVWZ2WXRLUjJXWDgxUUN1eHRLLW15aFc1ODdrYkNmRTdmYzU4VmZZb214RmdFVFhyX0NwN3NWMG5WS1IwZzRvV1VQRHpDaXkyMnRVSTVfcWk2YXA3eDJUVXZPYkxjWHBDYWNrYlNFQWxZYWNROWNJVFRCU3h4bmRaNkl3TzZlYzRvRmREeGRWUWU0SU15cElPTVk5NUo3UGxNRWxYejA0VnU2T2Etb1prNDFmYlY2dXZlUzVmRFZNb29vc2FoSQ?oc=5",
-                  "headline": "The Saudi-led coalition says it destroyed 24 Houthi targets in Yemen, including - Al Arabiya English",
-                  "publishedAt": "2026-11-29T21:05:39.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYWF4VEx6MUZjWFlEQlJvdWdIeVpKLVByQ296NklDNUgtVlhZb2gzS0dJVldVcjE0T3RqalZ2RjFob2FZeEttcnNodHF3VFRDcHVWZDQwaHNOR19IOEFER1FFdWJQNG5VWXhTR0k5ZTZpYlQtOVNrY3Q5dDd4N0lGRmJRX2ZHVE5JUjZDNmVjZHg1R05Qbm55VHB6b2Z4VUZBeTFIdG1KbkwtaGJpMElRZzd4SU9BUEQ5VlRiQmJWN1NmQkg0NHpSdk5maE5TdGVZQl9NdmlPdkdPTms5SFhYS9IB5gFBVV95cUxPT3BZS3NwQ2tFaU83R1hzMlJLV18xYjlnMFVuZ0hLcWRlZ3gyRGhITXlIbERkU2NWTE9ZUGlXZUFLbE9tWE5mQkIyOWtCbDZnY1lJZTNWTjlYeXdSeTBzeUdKNzFPM215cnZ0bFhYaFM4VXFsdGk2eVNORnltamlGa1JtRlFBNERrZTVkUmxHU3FnZ0FaUWVZUFAwTExMb0hURVFzaTh5RXlKU2VuUW55X3g1dGxqQ0FwZHNMT0FEbUFkalduMC1NT1dQaU1CODBfN2RzZGNpVy10VlozNkc2MEZzaC1jUQ?oc=5",
+                  "headline": "Saudi-led coalition says gas facility attacked by Yemen’s Houthis, no impact on operations - Al Arabiya English",
+                  "publishedAt": "2026-11-30T19:25:00.000Z",
                   "country": "sa"
-                }
-              ]
-            },
-            {
-              "text": "The Houthis claimed they attacked the Saudi port of Jeddah.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-                  "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
-                  "publishedAt": "2026-11-29T20:13:53.000Z",
-                  "country": "ir"
-                }
-              ]
-            },
-            {
-              "text": "Yemen's military asserts it launched 723 attacks on Houthi sites along various battle lines, though no confirmation from the Houthis has been reported.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/yemeni-military-claims-723-strikes-on-houthis-says-militia-killed-3-civilians-3014513",
-                  "headline": "Yemeni military claims 723 strikes on Houthis; says militia killed 3 civilians",
-                  "publishedAt": "2026-11-29T16:11:43.000Z",
-                  "country": "sa"
-                }
-              ]
-            },
-            {
-              "text": "In response to Houthi assaults, Pakistan is dispatching soldiers to Saudi Arabia to reinforce its protective capabilities.",
-              "sources": [
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
-                  "headline": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks - AP News",
-                  "publishedAt": "2026-11-29T18:58:00.000Z",
-                  "country": "ir"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnJXRkRJOWl0c1VWb1E2dlA2ei1LNTJqMkZmRW5RSDhRZnVlckNnMV92RloydkthcFdSa1lJc1pxQ3pjN29yYkNFSFA2bzhfcW96RDBWSENFVHZJMGNDRzBqamY3TC1oYWlkNFUyWHJzeC1KZmg3RmFXM2JHQWdlbVBHY2pNY0tuOG4yUzQwc1lHZUF0YmNaUVhKSFMxMGlpcUswemdFVXd6SHdIUjlNazU5WjPSAboBQVVfeXFMTWw5QTVrTWRXdFMyWDdkeVpZLWtIVHUtNXdsNDR5Y3RFcE5jZEgwQnd6dS1JWmpnNzJXendTdElCbnRBbUNHZHQ2N0VMNmdZTHl0OERMUERoU0kzM0k4dHdSSkhCVFp3dVlUU0hIc1lCRTFpa092UmdSUklKd2ZjeWRleWVER0kyYlRmT01QYnh6Y2NrMXBNbktjV3ZEc2cxc3VQSWhBXzlnVER0UmZuY0RUWWJDejM1OUpn?oc=5",
-                  "headline": "Pakistan to send troops to Saudi Arabia to strengthen defenses after Houthi attacks - The Times of Israel",
-                  "publishedAt": "2026-11-29T16:01:00.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "Al Jazeera",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzNTg2X09TRXd0b1ZVWDVaZmtJSjA2dEd1dmJPZDNUOWZLelZJSlVpNUlfZHEzcGJTWnN4ak5EUmJvVVhZc0oyUjlrUGpzRURCWjRSYVM4dmVCQ3hiZlhMSnY4TUVzLXFTZHJrV2w0Skc2Q0lMeTI4SnhHT1FMNU82ZFBISlNMWk42NzAydE80d0l3c19iczd4ZUN6aXZXLXRiUDZBZUJycTd3UlBldmg4RdIBuAFBVV95cUxQeVZEenJEdmxscFVZQXFuNjFDYjgyWjYxb2J5dHdseHZKQUI2UUdVVndmT3FxZFRvQm1RRkg4Z2lOZ2tqc2k0V3JRSE5SaGJlT0tYdnQtcEdka252WU5GTlRHMC04WlE1c1V3MFMyZE9acUZZUFJqZVU3bjJmNGFkWXRpLWp5a3RRWG55aGtaYWFBd083T19rOWNNUE41X19WbFM3bUtVMXhYZUlCZzc5cXY4aC01dS1w?oc=5",
-                  "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis - Al Jazeera",
-                  "publishedAt": "2026-11-29T14:10:04.000Z",
-                  "country": "ir"
                 }
               ]
             }
           ],
           "outlets": [
-            "Arab News",
+            "Daily Sabah",
             "Al Arabiya",
-            "Reuters",
-            "AP",
-            "The Times of Israel",
-            "Al Jazeera"
+            "Arab News"
           ],
           "singleSource": false,
           "countries": [
-            "sa",
-            "ir",
-            "il"
+            "tr",
+            "sa"
           ]
         },
         {
-          "title": "Israeli unity government talks falter; police chief's Interpol trip disputed",
+          "title": "Trump and Israel on possible strike against Iran",
           "sentences": [
             {
-              "text": "Unity talks between Netanyahu and Eisenkot reportedly collapsed, with no further meetings planned.",
+              "text": "Trump has urged Israel to delay any action against Iran until its new government is in place.",
               "sources": [
                 {
                   "outlet": "The Times of Israel",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0FnRG5LekpwbXRLQ0dld0hjdTlEU3VJQnZMVlN0NUpKbnFQZktyRWJmYmpWSDlqQkFlMTFPT2dXTV9qaVRLUFJRaFNGT3pybERxNEhsZnNUU3NxM0xleVhSRGFKZFBCLUkwLW11YzZpTnN4R1NEQktXZmtHZkloZ0ZIZ2RyOEg1dW0tVC1wdVVNa1dBMEVyaDNldjI3QW0zbjVaeWp2OEdUUdIBrwFBVV95cUxNUGRsd1hONXNpMXdfb3Vmd21RWU5MMklCSWNfUlFoZ1NXOUhtMktvRm4ySmxfNEhoLVJDMjdQeTlUU01BdTB1MXdGNFk1eXlNa0ItNVpIYWRTNjVqaklYX2hKZ29JaXNqNzVjN3M3RGxkMXhtVk5Jd0NQUXhzUnJKeE5LTW15cFFLSTBUTHJuTmlVMV9pQVc1eGx3dmh5SHI4QWUxc1AyYk5Kay1SaVBR?oc=5",
-                  "headline": "Eisenkot-Netanyahu unity talks said to collapse, no further meetings planned - The Times of Israel",
-                  "publishedAt": "2026-11-29T18:42:58.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
-                  "headline": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
-                  "publishedAt": "2026-11-29T19:48:00.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?oc=5",
+                  "headline": "Trump says he doesn’t support an Israeli strike on Iran until new government in place - The Times of Israel",
+                  "publishedAt": "2026-11-30T16:53:01.000Z",
                   "country": "il"
                 },
                 {
                   "outlet": "The National",
                   "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israeli-unity-government-talks-between-eisenkot-and-netanyahu-appear-to-collapse/",
-                  "headline": "Israeli unity government talks between Eisenkot and Netanyahu appear to collapse",
-                  "publishedAt": "2026-11-29T16:50:27.000Z",
+                  "url": "https://www.thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes/",
+                  "headline": "Trump urges Israel to hold off on Iran strikes until government formed",
+                  "publishedAt": "2026-11-30T15:55:42.000Z",
                   "country": "ae"
                 }
               ]
             },
             {
-              "text": "Eisenkot played down the unity government option after meeting Netanyahu.",
+              "text": "According to officials, Netanyahu stepped back from striking Iran this week after not securing US backing.",
               "sources": [
                 {
-                  "outlet": "Reuters",
+                  "outlet": "AP",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-                  "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
-                  "publishedAt": "2026-11-29T17:26:59.000Z",
-                  "country": "il"
+                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpFUDIxUEljeW5nX2FiQ3pLaHlQZFlKeG8tamsxS3ctMVVtbGxxZ3JzeGYyOHJDeW1yZXdxTlNPbjZfRWNTeWlGT0hzZzZtN2I4ZDh5YjVyQ3pKcTJhVkZGb2xBM1dkRFVMTkk2TjNOVE1NNlJ1RWozUXNJNkRtZld3NzRPMlhzX0NBT05sVFNZU0RUWDhDTk5SR0ZUVXFWYXhR?oc=5",
+                  "headline": "Netanyahu backed off from striking Iran this week after failing to get US support, officials say - AP News",
+                  "publishedAt": "2026-11-30T17:23:00.000Z",
+                  "country": "ir"
                 }
               ]
             },
             {
-              "text": "Eisenkot's party said talks with Bennett were ongoing but no breakthrough had been seen, and it held its first formal coalition talks with the ultra-Orthodox UTJ party.",
+              "text": "Badr Abdelatty, Egypt's top diplomat, told lawmakers on Monday that the conflict pitting Iran, America and Israel against one another is disrupting shipping routes, goods flows, and the cost of fuel and staples.",
               "sources": [
                 {
-                  "outlet": "The Times of Israel",
+                  "outlet": "Daily News Egypt",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3BLZmFFZnNFajl0X1hKRzJ6OTVBeTAtN3B0R0ZrQmVaWE55ckpQRFY1Z3BUdE80MEd4b0doLWhoLUc2Qi15TlNyOHhxRU1TQXU5NWVSMS13STJnNHFVUkdTS01OQUJtTkRqWkQxRlJvTWlPaGhVX0Jra3ZqSk9CajFaNzgtS0FDN19HWHRDN09paXVGY1NXYnhFN3BWd1JQZlFtdjhyVEFISHBEVEFEWG9La3UyYWJOaGgtVEg5UWd0aGZyd3VR?oc=5",
-                  "headline": "After Bennett meeting ends, Eisenkot’s party says talks ongoing, no breakthrough seen - The Times of Israel",
-                  "publishedAt": "2026-11-29T15:21:07.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmtXbmZZT25WNmlSRkRfMVVDX2ZCaFN6RjBhQ0RtSGFoY0JuaDFZSGR2OHIycDI5eXFTTXNIc25WMDZLWGROcExzdWsyd0dHTmJjWHVSSzRMZjNsTW53ZVlaTWlITGx0WkhFWkZHMEVpeEt5bE9nLWFKWDNfRDV2QmJPOVJ5VWtiekhsWFp3bmNUdkRGYjRWUnJFM1FBazZSakxVVmw0OFRvX1JwTkRiZjZuRDhCVGgwVjZ0clhCU0xGV2R4VEJyQmY1cW40Z3pD?oc=5",
-                  "headline": "Eisenkot, Bennett meet briefly for coalition talks as prospects for unity government fade - The Times of Israel",
-                  "publishedAt": "2026-11-29T17:02:24.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMFRFRU5heWFaLVZTMHZZWmhrMTdJdkxWWmhyeW5HanphdHJBSkVSOTFLNkRtSVhJZHdRMVpmbUZTYWt0NE1zckMweEx4aWlxRUhqYzlhMjdLNzJZMS05X1BETWJoOFltaldSUnhEd0pvcXJRYVlHVzVxRmZIdEo4YUM3Y1dILWIySWZPSXQxeXFVOVByRm9PNVN4UThOSDFIb3g3a0VCbXRKTEZUWlIyV1dkaXRqOVk0eUJGeHV3a3MyY2diekE?oc=5",
-                  "headline": "Eisenkot’s party holds first formal coalition talks with ultra-Orthodox UTJ — report - The Times of Israel",
-                  "publishedAt": "2026-11-29T14:51:06.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Sources say Bennett flew to the UAE to consult Emirati leadership on a potential unity government.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHJfaThQaEZwNjlWY2EwbFNWZkpCdTlIajBTSklrNFRpNzhFOGNJTXVHTlROblBEM3V1WVVVd3dNeEVMU1RJRzFnSklVeUJiUXBUVjgyektibmozbTJFbm9JWGFFRjY1N3BsTlhuRXY4Tm05N1dIdVU0bnczMGE1bkNKWi01QVJYdVZXOTRjblo2eVhxTzlNTFdQTm5idjdWVERMaUtsNjNRUDFCLWdmcFhrUk1ZaVpRaGlwQzlYYVPSAcYBQVVfeXFMTVdnSlRzQWdycXRSZUZucmtSUmtTZzEwYm0wT3NtRlFpRjJXSnl2SkR1cFdqaGJveGt1Q21HTThidEdIdHF1SlBPU1hZbndHaFk4X0xJRUtkSzNKTW1vU056OGt1ckdSZzBWd1RPUXNXdTd1QTZzWE5Ka0h4MnFLTE5sa0RPLXIwTkJsNFZCN0NrT1UwOENnd3ZjRDZQaS1hTDR3cmNHcXVPNV9PX2tBV1Z6RzBMV0c4azNGandxZ29GMk5IQlRn?oc=5",
-                  "headline": "Bennett flew to UAE to consult with Emirati leadership on potential unity government — sources - The Times of Israel",
-                  "publishedAt": "2026-11-29T21:41:57.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Police Commissioner Levy sought Netanyahu's approval to attend an Interpol summit in Hong Kong, as National Security Minister Ben-Gvir objected to the trip.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlUxSzY4UWp2UDNFOXB2cmN5SXJxNmpDdFZ6WDdMelBzQ3lkWWxDcWV5SlNxVGlmVGd2dnlxTFdndVVfcUhnMFZSd1JZRi14MmZrZno2dkRoYjJSQThVMUQtYkE3R1JjM0NRT3hLQ1dSbjFIRzZCajIyMEtxclk3Zi1rVXdwS3FnMHBxakpiOGNkcVdSa1c1OW5lanJMX2lqTUF2TE8tbmRZd0V6SXNTdHBvR2bSAboBQVVfeXFMTmo4WHM0ZVlPM04zUzlOS2xlVE9DMEdub2JialpwVS1OalhfZ2dGWXpIYlV1eFFCMFNVQy1Zck1aM0lSYURGaV9fNWhVaktYZW1UMHZ2dmJFYkx6MXl2WnVrWUlOWTN3ZmM3NjByVnVZa1I0VjlUWTJtdVpZaWNocnh6VU9HaWRoOGVsV2d5Zl9uUnYtVTYzTk94Sm5USy11RUxOZmpUQ09fbHhsTmp6VnIyeG1JdS03RVZn?oc=5",
-                  "headline": "Police chief seeks Netanyahu’s approval to attend Interpol summit amid Ben Gvir feud - The Times of Israel",
-                  "publishedAt": "2026-11-29T19:01:00.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "Haaretz",
-                  "type": "news",
-                  "url": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/police-chief-seeks-netanyahus-approval-for-interpol-trip-after-ben-gvir-objects/000001a2-282b-da18-aff6-3f7b6d4e0000",
-                  "headline": "Israel's police chief seeks Netanyahu's backing at Interpol conference after Ben-Gvir objects",
-                  "publishedAt": "2026-11-29T17:51:32.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916535",
-                  "headline": "Police chief's Interpol trip aims to block arrest warrants against Ben-Gvir, Israeli officials",
-                  "publishedAt": "2026-11-30T00:25:50.000Z",
-                  "country": "il"
+                  "url": "https://dailynewsegypt.com/2026/11/30/abdelatty-warns-mps-of-regional-wars-toll-on-wheat-imports/",
+                  "headline": "Abdelatty warns MPs of regional war’s toll on wheat imports",
+                  "publishedAt": "2026-11-30T17:40:31.000Z",
+                  "country": "eg"
                 }
               ]
             }
           ],
           "outlets": [
             "The Times of Israel",
-            "AP",
             "The National",
-            "Reuters",
-            "Haaretz",
-            "The Jerusalem Post"
+            "AP",
+            "Daily News Egypt"
           ],
           "singleSource": false,
           "countries": [
             "il",
-            "ae"
+            "ae",
+            "ir",
+            "eg"
           ]
         },
         {
-          "title": "Egypt announces road safety measures after Warraq tanker fire",
+          "title": "Gaza stabilisation force, Board of Peace and fuel shortage",
           "sentences": [
             {
-              "text": "Egypt's government announced 14 road safety measures after the Warraq fire.",
+              "text": "Israel has approved the entry of an international stabilisation force into Gaza, according to a Jerusalem Post report.",
               "sources": [
                 {
-                  "outlet": "Ahram Online",
+                  "outlet": "The Jerusalem Post",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDQ3dTU3LWFXOElKV3lKYl9rZHlLLXFJUGUzZlZoQzJNMHNrZWo0TWJOMlFPaUFLYTJ5OEVlbVhnWWcwbzcwbkV5dXBYTzVWakRYd0FwaHI0SU9KUFBYS2JGeWpNWTFIV1lqblhiOXNiaHZZb29iZzN4eXV3WktKd0ZaRlB5eXVWMHpjZm5jMmNGdS0weTFBUlY0NTRnT2xCaHhlZE9fSk03R0VqR0ktZ18xNk4zRjhzX3BYY0JKdlVUam13bC1yUjBRbkFOdw?oc=5",
-                  "headline": "Egypt announces 14 measures to improve road safety after Warraq fire - Urban & Transport - Egypt - Ahram Online",
-                  "publishedAt": "2026-11-29T21:00:37.000Z",
-                  "country": "eg"
+                  "url": "https://www.jpost.com/israel-news/article-916638",
+                  "headline": "BoP's mission in Gaza seems destined to fail Israel approves ISF entry to Gaza - analysis",
+                  "publishedAt": "2026-11-30T18:56:33.000Z",
+                  "country": "il"
                 }
               ]
             },
             {
-              "text": "Prime Minister Madbouly pledged a national road safety strategy and any legislative amendments needed to support it, after an extraordinary cabinet meeting.",
-              "sources": [
-                {
-                  "outlet": "Daily News Egypt",
-                  "type": "news",
-                  "url": "https://dailynewsegypt.com/2026/11/29/madbouly-pledges-road-safety-strategy-as-warraq-crash-driver-tests-positive-for-hashish/",
-                  "headline": "Madbouly pledges road safety strategy as Warraq crash driver tests positive for hashish",
-                  "publishedAt": "2026-11-29T19:02:00.000Z",
-                  "country": "eg"
-                },
-                {
-                  "outlet": "Ahram Online",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ENnRibllJZW9waDR2UnBFdFFNSmRlRWwyUmtscHUwN2E5bWFBZXJQLURIUU1rTEZRT29ON3hRNjc3enNDZGItejlVQy1ZZDBxb0tURGFhZ1Y?oc=5",
-                  "headline": "Egypt PM pledges legislative amendments to curb road accidents - Urban & Transport - Egypt - Ahram Online",
-                  "publishedAt": "2026-11-29T23:15:00.000Z",
-                  "country": "eg"
-                }
-              ]
-            },
-            {
-              "text": "The driver involved in the Warraq crash tested positive for hashish, according to reports.",
-              "sources": [
-                {
-                  "outlet": "Daily News Egypt",
-                  "type": "news",
-                  "url": "https://dailynewsegypt.com/2026/11/29/madbouly-pledges-road-safety-strategy-as-warraq-crash-driver-tests-positive-for-hashish/",
-                  "headline": "Madbouly pledges road safety strategy as Warraq crash driver tests positive for hashish",
-                  "publishedAt": "2026-11-29T19:02:00.000Z",
-                  "country": "eg"
-                }
-              ]
-            },
-            {
-              "text": "The death toll of 32 from the tanker explosion has drawn continuing public anger in Egypt.",
+              "text": "Morocco, Kosovo and Albania have said they will supply troops to the Gaza International Stabilisation Force.",
               "sources": [
                 {
                   "outlet": "The National",
                   "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/11/29/popular-anger-persists-in-egypt-over-death-of-32-in-tanker-explosion/",
-                  "headline": "Popular anger persists in Egypt over death of 32 in tanker explosion",
-                  "publishedAt": "2026-11-29T16:39:55.000Z",
+                  "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+                  "headline": "Morocco, Kosovo and Albania agree to contribute troops to Gaza International Stabilisation Force",
+                  "publishedAt": "2026-11-30T18:20:22.000Z",
                   "country": "ae"
                 }
               ]
             },
             {
-              "text": "Egypt's transport minister said authorities are studying regulations for electric scooters and motorcycles.",
+              "text": "Sources say foreign peacekeepers may enter Gaza as early as January.",
               "sources": [
                 {
-                  "outlet": "Ahram Online",
+                  "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50bjJYbmlCUVQ5YkVYXzNDUUVhdGw1Rk1wOHVnSDIycVdaR21Gc3MweXIzZzlyd3d3ZzV3QW1RU1hleWo0Y2tWYzNTeDlPS3ZYNjF1dXdHako?oc=5",
-                  "headline": "Egypt studies regulating electric scooters, motorcycles: Transport minister - Urban & Transport - Egypt - Ahram Online",
-                  "publishedAt": "2026-11-29T20:08:46.000Z",
-                  "country": "eg"
+                  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+                  "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+                  "publishedAt": "2026-11-30T15:41:43.000Z",
+                  "country": "ir"
+                }
+              ]
+            },
+            {
+              "text": "Board of Peace officials are updating Trump and the United Nations on developments in Gaza.",
+              "sources": [
+                {
+                  "outlet": "AP",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeF9WWlF0ZldYVml0UDBMUzlCaVMtRkZVbUtGaUdNWGxGcGtfY2ZKVWVXSkRwWXNLd2VJb1I5U0tHZS1UTzRacDlJUHJrZTNMQ0k1WDlpTml6RDJmV0tTU3dWMFU3RkgtdjlHS09sNEp3V1RmOVRTQ0g1cHBlcmZBdlh1Vi1zS3M4RlFjTUI1cXNwU1lCbXVZV2pPNUJ2OXAtc2NUNw?oc=5",
+                  "headline": "Board of Peace officials are briefing Trump and UN on Gaza developments - AP News",
+                  "publishedAt": "2026-11-30T18:52:00.000Z",
+                  "country": "ir"
+                },
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/board-of-peace-officials-to-brief-trump-and-un-on-gaza-developments-3014641",
+                  "headline": "Board of Peace officials to brief Trump and UN on Gaza developments",
+                  "publishedAt": "2026-11-30T15:56:17.000Z",
+                  "country": "sa"
+                }
+              ]
+            },
+            {
+              "text": "Medical sources warned that fuel for Gaza's hospitals runs out on Wednesday, with no new funding in place.",
+              "sources": [
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/gaza-hospitals-will-run-out-of-fuel-by-wednesday-medical-sources-say-3014657",
+                  "headline": "Gaza hospitals will run out of fuel by Wednesday, medical sources say",
+                  "publishedAt": "2026-11-30T19:01:45.000Z",
+                  "country": "sa"
                 }
               ]
             }
           ],
           "outlets": [
-            "Ahram Online",
-            "Daily News Egypt",
-            "The National"
+            "The Jerusalem Post",
+            "The National",
+            "Reuters",
+            "AP",
+            "Arab News"
           ],
           "singleSource": false,
           "countries": [
-            "eg",
-            "ae"
+            "il",
+            "ae",
+            "ir",
+            "sa"
           ]
         },
         {
-          "title": "Israel to seek death penalty against Palestinian under amended law",
+          "title": "Lebanon arrests ex-Assad adviser over 2013 chemical attacks",
           "sentences": [
             {
-              "text": "Israel's military prosecutor is poised to lodge the initial capital charge under the revised statute, targeting a Palestinian suspected of fatally shooting an Israeli close to a West Bank settlement back in September.",
+              "text": "Lebanon has detained a former senior military official close to the deposed Syrian president, Bashar Assad.",
               "sources": [
                 {
-                  "outlet": "Haaretz",
+                  "outlet": "The National",
                   "type": "news",
-                  "url": "https://www.haaretz.com/israel-news/israel-crime/2026-11-29/ty-article/.premium/israels-military-prosecutor-files-first-ever-death-penalty-indictment/000001a2-27f2-d445-a3ab-e7fbd8960000",
-                  "headline": "Israel's military prosecutor to file first-ever death penalty indictment",
-                  "publishedAt": "2026-11-29T16:47:10.000Z",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/11/30/lebanon-arrests-former-assad-adviser-wanted-over-2013-chemical-attacks/",
+                  "headline": "Lebanon arrests former Assad adviser wanted over 2013 chemical attacks",
+                  "publishedAt": "2026-11-30T16:48:42.000Z",
+                  "country": "ae"
+                },
+                {
+                  "outlet": "Daily Sabah",
+                  "type": "news",
+                  "url": "https://www.dailysabah.com/world/mid-east/ex-assad-adviser-arrested-in-beirut-over-2013-chemical-attacks",
+                  "headline": "Ex-Assad adviser arrested in Beirut over 2013 chemical attacks",
+                  "publishedAt": "2026-11-30T15:32:00.000Z",
+                  "country": "tr"
+                },
+                {
+                  "outlet": "AP",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0xhR0pVTmxWZlkxaEViNWFuUXFlbDBpVDh1c2ozcXNUeTNES1pGVWpEM1NIUWlFMXBkbFZ2OEYwb3lCeDc5U3c4ZWozczlTWkgycWwwU1g4WE82ZG94Mm5qMm8tdHpMbTMydnRQMDZyY1RRTE5pM211TnhYTjUyV1Z0ZnZmOEFWeWthRjY5Z2VTTU1NRTNaaE9fY2Y1MmlJb2FfNUctWkNxcmpYMGxLUG13clFUbGVyQlluRGJLNFI4b2ZUN0RqYzlIWjhMcDA?oc=5",
+                  "headline": "Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds - AP News",
+                  "publishedAt": "2026-11-30T15:30:00.000Z",
+                  "country": "ir"
+                }
+              ]
+            },
+            {
+              "text": "A French warrant tied to the 2013 sarin attacks is the basis for the detention.",
+              "sources": [
+                {
+                  "outlet": "Daily Sabah",
+                  "type": "news",
+                  "url": "https://www.dailysabah.com/world/mid-east/ex-assad-adviser-arrested-in-beirut-over-2013-chemical-attacks",
+                  "headline": "Ex-Assad adviser arrested in Beirut over 2013 chemical attacks",
+                  "publishedAt": "2026-11-30T15:32:00.000Z",
+                  "country": "tr"
+                }
+              ]
+            },
+            {
+              "text": "Syria's transitional justice commission said victims of chemical attacks deserve full disclosure of facts, accountability and compensation.",
+              "sources": [
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/syria-calls-for-truth-reparations-for-victims-of-chemical-attacks-3014625",
+                  "headline": "Syria calls for truth, reparations for victims of chemical attacks",
+                  "publishedAt": "2026-11-30T15:42:24.000Z",
+                  "country": "sa"
+                }
+              ]
+            },
+            {
+              "text": "Barrie Peach, Britain's envoy for Syria, lauded Damascus's new administration for its work to dismantle chemical arms left over from the Assad period.",
+              "sources": [
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/on-chemical-warfare-remembrance-day-uk-commends-syrian-governments-progress-3014634",
+                  "headline": "On chemical warfare remembrance day, UK commends Syrian government’s progress",
+                  "publishedAt": "2026-11-30T15:22:52.000Z",
+                  "country": "sa"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "The National",
+            "Daily Sabah",
+            "AP",
+            "Arab News"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ae",
+            "tr",
+            "ir",
+            "sa"
+          ]
+        },
+        {
+          "title": "Nvidia plans AI chip buildout in Israel by 2030",
+          "sentences": [
+            {
+              "text": "Nvidia and its partners say they will install more than 200,000 GPUs at AI sites in Israel by 2030.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjZqaTNXV1ljd2pvLUlBNnFfRXcxdVI4Qm8wQ2xjbERsd0xaUDl0eHNzMjRmaDNyNzhNNmtjMG1KbFAyVkxXdnlMZ1k5RTF1TV9VT1h5QU5mcktmMF8xZXBVVlNXUnBfV0dHSlVpRlZLZHBPNjhIMkxmNXdfVlRXVVFlUHNiWU5iemZZV0ZnZ1dwOUl6Z3BxSHA5eWM0LTdkc0xpMnZQclhSNXR4dnNUbVJtNGpUd9IBuwFBVV95cUxPMFphWDBTZ3hTdTJ2ZHZBUnVzaE55QjFkM1RrazlsbHpSRVUyVFl1RnlYZTdsSzhLWkhLcjNRQWRiZ2wzeGNSMFVEQzFpcVlzN2tONHQ3RUlYdERHTHEtYUI2OHl1azFIZmxDMG9pV0JSVEZWQWt1bnExXzdUcG85UENScWR5UW94RE9iXzJuSF9meWhjUEduT0E0TXA1TGRuVnpFSXl6TVpkX3JJQW4wVkVma1RLRF9hMG40?oc=5",
+                  "headline": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030 - The Times of Israel",
+                  "publishedAt": "2026-11-30T19:06:12.000Z",
                   "country": "il"
+                },
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/nvidia-and-others-unveil-plans-for-ai-factory-build-out-in-israel-3014656",
+                  "headline": "Nvidia and others unveil plans for AI factory build-out in Israel",
+                  "publishedAt": "2026-11-30T18:23:53.000Z",
+                  "country": "sa"
                 },
                 {
                   "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXdheGFsRlAwR1htU3RiZXlJTkdtN2E4dmh6NGI0ZFhVV1kyTWlPMWt5cnZqTGY5aXlodGNyUTJ0cnRIRHV3aFhtTDdjYWo0UFBteV8wa1JZUHFhSHBtVnRiZXhoMmd2RmZ2cktmYWQyX2otQmt6T3lYcVZPZXk5RUhibFNvTUVqZkkyNjJ1UlN5Z2thSXA4SHhfQWRWc0p1eU9tcUpwcmRGZEQ1SDAyNXUxaGRUNUtQSUxkSQ?oc=5",
-                  "headline": "Israel to seek death penalty for Palestinian in first case under amended law - Reuters",
-                  "publishedAt": "2026-11-29T18:12:13.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
+                  "headline": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030 - Reuters",
+                  "publishedAt": "2026-11-30T17:01:28.000Z",
                   "country": "il"
                 },
                 {
-                  "outlet": "Arab News",
+                  "outlet": "AP",
                   "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/israel-says-it-will-seek-first-death-penalty-against-palestinian-3014510",
-                  "headline": "Israel says it will seek first death penalty against Palestinian",
-                  "publishedAt": "2026-11-29T15:33:50.000Z",
-                  "country": "sa"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTRmX2QyMzJtMmR6X2JMQU9ZbS1TTlpIM2lBU1lKWEN4TXlveUxkUWtxM2JzUjMyVU9paU41OURZOG45aGJRRmF4NV9qMjJmaTRlSnJya21SeHp0eTFLcHpMNGM0VFRiN2NKclhBUnNZM2FyMkpySTJmMVUxZ1JjWUZLdnpvMzVheEJfbHU0Z3otNXpnbUszME55dEQwekJLNXdlbDFNZjgxYXliaVRrTm45VUpMOU9CVHU4dU8tczI5ZHhVV2I0WDFoTQ?oc=5",
-                  "headline": "In first, Palestinian accused of lethal terror attack to be eligible for death penalty - The Times of Israel",
-                  "publishedAt": "2026-11-29T15:16:06.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29kVHhWRVA2b2M5VFRhLUpSMUVMR1dtTTFaMGJXM2doeHlYRFZ6d1VEXzJqWG9ESDFJbVVSeDJMLTVCOWQzbzVFZ25kU3VnUlB0N0phZUFVLVpib1UyeVU3c0VlTkpkbzNDZFdvX1hkaEM1NWdTbG54OERjaDQ1Tm84MTRRNTgxdUxLYURlbw?oc=5",
+                  "headline": "Nvidia and others unveil plans for AI factory build-out in Israel - AP News",
+                  "publishedAt": "2026-11-30T17:56:00.000Z",
                   "country": "il"
                 }
               ]
             },
             {
-              "text": "The case involves the killing of Netanel Shukron, allegedly by Kadri Samara.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/israel-says-it-will-seek-first-death-penalty-against-palestinian-3014510",
-                  "headline": "Israel says it will seek first death penalty against Palestinian",
-                  "publishedAt": "2026-11-29T15:33:50.000Z",
-                  "country": "sa"
-                }
-              ]
-            },
-            {
-              "text": "An anti-torture group head said the suspect may have been tortured during interrogation and called for international intervention.",
+              "text": "Israel's SDS AI is expected to handle about half of the rollout.",
               "sources": [
                 {
                   "outlet": "Haaretz",
                   "type": "news",
-                  "url": "https://www.haaretz.com/israel-news/israel-crime/2026-11-29/ty-article/.premium/israels-military-prosecutor-files-first-ever-death-penalty-indictment/000001a2-27f2-d445-a3ab-e7fbd8960000",
-                  "headline": "Israel's military prosecutor to file first-ever death penalty indictment",
-                  "publishedAt": "2026-11-29T16:47:10.000Z",
+                  "url": "https://www.haaretz.com/israel-news/tech-news/2026-11-30/ty-article/.premium/nvidia-partners-to-deploy-200-000-gpus-in-israel-by-2030-in-massive-expansion/000001a2-2da2-d4e3-a3a6-ffabb9530000",
+                  "headline": "Nvidia partners plan massive AI infrastructure buildout in Israel",
+                  "publishedAt": "2026-11-30T19:10:02.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "Regulators intend to limit the power capacity of each data center to 200 megawatts.",
+              "sources": [
+                {
+                  "outlet": "Haaretz",
+                  "type": "news",
+                  "url": "https://www.haaretz.com/israel-news/tech-news/2026-11-30/ty-article/.premium/nvidia-partners-to-deploy-200-000-gpus-in-israel-by-2030-in-massive-expansion/000001a2-2da2-d4e3-a3a6-ffabb9530000",
+                  "headline": "Nvidia partners plan massive AI infrastructure buildout in Israel",
+                  "publishedAt": "2026-11-30T19:10:02.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "Nvidia has not disclosed how many of the chips have been ordered so far.",
+              "sources": [
+                {
+                  "outlet": "Haaretz",
+                  "type": "news",
+                  "url": "https://www.haaretz.com/israel-news/tech-news/2026-11-30/ty-article/.premium/nvidia-partners-to-deploy-200-000-gpus-in-israel-by-2030-in-massive-expansion/000001a2-2da2-d4e3-a3a6-ffabb9530000",
+                  "headline": "Nvidia partners plan massive AI infrastructure buildout in Israel",
+                  "publishedAt": "2026-11-30T19:10:02.000Z",
                   "country": "il"
                 }
               ]
             }
           ],
           "outlets": [
-            "Haaretz",
-            "Reuters",
+            "The Times of Israel",
             "Arab News",
-            "The Times of Israel"
+            "Reuters",
+            "AP",
+            "Haaretz"
           ],
           "singleSource": false,
           "countries": [
@@ -906,303 +825,206 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Taiwan local elections: DPP gains, KMT loses Taichung",
+          "title": "Kim Jong-un travels to China for state visit",
           "sentences": [
             {
-              "text": "The DPP won Taichung after eight years, while the KMT was left reeling from the loss of that mayoral seat.",
+              "text": "North Korean leader Kim Jong-un left for China on the evening of November 30 by private train, according to the state-run Korea Central News Agency.",
               "sources": [
                 {
-                  "outlet": "Taipei Times",
+                  "outlet": "The Korea Herald",
                   "type": "news",
-                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868582",
-                  "headline": "2026 Elections: DPP wins Taichung after eight years",
-                  "publishedAt": "2026-11-29T00:00:00.000Z",
-                  "country": "tw"
+                  "url": "https://www.koreaherald.com/article/10954531",
+                  "headline": "Kim Jong-un has left by train for China",
+                  "publishedAt": "2026-11-30T21:38:56.000Z",
+                  "country": "kr"
                 },
                 {
-                  "outlet": "Taipei Times",
+                  "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625",
-                  "headline": "2026 Elections: KMT leadership rocked by Taichung mayoral loss",
-                  "publishedAt": "2026-11-30T00:00:00.000Z",
-                  "country": "tw"
+                  "url": "https://en.yna.co.kr/view/AEN20261201000351315",
+                  "headline": "(LEAD) N. Korean leader leaves for China by private train: KCNA",
+                  "publishedAt": "2026-11-30T21:36:15.000Z",
+                  "country": "kr"
                 }
               ]
             },
             {
-              "text": "Chiang Wan-an won re-election in Taipei, and the opposition kept control of the city.",
+              "text": "Yonhap reported that a special train believed to be carrying Kim had crossed into China.",
               "sources": [
                 {
-                  "outlet": "Taipei Times",
+                  "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868583",
-                  "headline": "2026 Elections: Chiang Wan-an wins re-election bid in Taipei",
-                  "publishedAt": "2026-11-29T00:00:00.000Z",
-                  "country": "tw"
-                },
+                  "url": "https://en.yna.co.kr/view/AEN20261201000300315",
+                  "headline": "N. Korean leader apparently crosses border into China for state visit: report",
+                  "publishedAt": "2026-11-30T19:29:18.000Z",
+                  "country": "kr"
+                }
+              ]
+            },
+            {
+              "text": "Chinese President Xi Jinping is set to host Kim on a state visit.",
+              "sources": [
                 {
                   "outlet": "AP",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-                  "headline": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China - AP News",
-                  "publishedAt": "2026-11-29T01:53:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            },
-            {
-              "text": "The DPP took control of Yilan County and Chiayi City and took Hsinchu County from the KMT.",
-              "sources": [
-                {
-                  "outlet": "Taipei Times",
-                  "type": "news",
-                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
-                  "headline": "2026 Elections: DPP takes control of Yilan County and Chiayi City",
-                  "publishedAt": "2026-11-29T00:00:00.000Z",
-                  "country": "tw"
-                },
-                {
-                  "outlet": "Taipei Times",
-                  "type": "news",
-                  "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868586",
-                  "headline": "2026 Elections: DPP takes Hsinchu County from KMT",
-                  "publishedAt": "2026-11-29T00:00:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            },
-            {
-              "text": "The KMT reportedly lost four city and county seats in the vote.",
-              "sources": [
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
-                  "headline": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
-                  "publishedAt": "2026-11-29T02:48:20.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlU0akRKLTNoSzJjTS11RG5EQnhDN3BmTjY5ZE9mRVB3WWg4S0Z4dEdOb1RKRFBERUFGVXVhOU5xNFNmc0F2UE5PZFZnVS1kaWFQUUtXM0M1Vk9odVhmRnpPcVMtaVkwSGVPeldaYnp3VHY1aGk0NzlMb1lnVzVyMkxudnZKR3pubEZLYl9ZTHlzNXJkeFFKOFJsM2NJV281RHc?oc=5",
+                  "headline": "China’s Xi Jinping will host North Korea’s Kim Jong Un in state visit - AP News",
+                  "publishedAt": "2026-11-30T13:40:00.000Z",
                   "country": "cn"
                 }
               ]
             },
             {
-              "text": "Some races remained close, with three candidates with narrow losses seeking recounts and the Hualien and Yunlin races still undecided.",
+              "text": "South Korea's intelligence service anticipated that Kim would leave on Monday, and this journey marks his repeat trip to China within a short span.",
               "sources": [
                 {
-                  "outlet": "Taipei Times",
+                  "outlet": "Hong Kong Free Press",
                   "type": "news",
-                  "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868613",
-                  "headline": "Three candidates with narrow losses seek vote recounts",
-                  "publishedAt": "2026-11-30T00:00:00.000Z",
-                  "country": "tw"
-                },
-                {
-                  "outlet": "Taipei Times",
-                  "type": "news",
-                  "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868596",
-                  "headline": "Recounts loom as Hualien, Yunlin races go down to the wire",
-                  "publishedAt": "2026-11-29T00:00:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Taipei Times",
-            "AP",
-            "South China Morning Post"
-          ],
-          "singleSource": false,
-          "countries": [
-            "tw",
-            "cn"
-          ]
-        },
-        {
-          "title": "Beijing responds to Taiwan's local election results",
-          "sentences": [
-            {
-              "text": "China responded to the Taiwan local elections with a renewed call for reunification.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
-                  "headline": "China responds to Taiwan local elections with new call for 'reunification' - Reuters",
-                  "publishedAt": "2026-11-29T01:15:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            },
-            {
-              "text": "Beijing said the results will not change the course of cross-strait relations.",
-              "sources": [
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
-                  "headline": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
-                  "publishedAt": "2026-11-29T02:48:20.000Z",
+                  "url": "https://hongkongfp.com/2026/11/30/north-korea-leader-to-visit-china-for-second-time-in-months-as-pyongyang-and-beijing-draw-closer/",
+                  "headline": "North Korea leader to visit China for second time in months, as Pyongyang and Beijing draw closer",
+                  "publishedAt": "2026-11-30T11:52:21.000Z",
                   "country": "cn"
                 }
               ]
             },
             {
-              "text": "Taiwan's Mainland Affairs Council urged China to respect the election outcome.",
-              "sources": [
-                {
-                  "outlet": "Taipei Times",
-                  "type": "news",
-                  "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
-                  "headline": "MAC urges China to respect elections",
-                  "publishedAt": "2026-11-30T00:00:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            },
-            {
-              "text": "Taiwan's government called on Beijing to respect the choices of voters.",
-              "sources": [
-                {
-                  "outlet": "Focus Taiwan",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43Ujlzd3JjeXd1NW1NSlo3WmRvd2NLYlYza0dHa2RJZHlyY2pEQm1KVGdjb3hKemVaZVNBYXJ5WGM3OVlrTmF5eXA5blZOT0hROURFUjg0VQ?oc=5",
-                  "headline": "2026 ELECTIONS Taiwan calls on Beijing to respect voters' choices after local elections - Focus Taiwan",
-                  "publishedAt": "2026-11-29T05:58:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Reuters",
-            "South China Morning Post",
-            "Taipei Times",
-            "Focus Taiwan"
-          ],
-          "singleSource": false,
-          "countries": [
-            "tw",
-            "cn"
-          ]
-        },
-        {
-          "title": "Taiwan voters approve nuclear energy referendum",
-          "sentences": [
-            {
-              "text": "The nuclear energy referendum passed with about 7 million 'yes' votes.",
-              "sources": [
-                {
-                  "outlet": "Taipei Times",
-                  "type": "news",
-                  "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
-                  "headline": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
-                  "publishedAt": "2026-11-29T00:00:00.000Z",
-                  "country": "tw"
-                }
-              ]
-            },
-            {
-              "text": "The result ends Taiwan's policy of being free of nuclear power and reopens the door to nuclear power use.",
-              "sources": [
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa05lVFlxeDBHS1RVU2pNVjdyXzFxdl9sR0pyM0tKUU40eHRsMDJGTW40dTN4NFNBOXNCWXhvMFFUS292cHBCaDYzdXh3eWw1OHU5VEZTdzFlLXlERkRybk1EaW5VWEFxTDVQbWdrZzFES0gzX2hJaTdLNGxNY194cldQUVlFNERkRTEySzEzTTVWYzZUanhUcWFGNkRzVkVZSHRnd1RKV3FlYkE?oc=5",
-                  "headline": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use - AP News",
-                  "publishedAt": "2026-11-29T08:38:35.000Z",
-                  "country": "tw"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Taipei Times",
-            "AP"
-          ],
-          "singleSource": false,
-          "countries": [
-            "tw"
-          ]
-        },
-        {
-          "title": "Signs of possible Kim Jong-un trip to China; Seoul calls it hard to predict",
-          "sentences": [
-            {
-              "text": "Movements near the frontier hint that North Korea's Kim Jong-un could travel to China in the opening days of next month.",
+              "text": "Experts said the visit may signal Beijing's effort to broker renewed diplomacy between Trump and Kim.",
               "sources": [
                 {
                   "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261129001900315",
-                  "headline": "Apparent signs of preparation suggest possible upcoming trip to China by N. Korean leader",
-                  "publishedAt": "2026-11-29T06:41:40.000Z",
-                  "country": "kr"
-                },
-                {
-                  "outlet": "The Korea Herald",
-                  "type": "news",
-                  "url": "https://www.koreaherald.com/article/10952894",
-                  "headline": "Could Xi bring Kim and Trump back to the table?",
-                  "publishedAt": "2026-11-29T06:17:24.000Z",
-                  "country": "kr"
-                }
-              ]
-            },
-            {
-              "text": "Analysts raised the possibility that Chinese President Xi Jinping might serve as a go-between for Kim and US President Donald Trump before the G20 gathering next month.",
-              "sources": [
-                {
-                  "outlet": "The Korea Herald",
-                  "type": "news",
-                  "url": "https://www.koreaherald.com/article/10952894",
-                  "headline": "Could Xi bring Kim and Trump back to the table?",
-                  "publishedAt": "2026-11-29T06:17:24.000Z",
-                  "country": "kr"
-                }
-              ]
-            },
-            {
-              "text": "President Lee Jae Myung said a North Korea-China summit is difficult to predict, though it is desirable.",
-              "sources": [
-                {
-                  "outlet": "Yonhap",
-                  "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261129002352315",
-                  "headline": "(2nd LD) Lee says N. Korean leader's visit to China possible but not yet confirmed",
-                  "publishedAt": "2026-11-29T09:41:33.000Z",
-                  "country": "kr"
-                },
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
-                  "headline": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-                  "publishedAt": "2026-11-29T09:33:35.000Z",
-                  "country": "kr"
-                },
-                {
-                  "outlet": "Yonhap",
-                  "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261129002351315",
-                  "headline": "(LEAD) Lee says difficult to predict N. Korea-China summit",
-                  "publishedAt": "2026-11-29T08:45:46.000Z",
-                  "country": "kr"
-                },
-                {
-                  "outlet": "Yonhap",
-                  "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261129002300315",
-                  "headline": "Lee says difficult to predict N. Korea-China summit",
-                  "publishedAt": "2026-11-29T08:09:58.000Z",
+                  "url": "https://en.yna.co.kr/view/AEN20261201000400315",
+                  "headline": "N.K. leader's China visit may signal Beijing's bid to broker renewed Trump-Kim diplomacy: experts",
+                  "publishedAt": "2026-11-30T21:18:25.000Z",
                   "country": "kr"
                 }
               ]
             }
           ],
           "outlets": [
-            "Yonhap",
             "The Korea Herald",
-            "Reuters"
+            "Yonhap",
+            "AP",
+            "Hong Kong Free Press"
+          ],
+          "singleSource": false,
+          "countries": [
+            "kr",
+            "cn"
+          ]
+        },
+        {
+          "title": "Seoul stocks surge on tech rally and stabilization fund hopes",
+          "sentences": [
+            {
+              "text": "On Monday the Kospi index climbed 6.21 percent and ended the session at 5,221.17 points.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954181",
+                  "headline": "Stabilization fund hopes push Kospi nearly 5%, but foreign banks flag risks",
+                  "publishedAt": "2026-11-30T06:22:51.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954253",
+                  "headline": "Seoul stocks jump over 6% on tech rally, market support fund hopes",
+                  "publishedAt": "2026-11-30T07:06:05.000Z",
+                  "country": "kr"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "The Korea Herald"
+          ],
+          "singleSource": true,
+          "note": "Only The Korea Herald has reported this so far",
+          "countries": [
+            "kr"
+          ]
+        },
+        {
+          "title": "South Korean judges oppose ruling party's bid to impeach chief justice",
+          "sentences": [
+            {
+              "text": "On Monday, courts across the country expressed their objection to the governing Democratic Party's effort to remove Supreme Court Chief Justice Cho Hee-dae through impeachment.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954473",
+                  "headline": "Judges call ruling party push to impeach chief justice &apos;political attempt&apos; undermining judicial independence",
+                  "publishedAt": "2026-11-30T12:48:17.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261130002652315",
+                  "headline": "(2nd LD) Judges call ruling party push to impeach chief justice 'political attempt' undermining judicial independence",
+                  "publishedAt": "2026-11-30T11:18:18.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954450",
+                  "headline": "Judges denounce ruling party’s push to impeach chief justice",
+                  "publishedAt": "2026-11-30T11:52:28.000Z",
+                  "country": "kr"
+                }
+              ]
+            },
+            {
+              "text": "Judges described the impeachment effort as a political attempt that undermines judicial independence.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954473",
+                  "headline": "Judges call ruling party push to impeach chief justice &apos;political attempt&apos; undermining judicial independence",
+                  "publishedAt": "2026-11-30T12:48:17.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261130002652315",
+                  "headline": "(2nd LD) Judges call ruling party push to impeach chief justice 'political attempt' undermining judicial independence",
+                  "publishedAt": "2026-11-30T11:18:18.000Z",
+                  "country": "kr"
+                }
+              ]
+            },
+            {
+              "text": "Magistrates cast ballots on the method for stating their views, while reports noted disagreement about whether the courts ought to adopt a unified position.",
+              "sources": [
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261130002651315",
+                  "headline": "(LEAD) Judges vote to express their stance on ruling party push to impeach chief justice",
+                  "publishedAt": "2026-11-30T09:02:31.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954151",
+                  "headline": "Chief justice impeachment bid tests unity of Korea’s judiciary",
+                  "publishedAt": "2026-11-30T06:06:27.000Z",
+                  "country": "kr"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "The Korea Herald",
+            "Yonhap"
           ],
           "singleSource": false,
           "countries": [
@@ -1210,51 +1032,85 @@
           ]
         },
         {
-          "title": "South Korean stocks rise as stabilization fund plans advance",
+          "title": "Former PM Han Duck-soo sentenced to three years in prison",
           "sentences": [
             {
-              "text": "South Korea's benchmark stock index opened higher on Monday, lifted by a rebound in US tech shares and hopes for activating a market stabilization fund.",
+              "text": "A Seoul district court on Monday sentenced former Prime Minister Han Duck-soo to three years in prison in a dereliction of duty case.",
               "sources": [
                 {
-                  "outlet": "The Korea Herald",
+                  "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://www.koreaherald.com/article/10953366",
-                  "headline": "Seoul stocks open higher on Wall Street gains, market stabilization hopes",
-                  "publishedAt": "2026-11-30T00:28:57.000Z",
+                  "url": "https://en.yna.co.kr/view/AEN20261130008452315",
+                  "headline": "(LEAD) Ex-PM Han sentenced to 3 yrs in prison in dereliction of duty case",
+                  "publishedAt": "2026-11-30T07:35:51.000Z",
                   "country": "kr"
                 },
                 {
                   "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261130001951320",
-                  "headline": "(LEAD) Seoul stocks open higher on Wall Street gains, market stabilization hopes",
-                  "publishedAt": "2026-11-30T00:19:43.000Z",
+                  "url": "https://en.yna.co.kr/view/AEN20261130008451315",
+                  "headline": "Ex-PM Han sentenced to 3 yrs in prison in dereliction of duty case",
+                  "publishedAt": "2026-11-30T06:34:26.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261130008400315",
+                  "headline": "(URGENT) District court sentences ex-PM Han Duck-soo to 3-yr prison term in dereliction of duty case",
+                  "publishedAt": "2026-11-30T06:21:53.000Z",
                   "country": "kr"
                 }
               ]
             },
             {
-              "text": "The top five financial conglomerates in South Korea are weighing an increase in their joint contributions to the fund, potentially lifting them to 10 trillion won ($7.47 billion).",
+              "text": "The guilty verdict arises from declining to name three Constitutional Court judges chosen by the National Assembly and from putting forward two alternative nominees during his tenure as interim head of state following the ouster of ex-president Yoon Suk Yeol.",
               "sources": [
                 {
                   "outlet": "The Korea Herald",
                   "type": "news",
-                  "url": "https://www.koreaherald.com/article/10952883",
-                  "headline": "Korea&apos;s top financial groups weigh larger stock fund pledges",
-                  "publishedAt": "2026-11-29T06:06:08.000Z",
+                  "url": "https://www.koreaherald.com/article/10954349",
+                  "headline": "Ex-PM Han Duck-soo gets 3 years for blocking Constitutional Court appointments",
+                  "publishedAt": "2026-11-30T08:11:08.000Z",
+                  "country": "kr"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Yonhap",
+            "The Korea Herald"
+          ],
+          "singleSource": false,
+          "countries": [
+            "kr"
+          ]
+        },
+        {
+          "title": "South Korean and Japanese lawmakers adopt joint economic resolution",
+          "sentences": [
+            {
+              "text": "Legislators from Seoul and Tokyo passed a joint economic resolution urging deeper financial cooperation, marking the first such document since their parliamentary friendship bodies were established in 1972.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10954420",
+                  "headline": "South Korean, Japanese lawmakers adopt first joint economic resolution",
+                  "publishedAt": "2026-11-30T09:52:57.000Z",
                   "country": "kr"
                 }
               ]
             },
             {
-              "text": "Officials from major financial firms were set to meet to discuss expanding the stabilization fund.",
+              "text": "Lawmakers from the two countries held their annual meeting in Tokyo and stressed the need for closer cooperation.",
               "sources": [
                 {
                   "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261129000700320",
-                  "headline": "Financial firms to discuss expanding stock stabilization fund",
-                  "publishedAt": "2026-11-29T03:15:23.000Z",
+                  "url": "https://en.yna.co.kr/view/AEN20261130010100315",
+                  "headline": "S. Korean, Japanese lawmakers hold annual meeting in Tokyo, stress need for closer cooperation",
+                  "publishedAt": "2026-11-30T07:27:01.000Z",
                   "country": "kr"
                 }
               ]
