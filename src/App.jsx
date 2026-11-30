@@ -14,6 +14,7 @@ import { communityConfigured } from "./community/api.js";
 import { copyForMe, makeLinkPin } from "./community/helpers.js";
 // The Community panel (users' posts, articles and maps) loads only when opened.
 const CommunityPanel = lazy(() => import("./community/CommunityPanel.jsx"));
+const BriefsPanel = lazy(() => import("./BriefsPanel.jsx"));
 import { useTrackerData, localDay, dayEnd, longDay, daysBetween, incidentToReport, warToReport, worldwideGroups, TRACKER_CREDITS, LEVEL_TEXT, sidesText, monthLabel, coverageLabel, n as num } from "./contextData.js";
 
 // Which map to draw. "maplibre" = the full-scale map (OpenFreeMap + NASA + MapLibre, globe and terrain).
@@ -47,6 +48,8 @@ const MAP_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json"
 // The real, deployed backend — no longer a same-origin /api proxy since
 // the frontend and backend now live on different domains.
 const API_BASE = import.meta.env.VITE_API_BASE || "https://wireroom-backend.onrender.com";
+// Views that are tabs of the Feeds panel.
+const FEED_VIEWS = new Set(["global", "briefs", "community"]);
 
 // Set VITE_FEEDBACK_URL (Render env var or .env.local) to a Google Form / mailto: link.
 // The FEEDBACK button only shows when this is set.
@@ -533,8 +536,18 @@ export default function WireRoomV2() {
     setPanelCollapsed(false);
     setView("community");
   }
+  // AI Intel Briefs (src/BriefsPanel.jsx), a tab of the Feeds panel.
+  function openBriefs() {
+    resetIntelFilters();
+    setSelected(null);
+    setWarView(null);
+    setLastFeed("briefs");
+    setPanelCollapsed(false);
+    setView("briefs");
+  }
   function openFeeds() {
-    if (panelCollapsed && (view === "global" || view === "community")) setPanelCollapsed(false);
+    if (panelCollapsed && FEED_VIEWS.has(view)) setPanelCollapsed(false);
+    else if (lastFeed === "briefs") openBriefs();
     else if (lastFeed === "global" || !communityConfigured) loadGlobal();
     else openCommunity(lastFeed);
   }
@@ -1844,21 +1857,24 @@ export default function WireRoomV2() {
           />
         )}
         <div className="map-note">Tap a country to see its sources</div>
-        {(view === "closed" || (panelCollapsed && (view === "global" || view === "community"))) && (
+        {(view === "closed" || (panelCollapsed && FEED_VIEWS.has(view))) && (
           <div className="fab-row">
-            <button className="global-fab" onClick={openFeeds}>{communityConfigured ? "Feeds" : "Global feed"}{unread > 0 && <span className="fab-badge" aria-label={`${unread} unread messages`}>{unread}</span>}</button>
+            <button className="global-fab" onClick={openFeeds}>Feeds{unread > 0 && <span className="fab-badge" aria-label={`${unread} unread messages`}>{unread}</span>}</button>
           </div>
         )}
       </section>
 
-      <aside className={`panel ${view !== "closed" ? "open" : ""}${panelPeek ? " peek" : ""}${panelCollapsed && (view === "global" || view === "community") ? " collapsed" : ""}`}>
-        {communityConfigured && (view === "global" || view === "community") && (
+      <aside className={`panel ${view !== "closed" ? "open" : ""}${panelPeek ? " peek" : ""}${panelCollapsed && FEED_VIEWS.has(view) ? " collapsed" : ""}`}>
+        {FEED_VIEWS.has(view) && (
           <div className="feed-tabs" role="tablist" aria-label="Feeds">
             <button type="button" role="tab" aria-selected={view === "global"} className={view === "global" ? "on" : ""} onClick={() => loadGlobal()}>Global feed</button>
+            <button type="button" role="tab" aria-selected={view === "briefs"} className={view === "briefs" ? "on" : ""} onClick={openBriefs}>Briefs</button>
+            {communityConfigured && <>
             <button type="button" role="tab" aria-selected={view === "community" && communitySection === "community"} className={view === "community" && communitySection === "community" ? "on" : ""} onClick={() => openCommunity("community")}>Community</button>
             <button type="button" role="tab" aria-selected={view === "community" && communitySection === "messages"} className={view === "community" && communitySection === "messages" ? "on" : ""} onClick={() => openCommunity("messages")}>
               Messages{unread > 0 && <span className="fab-badge">{unread}</span>}
             </button>
+            </>}
             <button type="button" className="feed-hide" onClick={() => setPanelCollapsed(true)} aria-label="Hide the feeds panel" title="Hide (the Feeds button brings it back)">⟩</button>
           </div>
         )}
@@ -1871,7 +1887,12 @@ export default function WireRoomV2() {
             </Suspense>
           </div>
         )}
-        {view !== "community" && <>
+        {view === "briefs" && (
+          <Suspense fallback={<div className="loading">Loading…</div>}>
+            <BriefsPanel apiBase={API_BASE} onClose={closePanel} />
+          </Suspense>
+        )}
+        {view !== "community" && view !== "briefs" && <>
         <div className="panel-head">
           <div>
             <div className="eyebrow">{view === "war" && warView ? `${(LEVEL_TEXT[(warViewDay || warView).level] || LEVEL_TEXT.war).label} brief · military tracker` : "Country brief"}</div>
@@ -2077,6 +2098,9 @@ const CSS = `
 .feed-tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);font:600 13px var(--font);padding:6px 8px;cursor:pointer;display:inline-flex;align-items:center}
 .feed-tabs button.on{color:var(--text);border-bottom-color:var(--accent)}
 .feed-tabs .feed-hide{margin-left:auto;font-size:17px;padding:4px 8px}
+.ai-tag{display:inline-block;font:600 10px var(--font);letter-spacing:.04em;text-transform:uppercase;color:var(--analyst);background:var(--analyst-soft);border-radius:999px;padding:2px 7px;vertical-align:middle;margin-left:4px}.card-meta .ai-tag{margin-left:0}
+.brief-regions{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.brief-regions button{background:var(--surface);border:1px solid var(--line-2);color:var(--text-2);font:12px var(--font);padding:6px 10px;border-radius:999px;cursor:pointer}.brief-regions button.on{border-color:var(--accent);color:var(--text)}
+.card.brief .brief-line{font-size:13px;line-height:1.55;color:var(--text)}.brief-cites{color:var(--muted);font-size:12px}.brief-cites a{font-size:12px}.brief-note{font-style:italic;color:var(--muted)!important}
 @media(max-width:800px){.fab-row{flex-direction:column}.panel.open.peek{transform:translateX(100%)}.layout:has(.panel.open:not(.peek)) .shared-banner{display:none !important}}
 .tag.analyst{color:var(--analyst);background:var(--analyst-soft)}
 .map-note{font:12px var(--font);color:var(--muted)}

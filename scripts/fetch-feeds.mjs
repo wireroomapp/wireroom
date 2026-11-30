@@ -1,5 +1,5 @@
 ﻿import { writeFileSync, readFileSync, mkdirSync } from "fs";
-import { COUNTRY_INFO, fetchAllForCountry, hasVerifiedOfficialSource, fetchWorldwideCyber } from "../lib/feeds.mjs";
+import { COUNTRY_INFO, fetchAllForCountry, hasVerifiedOfficialSource, fetchWorldwideCyber, privateSnippets } from "../lib/feeds.mjs";
 import { dedupeReports } from "../lib/dedupe.mjs";
 
 const CACHE_FILE = "data/cache.json";
@@ -125,6 +125,9 @@ async function main() {
 
   mkdirSync("data", { recursive: true });
   writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));
+  // Feed descriptions for the AI briefs, this run only (never committed: see .gitignore).
+  mkdirSync(".cache", { recursive: true });
+  writeFileSync(".cache/snippets.json", JSON.stringify(Object.fromEntries(privateSnippets)));
 
   console.log(`Wrote ${CACHE_FILE} with historical report retention.`);
 }
