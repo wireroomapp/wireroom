@@ -65,6 +65,14 @@ jobs:
       # Ships: listen to AISStream for ~5 minutes and save data/ships.json.
       # Needs the AISSTREAM_API_KEY repository secret. If it fails or hears nothing,
       # the previous snapshot is kept and the news update still goes out.
+      - name: Write AI Intel Briefs (once a day)
+        # lib/briefs.mjs. Reads headlines and feed descriptions of the last day; writes
+        # data/briefs.json only when the last briefs are 20+ hours old. Never fails the job.
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/make-briefs.mjs
+
       - name: Collect ship snapshot
         continue-on-error: true
         timeout-minutes: 9
@@ -95,7 +103,7 @@ jobs:
           git add data/cache.json
           if [ -f data/ships.json ]; then git add data/ships.json; fi
           if [ -f data/translations.json ]; then git add data/translations.json; fi
-          for f in data/conflict.json data/advisories.json data/context-state.json data/incidents.json data/war-intel.json data/ai-verdicts.json data/hidden-reports.json data/history/incidents.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/conflict.json data/advisories.json data/context-state.json data/incidents.json data/war-intel.json data/ai-verdicts.json data/hidden-reports.json data/history/incidents.json data/briefs.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet || git commit -m "chore: update cached news feeds"
           # If someone pushed code while this job ran, rebase onto it and try again instead of
           # losing the hour's data.

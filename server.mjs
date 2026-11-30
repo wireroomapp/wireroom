@@ -199,7 +199,7 @@ app.get("/api/incidents", (req, res, next) => {
   res.json({ status: "ok", ...data });
 });
 
-for (const [route, file] of [["/api/conflict", "data/conflict.json"], ["/api/advisories", "data/advisories.json"], ["/api/incidents", "data/incidents.json"]]) {
+for (const [route, file] of [["/api/conflict", "data/conflict.json"], ["/api/advisories", "data/advisories.json"], ["/api/incidents", "data/incidents.json"], ["/api/briefs", "data/briefs.json"]]) {
   app.get(route, (req, res) => {
     const data = loadDataFile(file);
     if (!data) return res.status(503).json({ status: "unavailable", error: "Not collected yet" });
