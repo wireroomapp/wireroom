@@ -123,3 +123,16 @@ test("a source added by its link: checked, cleaned, and published like a feed pi
   assert.ok(!("summary" in note.pins[0]) && !("pinnedAt" in note.pins[0]));
   assert.ok(!("pins" in line), "lines don't carry sources");
 });
+
+test("a pinned AI brief keeps its sentences and source links when a map is posted", () => {
+  const brief = { id: "brief:2026-11-29:kharkiv", sourceType: "brief", source: "Wire Room AI brief", headline: "Kharkiv strike", url: "", date: "Nov 29, 2026", lat: 49, lon: 32,
+    brief: { note: "Only Meduza has reported this so far", sentences: [
+      { text: "Drones struck a power station in Kharkiv.", sources: [{ outlet: "Reuters", url: "https://example.com/a", type: "news", headline: "x" }, { outlet: "Bad", url: "javascript:alert(1)" }] },
+      { text: "", sources: [{ outlet: "AP", url: "https://example.com/b" }] },
+    ] } };
+  const [m] = cleanForPublish([{ type: "marker", x: 0, y: 0, label: "Kharkiv", pins: [brief] }]);
+  const p = m.pins[0];
+  assert.equal(p.sourceType, "brief");
+  assert.deepEqual(p.brief, { note: "Only Meduza has reported this so far", sentences: [{ text: "Drones struck a power station in Kharkiv.", sources: [{ outlet: "Reuters", url: "https://example.com/a", type: "news" }] }] });
+  assert.ok(!("lat" in p));
+});

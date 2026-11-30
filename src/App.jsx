@@ -108,8 +108,9 @@ const DEMO_NEWS = [
   { id:"demo-4", countryId:"il", sourceType:"official", source:"Government source", headline:"Official government reporting placeholder", summary:"This demonstrates how country activity will surface on the global map.", date:"Demo", url:"#", importance:3 },
 ];
 
-const TAG_LABELS = { official: "Official", aircraft: "Aircraft", vessel: "Vessel", conflict: "Conflict data", advisory: "Advisory" };
+const TAG_LABELS = { official: "Official", aircraft: "Aircraft", vessel: "Vessel", conflict: "Conflict data", advisory: "Advisory", brief: "AI brief" };
 function SourceTag({ type }) {
+  if (type === "brief") return <span className="ai-tag">AI brief</span>;
   const cls = type === "official" ? "official" : type === "aircraft" || type === "vessel" || type === "conflict" || type === "advisory" ? "track" : "independent";
   return <span className={`tag ${cls}`}>{TAG_LABELS[type] || "News"}</span>;
 }
@@ -713,6 +714,33 @@ export default function WireRoomV2() {
       url: item.url || "",
       ...(item.tr && item.tr.headline ? { tr: { from: item.tr.from, headline: item.tr.headline, summary: (item.tr.summary || "").slice(0, 400) } } : {}),
       ...(Number.isFinite(item.lat) && Number.isFinite(item.lon) ? { lat: item.lat, lon: item.lon } : {})
+    });
+  }
+
+  // An AI brief (src/BriefsPanel.jsx) pinned like a report: its title, sentences and sources go
+  // with it, and it can be dropped on the first country it's about.
+  function startPinBrief(brief, generatedAt) {
+    setSelectedAnnotationId(null);
+    setAnnotationTool("select");
+    setAnnotationDraft(null);
+    setPolyDraft([]);
+    setLabelDialog(null);
+    const day = String(generatedAt || "").slice(0, 10);
+    const place = (brief.countries || []).map(id => COUNTRY_BY_ID[id]).find(Boolean);
+    setPinning({
+      id: `brief:${day}:${brief.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60)}`,
+      sourceType: "brief",
+      source: "Wire Room AI brief",
+      headline: brief.title,
+      date: generatedAt ? new Date(generatedAt).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "",
+      publishedAt: generatedAt || null,
+      url: "",
+      countryId: place ? place.id : "",
+      brief: {
+        ...(brief.note ? { note: brief.note } : {}),
+        sentences: brief.sentences.map(s => ({ text: s.text, sources: s.sources.map(x => ({ outlet: x.outlet, url: x.url, type: x.type })) })),
+      },
+      ...(place ? { lat: place.lat, lon: place.lon, placeName: place.name } : {}),
     });
   }
 
@@ -1750,7 +1778,7 @@ export default function WireRoomV2() {
                         <button type="button" onClick={() => {
                           const p = projection([pinning.lon, pinning.lat]);
                           if (p) placePinnedReport({ x: p[0], y: p[1] });
-                        }} style={toolButtonStyle(true)}>Pin at its position</button>
+                        }} style={toolButtonStyle(true)}>{pinning.placeName ? `Pin on ${pinning.placeName}` : "Pin at its position"}</button>
                       )}
                       <button type="button" onClick={() => setPinning(null)} style={toolButtonStyle(false)}>Cancel</button>
                     </div>
@@ -1770,6 +1798,16 @@ export default function WireRoomV2() {
                         </div>
                         <div style={{ fontWeight: 700, fontSize: 12 }}>{(p.tr && p.tr.headline) || p.headline}</div>
                         {p.tr && p.tr.headline && <div style={{ font: "11px var(--font)", color: "var(--muted)" }}>Machine-translated from {languageName(p.tr.from)} · original: {p.headline}</div>}
+                        {p.brief && Array.isArray(p.brief.sentences) && (
+                          <div style={{ display: "flex", flexDirection: "column", gap: 4, color: "var(--text-2)", fontSize: 11, lineHeight: 1.45 }}>
+                            {p.brief.note && <div style={{ fontStyle: "italic", color: "var(--muted)" }}>{p.brief.note}.</div>}
+                            {p.brief.sentences.map((s, k) => (
+                              <div key={k}>{s.text}{" "}
+                                <span style={{ color: "var(--muted)" }}>({(s.sources || []).map((x, n) => <span key={n}>{n > 0 && ", "}<a href={x.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent)", textDecoration: "none" }}>{x.outlet}</a></span>)})</span>
+                              </div>
+                            ))}
+                          </div>
+                        )}
                         {((p.tr && p.tr.headline) ? p.tr.summary : p.summary) && <div style={{ color: "var(--text-2)", fontSize: 11, overflow: "hidden", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical" }}>{(p.tr && p.tr.headline) ? p.tr.summary : p.summary}</div>}
                         <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
                           {p.url && p.url !== "#" && <a href={p.url} target="_blank" rel="noreferrer" style={{ color: "var(--accent)", fontSize: 10, textDecoration: "none" }}>Open original</a>}
@@ -1889,7 +1927,7 @@ export default function WireRoomV2() {
         )}
         {view === "briefs" && (
           <Suspense fallback={<div className="loading">Loading…</div>}>
-            <BriefsPanel apiBase={API_BASE} onClose={closePanel} />
+            <BriefsPanel apiBase={API_BASE} onClose={closePanel} onPin={startPinBrief} />
           </Suspense>
         )}
         {view !== "community" && view !== "briefs" && <>
@@ -2100,7 +2138,7 @@ const CSS = `
 .feed-tabs .feed-hide{margin-left:auto;font-size:17px;padding:4px 8px}
 .ai-tag{display:inline-block;font:600 10px var(--font);letter-spacing:.04em;text-transform:uppercase;color:var(--analyst);background:var(--analyst-soft);border-radius:999px;padding:2px 7px;vertical-align:middle;margin-left:4px}.card-meta .ai-tag{margin-left:0}
 .brief-regions{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.brief-regions button{background:var(--surface);border:1px solid var(--line-2);color:var(--text-2);font:12px var(--font);padding:6px 10px;border-radius:999px;cursor:pointer}.brief-regions button.on{border-color:var(--accent);color:var(--text)}
-.card.brief .brief-line{font-size:13px;line-height:1.55;color:var(--text)}.brief-cites{color:var(--muted);font-size:12px}.brief-more{margin-left:4px;font-size:10px!important;vertical-align:super}.brief-cites a{font-size:12px}.brief-note{font-style:italic;color:var(--muted)!important}
+.card.brief .brief-line{font-size:13px;line-height:1.55;color:var(--text)}.brief-cites{color:var(--muted);font-size:12px}.brief-more{margin-left:4px;font-size:10px!important;vertical-align:super}.brief-cites a{font-size:12px}.brief-note{font-style:italic;color:var(--muted)!important}.brief-pin{margin-top:2px;background:none;border:1px solid var(--ok-line);color:var(--ok);font:12px var(--font);padding:4px 8px;cursor:pointer}
 @media(max-width:800px){.fab-row{flex-direction:column}.panel.open.peek{transform:translateX(100%)}.layout:has(.panel.open:not(.peek)) .shared-banner{display:none !important}}
 .tag.analyst{color:var(--analyst);background:var(--analyst-soft)}
 .map-note{font:12px var(--font);color:var(--muted)}
