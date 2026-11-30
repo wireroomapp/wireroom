@@ -21,7 +21,7 @@ function byOutlet(sources) {
   return groups;
 }
 
-export default function BriefsPanel({ apiBase, onClose }) {
+export default function BriefsPanel({ apiBase, onClose, onPin }) {
   const [data, setData] = useState(null);
   const [state, setState] = useState("loading"); // loading | ok | none | error
   const [region, setRegion] = useState(null);
@@ -98,6 +98,7 @@ export default function BriefsPanel({ apiBase, onClose }) {
                 </span>
               </p>
             ))}
+            {onPin && <button type="button" className="brief-pin" onClick={() => onPin(b, data.generatedAt)}>Pin to map</button>}
           </article>
         ))}
       </>}

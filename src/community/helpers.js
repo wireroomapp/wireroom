@@ -28,10 +28,18 @@ function cleanPin(p) {
   if (!headline) return null;
   const out = {
     id: str(String(p.id ?? ""), 120), headline, url: httpUrl(p.url), source: str(p.source, 80),
-    sourceType: p.sourceType === "official" ? "official" : "independent", date: str(p.date, 40),
+    sourceType: p.sourceType === "official" ? "official" : p.sourceType === "brief" ? "brief" : "independent", date: str(p.date, 40),
     publishedAt: str(p.publishedAt, 40), countryId: str(p.countryId, 8),
   };
   if (p.tr && typeof p.tr === "object" && p.tr.headline) out.tr = { headline: str(p.tr.headline, 300), from: str(p.tr.from, 12) };
+  // A pinned AI brief: Wire Room's own sentences, each with its sources' outlet and link.
+  if (out.sourceType === "brief" && p.brief && Array.isArray(p.brief.sentences)) {
+    const sentences = p.brief.sentences.slice(0, 5).map((s) => ({
+      text: str(s && s.text, 400),
+      sources: (s && Array.isArray(s.sources) ? s.sources : []).slice(0, 10).map((x) => ({ outlet: str(x && x.outlet, 80), url: httpUrl(x && x.url), type: x && x.type === "official" ? "official" : "news" })).filter((x) => x.outlet && x.url),
+    })).filter((s) => s.text && s.sources.length);
+    if (sentences.length) out.brief = { sentences, ...(p.brief.note ? { note: str(p.brief.note, 120) } : {}) };
+  }
   return out;
 }
 
