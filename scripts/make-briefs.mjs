@@ -27,7 +27,7 @@ let tokensIn = 0, tokensOut = 0;
 for (const region of REGIONS) {
   const r = await briefRegion(cache, region, { apiKey, hiddenUrls, snippets, now });
   tokensIn += r.usage?.in || 0; tokensOut += r.usage?.out || 0;
-  console.log(`\n=== ${region.name}: read ${r.reportsRead} reports, ${r.briefs.length} briefs, ${r.dropped.length} sentences cut${r.error ? `, error: ${r.error}` : ""}`);
+  console.log(`\n=== ${region.name}: read ${r.reportsRead} reports, ${r.briefs.length} briefs, ${r.reworded || 0} sentences reworded, ${r.dropped.length} cut${r.error ? `, error: ${r.error}` : ""}`);
   for (const b of r.briefs) console.log(`  - ${b.title} (${b.outlets.join(", ")})`);
   for (const d of r.dropped) console.log(`  cut (${d.why}): ${d.text.slice(0, 120)}`);
   // A region that failed keeps yesterday's briefs rather than going blank.
