@@ -10,8 +10,9 @@
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { buildGeocoder, extractIncidents, warReports } from "../lib/incidents.mjs";
-import { AI_MODEL, AI_EFFORT, MAX_TRIES, WORLDWIDE_REVIEW, reportKey, judgeReports, pruneVerdicts, hiddenReports, needsReview, isAnswer, readPanelRules, estimateCost } from "../lib/ai-check.mjs";
+import { AI_MODEL, AI_EFFORT, MAX_TRIES, WORLDWIDE_REVIEW, reportKey, judgeReports, pruneVerdicts, hiddenReports, needsReview, isAnswer, readPanelRules, estimateCost, RULE_MIN_SCORE } from "../lib/ai-check.mjs";
 import { SHOW_DAYS, mergeArchive, snapshot } from "../lib/history.mjs";
+import { COUNTRY_INFO } from "../lib/feeds.mjs";
 
 const ARCHIVE_FILE = "data/history/incidents.json";
 const SCAN_DAYS = 400; // every report still in the news cache, for the archive
@@ -40,12 +41,16 @@ try {
   const all = [];
   const seen = new Set();
   const feeds = [...Object.values(cache.countries || {}), ...(cache.worldwide ? [cache.worldwide] : [])]; // + worldwide cyber searches
-  for (const entry of feeds) for (const type of ["official", "independent"]) for (const it of entry[type] || []) {
-    const key = reportKey(it);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    all.push({ it, key, t: Date.parse(it.publishedAt || "") || 0 });
-  }
+  const feedIds = [...Object.keys(cache.countries || {}), ...(cache.worldwide ? [null] : [])];
+  feeds.forEach((entry, n) => {
+    const feed = feedIds[n] ? (COUNTRY_INFO[feedIds[n]] || {}).name || null : null; // the panel it was collected for, for the AI
+    for (const type of ["official", "independent"]) for (const it of entry[type] || []) {
+      const key = reportKey(it);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      all.push({ it, key, feed, t: Date.parse(it.publishedAt || "") || 0 });
+    }
+  });
   let verdicts = pruneVerdicts(saved.verdicts, now, seen);
   const apiKey = String(process.env.ANTHROPIC_API_KEY || "").trim(); // pasted keys often carry a stray space or newline
   if (apiKey) {
@@ -67,7 +72,7 @@ try {
     const sum = { sent: 0, answered: 0, calls: 0, offTopic: 0, events: 0, usage: { in: 0, out: 0 }, problems: [], error: null, parts: [] };
     for (const r of rounds) {
       if (!r.list.length || sum.error) continue;
-      const res = await judgeReports(r.list.map((x) => x.it), { apiKey, now, batchSize: r.batchSize, maxReports: r.max });
+      const res = await judgeReports(r.list.map((x) => (x.feed ? { ...x.it, feedCountry: x.feed } : x.it)), { apiKey, now, batchSize: r.batchSize, maxReports: r.max });
       for (const [k, v] of res.verdicts) verdicts[k] = wwKeys.has(k) ? { ...v, ww: WORLDWIDE_REVIEW } : v;
       for (const k of res.unanswered) {
         if (reAsk(k)) { verdicts[k] = { ...verdicts[k], ww: WORLDWIDE_REVIEW }; continue; } // keep its earlier answer
@@ -101,8 +106,8 @@ try {
   const alsoKeep = readPanelRules(readJson("config/panel-rules.json", null));
   const hidden = hiddenReports(cache, verdicts, alsoKeep);
   const ruleText = Object.entries(alsoKeep).map(([p, list]) => `${p} keeps ${list.join("+")}`).join(", ");
-  writeIfChanged("data/hidden-reports.json", { version: 2, model: AI_MODEL, count: Object.keys(hidden.urls).length, urls: hidden.urls, elsewhere: hidden.elsewhere },
-    `Hidden news: ${hidden.stats.offTopic} off-topic; ${hidden.stats.elsewhere} not about their panel's country (${hidden.stats.keptByRule} more kept by manual rules${ruleText ? `: ${ruleText}` : ""})`);
+  writeIfChanged("data/hidden-reports.json", { version: 3, model: AI_MODEL, count: Object.keys(hidden.urls).length, urls: hidden.urls, elsewhere: hidden.elsewhere, scores: hidden.scores },
+    `Hidden news: ${hidden.stats.offTopic} off-topic; ${hidden.stats.elsewhere} not about their panel's country (${hidden.stats.keptByRule} more kept by manual rules${ruleText ? `: ${ruleText}` : ""}, for scores of ${RULE_MIN_SCORE}+ once reviewed)`);
   // The trackers use real answers only; a report with none falls back to the keyword rules.
   const verdictMap = new Map(Object.entries(verdicts).filter(([, v]) => isAnswer(v)));
 

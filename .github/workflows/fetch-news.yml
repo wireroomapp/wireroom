@@ -30,19 +30,6 @@ jobs:
       - name: Fetch all feeds
         run: node scripts/fetch-feeds.mjs
 
-      # English translations of non-English reports (lib/translate.mjs). Needs the
-      # TRANSLATE_API_KEY repository secret (DeepL by default; set the TRANSLATE_PROVIDER
-      # repository variable to "microsoft" for Microsoft Translator). Without a key it only
-      # re-attaches saved translations. Never blocks the news update.
-      - name: Translate new reports to English
-        continue-on-error: true
-        timeout-minutes: 5
-        env:
-          TRANSLATE_API_KEY: ${{ secrets.TRANSLATE_API_KEY }}
-          TRANSLATE_PROVIDER: ${{ vars.TRANSLATE_PROVIDER }}
-          TRANSLATE_REGION: ${{ vars.TRANSLATE_REGION }}
-        run: node scripts/translate-reports.mjs
-
       # Context layers: UCDP conflict events (checked daily) and US travel advisories that
       # name terrorism (lib/context.mjs). Never blocks the news update.
       - name: Collect conflict events and advisories
@@ -61,6 +48,22 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/collect-incidents.mjs
+
+      # English translations of non-English reports (lib/translate.mjs). Needs the
+      # TRANSLATE_API_KEY repository secret (DeepL by default; set the TRANSLATE_PROVIDER
+      # repository variable to "microsoft" and TRANSLATE_REGION to the resource's region for
+      # Microsoft Translator, whose free tier is 2,000,000 characters a month to DeepL's 500,000).
+      # Runs after the AI review, so reports it hides aren't paid for. Without a key it only
+      # re-attaches saved translations. Never blocks the news update.
+      - name: Translate new reports to English
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          TRANSLATE_API_KEY: ${{ secrets.TRANSLATE_API_KEY }}
+          TRANSLATE_PROVIDER: ${{ vars.TRANSLATE_PROVIDER }}
+          TRANSLATE_REGION: ${{ vars.TRANSLATE_REGION }}
+          TRANSLATE_MONTHLY_LIMIT: ${{ vars.TRANSLATE_MONTHLY_LIMIT }}
+        run: node scripts/translate-reports.mjs
 
       # Ships: listen to AISStream for ~5 minutes and save data/ships.json.
       # Needs the AISSTREAM_API_KEY repository secret. If it fails or hears nothing,
