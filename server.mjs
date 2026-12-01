@@ -7,7 +7,7 @@ import { describeSources } from "./lib/sources.mjs";
 import { createWatchdog } from "./scheduler/watchdog.mjs";
 import { snapshot } from "./lib/history.mjs";
 import { warReports } from "./lib/incidents.mjs";
-import { panelKeeps, readPanelRules } from "./lib/ai-check.mjs";
+import { hiddenLabel, readPanelRules } from "./lib/ai-check.mjs";
 import { relatedReports } from "./lib/related.mjs";
 
 /*
@@ -61,14 +61,11 @@ function hideOffTopic(items, showHidden, countryId = null) {
   const data = loadDataFile("data/hidden-reports.json");
   const urls = data && data.urls ? data.urls : null;
   if (!urls) return { items, hidden: 0, aiReview: false };
-  const elsewhere = (countryId && data.elsewhere) || {};
   const alsoKeep = countryId ? readPanelRules(loadDataFile("config/panel-rules.json")) : {};
   let hidden = 0;
   const out = [];
   for (const it of items) {
-    const official = it.sourceType === "official" || !it.url;
-    const about = !official && elsewhere[it.url];
-    const topic = official ? undefined : urls[it.url] || (about && !panelKeeps(about, countryId, alsoKeep) ? `about ${about.map((c) => c.toUpperCase()).join(", ")}` : undefined);
+    const topic = hiddenLabel(it, countryId, data, alsoKeep);
     if (!topic) { out.push(it); continue; }
     hidden++;
     if (showHidden) out.push({ ...it, hiddenByAi: topic });
