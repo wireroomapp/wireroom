@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:53:32.421Z",
+  "generatedAt": "2026-12-02T14:11:39.627Z",
   "model": "claude-haiku-5-5",
   "label": "AI-generated",
   "regions": [
@@ -13,205 +13,117 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Russian strikes on Kyiv on December 1 kill and injure people",
+          "title": "Russian strikes hit Kyiv and Kharkiv, killing and injuring civilians",
           "sentences": [
             {
-              "text": "Reports on the December 1 attacks on Kyiv gave five deaths in several accounts, while one earlier report gave four.",
+              "text": "Klitschko, the mayor of Kyiv, reported that a drone launched by Russia struck a utility site in Dniprovskyi, leaving three dead and five hurt.",
               "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91701",
-                  "headline": "Russian Attack on Kyiv Kills 5, Wounds 62",
-                  "publishedAt": "2026-12-01T17:24:00.000Z",
-                  "country": "ua"
-                },
                 {
                   "outlet": "Ukrainska Pravda",
                   "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065481/",
-                  "headline": "Five people killed in Russian missile attack on Kyiv",
-                  "publishedAt": "2026-12-01T13:10:00.000Z",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065677/",
+                  "headline": "Three killed and five injured in Russian drone hit on infrastructure facility in Kyiv",
+                  "publishedAt": "2026-12-02T13:18:00.000Z",
                   "country": "ua"
                 },
                 {
-                  "outlet": "The Moscow Times",
+                  "outlet": "Kyiv Post",
                   "type": "news",
-                  "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
-                  "headline": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
-                  "publishedAt": "2026-12-01T13:30:39.000Z",
+                  "url": "https://www.kyivpost.com/post/91859",
+                  "headline": "Russian Drone Attack Kills 4 in Kyiv, Sets Homes Ablaze",
+                  "publishedAt": "2026-12-02T12:34:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "A daytime Russian attack on Kyiv left four people dead and 17 injured, and a nine-storey residential building caught fire.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+                  "headline": "Fire in 9-story Kyiv residential building, as Russian daytime attack kills 4, injures 17",
+                  "publishedAt": "2026-12-02T12:44:13.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Debris from drones reportedly set balconies and a car alight in Kyiv's Sviatoshynskyi district, with several people hurt.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065663/",
+                  "headline": "Russian drones attack Kyiv during day, debris hits apartment block: several injured",
+                  "publishedAt": "2026-12-02T12:00:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Six people were reported killed in a strike on a bus station in Kharkiv, with injury figures given as 12 or 13.",
+              "sources": [
+                {
+                  "outlet": "AP",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHU4MjQwSWVFZmFuY0FNeS05ZVlXaG5TRTB3OG5IQmRqaVV5b2l4WF9rdmllOWlta0d5VmMwamE1YkdRcUhWWmRnbWpIb1FYVFptTEczRUo3Mldmd21pd3hpSlJxU3NscEFuVkg5UGh1M1lEa0l0aFkzRW9NZC04aDVZTHh5NEZUemZydEFYMzhMSW5ubDY2d040SEVRUTRMZE05X0Vxbk9RVGJ0TkwxUldoQl9wNXFD?oc=5",
+                  "headline": "Russian strike on Kharkiv bus station kills 6 and wounds 12 - AP News",
+                  "publishedAt": "2026-12-02T12:46:00.000Z",
                   "country": "ru"
-                }
-              ]
-            },
-            {
-              "text": "Injury figures varied across reports, with one giving 62 injured, another 50, and a later one 58.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91701",
-                  "headline": "Russian Attack on Kyiv Kills 5, Wounds 62",
-                  "publishedAt": "2026-12-01T17:24:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065481/",
-                  "headline": "Five people killed in Russian missile attack on Kyiv",
-                  "publishedAt": "2026-12-01T13:10:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91714",
-                  "headline": "Russian Attack Kills 5 in Kyiv, Damages Hospital and University",
-                  "publishedAt": "2026-12-01T09:55:01.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Debris reportedly hit a residential building in Kyiv's Obolonskyi district, and the mayor said 11 people were injured across the capital.",
-              "sources": [
-                {
-                  "outlet": "The Moscow Times",
-                  "type": "news",
-                  "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
-                  "headline": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
-                  "publishedAt": "2026-12-01T13:30:39.000Z",
-                  "country": "ru"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91766",
-                  "headline": "Kyiv Residents Begin Repairs After Russian Strike",
-                  "publishedAt": "2026-12-01T16:29:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Power, heating and water outages hit the city, and 11 city-run hospitals switched to generators and boreholes.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065521/",
-                  "headline": "Power and water outages hit Kyiv, 11 hospitals running on generators",
-                  "publishedAt": "2026-12-01T14:06:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Ukraine's Air Force said it downed 23 cruise missiles and six drones during the combined strike, with hits recorded at 20 locations.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065516/",
-                  "headline": "Ukraine's Air Force on morning Russian attack: 23 cruise missiles downed, hits at 20 locations",
-                  "publishedAt": "2026-12-01T13:21:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Kyiv Post",
-            "Ukrainska Pravda",
-            "The Moscow Times"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ua",
-            "ru"
-          ]
-        },
-        {
-          "title": "Shrapnel damages British ambassador's residence in Kyiv",
-          "sentences": [
-            {
-              "text": "UK Prime Minister Andy Burnham said shrapnel from a Russian strike damaged the British ambassador's residence in Kyiv.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065525/",
-                  "headline": "Russian strike on Kyiv damages British ambassador's residence",
-                  "publishedAt": "2026-12-01T14:25:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91753",
-                  "headline": "Shrapnel Hits UK Ambassador’s Residence in Kyiv as Russian Strikes Kill 5",
-                  "publishedAt": "2026-12-01T14:01:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Reports said all staff were safe, no injuries were recorded, and the damage was believed to be minimal.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91753",
-                  "headline": "Shrapnel Hits UK Ambassador’s Residence in Kyiv as Russian Strikes Kill 5",
-                  "publishedAt": "2026-12-01T14:01:00.000Z",
-                  "country": "ua"
                 },
                 {
                   "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnZkd2VBZ0N6Z2wtVlludFNyTWIydndENDZRSFVoSGpkVFlCQ0FIVmp1U1Z6QUtiMUlqRkVraDUwbC0wNzlhMlBjRUJ0cmpFUGR2VlRSdzlwdHE5TVJuYzk4ZTB1RFp1Z1kwV3d5dzlpd0gyY2sxWmhNVkVFeDZHUXlTUHJyYS1TUUZVQk92Y200TFJYczFWbjdFdGZ4NWVYLXVsSmlDRUs0UQ?oc=5",
-                  "headline": "Russian attack damages UK ambassador's residence in Kyiv, no injuries - Reuters",
-                  "publishedAt": "2026-12-01T13:05:50.000Z",
-                  "country": "ru"
-                }
-              ]
-            },
-            {
-              "text": "Britain's foreign ministry is calling in Russia's temporary envoy after falling debris from a Russian drone hit the British ambassador's home in Kyiv on 1 December.",
-              "sources": [
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+                  "headline": "Russian attack on Ukraine's Kharkiv bus station kills six, wounds at least 12, mayor says - Reuters",
+                  "publishedAt": "2026-12-02T10:03:47.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+                  "headline": "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13",
+                  "publishedAt": "2026-12-02T09:50:29.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91825",
+                  "headline": "Russian ‘Banderol’ Strike on Kharkiv Bus Station Kills 6, Injures 13",
+                  "publishedAt": "2026-12-02T08:54:00.000Z",
+                  "country": "ua"
+                },
                 {
                   "outlet": "Ukrainska Pravda",
                   "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065530/",
-                  "headline": "UK Foreign Office summons Russian chargé d'affaires after ambassador's residence in Kyiv was damaged",
-                  "publishedAt": "2026-12-01T15:10:00.000Z",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065618/",
+                  "headline": "Six killed and 12 injured in Russian attack on bus station in Kharkiv",
+                  "publishedAt": "2026-12-02T08:22:00.000Z",
                   "country": "ua"
                 }
               ]
             },
             {
-              "text": "UK Ambassador Neil Crompton said Ukrainians live in fear every night.",
+              "text": "Kharkiv's mayor, Ihor Terekhov, said the Osnovyanskyi district was struck with a Banderol missile.",
               "sources": [
                 {
-                  "outlet": "Ukrainska Pravda",
+                  "outlet": "The Kyiv Independent",
                   "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065544/",
-                  "headline": "UK ambassador comments on damage to his residence in Russian strike on Kyiv",
-                  "publishedAt": "2026-12-01T16:55:00.000Z",
+                  "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+                  "headline": "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13",
+                  "publishedAt": "2026-12-02T09:50:29.000Z",
                   "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Andriy Sybiga, Ukraine's foreign minister, reacted to the harm done to the British ambassador's residence in a Russian strike.",
-              "sources": [
+                },
                 {
-                  "outlet": "Office of the President",
-                  "type": "official",
-                  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeHNFQThRNzA0VGRiYktERTdKendwRXJjT1VTX2xUVjRneU5ONWJENkxYZHU5ODE1ZFdWQWRXbFVHMGJFVVZESk9SVGctVkxOZ2xQZlRVdEhnaHVZYThJMElRVkkyZ1JORmNaeGkwQ1JpV2d3SEo0dmNrektHbGE3YUdFa2piYURQeDcxNm5yeXd2VHQxWUZKLWxpZ2dna1VNQmxTald3dS1vakFqWWtRN0xFRGNaN0wtalQ1R2J4ZlhwSmgxTDhRTVlxRQ?oc=5",
-                  "headline": "Андрій Сибіга відреагував на пошкодження резиденції посла Великої Британії внаслідок російської атаки - Міністерство закордонних справ України",
-                  "publishedAt": "2026-12-01T14:40:00.000Z",
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91825",
+                  "headline": "Russian ‘Banderol’ Strike on Kharkiv Bus Station Kills 6, Injures 13",
+                  "publishedAt": "2026-12-02T08:54:00.000Z",
                   "country": "ua"
                 }
               ]
@@ -220,8 +132,9 @@
           "outlets": [
             "Ukrainska Pravda",
             "Kyiv Post",
-            "Reuters",
-            "Office of the President"
+            "The Kyiv Independent",
+            "AP",
+            "Reuters"
           ],
           "singleSource": false,
           "countries": [
@@ -230,171 +143,412 @@
           ]
         },
         {
-          "title": "Estonia closes border with Russia over sabotage concerns",
+          "title": "DTEK Kyiv website hit by cyberattack; Ukraine blames Russian hackers",
           "sentences": [
             {
-              "text": "Estonia has closed its border with Russia after officials blamed Moscow for sabotage and arson plots.",
+              "text": "DTEK confirmed a cyberattack on the website of its Kyiv electricity distributor on Wednesday.",
               "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91862",
+                  "headline": "Hackers Hijack Kyiv DTEK Website With Russian Propaganda",
+                  "publishedAt": "2026-12-02T12:45:40.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065647/",
+                  "headline": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack",
+                  "publishedAt": "2026-12-02T11:04:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Ukraine's disinformation-countering center pinned the defacement on Russian cyber actors, claiming they swapped the webpage for pro-Kremlin messaging plus a link to Telegram.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91862",
+                  "headline": "Hackers Hijack Kyiv DTEK Website With Russian Propaganda",
+                  "publishedAt": "2026-12-02T12:45:40.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Although briefly down, the portal that publishes blackout timetables for people in Kyiv was hit by a hacking incident at the same time as a large-scale electricity cut.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065647/",
+                  "headline": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack",
+                  "publishedAt": "2026-12-02T11:04:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/kyiv-electricity-operators-website-hacked-amid-widespread-power-outage/",
+                  "headline": "Kyiv electricity operator's website hacked amid widespread power outage",
+                  "publishedAt": "2026-12-02T13:08:14.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "DTEK cautioned the public against opening links or giving out personal details in texts that purport to originate from the firm when they arrive through unofficial routes.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/kyiv-electricity-operators-website-hacked-amid-widespread-power-outage/",
+                  "headline": "Kyiv electricity operator's website hacked amid widespread power outage",
+                  "publishedAt": "2026-12-02T13:08:14.000Z",
+                  "country": "ua"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Kyiv Post",
+            "Ukrainska Pravda",
+            "The Kyiv Independent"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ua"
+          ]
+        },
+        {
+          "title": "Ukraine still awaiting interceptor deliveries as shortage acknowledged",
+          "sentences": [
+            {
+              "text": "Foreign Minister Andrii Sybiha said some Patriot missiles still await US approval, and Ukraine expects prompt delivery once procedures are complete.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91850",
+                  "headline": "Patriot Missiles Still Await US Approval, Sybiha Says",
+                  "publishedAt": "2026-12-02T11:20:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065639/",
+                  "headline": "Ukrainian foreign minister says Ukraine is still awaiting US approval for delivery of some interceptor missiles",
+                  "publishedAt": "2026-12-02T10:28:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Foreign minister Andrii Sybiha stated that the quantity of interceptors Ukraine is set to get remains undecided.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065639/",
+                  "headline": "Ukrainian foreign minister says Ukraine is still awaiting US approval for delivery of some interceptor missiles",
+                  "publishedAt": "2026-12-02T10:28:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Ukraine's minister said the country is still waiting for interceptor deliveries.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnpuMk5LSzJ0VkZ0bGREUnlDZnJhS1JzbXRKMF90ZEdxUnlIc2xlZy1TdmNXSzFNMkJMTWlnaTA3ZUZXaUwwRmdhTlRjWjZ2anI2djFxN0t1c05SN2NZbHh1ZFZmSXZzX0hjellRNDdEVVFERzl1MnJCcXAyaG1SU0hCbnp6al9sN2NtVkpXaHhxU1lYeXN2YTNMQVJZd29adDZSTUdxN2Rlc1I0eWlN?oc=5",
+                  "headline": "Ukraine is still waiting for interceptor deliveries, minister says - Reuters",
+                  "publishedAt": "2026-12-02T08:26:08.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Marco Rubio, America's top diplomat, admitted Kyiv faces a severe lack of interceptors and hinted that the US may unveil steps shortly, pointing to rival requests such as those from American partners in the Middle East.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91790",
+                  "headline": "Rubio Acknowledges Ukraine’s Critical Interceptor Shortage, Signals US Help",
+                  "publishedAt": "2026-12-02T01:10:01.000Z",
+                  "country": "ua"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Kyiv Post",
+            "Ukrainska Pravda",
+            "Reuters"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ua"
+          ]
+        },
+        {
+          "title": "Estonia, Latvia and Lithuania tighten Russia border security",
+          "sentences": [
+            {
+              "text": "Estonia closed its border crossings with Russia after officials blamed Moscow for sabotage and arson plots, and the closure covers all five crossings for at least six months.",
+              "sources": [
+                {
+                  "outlet": "AP",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQUFuRzBLWkx6cVN4UkstZndnczVrcFc4X2JoTmdBTWU2X3dVaVpmZ2w2Rko0Y1RIM2phbGk4OVN5X0liZnRqVF91aDFHTHFMY2pRMjNTNXBReWEzazRBcUE1c0Z6WlZRY0lHMFJ6Y1RhQXc1dXl4T0locGJGWGpXeTFTeVJTYThRcUd5ZGlUVUNIcVdXUGVTMDlOamxRT2lzazB4OTd6SUxtSVNpWmpNcXlpTF9NVGpYaFMzLXdtclB1dnJKQV80M2JvSllSVWZ0YWZ3eVg2RG5BNlY2YXpfWTg1bw?oc=5",
+                  "headline": "Estonia closes border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+                  "publishedAt": "2026-12-02T00:22:00.000Z",
+                  "country": "ru"
+                },
                 {
                   "outlet": "AP",
                   "type": "news",
                   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
                   "headline": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
-                  "publishedAt": "2026-12-01T15:53:00.000Z",
+                  "publishedAt": "2026-12-02T00:21:00.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "The Moscow Times",
+                  "type": "news",
+                  "url": "https://www.themoscowtimes.com/2026/12/02/latvia-moves-to-beef-up-border-security-with-russia-but-scraps-closure-proposal-a812428",
+                  "headline": "Latvia Moves to Beef Up Border Security With Russia But Scraps Closure Proposal",
+                  "publishedAt": "2026-12-02T12:35:15.000Z",
                   "country": "ru"
                 }
               ]
             },
             {
-              "text": "Reuters reported that the border is being sealed with concrete blocks and razor wire amid sabotage fears.",
+              "text": "Estonian authorities described the sabotage as an escalating Russian campaign across Europe.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
+                  "headline": "Lithuania to reinforce troops along Russia's Kaliningrad border amid threat of provocations",
+                  "publishedAt": "2026-12-02T02:56:58.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Estonia sealed the frontier with concrete blocks and razor wire and installed anti-vehicle barriers at closed checkpoints.",
               "sources": [
                 {
                   "outlet": "Reuters",
                   "type": "news",
                   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5",
                   "headline": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters",
-                  "publishedAt": "2026-12-01T15:12:49.000Z",
+                  "publishedAt": "2026-12-01T18:57:41.000Z",
                   "country": "ru"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065576/",
+                  "headline": "Estonia installs \"dragon's teeth\" at closed border checkpoints with Russia",
+                  "publishedAt": "2026-12-01T20:01:00.000Z",
+                  "country": "ua"
                 }
               ]
             },
             {
-              "text": "A petition by a Narva resident asking authorities to keep the border open for family and humanitarian travel has been submitted to Estonia's parliament.",
+              "text": "Latvia said it would tighten security at its Russian border crossings but would not shut the frontier.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmstLTRDT1NqaExyZy1iY2dyTmptVV9ZQ2RrdXVjRXlMQ2s2S2hjRnF0LU5HbnZUTEFfcTZMdk1uaDV6bUJvZldycDNkZjlqaTJIUmtFb25qNWc4ZEdGU2tHdUNuZ1BDejhnMWI2TUZZYXZuZHhiZk54UjhRc0xGNDVXU2NxNENUS05TX1RmYk91SEFtdEhQY21B?oc=5",
+                  "headline": "Latvia tightens Russia border crossing security, but will not shut frontier - Reuters",
+                  "publishedAt": "2026-12-02T12:35:19.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "The Moscow Times",
+                  "type": "news",
+                  "url": "https://www.themoscowtimes.com/2026/12/02/latvia-moves-to-beef-up-border-security-with-russia-but-scraps-closure-proposal-a812428",
+                  "headline": "Latvia Moves to Beef Up Border Security With Russia But Scraps Closure Proposal",
+                  "publishedAt": "2026-12-02T12:35:15.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065626/",
+                  "headline": "Latvia announces tighter controls at Russian border, keeps crossings open – Reuters",
+                  "publishedAt": "2026-12-02T09:27:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Lithuania is sending more troops to its border with Russia's Kaliningrad region, with President Gitanas Nausėda citing Russian provocations and threats.",
               "sources": [
                 {
                   "outlet": "Meduza",
                   "type": "news",
-                  "url": "https://meduza.io/en/news/2026/12/01/estonian-student-s-petition-to-keep-russian-border-open-for-family-and-humanitarian-travel-reaches-parliament",
-                  "headline": "Estonian student’s petition to keep Russian border open for family and humanitarian travel reaches parliament",
-                  "publishedAt": "2026-12-01T17:27:02.000Z",
+                  "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats",
+                  "headline": "Lithuania sends troops to its border with Russia’s Kaliningrad exclave, citing Russian provocations and threats",
+                  "publishedAt": "2026-12-02T07:20:29.000Z",
                   "country": "ru"
+                },
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91821",
+                  "headline": "Lithuania Moves Troops to Kaliningrad Border Amid Russian Threats",
+                  "publishedAt": "2026-12-02T08:01:09.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065585/",
+                  "headline": "\"Russia is creating a climate of fear\": Lithuania to deploy additional troops to border with Russia",
+                  "publishedAt": "2026-12-02T01:27:00.000Z",
+                  "country": "ua"
                 }
               ]
             }
           ],
           "outlets": [
             "AP",
-            "Reuters",
-            "Meduza"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ru"
-          ]
-        },
-        {
-          "title": "Russia's 2027 budget sets record defense spending",
-          "sentences": [
-            {
-              "text": "Russian president Vladimir Putin has approved a spending plan that sets aside a record 17.1 trillion rubles for the military in 2027, exceeding every prior year since the 2022 full invasion of Ukraine.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
-                  "headline": "As peace talks continue, Putin signs budget locking in record military spending",
-                  "publishedAt": "2026-12-01T17:20:40.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91688",
-                  "headline": "Putin Pours Record 17.1 trillion Rubles Into Military as Civilian Spending is Cut",
-                  "publishedAt": "2026-12-01T07:36:19.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "The figure is around $206 billion according to one report, and €191 billion according to another.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
-                  "headline": "As peace talks continue, Putin signs budget locking in record military spending",
-                  "publishedAt": "2026-12-01T17:20:40.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91688",
-                  "headline": "Putin Pours Record 17.1 trillion Rubles Into Military as Civilian Spending is Cut",
-                  "publishedAt": "2026-12-01T07:36:19.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Security spending accounts for 44% of federal expenditure, while funding for pensions, healthcare and housing is cut.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/91688",
-                  "headline": "Putin Pours Record 17.1 trillion Rubles Into Military as Civilian Spending is Cut",
-                  "publishedAt": "2026-12-01T07:36:19.000Z",
-                  "country": "ua"
-                }
-              ]
-            }
-          ],
-          "outlets": [
+            "The Moscow Times",
             "The Kyiv Independent",
+            "Reuters",
+            "Ukrainska Pravda",
+            "Meduza",
             "Kyiv Post"
           ],
           "singleSource": false,
           "countries": [
+            "ru",
             "ua"
           ]
         },
         {
-          "title": "Ukraine's General Staff reports record Russian losses in November",
+          "title": "Poland's proposal to shoot down Russian missiles over Ukraine draws reactions",
           "sentences": [
             {
-              "text": "Ukraine's General Staff reports Russian casualties hit 68,104 in November, which is 25% above the former high of 54,400 recorded in October.",
+              "text": "Poland has proposed intercepting Russian missiles over Ukraine before they could enter allied airspace.",
               "sources": [
                 {
-                  "outlet": "The Kyiv Independent",
+                  "outlet": "Kyiv Post",
                   "type": "news",
-                  "url": "https://kyivindependent.com/one-regiment-a-day-russia-suffers-record-troop-losses-in-november-ukraine-says/",
-                  "headline": "'One regiment a day' — Russia suffers record troop losses in November, Ukraine says",
-                  "publishedAt": "2026-12-01T09:59:42.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "The General Staff put the total number of Russian troops lost in Ukraine since February 24, 2022 at 1,658,374, including 2,031 over the past day.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-658-374-troops-in-ukraine-since-feb-24-2022/",
-                  "headline": "General Staff: Russia has lost 1,658,374 troops in Ukraine since Feb. 24, 2022",
-                  "publishedAt": "2026-12-01T07:24:10.000Z",
+                  "url": "https://www.kyivpost.com/analysis/91794",
+                  "headline": "Shooting Down Russian Missiles Over Ukraine: What Would It Change for NATO?",
+                  "publishedAt": "2026-12-02T04:55:34.000Z",
                   "country": "ua"
                 },
                 {
                   "outlet": "Ukrainska Pravda",
                   "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065441/",
-                  "headline": "Russia loses 2,031 soldiers and 60 artillery systems over past day",
-                  "publishedAt": "2026-12-01T04:53:00.000Z",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065657/",
+                  "headline": "Rubio backs Poland's right to down Russian missiles over Ukraine if coordinated with Kyiv",
+                  "publishedAt": "2026-12-02T11:38:00.000Z",
                   "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "US Secretary of State Marco Rubio asserted that Warsaw is entitled to bring down projectiles bound for its air space, even over Ukrainian territory provided Kyiv is consulted.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065657/",
+                  "headline": "Rubio backs Poland's right to down Russian missiles over Ukraine if coordinated with Kyiv",
+                  "publishedAt": "2026-12-02T11:38:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Finland's foreign minister said Finland is open to considering the idea, provided it follows international law and does not draw Finland into the war.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065671/",
+                  "headline": "Finland backs downing Russian drones over Ukraine but wants to avoid becoming party to war",
+                  "publishedAt": "2026-12-02T12:46:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/finland-iceland-ready-to-discuss-polish-proposal-to-intercept-russian-missiles-over-ukraine/",
+                  "headline": "Finland, Iceland ready to discuss Polish proposal to intercept Russian missiles over Ukraine",
+                  "publishedAt": "2026-12-02T11:02:22.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Iceland's foreign minister said the proposal was interesting and should not be excluded.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/finland-iceland-ready-to-discuss-polish-proposal-to-intercept-russian-missiles-over-ukraine/",
+                  "headline": "Finland, Iceland ready to discuss Polish proposal to intercept Russian missiles over Ukraine",
+                  "publishedAt": "2026-12-02T11:02:22.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065608/",
+                  "headline": "Iceland believes Poland's proposal to shoot down Russian missiles over Ukraine merits discussion",
+                  "publishedAt": "2026-12-02T07:27:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Mark Rutte, head of NATO, stated that Moscow grasps the bloc's boundaries and that the alliance intentionally leaves the Article 5 trigger vague.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/91849",
+                  "headline": "Rutte: Russia Knows NATO’s Red Lines",
+                  "publishedAt": "2026-12-02T11:10:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGZWbnE0VzFaYVYwLXo0YktmOGpCOFlHQk53bG9lQXJ4UzE2eFN1eEEtNkRQeUNraVpXVkg4aVlNQ1l2WllmT0VDWHV0ZEVjVm1nWWV5MERjU2dXM0xGc0h3TkZRdlE5TF9oLVdsNmxCQWpfSkVZVTlNS2JDRFNjRk5mY0gtTy1W?oc=5",
+                  "headline": "Russia knows NATO's red lines, Rutte says - Reuters",
+                  "publishedAt": "2026-12-02T07:49:00.000Z",
+                  "country": "ru"
                 }
               ]
             }
           ],
           "outlets": [
+            "Kyiv Post",
+            "Ukrainska Pravda",
             "The Kyiv Independent",
-            "Ukrainska Pravda"
+            "Reuters"
           ],
           "singleSource": false,
           "countries": [
-            "ua"
+            "ua",
+            "ru"
           ]
         }
       ]
@@ -413,420 +567,107 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Settler attacks on West Bank churches and monastery draw condemnation",
+          "title": "Eisenkot coalition talks and Knesset comptroller vote",
           "sentences": [
             {
-              "text": "Two churches and a monastery in the West Bank were attacked in settler violence reported on Tuesday.",
+              "text": "Gadi Eisenkot's bloc is negotiating with ultra-Orthodox parties as it works toward a new government to replace caretaker Prime Minister Netanyahu.",
               "sources": [
                 {
-                  "outlet": "AP",
+                  "outlet": "Arab News",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5",
-                  "headline": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges - AP News",
-                  "publishedAt": "2026-12-01T15:41:00.000Z",
+                  "url": "https://www.arabnews.com/middle-east/israels-eisenkot-courts-ultra-orthodox-parties-before-new-government-announcement-3014875",
+                  "headline": "Israel’s Eisenkot courts ultra-Orthodox parties before new government announcement",
+                  "publishedAt": "2026-12-02T10:02:29.000Z",
+                  "country": "sa"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWs1WFhqLURPZnJxeXd6TG1CRGFhbkhWanp3RU1kdmhZQ1ZVYkFhTDRWSmtGa3IzUXBqVHJpTzhpa1VMMjZpd3dkSUVCeHYwRmFGYzdidWJCdTh3UXQtZmZ3alhmbGJ4ekVFQ19TQUZUcS1iakppbF8wdWxzb19kenpIT3p6MHlaMWZRNFFEMUt5QWp4TnMxQ05YSG1KRFFtZklNMWJmQnZhX0l2OF9ZQ0JjeTIyTWRaWXhhNC16dWdTUQ?oc=5",
+                  "headline": "Prospective Eisenkot-led cabinet takes shape as coalition negotiations advance - The Times of Israel",
+                  "publishedAt": "2026-12-02T10:37:12.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "A prospective Eisenkot-led cabinet is reportedly taking shape while coalition talks advance.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWs1WFhqLURPZnJxeXd6TG1CRGFhbkhWanp3RU1kdmhZQ1ZVYkFhTDRWSmtGa3IzUXBqVHJpTzhpa1VMMjZpd3dkSUVCeHYwRmFGYzdidWJCdTh3UXQtZmZ3alhmbGJ4ekVFQ19TQUZUcS1iakppbF8wdWxzb19kenpIT3p6MHlaMWZRNFFEMUt5QWp4TnMxQ05YSG1KRFFtZklNMWJmQnZhX0l2OF9ZQ0JjeTIyTWRaWXhhNC16dWdTUQ?oc=5",
+                  "headline": "Prospective Eisenkot-led cabinet takes shape as coalition negotiations advance - The Times of Israel",
+                  "publishedAt": "2026-12-02T10:37:12.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "The Knesset is expected to elect former judge Elron as state comptroller, a post that had been vacant for five months.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOVlzLVJhZUJMV3V5NUc1bjBYa1hkcDVFN0R1RTNHVXlrTUM4MEM0NkMtb09iTzlkdEhNcWZfQjV0NjFrZ3pUUVZzMm1aRS0yb2NEQzN4a1ZhNUFqaU0yaUJFVjVVcmxlWk44eXB3bHU5dVY2UFFZV3Bqb3Y4dW9EQUs3X1o3YkNlSU56U2cwQm9kX2daa1drcFh4Ni0zdV9QaUlTR1lpWTlUejJOZkpxS2hpWmF5VWlBV3JkY3lCRnA0R1F0Z1NkMFdJTmZVamQ1ODNiOHV5YXJGbXZZcWc2bQ?oc=5",
+                  "headline": "After 5 months without a state comptroller, Knesset expected to tap ex-justice Elron to the role today - The Times of Israel",
+                  "publishedAt": "2026-12-02T08:59:08.000Z",
                   "country": "il"
                 },
                 {
-                  "outlet": "Haaretz",
+                  "outlet": "The Times of Israel",
                   "type": "news",
-                  "url": "https://www.haaretz.com/west-bank/2026-12-01/ty-article/.premium/israel-pledges-funds-for-one-of-three-west-bank-churches-hit-in-settler-attack/000001a2-3182-df92-a1ff-71ef139c0000",
-                  "headline": "Israel pledges funds for one of three West Bank holy sites hit in settler attack",
-                  "publishedAt": "2026-12-01T12:49:39.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Cairo voiced condemnation of the torching of churches by settlers.",
-              "sources": [
-                {
-                  "outlet": "Ahram Online",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUxCeWQxNEZycmtTbHY4YmxKYkdkR1kySGJkcXpSZkRkYWJrQS10NXloMzBwbFh5UVMycHcxZ1I4UDdsQ2lHRGdFZ3J1RTBTNmw3WXVkcEJEU1BjS3ZMcVZlRXNBa3B4M3FRZXlTelJ2VHZjRV9PVTBVRl9vVGlTODRfX3I4MHBSek1zcGVSZ3Z2emxHcjBwSmV1QWhGcEFMM3V3VFRCYUlraEhCM09PTjhJS0VxQ3Z6RWhZaw?oc=5",
-                  "headline": "Egypt condemns Israeli settlers’ arson attacks on churches in West Bank - Foreign Affairs - Egypt - Ahram Online",
-                  "publishedAt": "2026-12-01T17:39:02.000Z",
-                  "country": "eg"
-                }
-              ]
-            },
-            {
-              "text": "Saudi Arabia's foreign ministry also condemned the attack, citing its opposition to targeting places of worship.",
-              "sources": [
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/article-916764",
-                  "headline": "EU considers new West Bank sanctions over extremist Israeli settler arson attacks, Italian FM says",
-                  "publishedAt": "2026-12-01T18:32:26.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "The EU is considering new West Bank sanctions over the arson attacks, Italy's foreign minister said.",
-              "sources": [
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/article-916764",
-                  "headline": "EU considers new West Bank sanctions over extremist Israeli settler arson attacks, Italian FM says",
-                  "publishedAt": "2026-12-01T18:32:26.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Israel's foreign minister Gideon Sa'ar said Israel would allocate one million shekels to restore one of the three West Bank holy sites hit, and said condemnation alone was not enough, with perpetrators to be brought to justice.",
-              "sources": [
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/article-916728",
-                  "headline": "Israel to allocate a million shekels to restore West Bank church after attack, FM Sa'ar says",
-                  "publishedAt": "2026-12-01T13:17:45.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1BXMzk0VnMtNUZZV1R4TTNjbmFmeENLUTdFSVhOQmZNOWJvbTQyMTJxYVJSMzluS3ROUno4ZUNIU0w2RkZRWFFxQ3dUZEZDUk1sQ0k4MlA3QldEbWp4N2lNRV9OSW02d1RxemYzV0QxVmdySG94SjdqMzFHbmRkT29ZcU1YQWYyTlpKa1N4VVhvaWJhN05Wc0d5eDhubmltbVlHT3RpSE1wb2F6OGfSAbMBQVVfeXFMUHdmdklMazN4dXQ0cklNZ255X0dFS3BjcW1Fc2g3NDdBU0ZXLVVlRlVCc0E3TVM0d054ZEplSDZza2lFZlRyTmVSZmJ6cGFTT080Q3U2bVROZGNNTlF0WlY0LVdQRHR4Y1FBUnRjVEFCdC1paVFsZEdGSzRRMUZRSlNKMkFUeUdPcmZ6akltcnVzaUo5YUxQS2lodDFtRDd6MjJuQnljNEtaTERvcnlaUndNNkU?oc=5",
+                  "headline": "Knesset elects ex-judge Elron as state comptroller, filling post after 5 months - The Times of Israel",
+                  "publishedAt": "2026-12-02T12:42:12.000Z",
                   "country": "il"
                 },
                 {
-                  "outlet": "Haaretz",
+                  "outlet": "The Jerusalem Post",
                   "type": "news",
-                  "url": "https://www.haaretz.com/west-bank/2026-12-01/ty-article/.premium/israel-pledges-funds-for-one-of-three-west-bank-churches-hit-in-settler-attack/000001a2-3182-df92-a1ff-71ef139c0000",
-                  "headline": "Israel pledges funds for one of three West Bank holy sites hit in settler attack",
-                  "publishedAt": "2026-12-01T12:49:39.000Z",
+                  "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916837",
+                  "headline": "Knesset to vote on ex-Supreme Court justice Elron as Israel's new state comptroller",
+                  "publishedAt": "2026-12-02T11:25:03.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "A crowd of several hundred turned out for a demonstration on the right, convened by Netanyahu, opposing a prospective Eisenkot administration that Arab parties would support.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHNzRVk2ZWN2NXdqTkdzM3NCQUdvQzhoT1FjMmR6ZU15MnlNeFJnX2s0amoxV3plcGtJamM2aUVPOUpLMzRmVFQtUkV4VFgwckI3a2JMQmxaN3pmQmszVDJiNmNDNGdSZGNfWm9WLXRESkwwbjZVaVF4MWFtT01tV18tTVM4ZXhlU2xRejVHbEI0UFBtOFBQVFhxR1phLWtQUVNHRHFrMmNnNmtYTmctcTZ3TWxvbnNEdjVZMTZnS1BiV3pwdnRLYW56TG1hYlVPX214MUZfMFNib25MWVdBZUpTQUhFdWF3R0tpRnFR?oc=5",
+                  "headline": "Hundreds gather for right-wing protest called by Netanyahu against possible Eisenkot government backed by Arabs - The Times of Israel",
+                  "publishedAt": "2026-12-02T09:47:11.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "Defense Minister Katz accused the Eisenkot bloc of seeking a minority government to block a joint US-Israeli strike on Iran, a claim made even though Trump and IDF chief Zamir had already blocked the attack.",
+              "sources": [
+                {
+                  "outlet": "The Jerusalem Post",
+                  "type": "news",
+                  "url": "https://www.jpost.com/israel-news/defense-news/article-916862",
+                  "headline": "Katz accuses Eisenkot bloc of seeking minority government to thwart joint US-Israeli strike on Iran",
+                  "publishedAt": "2026-12-02T14:26:34.000Z",
                   "country": "il"
                 }
               ]
             }
           ],
           "outlets": [
-            "AP",
-            "Haaretz",
-            "Ahram Online",
-            "The Jerusalem Post"
-          ],
-          "singleSource": false,
-          "countries": [
-            "il",
-            "eg"
-          ]
-        },
-        {
-          "title": "Eisenkot moves toward coalition deals as Netanyahu faces ouster",
-          "sentences": [
-            {
-              "text": "Gadi Eisenkot struck a coalition deal with Naftali Bennett and Yair Lapid, moving closer to unseating Prime Minister Benjamin Netanyahu.",
-              "sources": [
-                {
-                  "outlet": "Al Jazeera",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWdiWVd0SElObS1Bd2ZPOTRraTNHX3ZpYkV3YXU1Tmx4OHdIRFpIQWZVcGtaVUdPR0ZoZXllZ3RERWFOMWVsMXd4c2VTSDFNTzd5cEh2emRtTTRHc3JObFNSSmFaTlozNjJyWlg2aVhQN2JvUVc3bGd1U0pTRnU1RG5IN2EzUXZ0aVNYRjlMTDJ2eEhHSWJITVBoMFpoaGo3RDZNazFHWmM0UlVmTW80RUZ30gG3AUFVX3lxTE9pR21sT05HSjk4RWZyWFJILWpGWjJ2YXNuNWl4b2I1LUg3RjdMZjlYQzNzcmFNaUZrVWJER0VSSy1PV3dhVnB3Zk53b2JESW1MWFRRM0xLQW9pamN2S0NzZ2NPNE9fQjlLN2IyY1I4NWV2Y2V3cW0tMzVLZG9kQlhCRWZhQXl0M2o2NGxIZVFoRG5YQ2xXYzNmOVpzNjNQNFlTeXhJOUV6QmVfVm8zejEwaVhKb05kVQ?oc=5",
-                  "headline": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid - Al Jazeera",
-                  "publishedAt": "2026-12-01T12:51:37.000Z",
-                  "country": "ir"
-                },
-                {
-                  "outlet": "Daily Sabah",
-                  "type": "news",
-                  "url": "https://www.dailysabah.com/world/mid-east/bell-tolls-for-netanyahu-era-eisenkot-lands-key-coalition-deal",
-                  "headline": "Bell tolls for Netanyahu era?: Eisenkot lands key coalition deal",
-                  "publishedAt": "2026-12-01T13:35:00.000Z",
-                  "country": "tr"
-                },
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5",
-                  "headline": "Israel's Eisenkot closer to ousting Netanyahu after striking coalition deals - Reuters",
-                  "publishedAt": "2026-12-01T16:58:08.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Eisenkot said he had reached a coalition agreement with Bennett's B'Yachad and would act swiftly to get a government sworn in.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMHItOE5mMEhVRzV5NlNiak5odkxnVGw2QjB4X3h4TE9VRUZKYXpVRHJ4eTBVREpYMUg4LS1JVVlHT2QyT1lmSkVxbVZ5bzM0YW1xSDk3RzlOYi1pWW9SNUhUdE5DXzgzQWRfYzFIdFFpWjBYSWd0aUIxMDhIekNjRWpHanNjVHIzbmxacXRlTV9PSGtUcDZuTE53VWpNRmdhOFBhVVpSTUNlT1l1ZFM2TkptcDU1VmZhNG0tWW1mRlRWQ3NSUVY5UEVkYjJPaG9acm1vaERKOUplYm8?oc=5",
-                  "headline": "Eisenkot says he's reached coalition agreement with Bennett's B'Yachad, will 'act swiftly' to get government sworn in - The Times of Israel",
-                  "publishedAt": "2026-12-01T13:56:23.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Reports said Eisenkot still lacked the votes needed to take power.",
-              "sources": [
-                {
-                  "outlet": "Daily Sabah",
-                  "type": "news",
-                  "url": "https://www.dailysabah.com/world/mid-east/bell-tolls-for-netanyahu-era-eisenkot-lands-key-coalition-deal",
-                  "headline": "Bell tolls for Netanyahu era?: Eisenkot lands key coalition deal",
-                  "publishedAt": "2026-12-01T13:35:00.000Z",
-                  "country": "tr"
-                }
-              ]
-            },
-            {
-              "text": "Netanyahu urged supporters to protest against his ouster.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFBDOEdGZ3ZCZm5FdEJxWDJCc3diTWRaWG5NaGVJTTF6ck9pMG0xcFVxMTBwTEdpb2xiT3E0cmFYdDV5OF9jdUh1QXdoaTVMUEhlaWs2cUZPTGVJb2E1X0pXaWJtZG9QTjF4SGtJdTBQS1ZpU3AyS3A5OXZndmhoSldUdlp0RmRhRFphVXhhVk9OX3NQZzVmMWRWV3VBOXV1V3huOUhn0gGrAUFVX3lxTFB5cG9qLThvUmdwM29TeFJVTHBBNHFHTF80ODhVMlgzRGtveE1INlNFQmRFNzJBWUQ5akkwVjNqNHBkN3dHc3ZsRE8xSkVzakd3LVNaQ1VZMHBwVmQ0UTE0elk1ZjNDTFlraHpGcWVzUHZ1ekxRbGtneXdsZU5DVElNdi1nX29lVXdiZXZPbDZ3dTRzMkFGY2ZqLXFoM2RUY1Fyc2d4RzlTZk1RWQ?oc=5",
-                  "headline": "Daily Briefing Dec. 1: Facing ouster, Netanyahu urges supporters to protest - The Times of Israel",
-                  "publishedAt": "2026-12-01T13:16:23.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Trump spoke by phone with Eisenkot for the first time, and called the conversation respectful and Eisenkot a good man.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMENoTlhPWEFjVF9McEhnekRGZXlfTmpkenJYaGZMaWdwYkhnbzRXLWZMRWFyT1VYcm1MOU9CRUZOYWhoVGxxaVRtal9xcVpyR2lCX2w5eWpkcEJSV0Y4eXd6aDBnNTAyeXFGRjZwUUF0M05vWlZhNWFlRDA5dXhKWUZEMDZrRDkzeUdaMnYtWjB5anhNTXRnc1dqemtvTXNPdDd0LXRodXFYZ2NjSC0xUVQzYkvSAboBQVVfeXFMUFluTHdHNHVzSUFrTTVBNjVOZnZoWVZfNF9qYkYwZWFMU3FVcGZaZkRLLW85WFRGMU1HZzYxSGRJeFN1cWRGOUlDQlpFMndRTFNRVjMtelJwUTVzbnRDQTlyQ2FFSFIxWjNYT2NPWWtLSERuRUFTaWdOOHFNVmpRejMzaXhxdGFiQjlaLVcwT19EYUFWNWZXTzV1cVhRR04zNDNGZndfbWh2S1dxdmxuZ1Myb1BNN2JEZ2V3?oc=5",
-                  "headline": "Eisenkot speaks with Trump for first time, says he looks forward to working with him; Trump: Good man, respectful call - The Times of Israel",
-                  "publishedAt": "2026-12-01T15:35:11.000Z",
-                  "country": "il"
-                },
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzhHem13Wm9RN2R6YnVMZF9qRnJtaGwwNmVpS1daRXJKMldKdDZmcGhhWEhFOTBhek1wcmVjLVprTVB1U056Q3k5YS1WYWRUcEFKNUJ0S2RGc0dxY1lfLUpiZ3QwNElUeHN4dGRkRTE4V3RvaS1KVXNkVWtWaGNLcE5ScndYSjBPTEd4MkVQeGI2R1lVMnZONnEtTlZ2MnpCSXNJXzJuSmg?oc=5",
-                  "headline": "Trump speaks with Israeli opposition leader Gadi Eisenkot, and other Mideast developments - AP News",
-                  "publishedAt": "2026-12-01T13:11:00.000Z",
-                  "country": "il"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Al Jazeera",
-            "Daily Sabah",
-            "Reuters",
+            "Arab News",
             "The Times of Israel",
-            "AP"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ir",
-            "tr",
-            "il"
-          ]
-        },
-        {
-          "title": "UN, Qatar and Iran respond to US-Iran tensions and talks",
-          "sentences": [
-            {
-              "text": "UN Secretary-General Antonio Guterres called the US attack on Iran in February a \"clear miscalculation\" and said a deal was possible.",
-              "sources": [
-                {
-                  "outlet": "The National",
-                  "type": "news",
-                  "url": "https://www.thenationalnews.com/news/2026/12/01/us-decision-to-attack-iran-a-clear-miscalculation-says-guterres/",
-                  "headline": "US decision to attack Iran a 'clear miscalculation', says Guterres",
-                  "publishedAt": "2026-12-01T16:52:36.000Z",
-                  "country": "ae"
-                },
-                {
-                  "outlet": "Khaleej Times",
-                  "type": "news",
-                  "url": "https://www.khaleejtimes.com/world/un-chief-calls-us-february-attack-iran-miscalculation",
-                  "headline": "UN chief calls US February attack on Iran 'miscalculation', says deal possible",
-                  "publishedAt": "2026-12-01T15:37:39.000Z",
-                  "country": "ae"
-                },
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/world/un-chief-says-trump-attack-on-iran-was-miscalculation-3014777",
-                  "headline": "UN chief says Trump attack on Iran was miscalculation",
-                  "publishedAt": "2026-12-01T15:00:44.000Z",
-                  "country": "sa"
-                }
-              ]
-            },
-            {
-              "text": "Mediator Qatar said on Tuesday that it is still working to get Washington and Tehran back to the bargaining table, and it pressed for stronger pushback against Israel so that it keeps its commitments.",
-              "sources": [
-                {
-                  "outlet": "Daily Sabah",
-                  "type": "news",
-                  "url": "https://www.dailysabah.com/world/mid-east/qatar-pushes-to-revive-us-iran-talks-urges-pressure-on-israel",
-                  "headline": "Qatar pushes to revive US-Iran talks, urges pressure on Israel",
-                  "publishedAt": "2026-12-01T14:19:00.000Z",
-                  "country": "tr"
-                },
-                {
-                  "outlet": "Khaleej Times",
-                  "type": "news",
-                  "url": "https://www.khaleejtimes.com/world/mena/mediator-qatar-efforts-to-revive-us-iran-talks-ongoing",
-                  "headline": "Mediator Qatar says efforts ongoing to revive US-Iran talks, despite months-long break",
-                  "publishedAt": "2026-12-01T13:16:52.000Z",
-                  "country": "ae"
-                }
-              ]
-            },
-            {
-              "text": "An official from Iran's Revolutionary Guards naval branch stated that Tehran would before long put into action measures designed to push back against the American naval blockade.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3?oc=5",
-                  "headline": "Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters",
-                  "publishedAt": "2026-12-01T15:55:47.000Z",
-                  "country": "ir"
-                }
-              ]
-            },
-            {
-              "text": "The Iranian currency fell to a new low of 3 million per US dollar, according to Al Jazeera's reporting from Tehran.",
-              "sources": [
-                {
-                  "outlet": "Al Jazeera",
-                  "type": "news",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-                  "headline": "Al Jazeera visits Tehran market as currency hits record low",
-                  "publishedAt": "2026-12-01T17:30:11.000Z",
-                  "country": "ir"
-                }
-              ]
-            },
-            {
-              "text": "AP reported that Trump blocked a request by Netanyahu to launch an Israeli strike on Iran this week, and the Prime Minister's Office called the report \"fake news.\"",
-              "sources": [
-                {
-                  "outlet": "The Jerusalem Post",
-                  "type": "news",
-                  "url": "https://www.jpost.com/israel-news/article-916729",
-                  "headline": "Trump blocked Netanyahu's request to launch Israeli strike on Iran this week, AP reports",
-                  "publishedAt": "2026-12-01T13:47:05.000Z",
-                  "country": "il"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "The National",
-            "Khaleej Times",
-            "Arab News",
-            "Daily Sabah",
-            "Reuters",
-            "Al Jazeera",
             "The Jerusalem Post"
           ],
           "singleSource": false,
           "countries": [
-            "ae",
-            "sa",
-            "tr",
-            "ir",
-            "il"
-          ]
-        },
-        {
-          "title": "Lebanon explosives case, UN rights concerns and Syrian ex-general transfer",
-          "sentences": [
-            {
-              "text": "Lebanon's cabinet referred an explosives case to the top security court, and Hezbollah blocked roads in Beirut afterward.",
-              "sources": [
-                {
-                  "outlet": "The National",
-                  "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/12/01/hezbollah-blocks-roads-in-beirut-after-cabinet-refers-explosives-case-to-lebanons-top-security-court/",
-                  "headline": "Hezbollah blocks Beirut roads after cabinet refers explosives case to top security court",
-                  "publishedAt": "2026-12-01T17:24:26.000Z",
-                  "country": "ae"
-                }
-              ]
-            },
-            {
-              "text": "Hezbollah supporters rallied ahead of a cabinet session on seized explosives.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-rally-ahead-of-cabinet-session-on-seized-explosives-3014769",
-                  "headline": "Hezbollah supporters rally ahead of cabinet session on seized explosives",
-                  "publishedAt": "2026-12-01T14:05:31.000Z",
-                  "country": "sa"
-                }
-              ]
-            },
-            {
-              "text": "UN officials suggested Israeli conduct in Lebanon could amount to crimes against humanity.",
-              "sources": [
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcm1mZUEySS1UY1hfRUVBSWg2Q0dFdHprZWFqMERxVlZWMVV4N3YzUC1FSGpFZEg4YjBRUGJqR3U2S0MxVmVmM0hvMFRNTW1fOXQtcUdhTHhWMHJhNG1yLVZMVW9KVHRpTXdrLTJtalgyWFU1V0N6Q3FYSmVub3cwSWY1eVR4X1BPTDd5VE9BWnYxOTVtaDZFeDkxdmFpZw?oc=5",
-                  "headline": "UN says it believes Israel may have committed crimes against humanity in Lebanon - AP News",
-                  "publishedAt": "2026-12-01T16:49:00.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Beirut will send Bassam Al-Hassan, a former Syrian general, to France, which wants him over 2013 chemical attacks in Syria, a judicial official told AFP.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/lebanon-to-hand-syria-ex-general-to-france-judicial-official-to-afp-3014766",
-                  "headline": "Lebanon to hand Syria ex-general to France: judicial official to AFP",
-                  "publishedAt": "2026-12-01T13:44:08.000Z",
-                  "country": "sa"
-                },
-                {
-                  "outlet": "The National",
-                  "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/12/01/captured-assad-general-faces-extradition-to-france-that-may-save-his-life/",
-                  "headline": "Captured Assad general faces extradition to France that may save his life",
-                  "publishedAt": "2026-12-01T15:20:03.000Z",
-                  "country": "ae"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "The National",
-            "Arab News",
-            "AP"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ae",
             "sa",
             "il"
-          ]
-        },
-        {
-          "title": "Security Council condemns UN worker's death in Houthi custody; Yemen strikes reported",
-          "sentences": [
-            {
-              "text": "Yemen's military announced that its forces had launched 576 attacks against Houthi locations along multiple battle lines.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/yemeni-army-reports-576-strikes-on-houthi-targets-accuses-militia-of-attacking-civilians-3014805",
-                  "headline": "Yemeni army reports 576 strikes on Houthi targets, accuses militia of attacking civilians",
-                  "publishedAt": "2026-12-01T17:51:54.000Z",
-                  "country": "sa"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Arab News"
-          ],
-          "singleSource": true,
-          "note": "Only Arab News has reported this so far",
-          "countries": [
-            "sa"
           ]
         }
       ]
@@ -843,293 +684,284 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Kim Jong-un's first state visit to China and talks with Xi",
+          "title": "Kim Jong-un's Beijing summit with Xi Jinping",
           "sentences": [
             {
-              "text": "On Tuesday afternoon, Kim Jong-un pulled into Beijing aboard a train, marking his debut state trip to China, where he was greeted with an elaborate reception.",
-              "sources": [
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china",
-                  "headline": "North Korea’s Kim Jong-un receives grand welcome for first state visit to China",
-                  "publishedAt": "2026-12-01T12:51:44.000Z",
-                  "country": "cn"
-                },
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFZEMDZINjlyRUl1NUh0TjlyMlVJOG1raE1aWnM0UG9VYnBGRmxhOVk0STBRVXJFZGFuOVg3R2tkWG5jcDhRcWprSDN3N0gza19lWGZMQzJWVXBycERWdkt2SkU3RlpKS0FlTHl4Q0FRR3FIY2NlWGxiZmhFTmpqRVVTS3o3dGRuYjRQNHdHRWM2NnJ6RGg5OHV3NGhEUDZoNGZYV3JpOF9aSU84aWVKb2l1c1ZpSDdxQlprZ3VnNktSeW9walk5TTh0MmxRT25GeGZJc0g3M0hXcFE?oc=5",
-                  "headline": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - AP News",
-                  "publishedAt": "2026-12-01T10:29:00.000Z",
-                  "country": "cn"
-                },
-                {
-                  "outlet": "Yonhap",
-                  "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261201000355315",
-                  "headline": "(5th LD) Train believed to be carrying N. Korean leader arrives in Beijing",
-                  "publishedAt": "2026-12-01T06:25:40.000Z",
-                  "country": "kr"
-                }
-              ]
-            },
-            {
-              "text": "Coverage characterizes this as the first time in more than forty years that a North Korean head of state has made an official state trip to China, as Pyongyang looks to strengthen relations with its largest commercial partner.",
-              "sources": [
-                {
-                  "outlet": "The Japan Times",
-                  "type": "news",
-                  "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
-                  "headline": "North Korea’s Kim arrives in Beijing by armored train for state visit",
-                  "publishedAt": "2026-12-01T08:14:00.000Z",
-                  "country": "jp"
-                },
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/diplomacy/article/3376460/snubbing-trump-courting-xi-how-kim-jong-uns-beijing-visit-shaped-asian-security",
-                  "headline": "Snubbing Trump, courting Xi: how Kim Jong-un’s Beijing visit is shaped by Asian security",
-                  "publishedAt": "2026-12-01T15:00:10.000Z",
-                  "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "Kim pledged to make ties with Beijing his leading foreign policy aim.",
+              "text": "Pyongyang's official news agency reported that Kim and Xi pledged to jointly safeguard their nations' sovereignty and security via tight strategic coordination.",
               "sources": [
                 {
                   "outlet": "The Korea Herald",
                   "type": "news",
-                  "url": "https://www.koreaherald.com/article/10955903",
-                  "headline": "Kim vows to put China ties first as Xi calls for strategic unity",
-                  "publishedAt": "2026-12-01T14:29:22.000Z",
+                  "url": "https://www.koreaherald.com/article/10957074",
+                  "headline": "N. Korea&apos;s Kim, Xi agree on jointly defending sovereignty, security in Beijing talks: KCNA",
+                  "publishedAt": "2026-12-02T07:28:14.000Z",
                   "country": "kr"
                 },
                 {
                   "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261201000358315",
-                  "headline": "(ROUNDUP) N. Korean leader calls ties with China top foreign policy priority in meeting with Xi",
-                  "publishedAt": "2026-12-01T13:33:08.000Z",
-                  "country": "kr"
-                },
-                {
-                  "outlet": "Yonhap",
-                  "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261201012500315",
-                  "headline": "(URGENT) N.K. leader calls N. Korea-China relations most solid strategic choice: CCTV",
-                  "publishedAt": "2026-12-01T11:33:31.000Z",
+                  "url": "https://en.yna.co.kr/view/AEN20261202001456315",
+                  "headline": "(7th LD) N. Korea's Kim, Xi agree on jointly defending sovereignty, security in Beijing talks: KCNA",
+                  "publishedAt": "2026-12-02T13:16:53.000Z",
                   "country": "kr"
                 }
               ]
             },
             {
-              "text": "Xi argued that China and North Korea ought to depend on the dependability of their bond to weather worldwide instability.",
+              "text": "Chinese state media said Xi declared steadfast support for Kim's leadership and called for boosting trade between the two countries.",
+              "sources": [
+                {
+                  "outlet": "Hong Kong Free Press",
+                  "type": "news",
+                  "url": "https://hongkongfp.com/2026/12/02/xi-tells-north-koreas-kim-he-has-chinas-steadfast-support/",
+                  "headline": "Xi tells North Korea’s Kim he has China’s ‘steadfast support’",
+                  "publishedAt": "2026-12-02T03:29:20.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "During the trip, Xi committed to expanding exchanges between the ruling parties of China and North Korea, per the South China Morning Post's coverage.",
               "sources": [
                 {
                   "outlet": "South China Morning Post",
                   "type": "news",
-                  "url": "https://www.scmp.com/news/china/diplomacy/article/3376464/xi-jinping-tells-kim-jong-un-china-north-korean-ties-can-help-counter-global-uncertainty",
-                  "headline": "Xi Jinping tells Kim Jong-un China-North Korea ties can help counter global uncertainty",
-                  "publishedAt": "2026-12-01T12:38:02.000Z",
+                  "url": "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
+                  "headline": "Xi Jinping pledges closer party ties with North Korea during Kim Jong-un’s historic visit",
+                  "publishedAt": "2026-12-02T06:32:49.000Z",
                   "country": "cn"
-                },
-                {
-                  "outlet": "The Korea Herald",
-                  "type": "news",
-                  "url": "https://www.koreaherald.com/article/10955903",
-                  "headline": "Kim vows to put China ties first as Xi calls for strategic unity",
-                  "publishedAt": "2026-12-01T14:29:22.000Z",
-                  "country": "kr"
                 }
               ]
             },
             {
-              "text": "Xi said he would pursue border infrastructure projects to expand exchanges, and Kim expressed willingness to strengthen senior-level exchanges, trade, infrastructure and tourism cooperation.",
+              "text": "The office of South Korea's president voiced optimism that the meeting between Kim and Xi would help bring calm and peace to the Korean Peninsula.",
               "sources": [
                 {
-                  "outlet": "Yonhap",
+                  "outlet": "The Korea Herald",
                   "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261201012700315",
-                  "headline": "(URGENT) Xi says will seek border infrastructure construction projects for more exchanges: CCTV",
-                  "publishedAt": "2026-12-01T11:49:11.000Z",
+                  "url": "https://www.koreaherald.com/article/10957141",
+                  "headline": "Cheong Wa Dae says hopes N. Korea-China talks will contribute to peace, stability on Korean Peninsula",
+                  "publishedAt": "2026-12-02T08:12:23.000Z",
                   "country": "kr"
                 },
                 {
                   "outlet": "Yonhap",
                   "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261201012400315",
-                  "headline": "(URGENT) N. Korea's Kim says willing to strengthen senior-level exchanges, trade, infrastructure, tourism cooperation with China: CCTV",
-                  "publishedAt": "2026-12-01T11:30:29.000Z",
+                  "url": "https://en.yna.co.kr/view/AEN20261202006500315",
+                  "headline": "Cheong Wa Dae says hopes N. Korea-China talks will contribute to peace, stability on Korean Peninsula",
+                  "publishedAt": "2026-12-02T05:11:52.000Z",
                   "country": "kr"
                 }
               ]
             }
           ],
           "outlets": [
-            "South China Morning Post",
-            "AP",
+            "The Korea Herald",
             "Yonhap",
+            "Hong Kong Free Press",
+            "South China Morning Post"
+          ],
+          "singleSource": false,
+          "countries": [
+            "kr",
+            "cn"
+          ]
+        },
+        {
+          "title": "Pentagon and sources report Chinese space weapon test",
+          "sentences": [
+            {
+              "text": "The Pentagon said China recently tested a space weapon.",
+              "sources": [
+                {
+                  "outlet": "AP",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGUxQURiSTIzZlZzTEZIZk9YQS1HbThQakFBNjRGUUhsSktPbVZYaWdRaHZjTmJqNDVyWDhaVk9rQ0R3LWVqZml5V28xQ2hVQzctWEFkU0pycmZNbFRUeXdZQmtwOGZvOXVzZkdrR2dPeWU4bm9Kc2h0YW1tT2dfclFCbDZEN1dyZFpZSGRIdUREU0JkZExDRU1ZQzZhV2M?oc=5",
+                  "headline": "Pentagon says China recently tested a space weapon - AP News",
+                  "publishedAt": "2026-12-02T08:25:00.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "The Japan Times reported that the October test in low-Earth orbit involved a kinetic system able to strike another satellite with a missile or projectile.",
+              "sources": [
+                {
+                  "outlet": "The Japan Times",
+                  "type": "news",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+                  "headline": "China tested new space weapon in orbit in October",
+                  "publishedAt": "2026-12-02T08:07:00.000Z",
+                  "country": "jp"
+                }
+              ]
+            },
+            {
+              "text": "Sources told The Korea Herald that China tested the new space weapon in orbit in October.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10956460",
+                  "headline": "China tested new space weapon in orbit in October, sources say",
+                  "publishedAt": "2026-12-02T02:13:47.000Z",
+                  "country": "kr"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "AP",
             "The Japan Times",
             "The Korea Herald"
           ],
           "singleSource": false,
           "countries": [
             "cn",
-            "kr",
-            "jp"
+            "jp",
+            "kr"
           ]
         },
         {
-          "title": "China tightens export controls on advanced robots",
+          "title": "US congratulates Taiwan on local elections; tally corrected",
           "sentences": [
             {
-              "text": "China tightened export controls on advanced robots, with officials citing national security.",
-              "sources": [
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDZ5VDFhN1JxTHJSTVFfU24wRlJ2cWVGUE9PSkZBR3JXRnpieGlacDhQdUNjcVJqb0VjWkJIbVlLRFhjRl9qWFJOdW82d2h1Y0FvcHVvRTRKdjB4V1hDcmFXQi1vLWdRVmZKWndxejZhb29xQzVHTElIbDZQOFhpSjNTdl9wMTNJN1gteklEOXlTcXJGcGc?oc=5",
-                  "headline": "What to know as China tightens export controls on advanced robots, citing national security - AP News",
-                  "publishedAt": "2026-12-01T09:58:00.000Z",
-                  "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "A separate report says the measures cover legged robots.",
-              "sources": [
-                {
-                  "outlet": "Caixin Global",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkRVWnpGTk5NaUV1RTNjZzZHZjZLT0NPbVRWZ2NPdE5uNXlnOEZ4TW55SWdSUkNRbnYxSjBoMng2RDUtX1NzbkR5WDFIZkZyRTVITTRHaDdJeEFhSjgzaDRTUVc3N3hnaHNtNHgyaURzVjNobFVzVVpRakVOZGp4bHREQkFPNW50VEJuSlQ3OXQ1R1ZCaW1TRk1QYjdRMndKQzVz?oc=5",
-                  "headline": "China Imposes Export Controls on Legged Robots - Caixin Global",
-                  "publishedAt": "2026-12-01T08:13:00.000Z",
-                  "country": "cn"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "AP",
-            "Caixin Global"
-          ],
-          "singleSource": false,
-          "countries": [
-            "cn"
-          ]
-        },
-        {
-          "title": "Taiwan defense readiness and PLA drill assessments",
-          "sentences": [
-            {
-              "text": "Taiwan's military said it sees no immediate sign that the People's Liberation Army is planning major drills.",
+              "text": "The United States congratulated Taiwan on its local elections and rejected claims of interference.",
               "sources": [
                 {
                   "outlet": "Focus Taiwan",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqY2E1SENPNmtLS2puNGw4NFZIeTZXMEFzVGIyVHA3cmljZUozWWNiYnBSNUF6MDQzVnBGVWQ4cmFmcEV1SldtUVk1S01oN3VMSlNfeVlTNA?oc=5",
-                  "headline": "Taiwan military sees no immediate sign of PLA planning major drills - Focus Taiwan",
-                  "publishedAt": "2026-12-01T08:14:00.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IcVNkeUF0WDBJZVVBMVZNM3lvZGxOWDhlQ0sxLU92R2pwLWJHcUR5dWROSmlKN1ZxSVhIWTNUaUxHanhrMGxWY1V2Nzg5YnVjUDdIbldhcw?oc=5",
+                  "headline": "U.S. congratulates Taiwan on successful local elections, denies interference - Focus Taiwan",
+                  "publishedAt": "2026-12-02T03:06:00.000Z",
                   "country": "tw"
                 }
               ]
-            },
-            {
-              "text": "A congressional oversight body cautioned that Taiwan's recently acquired American-built F-16V fighters could go two years without adequate maintenance and shelter because construction of ground infrastructure has been held up.",
-              "sources": [
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/military/article/3376412/taiwans-new-f-16-fighters-risk-because-delays-building-shelters",
-                  "headline": "Taiwan’s new F-16 fighters at risk because of delays in building shelters",
-                  "publishedAt": "2026-12-01T10:00:18.000Z",
-                  "country": "cn"
-                }
-              ]
             }
           ],
           "outlets": [
-            "Focus Taiwan",
-            "South China Morning Post"
-          ],
-          "singleSource": false,
-          "countries": [
-            "tw",
-            "cn"
-          ]
-        },
-        {
-          "title": "China extends visa-free entry for South Korean visitors",
-          "sentences": [
-            {
-              "text": "China said it will extend visa-free entry for South Korean visitors through 2028.",
-              "sources": [
-                {
-                  "outlet": "Yonhap",
-                  "type": "news",
-                  "url": "https://en.yna.co.kr/view/AEN20261201012300315",
-                  "headline": "China extends visa-free entry for S. Korean visitors through 2028",
-                  "publishedAt": "2026-12-01T11:20:14.000Z",
-                  "country": "kr"
-                }
-              ]
-            },
-            {
-              "text": "The visa-free policy extension runs to the end of 2028.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV3dpWE9LaDY4SXpMX0FTdWMwTS0tcG5hdEZDNlV1VGhkUENiM2JUSl9KZnpCU3FVYjljSkR2X0JvWERnR3A4NXRJSi12RWdweFd1MUlIUDAyeU94RVZyV1VWNEtHblZUSk1tbFFNN1pJM1FLb0tPQXFNVmpkSzZwZGJ6R3VvYkpoSFNieVlB?oc=5",
-                  "headline": "China extends visa-free policy to end-2028 - Reuters",
-                  "publishedAt": "2026-12-01T07:39:00.000Z",
-                  "country": "cn"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Yonhap",
-            "Reuters"
-          ],
-          "singleSource": false,
-          "countries": [
-            "kr",
-            "cn"
-          ]
-        },
-        {
-          "title": "Internal records show Megaspeed's large Nvidia-linked deals",
-          "sentences": [
-            {
-              "text": "Internal Megaspeed records reportedly show about $13 billion in AI computing deals involving Nvidia.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
-                  "headline": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
-                  "publishedAt": "2026-12-01T13:48:15.000Z",
-                  "country": "cn"
-                },
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3RFZTJVVG5XVG5POXlMQWxheUxhcjFxcXM2MjZUX2dRT0Q2dVNZU0dLMWsxdEdQRWhDdFpzMGp4eTB0LWlRaVQ4YU5uMVFYWHo1a1N6WU9RTExGdUJYUEktWGdwVUM1UUJhb3RsZE91RjVTTFRubTJFQ2F1ZDVhc21VeDVob1dyYmVMNS1ucURGOFp0Y3JsNTZub1Q4TzNpeV9EaXhZUi16NExRbjVCNkpvRnJ6Ukt1VFl4NHpQSUF0OFZzR2I3N29R?oc=5",
-                  "headline": "Megaspeed's $13 billion in AI computing deals: What internal records reveal - Reuters",
-                  "publishedAt": "2026-12-01T10:37:17.000Z",
-                  "country": "cn"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Reuters"
+            "Focus Taiwan"
           ],
           "singleSource": true,
-          "note": "Only Reuters has reported this so far",
+          "note": "Only Focus Taiwan has reported this so far",
+          "countries": [
+            "tw"
+          ]
+        },
+        {
+          "title": "Japan weighs higher defense spending and troop changes",
+          "sentences": [
+            {
+              "text": "Japan is weighing defense and security spending at 3% of GDP, according to NHK.",
+              "sources": [
+                {
+                  "outlet": "NHK",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
+                  "headline": "Japan weighs 3% of GDP for defense and security - NHKニュース",
+                  "publishedAt": "2026-12-02T04:34:14.000Z",
+                  "country": "jp"
+                }
+              ]
+            },
+            {
+              "text": "Japan is considering cutting its Ground Self-Defense Force troop cap by 10,000 over a decade.",
+              "sources": [
+                {
+                  "outlet": "Japan Today",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR0ZSMnhoQ2dEckFFdzlEdmt4NmdMS3Y1T2tTb3ZmT0RieEY0SHVfelVveEtHTjY3VEhzc0NXRHFTT2F1NGRyM0szc2FoeFhaekxaRzl2V3NGOEVFMmJtY3hKOVFQQ2ZXRE9qTWZfQlBrUnZ0Y1FNeTE4dWYwUFZqUEZ4YVlYYjV2MGt3bzJFdVEtU3VLRjV0eFdnakdQN3RHcnQ4RHBWZw?oc=5",
+                  "headline": "Japan eyes cutting GSDF troop cap by 10,000 over decade - Japan Today",
+                  "publishedAt": "2026-12-02T06:57:49.000Z",
+                  "country": "jp"
+                }
+              ]
+            },
+            {
+              "text": "A one-time senior Japanese security figure claimed Washington's nuclear protection guarantee is losing believability at a time when Tokyo is considering letting American atomic arms be stationed on its soil under some circumstances.",
+              "sources": [
+                {
+                  "outlet": "The Japan Times",
+                  "type": "news",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/us-japan-nuclear-umbrella-trump/",
+                  "headline": "Former top Japanese security official says U.S. ‘nuclear umbrella’ credibility waning",
+                  "publishedAt": "2026-12-02T08:28:00.000Z",
+                  "country": "jp"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "NHK",
+            "Japan Today",
+            "The Japan Times"
+          ],
+          "singleSource": false,
+          "countries": [
+            "jp"
+          ]
+        },
+        {
+          "title": "US scrutiny of Nvidia chip sales and smuggling to China",
+          "sentences": [
+            {
+              "text": "The US Justice Department reportedly issued subpoenas to Nvidia as part of probes into chip smuggling, according to a source.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RGbWROVUluczdmZlpJRWhwSXhNM2k3aGw2b2g1Ty1VMkZnMzg2VHZmYU9JaE41Rzd3dnpkbWFoSmRIMUt3clNxS1UwTlN4Tzl4UzhuUW8zb29iSHJEcWt0MWxtcjZRUkZhci1YNVFFeUpqcmZqZ21qc2ZybnlOdDIxS0hUTDYxWHJJaVl4bnRTOGkzR3RKdG82dUxkRV9RbHJjMEt5TFllalo1NHZiTmpRSXczLTFDblNYRXFuVGV0UQ?oc=5",
+                  "headline": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says - Reuters",
+                  "publishedAt": "2026-12-02T02:41:00.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "Congressional lawmakers intend to quiz Nvidia's top lawyer about illicit chip shipments into China.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+                  "headline": "US lawmakers to question Nvidia general counsel over chip smuggling to China - Reuters",
+                  "publishedAt": "2026-12-02T14:00:07.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "According to the White House, Commerce Secretary Lutnick will appear before lawmakers to discuss Nvidia, following a threat of a subpoena from a Republican committee leader.",
+              "sources": [
+                {
+                  "outlet": "AP",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1BTY2VJTnE5TjFSbElWaHdDN1JwR3lIVTFMQXZpVk9MV0tpWXJYQWFybmFqN2YwUnUzSUJnMWhzSzBRbktXcGlBR1FRbTIyWWlPREN3eTV0eEUyLUpUc3V0RXpkeHNRNWd4UWlIT0taNktFZmdBaU5VT0F0MjBDSkZUUmFvWEJwZ2cwTWliSmwwazFFQnp0YV9oREFjV3NmQVlVd0VkdTU?oc=5",
+                  "headline": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena - AP News",
+                  "publishedAt": "2026-12-02T02:50:00.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "Citing insiders, Reuters says Tencent, Alibaba and ByteDance are redirecting money earmarked for Nvidia chips toward homegrown semiconductors in response to American restrictions.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+                  "headline": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
+                  "publishedAt": "2026-12-02T04:19:00.000Z",
+                  "country": "cn"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Reuters",
+            "AP"
+          ],
+          "singleSource": false,
           "countries": [
             "cn"
           ]
