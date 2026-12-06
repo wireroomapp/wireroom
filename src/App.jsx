@@ -12,6 +12,7 @@ import { PlaceCard, WarCard, NodeCard } from "./TrackerCards.jsx";
 import { DayBar } from "./DayBar.jsx";
 import { communityConfigured } from "./community/api.js";
 import { copyForMe, makeLinkPin } from "./community/helpers.js";
+import { drawingNameFromSearch, drawingUrl, parseDrawingFile, searchWithoutDrawing } from "./sharedDrawing.js";
 // The Community panel (users' posts, articles and maps) loads only when opened.
 const CommunityPanel = lazy(() => import("./community/CommunityPanel.jsx"));
 const BriefsPanel = lazy(() => import("./BriefsPanel.jsx"));
@@ -97,6 +98,8 @@ const INITIAL_URL_VIEW = (() => {
   try { return readViewFromUrl(window.location.search, COUNTRIES.map(c => c.id)); } catch { return { country: null, mode: null, global: false, war: null, day: null, community: false, post: null }; }
 })();
 const INITIAL_COUNTRY = COUNTRIES.find(c => c.id === INITIAL_URL_VIEW.country) || null;
+// A drawing shared as a link (?drawing=fake-call-dec6), a file in public/drawings/. See sharedDrawing.js.
+const INITIAL_DRAWING = (() => { try { return drawingNameFromSearch(window.location.search); } catch { return null; } })();
 // Signed in to Community before? Then load it at start, so the Messages badge shows straight away.
 const HAS_COMMUNITY_SESSION = (() => { try { return Object.keys(localStorage).some(k => /^sb-.+-auth-token$/.test(k)); } catch { return false; } })();
 const COMMUNITY_COUNTRIES = COUNTRIES.map(c => ({ id: c.id, name: c.name })).sort((a, b) => a.name.localeCompare(b.name));
@@ -174,6 +177,7 @@ export default function WireRoomV2() {
   const [unread, setUnread] = useState(0); // unread direct messages
   const [communityPost, setCommunityPost] = useState(null); // the post open in the Community panel (for the address bar)
   const [sharedMap, setSharedMap] = useState(null); // someone's map post, shown read-only on the map
+  const [drawingNote, setDrawingNote] = useState(null); // a ?drawing= link that couldn't be opened
   const [panelPeek, setPanelPeek] = useState(false); // phones: panel slid away while looking at that map
   const [showSources, setShowSources] = useState(false);
   const [query, setQuery] = useState("");
@@ -458,6 +462,25 @@ export default function WireRoomV2() {
       if (abortRef.current === controller) setLoading(false);
     }
   }
+  // Opened from a drawing link: show that drawing read-only, framed to fit (like a map post).
+  useEffect(() => {
+    if (!INITIAL_DRAWING) return undefined;
+    let gone = false;
+    fetch(drawingUrl(INITIAL_DRAWING), { cache: "no-cache" })
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then(data => {
+        if (gone) return;
+        const d = parseDrawingFile(data, INITIAL_DRAWING);
+        showSharedMap({ id: `drawing-${INITIAL_DRAWING}`, title: d.title, username: d.by, annotations: d.annotations, creditId: null });
+      })
+      .catch(() => {
+        if (gone) return;
+        forgetDrawingLink();
+        setDrawingNote("That map link didn't open. The map may have been removed, or the link was cut off. Your own drawing is unchanged.");
+      });
+    return () => { gone = true; };
+  }, []); // only on the first page load
+
   // Opened from a shared link: load that country's reports once.
   useEffect(() => {
     if (INITIAL_COUNTRY) fetchCountryReports(INITIAL_COUNTRY, INITIAL_URL_VIEW.mode || "official");
@@ -572,7 +595,16 @@ export default function WireRoomV2() {
     }
     if (window.matchMedia && window.matchMedia("(max-width: 800px)").matches) setPanelPeek(true);
   }
+  // A ?drawing= link has done its job once the map is closed or copied: take it out of the
+  // address bar, so a refresh shows your own drawing.
+  function forgetDrawingLink() {
+    try {
+      if (!drawingNameFromSearch(window.location.search)) return;
+      window.history.replaceState(window.history.state, "", window.location.pathname + searchWithoutDrawing(window.location.search) + window.location.hash);
+    } catch { /* old browser: the link just stays in the address bar */ }
+  }
   function closeSharedMap() {
+    forgetDrawingLink();
     setSharedMap(null);
     setSelectedAnnotationId(null);
     setPanelPeek(false);
@@ -582,6 +614,7 @@ export default function WireRoomV2() {
     if (!post || !Array.isArray(post.annotations)) return;
     // A map post is credited when a copy of it is posted; maps from comments and messages aren't.
     setAnnotations(prev => [...prev, ...copyForMe(post.annotations, post.creditId !== undefined ? post.creditId : post.id)]);
+    forgetDrawingLink();
     setSharedMap(null);
     setSelectedAnnotationId(null);
     setPanelPeek(false);
@@ -1754,7 +1787,7 @@ export default function WireRoomV2() {
                   <div className="shared-banner" onPointerDown={e => e.stopPropagation()} style={{ ...box, background: "var(--surface)", boxShadow: "var(--shadow)" }} role="status">
                     <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
                       <span className="tag analyst">Analyst</span>
-                      <span style={{ fontSize: 13 }}>{sharedMap.username === "you" ? "Your map" : `@${sharedMap.username}'s map`}: <b>{sharedMap.title}</b></span>
+                      <span style={{ fontSize: 13 }}>{sharedMap.username === "you" ? "Your map" : sharedMap.username ? `@${sharedMap.username}'s map` : "Shared map"}: <b>{sharedMap.title}</b></span>
                     </div>
                     <div style={{ color: "var(--muted)", fontSize: 12 }}>Viewing only. Tap a marker or note to see its sources. Your own drawing is back when you close this.</div>
                     <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
@@ -1762,6 +1795,12 @@ export default function WireRoomV2() {
                       {view === "community" && panelPeek && <button type="button" onClick={() => setPanelPeek(false)} style={toolButtonStyle(false)}>Back to post</button>}
                       <button type="button" onClick={closeSharedMap} style={toolButtonStyle(false)}>Close</button>
                     </div>
+                  </div>
+                )}
+                {drawingNote && (
+                  <div onPointerDown={e => e.stopPropagation()} style={{ ...box, background: "var(--surface)", boxShadow: "var(--shadow)" }} role="status">
+                    <div style={{ fontSize: 12 }}>{drawingNote}</div>
+                    <div><button type="button" onClick={() => setDrawingNote(null)} style={toolButtonStyle(false)}>OK</button></div>
                   </div>
                 )}
                 {storageWarn && (
