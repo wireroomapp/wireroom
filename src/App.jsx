@@ -95,10 +95,16 @@ const REVIEW_MODE = (() => { try { return new URLSearchParams(window.location.se
 
 // What a shared link asks to open (?country=ua&mode=both, ?view=global, ?war=...). See urlState.js.
 const INITIAL_URL_VIEW = (() => {
-  try { return readViewFromUrl(window.location.search, COUNTRIES.map(c => c.id)); } catch { return { country: null, mode: null, global: false, war: null, day: null, community: false, post: null }; }
+  try {
+    // A share link (/p/<post id>) that reached the app itself: open that post at the usual address.
+    // (Normally the backend answers /p/ links with a preview card and sends people on to ?post=.)
+    const m = window.location.pathname.match(/^\/p\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\/?$/i);
+    if (m) window.history.replaceState(null, "", `/?post=${m[1].toLowerCase()}${window.location.hash}`);
+    return readViewFromUrl(window.location.search, COUNTRIES.map(c => c.id));
+  } catch { return { country: null, mode: null, global: false, war: null, day: null, community: false, post: null }; }
 })();
 const INITIAL_COUNTRY = COUNTRIES.find(c => c.id === INITIAL_URL_VIEW.country) || null;
-// A drawing shared as a link (?drawing=fake-call-dec6), a file in public/drawings/. See sharedDrawing.js.
+// A drawing delivered by link (?drawing=fake-call-dec6), a file in the repo's "drawings" branch. See sharedDrawing.js.
 const INITIAL_DRAWING = (() => { try { return drawingNameFromSearch(window.location.search); } catch { return null; } })();
 // Signed in to Community before? Then load it at start, so the Messages badge shows straight away.
 const HAS_COMMUNITY_SESSION = (() => { try { return Object.keys(localStorage).some(k => /^sb-.+-auth-token$/.test(k)); } catch { return false; } })();

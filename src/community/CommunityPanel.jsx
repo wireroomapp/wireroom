@@ -278,7 +278,8 @@ function PostView({ api, id, me, admin, signedIn, names, onOpen, onAuthor, onEdi
   const p = state.post;
   const mine = me && p.author_id === me.id;
   const share = async () => {
-    const url = `${window.location.origin}${window.location.pathname}?post=${p.id}`;
+    // The share link: /p/<id> shows a preview card (the map and its title) where it's pasted, then opens the post.
+    const url = `${window.location.origin}/p/${p.id}`;
     try { await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { window.prompt("Copy this link:", url); }
   };
   const del = async () => {
