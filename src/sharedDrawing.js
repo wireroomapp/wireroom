@@ -1,12 +1,13 @@
 import { LIMITS, sanitizeShared } from "./community/helpers.js";
 
-// Drawings shared as a plain link: wireroom.onrender.com/?drawing=fake-call-dec6
+// Drawings delivered by link: wireroom.onrender.com/?drawing=fake-call-dec6
 //
-// The drawing is a file in public/drawings/<name>.json, served with the site:
-//   { "title": "...", "by": "WireRoomHQ", "annotations": [ ...same items the map saves... ] }
+// The drawing is a file in the "drawings" branch of the GitHub repo (a mailbox: data only).
+// Render deploys from main, so adding a drawing never rebuilds the site. The file is
+//   { "title": "...", "annotations": [ ...same items the map saves... ] }
 // It opens read-only on the map, like someone's map post: "Copy to my map" puts it in your own
-// drawing (to edit or post to Community), and Close brings your drawing back. Nothing is
-// replaced or saved unless you choose to copy it.
+// drawing (to post to Community; that post's link is the one to share), and Close brings your
+// drawing back. Nothing is replaced or saved unless you choose to copy it.
 
 export const DRAWING_PARAM = "drawing";
 const NAME = /^[a-z0-9][a-z0-9-]{0,79}$/;
@@ -22,8 +23,10 @@ export function drawingNameFromSearch(search) {
   }
 }
 
+export const MAILBOX = "https://raw.githubusercontent.com/wireroomapp/wireroom/drawings/";
+
 export function drawingUrl(name) {
-  return `/drawings/${name}.json`;
+  return `${MAILBOX}${name}.json`;
 }
 
 // Check a drawing file and clean it the same way a Community map is cleaned (a file could be

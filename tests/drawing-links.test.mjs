@@ -1,6 +1,5 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
 import { drawingNameFromSearch, drawingUrl, parseDrawingFile, searchWithoutDrawing } from "../src/sharedDrawing.js";
 
 test("drawing links accept plain names only", () => {
@@ -13,7 +12,7 @@ test("drawing links accept plain names only", () => {
   assert.equal(drawingNameFromSearch("?drawing=" + "a".repeat(81)), null);
   assert.equal(drawingNameFromSearch("?drawing="), null);
   assert.equal(drawingNameFromSearch(""), null);
-  assert.equal(drawingUrl("riyadh-dec6"), "/drawings/riyadh-dec6.json");
+  assert.equal(drawingUrl("riyadh-dec6"), "https://raw.githubusercontent.com/wireroomapp/wireroom/drawings/riyadh-dec6.json");
 });
 
 test("the drawing parameter is removed and the rest is kept", () => {
@@ -44,15 +43,4 @@ test("files with nothing usable are refused", () => {
   assert.throws(() => parseDrawingFile({ title: "x", annotations: [] }));
   assert.throws(() => parseDrawingFile({ title: "x", annotations: [{ type: "nonsense" }] }));
   assert.equal(parseDrawingFile({ annotations: [{ type: "marker", x: 0, y: 0, label: "A" }] }, "name").title, "name");
-});
-
-test("every drawing in public/drawings opens", () => {
-  const dir = new URL("../public/drawings/", import.meta.url);
-  for (const f of readdirSync(dir).filter((n) => n.endsWith(".json"))) {
-    const name = f.replace(/\.json$/, "");
-    assert.equal(drawingNameFromSearch(`?drawing=${name}`), name, `${f}: file name must be a valid link name`);
-    const raw = JSON.parse(readFileSync(new URL(f, dir), "utf-8"));
-    const d = parseDrawingFile(raw, name);
-    assert.equal(d.annotations.length, raw.annotations.length, `${f}: every item should survive cleaning`);
-  }
 });
