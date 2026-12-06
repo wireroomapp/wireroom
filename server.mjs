@@ -9,7 +9,7 @@ import { snapshot } from "./lib/history.mjs";
 import { warReports } from "./lib/incidents.mjs";
 import { hiddenLabel, readPanelRules } from "./lib/ai-check.mjs";
 import { relatedReports } from "./lib/related.mjs";
-import { POST_ID, fetchPost, cardFor, sharePageHtml, previewPng } from "./lib/sharePreview.mjs";
+import { POST_ID, fetchPost, cardFor, sharePageHtml, previewPng, withRef } from "./lib/sharePreview.mjs";
 
 /*
   WIRE ROOM / WORLD WIRE — backend (cache-serving version)
@@ -255,7 +255,9 @@ app.get("/p/:id", async (req, res) => {
   const id = String(req.params.id || "").toLowerCase();
   let post = null;
   try { post = POST_ID.test(id) ? await fetchPost(id) : null; } catch (e) { console.warn("share page:", e.message); }
-  res.status(post ? 200 : 404).set("Cache-Control", "public, max-age=300").type("html").send(sharePageHtml(cardFor(post)));
+  const card = cardFor(post);
+  card.to = withRef(card.to, req.query.ref); // ?ref=x on the share link carries on to the post
+  res.status(post ? 200 : 404).set("Cache-Control", "public, max-age=300").type("html").send(sharePageHtml(card));
 });
 app.get("/p/:id/preview.png", async (req, res) => {
   const id = String(req.params.id || "").toLowerCase();

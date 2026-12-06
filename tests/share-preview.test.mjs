@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { POST_ID, cardFor, sharePageHtml, previewSvg, previewPng, fetchPost, SITE } from "../lib/sharePreview.mjs";
+import { POST_ID, cardFor, sharePageHtml, previewSvg, previewPng, fetchPost, SITE, withRef } from "../lib/sharePreview.mjs";
 
 const ID = "11111111-1111-4111-8111-111111111111";
 const map = (extra = {}) => ({
@@ -69,4 +69,13 @@ test("hidden or missing posts aren't shown, and bad ids never reach the database
   assert.equal(await fetchPost("33333333-3333-4333-8333-333333333333", { fetchImpl: fake([{ ...map(), hidden: true }]) }), null);
   assert.equal((await fetchPost("44444444-4444-4444-8444-444444444444", { fetchImpl: fake([map()]) })).title, map().title);
   assert.equal(calls, 2);
+});
+
+test("the platform tag carries on to the post, and only plain tags do", () => {
+  assert.equal(withRef(`${SITE}/?post=${ID}`, "x"), `${SITE}/?post=${ID}&ref=x`);
+  assert.equal(withRef(`${SITE}/?post=${ID}`, "Discord"), `${SITE}/?post=${ID}&ref=discord`);
+  assert.equal(withRef(`${SITE}/?post=${ID}`, undefined), `${SITE}/?post=${ID}`);
+  assert.equal(withRef(`${SITE}/?post=${ID}`, ["x", "y"]), `${SITE}/?post=${ID}`);
+  assert.equal(withRef(`${SITE}/?post=${ID}`, "x\"><script>"), `${SITE}/?post=${ID}`);
+  assert.equal(withRef(`${SITE}/?post=${ID}`, "a".repeat(25)), `${SITE}/?post=${ID}`);
 });
