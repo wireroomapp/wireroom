@@ -9,6 +9,7 @@ import { snapshot } from "./lib/history.mjs";
 import { warReports } from "./lib/incidents.mjs";
 import { hiddenLabel, readPanelRules } from "./lib/ai-check.mjs";
 import { relatedReports } from "./lib/related.mjs";
+import { POST_ID, fetchPost, cardFor, sharePageHtml, previewPng } from "./lib/sharePreview.mjs";
 
 /*
   WIRE ROOM / WORLD WIRE — backend (cache-serving version)
@@ -247,6 +248,25 @@ app.get("/api/related", (req, res) => {
 // Where every country's reports come from (the SOURCES page).
 app.get("/api/sources", (req, res) => {
   res.json(describeSources(loadCache()));
+});
+
+// Share links with a preview card (see lib/sharePreview.mjs). The static site rewrites /p/* here.
+app.get("/p/:id", async (req, res) => {
+  const id = String(req.params.id || "").toLowerCase();
+  let post = null;
+  try { post = POST_ID.test(id) ? await fetchPost(id) : null; } catch (e) { console.warn("share page:", e.message); }
+  res.status(post ? 200 : 404).set("Cache-Control", "public, max-age=300").type("html").send(sharePageHtml(cardFor(post)));
+});
+app.get("/p/:id/preview.png", async (req, res) => {
+  const id = String(req.params.id || "").toLowerCase();
+  try {
+    const post = POST_ID.test(id) ? await fetchPost(id) : null;
+    if (!post || post.kind !== "map") return res.status(404).set("Cache-Control", "public, max-age=300").end();
+    res.set("Cache-Control", "public, max-age=86400").type("png").send(previewPng(post));
+  } catch (e) {
+    console.warn("share preview:", e.message);
+    res.status(503).set("Cache-Control", "no-store").end();
+  }
 });
 
 app.get("/api/health", (req, res) => res.json({ ok: true }));
