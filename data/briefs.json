@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:47:09.317Z",
+  "generatedAt": "2026-12-06T02:04:49.609Z",
   "model": "claude-haiku-5-5",
   "label": "AI-generated",
   "regions": [
@@ -13,11 +13,58 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Russian strikes hit Kyiv for consecutive days, causing casualties",
+          "title": "Russian missile and drone barrage hits Kyiv and other Ukrainian regions",
           "sentences": [
             {
-              "text": "Combined Russian strikes using drones and ballistic missiles hit the capital on the evening of 4 December, leaving at least two dead and around a dozen injured, officials said.",
+              "text": "Kyiv's air force reported that Moscow fired ballistic and cruise projectiles from its Bryansk, Kursk and Vologda areas, and that 25 Kh-101 cruise missiles along with 92 Shahed drones, 73 of them jet-driven, were intercepted.",
               "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+                  "headline": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
+                  "publishedAt": "2026-12-05T12:04:25.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Over the past day, Russian attacks killed eight people and injured 59 across Ukraine, according to the same reporting.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+                  "headline": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
+                  "publishedAt": "2026-12-05T12:04:25.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Authorities reported that Moscow launched 25 cruise missiles, 123 long-distance drones and an unknown quantity of ballistic missiles.",
+              "sources": [
+                {
+                  "outlet": "The Moscow Times",
+                  "type": "news",
+                  "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
+                  "headline": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+                  "publishedAt": "2026-12-05T12:37:51.000Z",
+                  "country": "ru"
+                }
+              ]
+            },
+            {
+              "text": "Ballistic missiles hit homes in Kyiv's Dniprovskyi district, and authorities said at least two people were killed and 12 wounded.",
+              "sources": [
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+                  "headline": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+                  "publishedAt": "2026-12-04T19:37:02.000Z",
+                  "country": "ua"
+                },
                 {
                   "outlet": "Reuters",
                   "type": "news",
@@ -25,213 +72,241 @@
                   "headline": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say - Reuters",
                   "publishedAt": "2026-12-04T21:45:17.000Z",
                   "country": "ru"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/92114",
-                  "headline": "Russian Attack on Kyiv Kills 2, Injures 12, Including Children",
-                  "publishedAt": "2026-12-04T21:44:43.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066136/",
-                  "headline": "Explosions rock Kyiv as Russia attacks with drones and ballistic missiles: two people killed, 12 injured – photos",
-                  "publishedAt": "2026-12-04T21:35:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
-                  "headline": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
-                  "publishedAt": "2026-12-04T19:37:02.000Z",
-                  "country": "ua"
                 }
               ]
             },
             {
-              "text": "Kyiv's mayor said drone debris injured four people in the central district, including a teenage boy, and blew out windows at the Suspilne office.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/",
-                  "headline": "Russian drone hits central Kyiv, injuring 4",
-                  "publishedAt": "2026-12-04T18:44:15.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066124/",
-                  "headline": "Evening Russian strike on central Kyiv: four injured, including teenager, office building damaged – video, photos",
-                  "publishedAt": "2026-12-04T18:14:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Suspilne",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRFFjQXhEdUlyUkdfdlNMcDR6TmhwdFdWdC1tM2FqUnI3alY3TkQ1cUdCRHJsemtwVXVCOXEtdnhJdzZjLXhvdzB1TEFFYlZFaU1CZmY4UEIxaHRKWmY5VTJjZjRNWUQ5eWdWd29iZlB6QlhTTUtVZ2s5MFpHMjFBdXBDc3dnREtQQ1FTZkc0TjIyMmxoajRuTDhocDYwcllPWnVER3ZiUGdvZw?oc=5",
-                  "headline": "Suspilne building in Kyiv damaged as a result of Russian attack - Корпоративний Сайт Суспільного",
-                  "publishedAt": "2026-12-04T22:27:19.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Six homes in the Dniprovskyi district were reportedly hit during the combined attack.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
-                  "headline": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
-                  "publishedAt": "2026-12-04T19:37:02.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Moscow has resumed ballistic missile strikes against Kyiv, extending the attacks to a fifth consecutive day.",
+              "text": "Zelensky announced that four people were killed in the overnight and morning attack on Kyiv and Kaniv, and a Russian missile strike on Kaniv damaged infrastructure and led authorities to halt traffic across the Kaniv dam.",
               "sources": [
                 {
                   "outlet": "Kyiv Post",
                   "type": "news",
-                  "url": "https://www.kyivpost.com/post/92126",
-                  "headline": "Russia Pounds Kyiv for Fifth Straight Day as Allies Press for Peace",
-                  "publishedAt": "2026-12-05T05:07:55.000Z",
+                  "url": "https://www.kyivpost.com/post/92144",
+                  "headline": "4 Dead in Russian Missile and Drone Strike on Kyiv and Kaniv – Zelensky",
+                  "publishedAt": "2026-12-05T09:48:00.000Z",
                   "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "The UN human rights mission said Russia's daytime drone strikes on Kyiv from 1 to 3 December were among the heaviest on the capital since 2022, killing at least 33 and injuring 217.",
-              "sources": [
+                },
                 {
                   "outlet": "Kyiv Post",
                   "type": "news",
-                  "url": "https://www.kyivpost.com/post/92095",
-                  "headline": "Russian Daytime Drone Strikes on Kyiv Among Most Intense Since 2022, UN Says",
-                  "publishedAt": "2026-12-04T16:43:52.000Z",
+                  "url": "https://www.kyivpost.com/post/92135",
+                  "headline": "Russia Launches Missile Attack on Kaniv, Traffic Halted Across Dam",
+                  "publishedAt": "2026-12-05T08:50:00.000Z",
                   "country": "ua"
                 }
               ]
             }
           ],
           "outlets": [
-            "Reuters",
-            "Kyiv Post",
-            "Ukrainska Pravda",
             "The Kyiv Independent",
-            "Suspilne"
+            "The Moscow Times",
+            "Reuters",
+            "Kyiv Post"
           ],
           "singleSource": false,
           "countries": [
-            "ru",
-            "ua"
+            "ua",
+            "ru"
           ]
         },
         {
-          "title": "Five killed in blast at Russian nuclear weapons research site",
+          "title": "Ninth IAEA-brokered local ceasefire at Zaporizhzhia nuclear plant",
           "sentences": [
             {
-              "text": "An explosion at the Sarov facility, a Russian nuclear weapons research site, killed five people, and officials said no radiation had escaped.",
+              "text": "Strikes on the Zaporizhzhia Nuclear Power Plant disconnected it from its external power line, leaving it reliant on emergency diesel generators, the IAEA said.",
               "sources": [
                 {
-                  "outlet": "AP",
+                  "outlet": "The Kyiv Independent",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
-                  "headline": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked - AP News",
-                  "publishedAt": "2026-12-04T18:55:00.000Z",
-                  "country": "ru"
-                },
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
-                  "headline": "Five dead at Russian nuclear arms research facility after ammunition explosion - Reuters",
-                  "publishedAt": "2026-12-04T14:59:19.000Z",
-                  "country": "ru"
-                },
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXhWVS1ESkVHam02UkpZaV9wTW9GZUVMODJhcWtFN3JPNEdma21MdnNrbEdyZUlLZDlTcmNRb2tKSHV3ZXF2dVR2TTBTcGR3TncwOE9rMWdNZ1ZncXN0M1ZieXQxMmpxNW9tSHlZT2RadmR5UFF4MXhia0FwV1YyU0JmUnVDblAxc3ZUOVJ0dkdPUExNNnVPb19odnlCcktWbVEzdTlwcHFoYU45S0dzNVBfczRicDVtZ3RfUmlB?oc=5",
-                  "headline": "What is Russia's Sarov nuclear arms research centre, where five staff were killed? - Reuters",
-                  "publishedAt": "2026-12-04T11:59:33.000Z",
-                  "country": "ru"
-                }
-              ]
-            },
-            {
-              "text": "The facility's press office said a powder charge detonated on its own, causing an emergency.",
-              "sources": [
-                {
-                  "outlet": "Meduza",
-                  "type": "news",
-                  "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
-                  "headline": "Russia’s top nuclear weapons lab says the blast that killed five workers was a gunpowder charge that self-detonated",
-                  "publishedAt": "2026-12-04T16:40:23.000Z",
-                  "country": "ru"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066057/",
-                  "headline": "Russian nuclear centre attributes deaths of five employees to \"spontaneous detonation of propellant charge\"",
-                  "publishedAt": "2026-12-04T11:46:00.000Z",
+                  "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/",
+                  "headline": "Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs",
+                  "publishedAt": "2026-12-05T19:48:55.000Z",
                   "country": "ua"
                 }
               ]
             },
             {
-              "text": "Ukraine's presidential office said Moscow could blame Kyiv for the explosion to justify escalation, denied any involvement, and pointed to normal radiation readings.",
+              "text": "A ninth localized ceasefire brokered by the IAEA took effect on December 5, allowing crews to start repairs to restore external power to the Russian-occupied plant.",
               "sources": [
                 {
                   "outlet": "Ukrainska Pravda",
                   "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/",
-                  "headline": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
-                  "publishedAt": "2026-12-04T18:21:00.000Z",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/",
+                  "headline": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
+                  "publishedAt": "2026-12-05T16:13:00.000Z",
                   "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "A pro-Kremlin Telegram channel claimed nuclear materials were burning at the site, while the facility said it was non-nuclear and posed no threat to fissile material.",
-              "sources": [
+                },
                 {
                   "outlet": "Kyiv Post",
                   "type": "news",
-                  "url": "https://www.kyivpost.com/post/92090",
-                  "headline": "Russian Nuclear Center Incident Sparks ‘New Chernobyl’ Claims – Here’s What We Know",
-                  "publishedAt": "2026-12-04T15:28:08.000Z",
+                  "url": "https://www.kyivpost.com/post/92145",
+                  "headline": "Ninth IAEA-Brokered Ceasefire Begins to Restore Power to Zaporizhzhia Nuclear Plant",
+                  "publishedAt": "2026-12-05T13:27:00.000Z",
                   "country": "ua"
                 }
               ]
             }
           ],
           "outlets": [
-            "AP",
-            "Reuters",
-            "Meduza",
+            "The Kyiv Independent",
             "Ukrainska Pravda",
             "Kyiv Post"
           ],
           "singleSource": false,
           "countries": [
-            "ru",
             "ua"
           ]
         },
         {
-          "title": "Dispute over purported Macron-Burnham call transcript escalates",
+          "title": "UK backs possible NATO interception of Russian missiles over Ukraine",
           "sentences": [
             {
-              "text": "Pro-Kremlin Russian media began circulating a purported transcript of a Macron and Burnham call about blockading Kaliningrad and Crimea on December 2.",
+              "text": "Britain's defence chief Wes Streeting indicated he might back NATO downing Russian projectiles and drones above Ukraine should they endanger allied land.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/",
+                  "headline": "UK backs Poland's call to shoot down Russian missiles over Ukraine",
+                  "publishedAt": "2026-12-05T17:12:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "The Kyiv Independent",
+                  "type": "news",
+                  "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+                  "headline": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+                  "publishedAt": "2026-12-05T21:06:16.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Britain's defense secretary backed Poland's missile interception initiative and accused Moscow of state-sponsored terrorism.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/92125",
+                  "headline": "UK Backs Downing Russian Missiles Over Ukraine",
+                  "publishedAt": "2026-12-05T04:27:04.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Poland scrambled military aircraft and suspended operations at two airports during the Russian missile attack on Ukraine.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066177/",
+                  "headline": "Poland scrambles military aircraft and suspends operations at two airports due to Russian missile attack on Ukraine",
+                  "publishedAt": "2026-12-05T09:49:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Ukrainska Pravda",
+            "The Kyiv Independent",
+            "Kyiv Post"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ua"
+          ]
+        },
+        {
+          "title": "Ukraine, US and European partners press Russia to set peace talks date",
+          "sentences": [
+            {
+              "text": "On December 4, envoys from Ukraine, America, the European Union, NATO, plus national security counselors from France, Germany, Italy, Poland and Britain stated they were entirely ready for negotiations with Moscow.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/92134",
+                  "headline": "Ukraine, US, Europe Urge Russia to Set Date for Peace Talks",
+                  "publishedAt": "2026-12-05T08:23:00.000Z",
+                  "country": "ua"
+                },
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066144/",
+                  "headline": "US, Ukraine, EU and NATO declare readiness for peace talks with Russia",
+                  "publishedAt": "2026-12-04T22:58:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "They called on Moscow to agree on a date for talks.",
+              "sources": [
+                {
+                  "outlet": "Kyiv Post",
+                  "type": "news",
+                  "url": "https://www.kyivpost.com/post/92134",
+                  "headline": "Ukraine, US, Europe Urge Russia to Set Date for Peace Talks",
+                  "publishedAt": "2026-12-05T08:23:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Neil Crompton, Britain's envoy in Kyiv, remarked that London has not yet detected any genuine indication that Moscow is willing to talk.",
+              "sources": [
+                {
+                  "outlet": "Ukrainska Pravda",
+                  "type": "news",
+                  "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066198/",
+                  "headline": "UK \"does not yet see any serious sign\" Russia wants peace talks – UK ambassador to Ukraine",
+                  "publishedAt": "2026-12-05T12:49:00.000Z",
+                  "country": "ua"
+                }
+              ]
+            },
+            {
+              "text": "Dmitry Peskov's office signaled it expects European governments to make their stance on the Ukraine negotiations clearer.",
+              "sources": [
+                {
+                  "outlet": "The Moscow Times",
+                  "type": "news",
+                  "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+                  "headline": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+                  "publishedAt": "2026-12-05T15:15:02.000Z",
+                  "country": "ru"
+                },
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5",
+                  "headline": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report - Reuters",
+                  "publishedAt": "2026-12-05T13:05:43.000Z",
+                  "country": "ru"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Kyiv Post",
+            "Ukrainska Pravda",
+            "The Moscow Times",
+            "Reuters"
+          ],
+          "singleSource": false,
+          "countries": [
+            "ua",
+            "ru"
+          ]
+        },
+        {
+          "title": "Fabricated Macron–Burnham call transcript circulates in Russian media",
+          "sentences": [
+            {
+              "text": "Since December 2, pro-Kremlin Russian media have spread a purported transcript of a call in which the French and British leaders allegedly discussed blockading Kaliningrad and Crimea, and Russian government officials have since joined in.",
               "sources": [
                 {
                   "outlet": "Meduza",
@@ -244,7 +319,7 @@
               ]
             },
             {
-              "text": "France and Britain jointly called the transcript's promotion \"a new low for the Kremlin\" and rejected Russia's claims of such a call.",
+              "text": "France and Britain said in a joint statement that promoting the transcript was \"a new low for the Kremlin.\"",
               "sources": [
                 {
                   "outlet": "Meduza",
@@ -253,48 +328,11 @@
                   "headline": "France and Britain say Russia’s fake transcript of a call between Macron and Burnham marks ‘a new low for the Kremlin’",
                   "publishedAt": "2026-12-04T19:22:32.000Z",
                   "country": "ru"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066126/",
-                  "headline": "France and UK officially deny Moscow's claims regarding Kaliningrad \"conversation\"",
-                  "publishedAt": "2026-12-04T18:34:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
-                  "headline": "Franco-British joint statement lambasts Russia for 'blatant stalling tactics' on peace talks",
-                  "publishedAt": "2026-12-04T16:44:09.000Z",
-                  "country": "ua"
                 }
               ]
             },
             {
-              "text": "Moscow insists the transcript is authentic and has complained to the UK and France about it.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/92078",
-                  "headline": "Russia Digs in Over ‘Fake’ Burnham-Macron Call Transcript",
-                  "publishedAt": "2026-12-04T13:53:47.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5",
-                  "headline": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake - AP News",
-                  "publishedAt": "2026-12-04T17:50:00.000Z",
-                  "country": "ru"
-                }
-              ]
-            },
-            {
-              "text": "Medium suspended an account that posted the transcript.",
+              "text": "Medium suspended an account that posted the transcript, which it described as a fabricated conversation.",
               "sources": [
                 {
                   "outlet": "Meduza",
@@ -307,252 +345,27 @@
               ]
             },
             {
-              "text": "The EU said the circulated conversation sounds like a Russian propaganda playbook, while Russia said it was hard to imagine negotiating with Europeans as the dispute grew.",
+              "text": "MI6 chief Blaise Metreweli warned of increased cognitive warfare and said Russia is dramatically increasing its misinformation budget.",
               "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066082/",
-                  "headline": "EU says alleged Macron-Burnham conversation circulated by Russian media sounds like Russian propaganda playbook",
-                  "publishedAt": "2026-12-04T13:51:00.000Z",
-                  "country": "ua"
-                },
                 {
                   "outlet": "The Kyiv Independent",
                   "type": "news",
-                  "url": "https://kyivindependent.com/eu-slaps-back-against-russian-propaganda-plot-to-exclude-bloc-from-peace-talks/",
-                  "headline": "EU slaps back against Russian propaganda plot to exclude bloc from peace talks",
-                  "publishedAt": "2026-12-04T13:10:26.000Z",
+                  "url": "https://kyivindependent.com/mi6-chief-blasts-fake-macron-burnham-call-warns-of-russian-disinformation/",
+                  "headline": "MI6 chief blasts fake Macron-Burnham call, warns of Russian disinformation",
+                  "publishedAt": "2026-12-05T18:21:40.000Z",
                   "country": "ua"
-                },
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSC11SnA3M2U5NENwdGxMVTdCdkIwZmpldjh3MmdoMEZFRGllcFZnZ2U4SW5wN2JfdXJhX2J6V3BWZTJidDdheTRfTDlaU1BhLUJyd1dFdXFmNDQ5S2xBREs1aVdkanVqNlp6V1RWc2V4S0Q2M0hrb0p2TDdrVmxhQjhVa2RWUUxnR2JQRXpHRVN2Umx0c29hblI2VUpweWlCa1hRakFIRjRhSmdETUtnOXV3SWpVVEZ6RU5VeQ?oc=5",
-                  "headline": "Russia says it's hard to imagine negotiating with Europeans as 'transcript' dispute escalates with UK and France - Reuters",
-                  "publishedAt": "2026-12-04T13:56:13.000Z",
-                  "country": "ru"
                 }
               ]
             }
           ],
           "outlets": [
             "Meduza",
-            "Ukrainska Pravda",
-            "The Kyiv Independent",
-            "Kyiv Post",
-            "AP",
-            "Reuters"
+            "The Kyiv Independent"
           ],
           "singleSource": false,
           "countries": [
             "ru",
             "ua"
-          ]
-        },
-        {
-          "title": "EU disburses €1.8 billion to Ukraine for air defence and drones",
-          "sentences": [
-            {
-              "text": "The European Commission disbursed €1.8 billion to Ukraine under the €90 billion Ukraine Support Loan for 2026-27.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/92070",
-                  "headline": "Ukraine Receives Additional €1.8B in EU Defense Aid",
-                  "publishedAt": "2026-12-04T13:03:12.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066060/",
-                  "headline": "European Commission disburses nearly €1.8bn to Ukraine for drones and air defence",
-                  "publishedAt": "2026-12-04T11:49:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Office of the President",
-                  "type": "official",
-                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0NHWmF5LTI0c3N4c2xEc0ZaMEpCWHFIdGEyVkMxQW5UMk1HQ0pwMEFCdHJGcnVfQnZCend2V3BSam9wV3BhVURWcEtqNzZncGNhcmhDNlpwZS1pZTA0dVFCVUQxQWxoUm94SWVnQmZXWXUzalp4UVhPOUpFcm8wVi1kZjMzaE1KYnFXX0NscUNMLUw3a19ZWXRkWml5OHd4ZjJn?oc=5",
-                  "headline": "Володимир Зеленський провів розмову з Урсулою фон дер Ляєн: сьогодні Україна отримала черговий транш на 1,8 мільярда євро в межах Ukraine Support Loan - Офіційне інтернет-представництво Президента України",
-                  "publishedAt": "2026-12-04T17:15:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
-                  "headline": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
-                  "publishedAt": "2026-12-04T10:58:27.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "The European Commission released €1.8 billion ($1.94 billion) to Ukraine, the ninth such disbursement, with the money earmarked for air defense hardware, drones and munitions, among them European-manufactured SAMP/T batteries.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/92070",
-                  "headline": "Ukraine Receives Additional €1.8B in EU Defense Aid",
-                  "publishedAt": "2026-12-04T13:03:12.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
-                  "headline": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
-                  "publishedAt": "2026-12-04T10:58:27.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Ukraine's defence ministry put the EU amount at €1.79 billion, covering SAMP/T NG systems, Piorun missiles, drones and ammunition.",
-              "sources": [
-                {
-                  "outlet": "Office of the President",
-                  "type": "official",
-                  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYnJJaG94bmtaT2NMVU5oTDg2R25wSmY4OC1JdlpzNVFiSE9ySUpFREg5RVJPX2JndEZVMDNIRGxQa01qanB2MWNkWkZuMjFXczhNUFNsWXk0c0hYSWN0RGNFQzJiMkNaQV9sWG5ZUkR3M3pVS004WFUzT3FoOVEyYzVSdDBTMVNBcHlrcTUyZW5WbEFTQ2lMdml3ZFpNOFJ1?oc=5",
-                  "headline": "Україна отримала €1,79 млрд від ЄС на SAMP/T NG, Piorun, дрони та боєприпаси - Міністерство оборони України",
-                  "publishedAt": "2026-12-04T14:15:10.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Zelensky said he discussed the tranche with European Commission President Ursula von der Leyen, who also addressed Black Sea grain navigation and alternative grain routes.",
-              "sources": [
-                {
-                  "outlet": "Office of the President",
-                  "type": "official",
-                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0NHWmF5LTI0c3N4c2xEc0ZaMEpCWHFIdGEyVkMxQW5UMk1HQ0pwMEFCdHJGcnVfQnZCend2V3BSam9wV3BhVURWcEtqNzZncGNhcmhDNlpwZS1pZTA0dVFCVUQxQWxoUm94SWVnQmZXWXUzalp4UVhPOUpFcm8wVi1kZjMzaE1KYnFXX0NscUNMLUw3a19ZWXRkWml5OHd4ZjJn?oc=5",
-                  "headline": "Володимир Зеленський провів розмову з Урсулою фон дер Ляєн: сьогодні Україна отримала черговий транш на 1,8 мільярда євро в межах Ukraine Support Loan - Офіційне інтернет-представництво Президента України",
-                  "publishedAt": "2026-12-04T17:15:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066109/",
-                  "headline": "Von der Leyen assures Zelenskyy of support for Ukrainian grain exports",
-                  "publishedAt": "2026-12-04T16:35:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Kyiv Post",
-            "Ukrainska Pravda",
-            "Office of the President",
-            "The Kyiv Independent"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ua"
-          ]
-        },
-        {
-          "title": "Ukraine and Russia announce military pay and bonus changes",
-          "sentences": [
-            {
-              "text": "Zelensky announced a minimum monthly take-home pay of Hr 40,000 ($890) for all Defense Forces components starting January 1, 2027.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/",
-                  "headline": "Zelensky announces New Year pay raise for soldiers — if government can secure over $2 billion",
-                  "publishedAt": "2026-12-04T21:22:56.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Office of the President",
-                  "type": "official",
-                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1cxQkFyT0QzWUdhRnhqWUI5Tk9YckZxcUJuTWhubWNFRVRLTkJiYU11X25RalJ0Zlc3N0hGVGV2Y0tHNTlNQVVEOXhmSzhtR2JPN1lGYVBWaE9xYWJzWU5NaEJuLThQdWZycFI5NzZROEtPME9seFl4ckRWTnBNZzcwZld6WWZDSVFWbFNqWVF3WGlVdVozZGFOTnlfVVdYeFVZ?oc=5",
-                  "headline": "Вирішили, що з 1 січня наступного року в усіх складових Сил оборони мінімальна щомісячна виплата на руки – 40 тисяч гривень - Офіційне інтернет-представництво Президента України",
-                  "publishedAt": "2026-12-04T19:18:00.000Z",
-                  "country": "ua"
-                },
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/92113",
-                  "headline": "Ukraine to Raise Minimum Military Pay From January 2027",
-                  "publishedAt": "2026-12-04T21:18:58.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "At present, Ukrainian service members earn roughly Hr 20,000 to 30,000 ($440–665) a month, and the planned pay overhaul is said to cost approximately $2.2 billion.",
-              "sources": [
-                {
-                  "outlet": "Kyiv Post",
-                  "type": "news",
-                  "url": "https://www.kyivpost.com/post/92113",
-                  "headline": "Ukraine to Raise Minimum Military Pay From January 2027",
-                  "publishedAt": "2026-12-04T21:18:58.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Zelensky's announcement is tied to the government securing over $2 billion.",
-              "sources": [
-                {
-                  "outlet": "The Kyiv Independent",
-                  "type": "news",
-                  "url": "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/",
-                  "headline": "Zelensky announces New Year pay raise for soldiers — if government can secure over $2 billion",
-                  "publishedAt": "2026-12-04T21:22:56.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Russia's defence ministry has put forward a draft order that would lift federal enlistment payments for contract soldiers by half beginning January 1, 2027.",
-              "sources": [
-                {
-                  "outlet": "Ukrainska Pravda",
-                  "type": "news",
-                  "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066102/",
-                  "headline": "Russian defence ministry plans to increase sign-up bonuses for contract soldiers by 50%",
-                  "publishedAt": "2026-12-04T16:06:00.000Z",
-                  "country": "ua"
-                }
-              ]
-            },
-            {
-              "text": "Meduza reported that the Russian defence ministry proposed raising the one-time bonus from 400,000 to 600,000 rubles and withdrew the plan within hours.",
-              "sources": [
-                {
-                  "outlet": "Meduza",
-                  "type": "news",
-                  "url": "https://meduza.io/en/news/2026/12/04/russia-s-defense-ministry-proposed-bigger-bonuses-for-new-soldiers-then-pulled-the-plan-within-hours",
-                  "headline": "Russia’s Defense Ministry proposed bigger bonuses for new soldiers, then pulled the plan within hours",
-                  "publishedAt": "2026-12-04T19:30:31.000Z",
-                  "country": "ru"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "The Kyiv Independent",
-            "Office of the President",
-            "Kyiv Post",
-            "Ukrainska Pravda",
-            "Meduza"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ua",
-            "ru"
           ]
         }
       ]
@@ -571,352 +384,394 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "US F-16 crashes near Strait of Hormuz; pilot rescued",
+          "title": "Iran tanker incidents and US military jet loss near Iran",
           "sentences": [
             {
-              "text": "A US F-16 crashed in the Strait of Hormuz, and a drone boat helped rescue its pilot.",
+              "text": "Iran's Revolutionary Guards said five tankers were on fire, and Iran separately claimed five oil tankers had exploded.",
               "sources": [
                 {
-                  "outlet": "AP",
+                  "outlet": "Al Jazeera",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
-                  "headline": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - AP News",
-                  "publishedAt": "2026-12-05T01:48:00.000Z",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+                  "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+                  "publishedAt": "2026-12-06T00:00:00.000Z",
                   "country": "ir"
                 },
                 {
-                  "outlet": "The National",
+                  "outlet": "AP",
                   "type": "news",
-                  "url": "https://www.thenationalnews.com/news/us/2026/12/05/f-16-pilot-hormuz-iran-trump/",
-                  "headline": "US F-16 jet goes down in Strait of Hormuz and pilot rescued by drone boat",
-                  "publishedAt": "2026-12-05T01:42:07.000Z",
-                  "country": "ae"
-                },
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-and-a-drone-boat-helps-rescue-the-pilot-3015288",
-                  "headline": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
-                  "publishedAt": "2026-12-04T23:20:18.000Z",
-                  "country": "sa"
+                  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5",
+                  "headline": "Iran claims 5 oil tankers have exploded, and other Mideast news - AP News",
+                  "publishedAt": "2026-12-05T16:27:33.000Z",
+                  "country": "ir"
                 }
               ]
             },
             {
-              "text": "US military reporting said the pilot was in good condition, and Trump said the pilot was in great shape.",
+              "text": "A tanker was struck by an unidentified projectile off the UAE's Fujairah coast, according to the UK maritime security agency UKMTO.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+                  "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
+                  "publishedAt": "2026-12-05T12:26:28.000Z",
+                  "country": "ir"
+                }
+              ]
+            },
+            {
+              "text": "Trump said a US F-16 pilot was rescued after the jet was lost near Iran, and the US military said the pilot was in good condition.",
               "sources": [
                 {
                   "outlet": "Arab News",
                   "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says-3015288",
-                  "headline": "F-16 pilot in good condition after fighter downed near Iran, US military says",
-                  "publishedAt": "2026-12-05T05:05:21.000Z",
+                  "url": "https://www.arabnews.com/world/trump-says-pilot-rescued-after-f-16-lost-near-iran-3015346",
+                  "headline": "Trump says pilot rescued after F-16 lost near Iran",
+                  "publishedAt": "2026-12-05T15:35:56.000Z",
                   "country": "sa"
                 },
                 {
-                  "outlet": "Khaleej Times",
+                  "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-5-2026",
-                  "headline": "US F-16 fighter jet goes down near Iran; Trump says pilot 'in great shape'",
-                  "publishedAt": "2026-12-05T03:22:55.000Z",
-                  "country": "ae"
+                  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+                  "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+                  "publishedAt": "2026-12-05T15:23:42.000Z",
+                  "country": "ir"
                 }
               ]
             },
             {
-              "text": "Trump said the cause of the crash was unclear and could be enemy action or mechanical failure.",
-              "sources": [
-                {
-                  "outlet": "Arab News",
-                  "type": "news",
-                  "url": "https://www.arabnews.com/middle-east/f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says-3015288",
-                  "headline": "F-16 pilot in good condition after fighter downed near Iran, US military says",
-                  "publishedAt": "2026-12-05T05:05:21.000Z",
-                  "country": "sa"
-                }
-              ]
-            },
-            {
-              "text": "The Times of Israel reported that the Pentagon was said to suspect Iran shot the jet down with a missile; this is an unconfirmed report.",
+              "text": "The Times of Israel reported that the Pentagon was said to suspect Iran brought down the jet with a missile.",
               "sources": [
                 {
                   "outlet": "The Times of Israel",
                   "type": "news",
                   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw?oc=5",
                   "headline": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile - The Times of Israel",
-                  "publishedAt": "2026-12-05T01:41:36.000Z",
+                  "publishedAt": "2026-12-05T13:47:08.000Z",
                   "country": "il"
                 }
               ]
             },
             {
-              "text": "Al Jazeera said the cause of the crash was under investigation.",
+              "text": "Iran's foreign minister Araghchi said US war goals had failed and called for a negotiated solution, while Egypt's foreign minister urged the resumption of US-Iran talks.",
               "sources": [
                 {
                   "outlet": "Al Jazeera",
                   "type": "news",
-                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-                  "headline": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-                  "publishedAt": "2026-12-05T00:00:00.000Z",
+                  "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+                  "headline": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+                  "publishedAt": "2026-12-05T15:20:01.000Z",
                   "country": "ir"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "AP",
-            "The National",
-            "Arab News",
-            "Khaleej Times",
-            "The Times of Israel",
-            "Al Jazeera"
-          ],
-          "singleSource": false,
-          "countries": [
-            "ir",
-            "ae",
-            "sa",
-            "il"
-          ]
-        },
-        {
-          "title": "Hezbollah-called protests and unrest across Lebanon",
-          "sentences": [
-            {
-              "text": "Anti-government protesters gathered across Lebanon on a day of protest called by Hezbollah.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5",
-                  "headline": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah - Reuters",
-                  "publishedAt": "2026-12-04T18:11:27.000Z",
-                  "country": "ir"
-                }
-              ]
-            },
-            {
-              "text": "Hezbollah supporters blocked roads in Beirut as tension rose over a weapons case.",
-              "sources": [
-                {
-                  "outlet": "AP",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZKel9VemNiWm5JYTdBc1ZuNjIxRHZYQlhYTlNOZDFtalB2ZFNnOEh0UmRMWlBzNFVCQUs3dTF3WTZPa1dPaWo5QlRtVFZnbXZCck9VQnVRMHoyT3Iwa1p0R3dDVjZUUVlPTVVIQm91T29HUFowcmZ1bW92QXlPTmw2MWowM2NOVHpnLTFqaXVyNllrWk1IS2dQSFdvdmt4M3J3T0lkTm90bnhtZ0J4bQ?oc=5",
-                  "headline": "Hezbollah supporters block Beirut roads as tension rises over weapons case - AP News",
-                  "publishedAt": "2026-12-04T17:02:40.000Z",
-                  "country": "ir"
-                }
-              ]
-            },
-            {
-              "text": "The Lebanese army and Hezbollah held talks as the group's unrest spread eastward.",
-              "sources": [
-                {
-                  "outlet": "The National",
-                  "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
-                  "headline": "Lebanese army and Hezbollah hold talks as group's unrest spreads east",
-                  "publishedAt": "2026-12-05T05:39:53.000Z",
-                  "country": "ae"
-                }
-              ]
-            },
-            {
-              "text": "A grenade attack injured three soldiers in Lebanon, according to Al Jazeera.",
-              "sources": [
-                {
-                  "outlet": "Al Jazeera",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm8zM1JQUnZtanJvYjcxOFBHWTh1MlZCRVppM3p2c1lYSXMycnZFSU1rd2FMQlRlZUhfWjluTS04UWRmQThJSVVHVXlaUUZBVDUzcEh6M1g5M0s1YmgyZlNFdHlEOWdPaFcxVkRGMllFRmJkVnB2TjNYQW5PWWQ4VWVBNC1IT3o0UDBoNzVLUURuZ3gzNGZMc2ZoaF9KZkFGVU1HdGN4YznSAa4BQVVfeXFMTzFpMXl1TU1hM2tQTzR3TThyWGlrRjVkY0Zud3RXU3h0ODBsQzZtZjVYemZOb3VSNHZiQkVtNWhvbUNJbi1PMEVacDk2cU00V3IxMXNTMGI4dndDb0ZXSWl4c0lGdTdRYW9xcHAwVXVzbDdUVDZwM1FzdUx5c1JCNXNheFZzTXBLTENOUWNIVlVXUDFsZEZvMXl3TTVDWm1XLXY1dVBFOE5ROG9ieGFB?oc=5",
-                  "headline": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests - Al Jazeera",
-                  "publishedAt": "2026-12-04T19:07:30.000Z",
-                  "country": "ir"
-                }
-              ]
-            },
-            {
-              "text": "Lebanese speaker Nabih Berri reportedly distanced himself from Hezbollah amid US pressure, and a Hezbollah official threatened those who target the group during a disarmament push.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVJhVWU1V2tXYXlNQ0F1TFN1UU54WG9tSmZreDdvczZ4QmkzTFU5bDM4WEF1M20tUThEbHRRRkZDOGpROF84bEFaYkZyMU5aWTY3LXREdnZxeEdrTWVSejlPbExRNnRLTXlSWGRvV09pY0d1UFVlQXYxNlNEelZiS0lINklNSlJQblhzVnZwLTFtRlZ0RldXTWJBcWMxVW5tNk9qRGVQamxpVU83bmdROElLUzRtcjJwbUpj0gHAAUFVX3lxTE9XWXJrcjFkTjlkZGVRV1cwdEp0bGVZc2ZNSVFqNzAzN2h1bHc0cVM4bmcweUdrdUs1QmRNQlMzWWZnLVpFbG93Rmc4Mmp4Rkw1QUN3LWkxb3AzWGhtNWJoN18tU2RaWWw5RThDanhiSVl1c3ZucXZFNHFwT25rNS13b2lwMVVxcWt2ZTJnN1ZDTXRhRzNnWFY2Rmo2OW1ULXQtd09RT0hNY3hvVV9zcHVHSXo0Qk1ycl9hQnpVVDF2eg?oc=5",
-                  "headline": "A longtime ally, Lebanon’s speaker Berri distances himself from Hezbollah amid US pressure - The Times of Israel",
-                  "publishedAt": "2026-12-04T20:39:00.000Z",
-                  "country": "il"
                 },
                 {
-                  "outlet": "Ahram Online",
+                  "outlet": "Daily News Egypt",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYW51MlNnRDA5Yzg1Q3R2dzNEcmY1M2VZNWtqYmpFWmQ0eUtXVjh0RUllcWYwQTQ4OFBjbVRWUkhVWDhGZEFYazdEV3BwLWFxWHphcjVJM1hpaXdpNVZ3VE1ocmFjLWZpRVpMYi1zQnJNeFVQR0JvVElNUXRCdVdndndqVmVCMkZjQTBfTGJvOW1tVUExNDdNVWkwQlhQdG5JTFJJSUctQ0Q2ODFJR2RfTzJudnRQS2xOYlVHYg?oc=5",
-                  "headline": "Hezbollah official threatens those who target group amid disarmament push - Region - World - Ahram Online",
-                  "publishedAt": "2026-12-04T16:54:28.000Z",
+                  "url": "https://dailynewsegypt.com/2026/12/05/egypts-fm-urges-resumption-of-us-iran-talks-warns-against-red-sea-militarisation/",
+                  "headline": "Egypt’s FM urges resumption of US-Iran talks, warns against Red Sea militarisation",
+                  "publishedAt": "2026-12-05T17:42:28.000Z",
                   "country": "eg"
                 }
               ]
             }
           ],
           "outlets": [
-            "Reuters",
-            "AP",
-            "The National",
             "Al Jazeera",
+            "AP",
+            "Reuters",
+            "Arab News",
             "The Times of Israel",
-            "Ahram Online"
+            "Daily News Egypt"
           ],
           "singleSource": false,
           "countries": [
             "ir",
-            "ae",
+            "sa",
             "il",
             "eg"
           ]
         },
         {
-          "title": "Saudi Arabia intercepts Houthi missile and drone aimed at Riyadh",
+          "title": "Saudi-led coalition and Houthis escalate attacks in Yemen",
           "sentences": [
             {
-              "text": "Riyadh's air defenses took out a ballistic projectile that Houthi forces in Yemen fired in the direction of the Saudi capital's surrounding area.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
-                  "headline": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
-                  "publishedAt": "2026-12-04T23:00:32.000Z",
-                  "country": "ir"
-                },
-                {
-                  "outlet": "The National",
-                  "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/live-iran-war-saudi-arabia-houthis/",
-                  "headline": "Middle East latest: Ballistic missile targeting Riyadh intercepted",
-                  "publishedAt": "2026-12-05T04:08:09.000Z",
-                  "country": "ae"
-                }
-              ]
-            },
-            {
-              "text": "The Saudi-led coalition reportedly also intercepted a drone launched by the Houthis toward Riyadh.",
+              "text": "According to a statement from a military spokesperson, Yemen's government forces conducted 553 actions on various battle lines as part of the \"Dawn of Yemen\" offensive, and they assert that 121 members of the Houthi group, including leaders, were dead.",
               "sources": [
                 {
                   "outlet": "Arab News",
                   "type": "news",
-                  "url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
-                  "headline": "Air defenses down Houthi missile, drone targeting Riyadh",
-                  "publishedAt": "2026-12-05T04:54:26.000Z",
+                  "url": "https://www.arabnews.com/middle-east/yemeni-army-reports-553-operations-against-houthis-claims-121-fighters-killed-3015359",
+                  "headline": "Yemeni army reports 553 operations against Houthis, claims 121 fighters killed",
+                  "publishedAt": "2026-12-05T17:08:54.000Z",
+                  "country": "sa"
+                }
+              ]
+            },
+            {
+              "text": "Al Jazeera reported that the Houthis attacked Saudi Arabia's Red Sea port while the coalition bombed Sanaa.",
+              "sources": [
+                {
+                  "outlet": "Al Jazeera",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5",
+                  "headline": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa - Al Jazeera",
+                  "publishedAt": "2026-12-05T12:36:10.000Z",
+                  "country": "ir"
+                }
+              ]
+            },
+            {
+              "text": "The Saudi-led coalition announced a \"decisive military response\" to Houthi attacks.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOTFCaVc2U3JyWlhpWVgxdVEzYXpldU1GRWdYeFNEN1FCVEhiMnMzTlNkenhTd3BzU3IyTWU5SVd5cFZvSHcwc3VDN25GcnBTem8wR2hqeTlMUzlaZ0NtaTF4c3RvSGpMNjM4ZlMySUpqc0YxUHN2UXdiZ1NMeWtyYTgyZEtpTjBvQmdEakZMeVVzUWFsaXBOR1dQYW8yRngxMHg2NTFOTzBhQ0VkblNES3FIYW9Pdks5SVFTS3JrMjVpa2Z2Zi1BOA?oc=5",
+                  "headline": "Saudi-led coalition in Yemen announces ‘decisive military response’ to Houthi attacks - The Times of Israel",
+                  "publishedAt": "2026-12-05T15:07:14.000Z",
+                  "country": "il"
+                },
+                {
+                  "outlet": "Al Arabiya",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVk5sZEJpdFM3Nkt6OXltajZnRzNjNTJzYjE2SFowUkFWMFc5SUJvMjRLNDFuUHRGZkgyVjdhUUVZVklZdFVPUjBQdTFwdTFVakxxWXota3BvNF9ZQ1Q5UWwxSXRaTExVVkoxb0VaTVctdWxxNXdSWDhLdl8wSXBtSjNhdmZSd1J3ZzFBNXZTU0cxRnZGazY0X0xJSEgzNnBVWGt6WHZLZV9qN3RQWFpYRl9zT2prck5LUkdjaWVxNlRuRkNqajJ6eXR3YzJqMlVLdzV5N9IB2gFBVV95cUxQSVFHd0Z2MDJzVGlETnl1d2N5N3c1aWFBSzdhek82eU5oUm9oakxjc3M1SHF2dUk5Mm94X1dOaDVCV0lscTA4YkFuQWVGdjA1bVM5eThkOXVVa2VuelFtTW1sMl9GZlRRdHZ1MFh5T2pycG9zNGdKZF85NW5vUmstRHc4SkNZVF9CZkpSZGdoRkxEZ1FEMGkzYzN5VGhlcUROZ05HSTN6OEpfbHktdlQ5TU93a2tXNUUtOEJLU0tvQkZoRWh1T25WQmpUcE9nSXZqaFdFRTc1R2diUQ?oc=5",
+                  "headline": "Saudi-led coalition launches decisive response operation against Yemen’s Houthis - Al Arabiya English",
+                  "publishedAt": "2026-12-05T14:18:00.000Z",
+                  "country": "sa"
+                }
+              ]
+            },
+            {
+              "text": "The Houthis threatened to hit towers in Riyadh after Saudi Arabia urged evacuation of a fuel depot in Sanaa.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWg1bHcyQTItNGRpeVlaWGRDQ0hXbHloSTFBMDA5cmJoVTJhQmVSSm84SXVsSnZCWEhNZ2ZOZ05ROXYta0RTd2pKeWNRRGdKYUFuRlJwc0U3TFc2Unk4M1E3TFoyWG5NVHBVMzV0QndNQXd5M0J1M3NQb1dreTM2VGRPRVhkbWdMV3FjU2N0aUJ3cmVCdEdISXhEQVJDMzQzRmRIWUFnSW5ndW04NThMUjJLRzhncy1h0gG-AUFVX3lxTE9YWkhLWm9qUG1vanB2M1JsQzFIbE1JbVhWMmstVVpOeVNyX2ZPTTVGTk5GMVRoejBkaS0zMG45bXJWNXdqMUMxVk1EMlltdDd6cnJEYzVKaURGeGJ4cnI0STZsRWxrMkN2akJLTE8yQngtcVU0ZjgxdWdSWHF1RzRLYXdlb2ZJY25tblJyT19HYzhtdm52TUJ4bzZLLW9oVDY4MUtmbnpEN0IycjlaYWVwWGpyeE01Ui1uUXB4OHc?oc=5",
+                  "headline": "Houthis threaten to hit Riyadh towers after Saudis urge evacuation of Sanaa fuel depot - The Times of Israel",
+                  "publishedAt": "2026-12-05T17:07:00.000Z",
+                  "country": "il"
+                },
+                {
+                  "outlet": "The National",
+                  "type": "news",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/",
+                  "headline": "Saudi-led coalition launches response as Houthis threaten strikes targeting Riyadh",
+                  "publishedAt": "2026-12-05T17:07:21.000Z",
+                  "country": "ae"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Arab News",
+            "Al Jazeera",
+            "The Times of Israel",
+            "Al Arabiya",
+            "The National"
+          ],
+          "singleSource": false,
+          "countries": [
+            "sa",
+            "ir",
+            "il",
+            "ae"
+          ]
+        },
+        {
+          "title": "Israeli coalition talks as Eisenkot's mandate nears expiry",
+          "sentences": [
+            {
+              "text": "The Times of Israel reported that all six lawmakers from Bennett's B'Yachad were set to join Yashar, which would bring it level with Likud.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUJaNHFnR2hIdmZPVVBGNkpWc2g3amVwMXZwZnpOZGNER3lOUEtuOTF2dnd1S3RzRzhfQ0dDRG9mNUhPTXY4RlhVWmpydzJUaXhSSWdBeFZJTkZ4RWdXTDVRSC0zZWtUdHJjVjZtYk54dTJKTXo4ZWVpNlFXMU9OenhiVU9FUzVXOV9hOU5QNlJHLXFwNzRHVE9hZHlWT2xSZEtBYi1aai1PY1pJZEHSAbMBQVVfeXFMUFNWSjNJX0k2MTJhLXprb20zUDhxM3JuT1lSOVFQY25VUFUyaHlSVGU1Z21oblpYS25saEJvSW9OSDc0YUo4OVJxaVptMzFRbEVDaE1qSHBRWHFNc2NYdUJFTTZZRExFRUYzaExtSXBIbjRJOE9STXFQcmFyay1rZFJ1elJLTnYzYVlTZFpQbk83eGZrdTB5T3F4Y2dNeTJzbG9kcGM1VXl5c3owTlkyNzdDVzg?oc=5",
+                  "headline": "All six members of Bennett’s B’Yachad to join Yashar, bringing it even with Likud - The Times of Israel",
+                  "publishedAt": "2026-12-06T00:42:41.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "Bennett said he wants Netanyahu out as prime minister but warned that a minority government would endanger Israel, after six of his lawmakers left his faction.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWp4MlYxc25UV3NoOVBGaXhGd0w0X0hpSF9YYTlYLUVIRFk0dXo5Ui1nVDZjWkhqTnNVaVdFaGJNT2tqQ2F3bmFacDJYWV83WTIzWkljVW5EaThJYXRlX1gycW01eXk0dnRoSG5OWEstVjZkWEtSNjMybzYxNWtqZGkyZ0l3cldMUEtoa0RHMTNQTzdUdVluX21FdUt5Q1BnU2h3LWFzZUdmbHpQNUtjNFMtQdIBuAFBVV95cUxNVHhXcVRGUEtPRGtRMW01MmlRSkx1TEllU2hJNWlRbDFSMHZ0SnhfUmJFdGlfX0xyV0RQOFFlcmIzV0VzZDhIeXplNEhjOHJVNVdEX1VwSU9RLUhTOVpNb2g0TzV4dWRDN3RqYktTT2cwa3M0U08wYU1ocWprc3pvYnIxcVowWUFGS1FnSVlMajNxOUhZVlRyVm5vNW41NUtocV91ZzVfZ3drVFRjdUw2dFhNTHpyM3ZR?oc=5",
+                  "headline": "Bennett says he wants Netanyahu out as PM, but minority government ‘endangers’ Israel - The Times of Israel",
+                  "publishedAt": "2026-12-05T21:07:00.000Z",
+                  "country": "il"
+                },
+                {
+                  "outlet": "Haaretz",
+                  "type": "news",
+                  "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-05/ty-article/.premium/bennett-says-israel-marching-toward-disaster-with-eisenkot-led-minority-govt/000001a2-474f-dd1f-a9a3-cf6fac710000",
+                  "headline": "Bennett says Israel 'marching toward disaster' with Eisenkot-led minority government",
+                  "publishedAt": "2026-12-05T18:12:59.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "Eisenkot was reportedly in intense coalition talks, and may declare a government as his mandate nears expiry.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3p5VXdlUlo0MHcxbjJGWndOc0xSMFZuaEZIRWJTN1RFb1d4XzFNTDhESVR4ZFBHazFzZGdKRkwxb0ViTHU4TGl6TEF4dVNsbF9mMUNhNE1iUHRFMEhobXZwTU4xeEgzTkV4dlR1aWpMUnRLQmhiTHdzRlhMSGo4Si1JNlVXUEtKR1lydVFCaVdmOUF6UjhUNjVHMzBVZ2NTa182WE9FX3YxUlE0N1huaVBNTzhGWHpFbkZV?oc=5",
+                  "headline": "Eisenkot reportedly holding ‘intense’ coalition talks as mandate to form gov’t nears expiry - The Times of Israel",
+                  "publishedAt": "2026-12-05T21:33:45.000Z",
+                  "country": "il"
+                },
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTIxeHlnVjFsdGI1RjRmanFhVnNLZzcwVUpYblA1dXdoNGlNend2RlBaWWV6dWhTMWZXaDBLVXZPbGJyZ2dWNVR3LW04ckx6dEtnTzZfRVNyS2JGUV9LRWFPQlZsM05BNVE5SUV4Y1NnZVRfc0xoMzgzSW9VNjc4S1p0NEZUdk9YVHQtVl9HNDRjcTFsV1dWSGV4SEM2UlhDQUZaTTNpZ2hGQ0V4UjR5Wnk5dmtuX25fX0FwUGZhdllieWFuVlRkVElmbzliOWpTdFZSdjVLTkE0UQ?oc=5",
+                  "headline": "Eisenkot reportedly in ‘intense’ coalition talks, may declare government tonight - The Times of Israel",
+                  "publishedAt": "2026-12-05T16:02:00.000Z",
+                  "country": "il"
+                }
+              ]
+            },
+            {
+              "text": "Ultra-Orthodox leaders were set to meet on Eisenkot's coalition proposal.",
+              "sources": [
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/israel-ultra-orthodox-leaders-to-meet-on-eisenkot-coalition-proposal-3015369",
+                  "headline": "Israel ultra-Orthodox leaders to meet on Eisenkot coalition proposal",
+                  "publishedAt": "2026-12-05T19:12:59.000Z",
                   "country": "sa"
                 }
               ]
             }
           ],
           "outlets": [
-            "Reuters",
-            "The National",
+            "The Times of Israel",
+            "Haaretz",
             "Arab News"
           ],
           "singleSource": false,
           "countries": [
-            "ir",
-            "ae",
+            "il",
             "sa"
           ]
         },
         {
-          "title": "Israeli military says it killed six gunmen in southern Syria",
+          "title": "Hezbollah vows indefinite protests against Lebanese government",
           "sentences": [
             {
-              "text": "The Israeli armed forces reported that they neutralized six gunmen operating in the south of Syria.",
+              "text": "Hezbollah said its supporters would continue protests against the government's decision to send a weapons case to the country's highest court.",
               "sources": [
                 {
-                  "outlet": "Reuters",
+                  "outlet": "Al Jazeera",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEwxcExUQ0V6NHI4ZDEtaGpfUE9hX3hNXzRvaHNXRzdZX011VnpzUExpVEZBRTVDeTY5dGplTXM3QVgwQVRvckxEVDBwSkM0QkRPRjJ3X0RjTi00dU0yRTZVYlBqOERJZDNsZ01VT0sxemdjeXFxdm5nLUFkZVNlVGkxQnFIcm1xWWlIYmhONFJoQTVLR19oS21pR1VqYllRNTZPcU9QaGNWZkVjR3phX3BreUVNQQ?oc=5",
-                  "headline": "Israeli military says it killed six armed suspects in southern Syria - Reuters",
-                  "publishedAt": "2026-12-04T17:56:18.000Z",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+                  "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+                  "publishedAt": "2026-12-06T00:00:00.000Z",
+                  "country": "ir"
+                }
+              ]
+            },
+            {
+              "text": "Hezbollah's chief said the protests would continue indefinitely and accused Beirut of yielding to Israel and the US.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFo2LUdRNW1zWHFTaHpkbkljQ2hoYzc4UDR0QWVyZUo3eWZJRGVkeXVza0E3VlZfRG9jVjQ1elk4Q2VDMzRhVWl3ckFMZUo2UGduZkRIMndJUkR4Mm54VUI4UGJlTmIwU3BJY2RjbkJjVlAyQUd2YzhIbWo2ZFJpV0FLVFFZOElDWVpTYVFNd19TZmNpMFRnMXJLdWQ4V1NIQURCY3VSMzVKZ0g2cXJSSklrZ0nSAboBQVVfeXFMTUV1RzBTcnNJbFNLRzhMeUJlMk15a3ExMTNoQWtNWVBwWVh0QUxUZTJOdEQxTHI2TURZNW13SzFSMmJvakRVdU5lUnM0RDdDOWZGRkl5TVJTbEVIR0YxSlBVOXZHNzNVaHlaWHJsLWhmdXhMTWRuNDZCYW5XMGw3YXJ3YWViLXpvSklzZ2cwWHc2ZGFlSVN3eUxxVng3Z04tbnZhczVnNk9Xa015ZFdSR2g5SC1FN0VlazVR?oc=5",
+                  "headline": "Hezbollah chief says protests to continue ‘indefinitely,’ accuses Beirut of cowing to Israel and US - The Times of Israel",
+                  "publishedAt": "2026-12-05T16:28:00.000Z",
+                  "country": "il"
+                },
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/hezbollah-vows-to-protest-government-decisions-indefinitely-3015335",
+                  "headline": "Hezbollah vows to protest government decisions ‘indefinitely’",
+                  "publishedAt": "2026-12-05T13:37:05.000Z",
+                  "country": "sa"
+                }
+              ]
+            },
+            {
+              "text": "Belgium's king visited a south Lebanon town where Israel had struck Hezbollah and met the UNIFIL chief there.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjJBQ1dxOUFfdWNkY1dBU2hqUVluY0JkTy12S3VSN1FXOG5ETXdpMG5yTXdGeWt3WV9PbURHdVY4d1pkNHJiYjZHd3pmRVRYbGdzOVVrV2M2WlUtaU9xdFpVZGk0Wk5HOEU0ZzJpcmRXX0ZvWHBrTUQ3VUJFSTdoNDFRejB5Nm5GTWhmWk0wa0xkWFBkUjYzQnZGUEdtOXNVUVZnMzdxOV9rM0hqRlIzOHV6WjjSAboBQVVfeXFMUG1HTEhRTmI0aVNaM0JFb08yUDdNWDVYTVh2bnhWNjVNZ05kRDl1RVZIMHpTS2xjRFpaVUpDUDZpZ0NDYjRPT0JoM3R3emM0cjFaNFlyMnJHZG55NGpCWGRhQmZLSGs0UzJSRFZKaE9pWmlCckZNajRPYXh0a0ZmMVhXMXpQaVB2VXh6RUs2Q1otLWdVNkxBOUhfM2o2RGZpZFdwM2VoVi11Mlp4eDd6LXhxYVZmblRvNVBn?oc=5",
+                  "headline": "Belgian king meets UNIFIL chief in south Lebanon town where Israel struck Hezbollah - The Times of Israel",
+                  "publishedAt": "2026-12-05T19:32:00.000Z",
                   "country": "il"
                 },
                 {
                   "outlet": "The National",
                   "type": "news",
-                  "url": "https://www.thenationalnews.com/news/mena/2026/12/04/israeli-military-says-it-eliminated-six-armed-men-in-southern-syria/",
-                  "headline": "Israeli military says it 'eliminated' six armed men in southern Syria",
-                  "publishedAt": "2026-12-04T17:25:57.000Z",
+                  "url": "https://www.thenationalnews.com/news/mena/2026/12/05/from-hezbollah-protests-to-israeli-strikes-belgiums-king-experiences-lebanons-reality-first-hand/",
+                  "headline": "From Hezbollah protests to Israeli strikes, Belgium’s king experiences Lebanon’s reality first-hand",
+                  "publishedAt": "2026-12-05T17:05:48.000Z",
                   "country": "ae"
                 }
               ]
-            },
-            {
-              "text": "The IDF said the six heavily armed gunmen may have been sent by Iran, a claim not confirmed in the reports.",
-              "sources": [
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWHp6b0htV1FHTGF6bjF3clZXdjFkNUxqT3NaNTdpaTBEMEJWUWJ1Y1BmMWVhUzVteVBFbE9Qb1BwNlZ5ME9sdzJVYTNnZ2c2UDN2Zi1LSXA4a2h0YlVDUDFWank3b2xTTVZSUTdtX0Fja1BDdXRoUnZONmN2cEVhekg4R2hEcDc3dHlHUURJbFZCMEs3M2ROZktacEhZdFR5aTZNcXpCSHhfUlZHTFc0ZTNSdEM1X2ZOdlYxRFZaWWNYTHRMamVGUQ?oc=5",
-                  "headline": "IDF says 6 heavily armed gunmen killed in southern Syria may have been sent by Iran - The Times of Israel",
-                  "publishedAt": "2026-12-04T16:40:48.000Z",
-                  "country": "il"
-                }
-              ]
             }
           ],
           "outlets": [
-            "Reuters",
-            "The National",
-            "The Times of Israel"
-          ],
-          "singleSource": false,
-          "countries": [
-            "il",
-            "ae"
-          ]
-        },
-        {
-          "title": "Iran says it is ready for dialogue with the US",
-          "sentences": [
-            {
-              "text": "Iran's president said Tehran is ready for dialogue with the United States.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
-                  "headline": "Iranian president says Iran is ready for dialogue with US - Reuters",
-                  "publishedAt": "2026-12-05T00:09:20.000Z",
-                  "country": "ir"
-                },
-                {
-                  "outlet": "The Times of Israel",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnF0Nnd6eFEwck1aeS1Cb1hsZnVaWW9PdFZUVGZIOWtTU2JwazZycTZGUW14Y1l3NGlzY1dtc3hDZ3ExRFcxb3ZZSEl6N3RxMGhZWEU0RnBaUUl6Y0U5UVdPdlJTSkZvTkZYdHhmQzBNSmlsOG8xZnNnRE9RRjZ2cDI0OEIwS3c1bFYxVDlERktrM19YcnA4ejVBaE1ZTkhVaHBST183OA?oc=5",
-                  "headline": "Iranian president says Tehran is ready for dialogue with US - The Times of Israel",
-                  "publishedAt": "2026-12-04T17:30:48.000Z",
-                  "country": "il"
-                }
-              ]
-            },
-            {
-              "text": "Iran hosted an ECO summit, where it sought collective cooperation.",
-              "sources": [
-                {
-                  "outlet": "Al Jazeera",
-                  "type": "news",
-                  "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-                  "headline": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-                  "publishedAt": "2026-12-04T20:05:19.000Z",
-                  "country": "ir"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Reuters",
+            "Al Jazeera",
             "The Times of Israel",
-            "Al Jazeera"
+            "Arab News",
+            "The National"
           ],
           "singleSource": false,
           "countries": [
             "ir",
+            "il",
+            "sa",
+            "ae"
+          ]
+        },
+        {
+          "title": "Syria awaits Israeli security deal with new government",
+          "sentences": [
+            {
+              "text": "Syrian President Ahmad al-Sharaa said Syria is waiting for a new Israeli government before a security deal can move forward.",
+              "sources": [
+                {
+                  "outlet": "Arab News",
+                  "type": "news",
+                  "url": "https://www.arabnews.com/middle-east/syria-president-says-waiting-for-new-israeli-government-on-security-deal-3015340",
+                  "headline": "Syria president says waiting for new Israeli government on security deal",
+                  "publishedAt": "2026-12-05T14:29:05.000Z",
+                  "country": "sa"
+                }
+              ]
+            },
+            {
+              "text": "Sharaa voiced hope for a deal with the new Israeli government and urged it to fix the mistakes of the outgoing government.",
+              "sources": [
+                {
+                  "outlet": "The Times of Israel",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc2hDT0pQd1otWEJlSmhldE5McGswTlhQS2RCNEpBY3FadkptOVZvem12aFNjZlBVTXZycDBXdFU0WmFBd0t0SDRDV2JlaFIxTUQtaTRmWDRkRWE0R2RCbUZmOHROVy1jOGZNWnFEbHd6bk9Fb3F3ZG9nMGRoeHpnbVJIT29xSlNjdS1nZ3F1eWhSVU8xcy1WTWVpOE5kS3F3eDNCMjFKRmthVjJVR19ERmVuYmNSSFd2ZFpKd3lKNWFGUU1jNzBYM1pyeE01eWYzVE5ieEhqTmlQWERUVnlCd0FqekM?oc=5",
+                  "headline": "Sharaa voices hope for deal with new Israeli government, urges it to 'correct the mistakes' of outgoing one - The Times of Israel",
+                  "publishedAt": "2026-12-05T13:19:34.000Z",
+                  "country": "il"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Arab News",
+            "The Times of Israel"
+          ],
+          "singleSource": false,
+          "countries": [
+            "sa",
             "il"
           ]
         }
@@ -934,218 +789,356 @@
       "reportsRead": 140,
       "briefs": [
         {
-          "title": "Kim Jong Un's state visit to China",
+          "title": "Fujian highway tunnel fire kills 26",
           "sentences": [
             {
-              "text": "North Korean leader Kim Jong Un made his first state visit to China, a trip marked by ceremony and symbolism.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xWkFGTldKZVdvcWdNNkp6UzlQQlN5Tkk4b01yUkpiYVA4WjNaUnI2dWFRR3g2QWtLQW55VTctZ2pxWC1LVmFQejA1YlI4RmtmRTlWUDVpSm5wbXc3Y1RtWFBwNGkwNXR6dmRTeFowdw?oc=5",
-                  "headline": "Pomp and symbolism mark Kim Jong Un’s first state visit to China - Reuters",
-                  "publishedAt": "2026-12-04T14:00:00.000Z",
-                  "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "Over a trip lasting about two days, Kim concentrated on manufacturing and tech, touring a milk processing facility and a large harbor in Tianjin.",
-              "sources": [
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/diplomacy/article/3376891/what-kims-trip-chinese-dairy-factory-reveals-about-his-economic-priorities",
-                  "headline": "What Kim’s trip to a Chinese dairy factory reveals about his economic priorities",
-                  "publishedAt": "2026-12-04T12:00:17.000Z",
-                  "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "Traveling back on an armored train early Friday morning, Kim ended his journey, with coverage tying the trip to North Korea's drive to modernize its economy.",
-              "sources": [
-                {
-                  "outlet": "South China Morning Post",
-                  "type": "news",
-                  "url": "https://www.scmp.com/news/china/diplomacy/article/3376891/what-kims-trip-chinese-dairy-factory-reveals-about-his-economic-priorities",
-                  "headline": "What Kim’s trip to a Chinese dairy factory reveals about his economic priorities",
-                  "publishedAt": "2026-12-04T12:00:17.000Z",
-                  "country": "cn"
-                }
-              ]
-            }
-          ],
-          "outlets": [
-            "Reuters",
-            "South China Morning Post"
-          ],
-          "singleSource": false,
-          "countries": [
-            "cn"
-          ]
-        },
-        {
-          "title": "US AI chip export curbs and China's response",
-          "sentences": [
-            {
-              "text": "China cautioned on Friday that export bans and limits could build a 'tech iron curtain,' while Beijing and Washington race in artificial intelligence.",
+              "text": "A truck fire inside a tunnel in Fujian province, eastern China, killed 26 people, according to state media and CCTV.",
               "sources": [
                 {
                   "outlet": "Hong Kong Free Press",
                   "type": "news",
-                  "url": "https://hongkongfp.com/2026/12/05/china-warns-against-tech-iron-curtain-of-export-controls/",
-                  "headline": "China warns against tech ‘iron curtain’ of export controls",
-                  "publishedAt": "2026-12-05T04:35:00.000Z",
+                  "url": "https://hongkongfp.com/2026/12/06/china-tunnel-fire-kills-26-worlds-deadliest-in-years/",
+                  "headline": "China tunnel fire kills 26, world’s deadliest in years",
+                  "publishedAt": "2026-12-06T01:00:00.000Z",
                   "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "A lawyer for Nvidia said Chinese tech giants gave the US government feedback on planned guardrails for chip sales.",
-              "sources": [
+                },
+                {
+                  "outlet": "The Japan Times",
+                  "type": "news",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+                  "headline": "China tunnel fire kills 26, world’s deadliest in years",
+                  "publishedAt": "2026-12-05T23:01:00.000Z",
+                  "country": "jp"
+                },
                 {
                   "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
-                  "headline": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails - Reuters",
-                  "publishedAt": "2026-12-04T08:33:34.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+                  "headline": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
+                  "publishedAt": "2026-12-05T11:19:20.000Z",
                   "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "Commerce Secretary Lutnick faces growing pressure ahead of a US hearing on Nvidia and China chips.",
-              "sources": [
+                },
                 {
-                  "outlet": "Reuters",
+                  "outlet": "South China Morning Post",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZE92NkhuNmtEY0Ryc0Rjd1lXbmhvTlpGRXRfdmEyWXhPaGVJcWJZUUZtY3JKTTNmcG9jbzNfSG5VcWQ4eXlNR2FwelJjLVR1OVI4SzRhMjZYWHVGTk9MOHdCOFdDY2Z2WXloeUc0YUhWdmNlbVRLam1hSnlldVZ1QmNtSTNpaTl5YkdVSks5S0pBS2UzVHJUTlR2clZlaGVrWklWVFpjc050UWVleGljNXZ3?oc=5",
-                  "headline": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips - Reuters",
-                  "publishedAt": "2026-12-04T20:26:10.000Z",
+                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+                  "headline": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+                  "publishedAt": "2026-12-05T01:44:43.000Z",
                   "country": "cn"
                 }
               ]
             },
             {
-              "text": "New US chip curbs have led banks to scrutinize financing for AI data centres in Asia more closely.",
-              "sources": [
-                {
-                  "outlet": "Reuters",
-                  "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
-                  "headline": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing - Reuters",
-                  "publishedAt": "2026-12-04T19:03:01.000Z",
-                  "country": "cn"
-                }
-              ]
-            },
-            {
-              "text": "Nvidia postponed its quarterly report as its board examines chief executive Jensen Huang and possible breaches of export rules.",
+              "text": "CCTV said many of the victims had been riding in a coach that was following the burning lorry.",
               "sources": [
                 {
                   "outlet": "The Japan Times",
                   "type": "news",
-                  "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
-                  "headline": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
-                  "publishedAt": "2026-12-04T23:13:00.000Z",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+                  "headline": "China tunnel fire kills 26, world’s deadliest in years",
+                  "publishedAt": "2026-12-05T23:01:00.000Z",
                   "country": "jp"
+                },
+                {
+                  "outlet": "South China Morning Post",
+                  "type": "news",
+                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+                  "headline": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+                  "publishedAt": "2026-12-05T01:44:43.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "One outlet described the blaze as the deadliest road tunnel fire worldwide in years.",
+              "sources": [
+                {
+                  "outlet": "Hong Kong Free Press",
+                  "type": "news",
+                  "url": "https://hongkongfp.com/2026/12/06/china-tunnel-fire-kills-26-worlds-deadliest-in-years/",
+                  "headline": "China tunnel fire kills 26, world’s deadliest in years",
+                  "publishedAt": "2026-12-06T01:00:00.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "Taiwan voiced condolences over the tunnel fire.",
+              "sources": [
+                {
+                  "outlet": "Focus Taiwan",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pd3NLQkhpVDlGaHdYT1pPZlNTcXFad1JsYkNHZC0xaTdJb3FLYmRIVzlsN0s3OFpCWE9SbnBRUHdnaFpRMGtEaVNGeTFkemlLM0IyVWMwdw?oc=5",
+                  "headline": "Taiwan expresses condolences over Fujian tunnel fire that killed 26 - Focus Taiwan",
+                  "publishedAt": "2026-12-05T07:40:00.000Z",
+                  "country": "tw"
                 }
               ]
             }
           ],
           "outlets": [
             "Hong Kong Free Press",
+            "The Japan Times",
             "Reuters",
-            "The Japan Times"
+            "South China Morning Post",
+            "Focus Taiwan"
           ],
           "singleSource": false,
           "countries": [
             "cn",
-            "jp"
+            "jp",
+            "tw"
           ]
         },
         {
-          "title": "China-linked hackers reportedly breach US agencies using AI",
+          "title": "China reportedly tests satellite weapon against missile in space",
           "sentences": [
             {
-              "text": "According to a New York Times report, China-linked hackers used AI to breach several US agencies.",
+              "text": "Sources cited in reporting said China fired a satellite weapon at a missile in what was described as an unprecedented test.",
               "sources": [
                 {
-                  "outlet": "Reuters",
+                  "outlet": "The Japan Times",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-                  "headline": "China-linked hackers used AI to breach US agencies, NYT reports - Reuters",
-                  "publishedAt": "2026-12-05T01:06:53.000Z",
-                  "country": "cn"
+                  "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+                  "headline": "China fired satellite weapon at missile in unprecedented space test",
+                  "publishedAt": "2026-12-04T23:18:00.000Z",
+                  "country": "jp"
                 },
                 {
                   "outlet": "Reuters",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
-                  "headline": "Chinese-linked hackers said to have hacked several US agencies, NYT reports - Reuters",
-                  "publishedAt": "2026-12-04T20:44:40.000Z",
+                  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+                  "headline": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
+                  "publishedAt": "2026-12-04T18:00:37.000Z",
                   "country": "cn"
                 }
               ]
             },
             {
-              "text": "Many officials and cybersecurity experts see the breaches as a sign of a rapidly escalating threat environment.",
+              "text": "The reporting called it the earliest openly acknowledged showing of a potentially game-changing military ability.",
               "sources": [
                 {
                   "outlet": "The Japan Times",
                   "type": "news",
-                  "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/ai-china-us-agencies-hacking/",
-                  "headline": "Aided by AI, China is said to have hacked several U.S. agencies",
-                  "publishedAt": "2026-12-05T02:52:00.000Z",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+                  "headline": "China fired satellite weapon at missile in unprecedented space test",
+                  "publishedAt": "2026-12-04T23:18:00.000Z",
+                  "country": "jp"
+                }
+              ]
+            },
+            {
+              "text": "The head of US Pacific Command characterized the test as brazen and said it gave a clearer view of space-based warfare.",
+              "sources": [
+                {
+                  "outlet": "The Japan Times",
+                  "type": "news",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-test-space-warfare/",
+                  "headline": "China’s ‘brazen’ weapon test lifts veil on space warfare, U.S. Pacific Command chief says",
+                  "publishedAt": "2026-12-05T22:59:00.000Z",
+                  "country": "jp"
+                },
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5",
+                  "headline": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says - Reuters",
+                  "publishedAt": "2026-12-05T22:30:34.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "Reporting said the test represented a major step in China's capacity to hit targets from orbit, raising worries about the exposure of American assets.",
+              "sources": [
+                {
+                  "outlet": "The Japan Times",
+                  "type": "news",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-test-space-warfare/",
+                  "headline": "China’s ‘brazen’ weapon test lifts veil on space warfare, U.S. Pacific Command chief says",
+                  "publishedAt": "2026-12-05T22:59:00.000Z",
                   "country": "jp"
                 }
               ]
             }
           ],
           "outlets": [
-            "Reuters",
-            "The Japan Times"
+            "The Japan Times",
+            "Reuters"
           ],
           "singleSource": false,
           "countries": [
-            "cn",
-            "jp"
+            "jp",
+            "cn"
           ]
         },
         {
-          "title": "Fire in Fujian tunnel kills dozens, reported death tolls differ",
+          "title": "China and Philippines dispute water cannon use at sea",
           "sentences": [
             {
-              "text": "Late Friday, a freight lorry caught alight in a tunnel in southeastern China's Fujian province, according to state television reports.",
+              "text": "The Philippines said China fired water cannon at one of its ships.",
               "sources": [
                 {
-                  "outlet": "South China Morning Post",
+                  "outlet": "The Japan Times",
                   "type": "news",
-                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
-                  "headline": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-                  "publishedAt": "2026-12-05T01:44:43.000Z",
+                  "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
+                  "headline": "Philippines says China fired water cannon at ship in latest row",
+                  "publishedAt": "2026-12-05T23:00:00.000Z",
+                  "country": "jp"
+                }
+              ]
+            },
+            {
+              "text": "Beijing claims it deployed a water cannon on a Philippine ship in the South China Sea.",
+              "sources": [
+                {
+                  "outlet": "Reuters",
+                  "type": "news",
+                  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+                  "headline": "China says it used water cannon against Philippine vessel in South China Sea - Reuters",
+                  "publishedAt": "2026-12-05T17:25:42.000Z",
                   "country": "cn"
                 }
               ]
             },
             {
-              "text": "AP reported 22 people killed in the fire, while South China Morning Post reported 26 killed according to CCTV.",
+              "text": "The incident took place off the northern coast of Luzon, near Taiwan.",
               "sources": [
                 {
-                  "outlet": "AP",
+                  "outlet": "The Japan Times",
                   "type": "news",
-                  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5",
-                  "headline": "Fire breaks out in Chinese traffic tunnel, killing 22 - AP News",
-                  "publishedAt": "2026-12-05T01:49:00.000Z",
-                  "country": "cn"
+                  "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
+                  "headline": "Philippines says China fired water cannon at ship in latest row",
+                  "publishedAt": "2026-12-05T23:00:00.000Z",
+                  "country": "jp"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "The Japan Times",
+            "Reuters"
+          ],
+          "singleSource": false,
+          "countries": [
+            "jp",
+            "cn"
+          ]
+        },
+        {
+          "title": "Trump again suggests possible meeting with North Korea's Kim",
+          "sentences": [
+            {
+              "text": "US President Donald Trump again suggested he may meet North Korean leader Kim Jong Un.",
+              "sources": [
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261205000251315",
+                  "headline": "(LEAD) Trump again hints at possibility of meeting N. Korean leader",
+                  "publishedAt": "2026-12-05T06:25:58.000Z",
+                  "country": "kr"
                 },
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10960051",
+                  "headline": "Trump again floats Kim meeting",
+                  "publishedAt": "2026-12-05T04:26:34.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261205000200315",
+                  "headline": "Trump again hints at possibility of meeting N. Korean leader",
+                  "publishedAt": "2026-12-04T15:43:24.000Z",
+                  "country": "kr"
+                }
+              ]
+            },
+            {
+              "text": "Trump spoke after a question about Kim's latest meeting with Xi in the Chinese capital.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10960051",
+                  "headline": "Trump again floats Kim meeting",
+                  "publishedAt": "2026-12-05T04:26:34.000Z",
+                  "country": "kr"
+                }
+              ]
+            },
+            {
+              "text": "The remarks came on Friday.",
+              "sources": [
+                {
+                  "outlet": "The Korea Herald",
+                  "type": "news",
+                  "url": "https://www.koreaherald.com/article/10960051",
+                  "headline": "Trump again floats Kim meeting",
+                  "publishedAt": "2026-12-05T04:26:34.000Z",
+                  "country": "kr"
+                },
+                {
+                  "outlet": "Yonhap",
+                  "type": "news",
+                  "url": "https://en.yna.co.kr/view/AEN20261205000200315",
+                  "headline": "Trump again hints at possibility of meeting N. Korean leader",
+                  "publishedAt": "2026-12-04T15:43:24.000Z",
+                  "country": "kr"
+                }
+              ]
+            }
+          ],
+          "outlets": [
+            "Yonhap",
+            "The Korea Herald"
+          ],
+          "singleSource": false,
+          "countries": [
+            "kr"
+          ]
+        },
+        {
+          "title": "TSMC announces further US investment amid US-China AI race",
+          "sentences": [
+            {
+              "text": "On Friday, Taiwan Semiconductor Manufacturing Company, the planet's largest maker of artificial intelligence chips, revealed it would put another US$100 billion into American operations.",
+              "sources": [
                 {
                   "outlet": "South China Morning Post",
                   "type": "news",
-                  "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
-                  "headline": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-                  "publishedAt": "2026-12-05T01:44:43.000Z",
+                  "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+                  "headline": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+                  "publishedAt": "2026-12-04T21:52:05.000Z",
+                  "country": "cn"
+                }
+              ]
+            },
+            {
+              "text": "TSMC reiterated a US$265 billion investment in the US.",
+              "sources": [
+                {
+                  "outlet": "Taipei Times",
+                  "type": "news",
+                  "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",
+                  "headline": "TSMC reiterates US$265 billion investment in US",
+                  "publishedAt": "2026-12-06T00:00:00.000Z",
+                  "country": "tw"
+                }
+              ]
+            },
+            {
+              "text": "Reporting said Washington is pushing to bring chip manufacturing onshore as part of its AI competition with China.",
+              "sources": [
+                {
+                  "outlet": "South China Morning Post",
+                  "type": "news",
+                  "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+                  "headline": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+                  "publishedAt": "2026-12-04T21:52:05.000Z",
                   "country": "cn"
                 }
               ]
@@ -1153,11 +1146,12 @@
           ],
           "outlets": [
             "South China Morning Post",
-            "AP"
+            "Taipei Times"
           ],
           "singleSource": false,
           "countries": [
-            "cn"
+            "cn",
+            "tw"
           ]
         }
       ]
