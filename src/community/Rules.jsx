@@ -31,7 +31,7 @@ export function RulesText() {
       <ul>
         <li><b>What we keep:</b> your Google sign-in (name, email and an account ID, stored by our database host, Supabase), the username, display name and bio you choose, and what you post, comment, follow and report.</li>
         <li><b>What's public:</b> your username, display name, bio, posts, comments and who you follow. Your email is never shown.</li>
-        <li><b>What we don't do:</b> sell your data, show ads, or track you across other sites. Visit counts use GoatCounter, which doesn't use cookies.</li>
+        <li><b>What we don't do:</b> sell your data, show ads, or track you across other sites. Visit counts use GoatCounter, which doesn't use cookies. Your browser also remembers the date of your last visit, so we can count returning visitors; only that date is stored, and nothing personal is sent.</li>
         <li><b>Delete your account any time</b> (your profile → Edit profile): your profile, posts, comments and follows are deleted. Reports you sent stay, without your name.</li>
         <li>Questions or requests: use the Feedback button at the top of the site.</li>
       </ul>

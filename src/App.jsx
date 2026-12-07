@@ -1,4 +1,5 @@
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { track } from "./analytics.js";
 import { flushSync } from "react-dom";
 import * as d3 from "d3";
 import { useTrackingFeed } from "./useTracking.js";
@@ -417,7 +418,7 @@ export default function WireRoomV2() {
   }
 
   async function loadCountry(country, modeOverride) {
-    if (!selected || selected.id !== country.id || view !== "country") resetIntelFilters();
+    if (!selected || selected.id !== country.id || view !== "country") { resetIntelFilters(); track(`open/country/${country.id}`); }
     setPage(1);
     setSelected(country);
     setView("country");
@@ -503,6 +504,7 @@ export default function WireRoomV2() {
 
   // LINK button: phones get the share sheet, computers copy the link.
   async function shareView() {
+    track("share");
     const url = window.location.href;
     const title = selected ? `${selected.name} on Wire Room` : "Wire Room";
     const touch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
@@ -522,7 +524,7 @@ export default function WireRoomV2() {
   }
 
   function loadGlobal(showHiddenOverride = undefined) {
-    if (view !== "global") resetIntelFilters();
+    if (view !== "global") { resetIntelFilters(); track("open/global"); }
     setPage(1);
     setSelected(null);
     setView("global");
@@ -556,6 +558,7 @@ export default function WireRoomV2() {
     setPanelCollapsed(false);
   }
   function openCommunity(section = "community") {
+    if (view !== "community" || communitySection !== section) track(`open/${section}`);
     resetIntelFilters();
     setSelected(null);
     setWarView(null);
@@ -568,6 +571,7 @@ export default function WireRoomV2() {
   }
   // AI Intel Briefs (src/BriefsPanel.jsx), a tab of the Feeds panel.
   function openBriefs() {
+    track("open/briefs");
     resetIntelFilters();
     setSelected(null);
     setWarView(null);
@@ -628,7 +632,7 @@ export default function WireRoomV2() {
   // A war's intel panel: the latest related official statements (all governments Wire Room
   // follows) and outlet reports, collected hourly (scripts/collect-incidents.mjs).
   function openWarIntel(war) {
-    if (view !== "war" || !warView || warView.id !== war.id) resetIntelFilters();
+    if (view !== "war" || !warView || warView.id !== war.id) { resetIntelFilters(); track("open/war"); }
     setPage(1);
     setSelected(null);
     setWarView(war);
@@ -667,6 +671,7 @@ export default function WireRoomV2() {
     openWarIntel(w);
   }, [incidentSet]); // eslint-disable-line react-hooks/exhaustive-deps
   function changeMode(newMode) {
+    if (newMode !== mode) track(`mode/${newMode}`);
     setMode(newMode);
     if (selected) loadCountry(selected, newMode);
   }
