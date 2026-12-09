@@ -1,0 +1,65 @@
+"""Write every platform's text from STORY_DIR/story.json once the Wire Room post exists, and check limits.
+
+Usage: python3 captions.py STORY_DIR POST_ID
+Writes STORY_DIR/out/captions/{tiktok,instagram,youtube_title,youtube,x,bluesky,discord_title,discord}.txt and
+STORY_DIR/out/package.md. Exits non-zero if any platform limit is broken.
+
+Limits enforced (checked Dec 9, 2026; see PLATFORMS.md):
+  TikTok      caption <= 2,200 chars; 3-5 hashtags (TikTok is reported to count only the first five)
+  Instagram   max 5 hashtags per post/Reel (hard cap since Dec 2025); caption <= 2,200
+  YouTube     title <= 100; 3-5 hashtags incl. #Shorts (YouTube ignores ALL hashtags past 60; first 3 show above the title)
+  X           280 weighted chars (every link counts 23); 0-2 hashtags
+  Bluesky     300 chars, counting the full link; 0-2 hashtags
+  Discord     forum title <= 100; body < 2,000
+"""
+import json, re, sys, pathlib
+
+BASE = "https://wireroom.onrender.com/p/"
+
+def link(post_id, ref): return f"{BASE}{post_id}?ref={ref}"
+def tags(lst): return " ".join(lst)
+def ntags(s): return len(re.findall(r"(?<!\w)#\w+", s))
+
+def main(story_dir, post_id):
+    d = pathlib.Path(story_dir); S = json.load(open(d / "story.json")); K = S["captions"]; HT = K["hashtags"]
+    out = d / "out" / "captions"; out.mkdir(parents=True, exist_ok=True)
+    body = K["hook"] + "\n\n" + "\n".join(K["timeline"]) + ("\n\n" + K["closing"] if K.get("closing") else "")
+    T = {}
+    T["tiktok"] = f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'tiktok')}\n\n{tags(HT['tiktok'])}"
+    T["instagram"] = f"{body}\n\nThe map, with every source: {link(post_id, 'instagram')} (link in bio too)\n\n{tags(HT['instagram'])}"
+    T["youtube_title"] = K["youtube_title"]
+    T["youtube"] = (f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'youtube')}\n\nSources:\n" +
+                    "\n".join(K["sources"]) + f"\n\n{tags(HT['youtube'])}")
+    T["x"] = K["x"].replace("{LINK}", link(post_id, "x")) + (("\n\n" + tags(HT["x"])) if HT.get("x") else "")
+    T["bluesky"] = K["bluesky"].replace("{LINK}", link(post_id, "bluesky")) + (("\n\n" + tags(HT["bluesky"])) if HT.get("bluesky") else "")
+    T["discord_title"] = S["discord"]["title"]
+    T["discord"] = S["discord"]["body"].replace("{LINK}", link(post_id, "discord"))
+    errs = []
+    def chk(ok, msg):
+        if not ok: errs.append(msg)
+    chk(len(T["tiktok"]) <= 2200, f"TikTok caption {len(T['tiktok'])} > 2200")
+    chk(3 <= ntags(T["tiktok"]) <= 5, f"TikTok hashtags {ntags(T['tiktok'])} (want 3-5)")
+    chk(len(T["instagram"]) <= 2200, f"Instagram caption {len(T['instagram'])} > 2200")
+    chk(ntags(T["instagram"]) <= 5, f"Instagram hashtags {ntags(T['instagram'])} > 5 (hard cap)")
+    chk(len(T["youtube_title"]) <= 100, f"YouTube title {len(T['youtube_title'])} > 100")
+    chk("#Shorts" in T["youtube"] and 3 <= ntags(T["youtube"]) <= 5, f"YouTube hashtags {ntags(T['youtube'])} (want 3-5 incl #Shorts)")
+    chk(len(T["youtube"]) <= 5000, "YouTube description > 5000")
+    xw = len(re.sub(r"https?://\S+", "x" * 23, T["x"]))
+    chk(xw <= 280, f"X weighted length {xw} > 280")
+    chk(ntags(T["x"]) <= 2, "X: more than 2 hashtags")
+    chk(len(T["bluesky"]) <= 300, f"Bluesky {len(T['bluesky'])} > 300")
+    chk(ntags(T["bluesky"]) <= 2, "Bluesky: more than 2 hashtags")
+    chk(len(T["discord_title"]) <= 100, f"Discord title {len(T['discord_title'])} > 100")
+    chk(len(T["discord"]) < 2000, f"Discord body {len(T['discord'])} >= 2000")
+    for k, v in T.items(): (out / f"{k}.txt").write_text(v)
+    md = [f"# {S['post']['title']} ({S['date']})", "", f"Wire Room post: {BASE}{post_id}", ""]
+    for k in ["tiktok", "instagram", "youtube_title", "youtube", "x", "bluesky", "discord_title", "discord"]:
+        md += [f"## {k}", "```", T[k], "```", ""]
+    (d / "out" / "package.md").write_text("\n".join(md))
+    print(f"lengths: tiktok {len(T['tiktok'])}, instagram {len(T['instagram'])}, youtube title {len(T['youtube_title'])}, "
+          f"x {xw} weighted, bluesky {len(T['bluesky'])}, discord {len(T['discord'])}")
+    for e in errs: print("ERROR:", e)
+    if errs: sys.exit(1)
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

@@ -1,0 +1,467 @@
+{
+ "slug": "kingdom-tower",
+ "date": "2026-12-09",
+ "post": {
+  "title": "They warned, then they hit it: Houthis strike Riyadh's Kingdom Tower",
+  "caption": "Hours after the Houthis called Kingdom Tower a \"legitimate target\" and urged an evacuation, a projectile hit the 99-story Riyadh landmark early Dec 9. Saudi Civil Defence says 13 people were injured: 7 Saudis and 6 foreign residents. It was the third building hit in Riyadh's Olaya business district in under a week, after Faisaliah Tower (Dec 6) and a tower nearby (Dec 3), and it follows November strikes on the financial district. The Houthis say they are answering Saudi attacks in Yemen. Tap any marker for the sources.",
+  "countries": [
+   "Saudi Arabia"
+  ]
+ },
+ "places": {
+  "KINGDOM": [
+   46.6744,
+   24.7113
+  ],
+  "FAIS": [
+   46.6853,
+   24.6905
+  ],
+  "PIF": [
+   46.6403,
+   24.7628
+  ],
+  "SANAA": [
+   44.191,
+   15.369
+  ],
+  "OVERVIEW": [
+   46.618,
+   24.663
+  ]
+ },
+ "map": {
+  "pins": {
+   "aj9": {
+    "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+    "headline": "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13",
+    "source": "Al Jazeera",
+    "date": "Dec 9, 2026"
+   },
+   "wapo": {
+    "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
+    "headline": "A 99-story skyscraper is struck as Houthis attack symbol of Saudi power",
+    "source": "The Washington Post",
+    "date": "Dec 9, 2026"
+   },
+   "mee": {
+    "url": "https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded",
+    "headline": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
+    "source": "Middle East Eye",
+    "date": "Dec 9, 2026"
+   },
+   "reuters9": {
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Kingdom-Tower-Hit-as-Houthis-Take-Aim-at-Saudi-Arabias-Skyline.html",
+    "headline": "Kingdom Tower Hit as Houthis Take Aim at Saudi Arabia's Skyline",
+    "source": "Reuters, via OilPrice.com",
+    "date": "Dec 9, 2026"
+   },
+   "abc": {
+    "url": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+    "headline": "Damage seen after Houthi drones repeatedly target Saudi skyscrapers",
+    "source": "ABC News (Australia)",
+    "date": "Dec 10, 2026"
+   },
+   "fais": {
+    "url": "https://theprint.in/world/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported/3119362/",
+    "headline": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
+    "source": "Reuters, via ThePrint",
+    "date": "Dec 6, 2026"
+   },
+   "threat": {
+    "url": "https://www.turkiyetoday.com/region/houthis-threaten-riyadhs-al-faisaliah-tower-and-aramco-headquarters-3233905",
+    "headline": "Houthis threaten Riyadh's Al Faisaliah Tower and Aramco headquarters",
+    "source": "Türkiye Today",
+    "date": "Dec 5, 2026"
+   },
+   "aj3": {
+    "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+    "headline": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+    "source": "Al Jazeera",
+    "date": "Dec 3, 2026"
+   },
+   "blocks": {
+    "url": "https://www.timeslive.co.za/news/world/2026-12-03-intercepted-missile-injures-four-in-riyadh-office-district/",
+    "headline": "Intercepted missile injures four in Riyadh office district",
+    "source": "Reuters, via TimesLIVE",
+    "date": "Dec 3, 2026"
+   },
+   "kafd": {
+    "url": "https://www.latintimes.com/houthi-strike-riyadh-financial-district-wounds-11-601831",
+    "headline": "Houthis Strike Riyadh's Financial Heart Twice in a Week, Injuring 11",
+    "source": "Latin Times",
+    "date": "Nov 24, 2026"
+   },
+   "pif19": {
+    "url": "https://www.yahoo.com/news/world/articles/riyadhs-tallest-tower-hit-suspected-112729419.html",
+    "headline": "Riyadh's Tallest Tower Hit In Suspected Houthi Attack. Six More Projectiles Intercepted.",
+    "source": "Reuters, via Yahoo News",
+    "date": "Nov 19, 2026"
+   },
+   "pif24": {
+    "url": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh",
+    "headline": "11 injured in Houthi drone attack on Riyadh tower, Saudi civil defence says",
+    "source": "Al Jazeera",
+    "date": "Nov 24, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "KINGDOM",
+    "color": "red",
+    "label": "Kingdom Tower: warned Dec 8, hit Dec 9, 13 injured",
+    "pins": [
+     "aj9",
+     "reuters9",
+     "mee",
+     "wapo"
+    ]
+   },
+   {
+    "place": "FAIS",
+    "color": "red",
+    "label": "Faisaliah Tower, Dec 6; a tower nearby, Dec 3 (4 hurt)",
+    "pins": [
+     "fais",
+     "threat",
+     "aj3",
+     "blocks"
+    ]
+   },
+   {
+    "place": "PIF",
+    "color": "orange",
+    "label": "Financial district: hit Nov 8, 19 and 24 (11 hurt)",
+    "pins": [
+     "kafd",
+     "pif19",
+     "pif24"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Kingdom Tower was the third building hit in Riyadh's Olaya business district in under a week. The Houthis called it a 'legitimate target' on Dec 8 and urged an evacuation. On Dec 9 the coalition said it shot down two ballistic missiles, but a projectile still hit. The Houthis call it a response to Saudi attacks in Yemen.",
+    "pins": [
+     "reuters9",
+     "aj9",
+     "abc",
+     "mee"
+    ]
+   }
+  ],
+  "view": [
+   46.68,
+   24.6935,
+   10.93
+  ],
+  "tap": "KINGDOM"
+ },
+ "video": {
+  "date": "DEC 9, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     34.0,
+     60.0,
+     10.0,
+     32.0
+    ],
+    "scale": 160,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "SAUDI ARABIA",
+      45.0,
+      23.2,
+      40,
+      "country"
+     ],
+     [
+      "YEMEN",
+      47.5,
+      15.9,
+      36,
+      "country"
+     ],
+     [
+      "OMAN",
+      56.0,
+      20.5,
+      34,
+      "country"
+     ],
+     [
+      "IRAN",
+      54.0,
+      30.3,
+      36,
+      "country"
+     ],
+     [
+      "Red Sea",
+      38.6,
+      19.5,
+      30,
+      "sea"
+     ],
+     [
+      "Persian\nGulf",
+      51.2,
+      27.3,
+      28,
+      "sea"
+     ]
+    ]
+   },
+   "city": {
+    "bounds": [
+     46.25,
+     47.15,
+     24.35,
+     25.05
+    ],
+    "scale": 3600,
+    "roads": 5,
+    "labels": [
+     [
+      "R I Y A D H",
+      46.57,
+      24.715,
+      40,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 4.8,
+   "from": [
+    "region",
+    [
+     46.4,
+     23.6,
+     9.0
+    ]
+   ],
+   "to": [
+    "city",
+    [
+     46.662,
+     24.752,
+     0.3
+    ]
+   ],
+   "show": [
+    {
+     "place": "KINGDOM",
+     "color": "red",
+     "label": "Kingdom Tower",
+     "label_on": "city",
+     "at": 0.2
+    }
+   ],
+   "title": "They told people to leave. Hours later, they hit it.",
+   "sub": "A Houthi projectile hit Riyadh's 99-story Kingdom Tower. 13 people were injured.",
+   "note": "It's the latest in a month of strikes on the Saudi capital's towers."
+  },
+  "timeline": {
+   "title": "RIYADH'S TOWERS",
+   "sub": "Nov 8 → Dec 9",
+   "base": "city",
+   "view": [
+    46.662,
+    24.752,
+    0.3
+   ],
+   "step_duration": 5.2,
+   "steps": [
+    {
+     "chip": "NOV 8 · ARAMCO",
+     "color": "orange",
+     "text": "A Houthi attack hits oil giant Aramco's tower in Riyadh's financial district.",
+     "source": "Latin Times",
+     "show": [
+      {
+       "place": "PIF",
+       "color": "orange",
+       "label": "Financial district:\nAramco building",
+       "side": "left",
+       "dy": 20
+      }
+     ]
+    },
+    {
+     "chip": "NOV 19 & 24 · PIF TOWER",
+     "color": "orange",
+     "text": "Nov 19: Riyadh's tallest skyscraper, the wealth fund's HQ, is hit. Nov 24: another strike on the district injures 11.",
+     "source": "Reuters, via Yahoo News · Al Jazeera",
+     "show": [
+      {
+       "place": "PIF",
+       "color": "orange",
+       "label": "PIF Tower",
+       "side": "left",
+       "dy": 20
+      }
+     ]
+    },
+    {
+     "chip": "DEC 3 · TAAWANYAH",
+     "color": "orange",
+     "text": "Debris from an intercepted Houthi missile hits the Taawanyah office tower, a few blocks from Faisaliah. 4 injured.",
+     "source": "Al Jazeera · Reuters, via TimesLIVE",
+     "show": [
+      {
+       "place": "FAIS",
+       "color": "orange",
+       "label": "Taawanyah tower,\nnear Faisaliah"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 5–6 · NAMED, THEN HIT",
+     "color": "red",
+     "text": "The Houthis name Faisaliah Tower and tell staff to evacuate. The next day, a drone hits it. No injuries.",
+     "source": "Türkiye Today · Reuters, via ThePrint",
+     "show": [
+      {
+       "place": "FAIS",
+       "color": "red",
+       "label": "Faisaliah Tower"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 8 · THE WARNING",
+     "color": "red",
+     "text": "Houthi spokesman Yahya Saree calls Kingdom Tower a “legitimate target” and urges an evacuation.",
+     "source": "Al Jazeera",
+     "show": [
+      {
+       "place": "KINGDOM",
+       "color": "red",
+       "label": "Kingdom Tower\n(named target)",
+       "pulse": false,
+       "hollow": true,
+       "dy": -40
+      }
+     ]
+    },
+    {
+     "chip": "DEC 9 · KINGDOM TOWER",
+     "color": "red",
+     "text": "A projectile hits the 99-story tower: 13 injured, 7 Saudis and 6 foreign residents. Photos show windows blown out on at least six floors.",
+     "source": "Saudi Civil Defence, via Al Jazeera · Middle East Eye",
+     "show": [
+      {
+       "place": "KINGDOM",
+       "color": "red",
+       "label": "Kingdom Tower:\n13 injured",
+       "dy": -40
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.4,
+   "chip": "THE PATTERN",
+   "color": "orange",
+   "text": "Experts say Saudi Arabia stops at least 90% of incoming drones and missiles. This one got through hours after a public warning.",
+   "note": "The Houthis say the strikes answer Saudi attacks in Yemen.",
+   "source": "Middle East Eye",
+   "show": [
+    {
+     "place": "PIF",
+     "color": "red"
+    },
+    {
+     "place": "FAIS",
+     "color": "red"
+    },
+    {
+     "place": "KINGDOM",
+     "color": "red"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    540,
+    1000,
+    1040
+   ],
+   "focus_b": [
+    545,
+    1370,
+    1040
+   ],
+   "title_a": "Every strike, and who said what, on one Wire Room map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "They told people to leave. Hours later, they hit it.",
+  "timeline": [
+   "Nov 8: Aramco's tower in Riyadh's financial district is hit (Latin Times)",
+   "Nov 19: Riyadh's tallest skyscraper, the PIF Tower, is hit (Reuters)",
+   "Nov 24: another strike on the financial district injures 11 (Saudi Civil Defence)",
+   "Dec 3: debris from an intercepted Houthi missile hits an office tower a few blocks from Faisaliah. 4 injured (Reuters)",
+   "Dec 5-6: the Houthis name Faisaliah Tower as a target. The next day, a drone hits it (Reuters)",
+   "Dec 8: Houthi spokesman Yahya Saree calls Kingdom Tower a \"legitimate target\" and urges an evacuation (Al Jazeera)",
+   "Dec 9: a projectile hits the 99-story tower. 13 injured: 7 Saudis and 6 foreign residents (Saudi Civil Defence)"
+  ],
+  "closing": "The Houthis say the strikes answer Saudi attacks in Yemen.",
+  "youtube_title": "The Houthis told people to leave Riyadh's Kingdom Tower. Hours later, they hit it.",
+  "x": "They told people to leave. Hours later, they hit it.\n\nDec 8: the Houthis call Riyadh's Kingdom Tower a \"legitimate target\"\nDec 9: a projectile hits the 99-story tower. 13 injured\n\nThird building hit in Riyadh's Olaya district in a week.\n\n{LINK}",
+  "bluesky": "Dec 8: the Houthis call Riyadh's Kingdom Tower a \"legitimate target\" and tell people to leave. Dec 9: a projectile hits it, injuring 13.\n\nThird building hit in Riyadh's Olaya district in under a week.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Houthis",
+    "#SaudiArabia",
+    "#Riyadh",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Houthis",
+    "#SaudiArabia",
+    "#Riyadh",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Houthis",
+    "#SaudiArabia",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Houthis"
+   ],
+   "bluesky": []
+  },
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+   "https://oilprice.com/Latest-Energy-News/World-News/Kingdom-Tower-Hit-as-Houthis-Take-Aim-at-Saudi-Arabias-Skyline.html",
+   "https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded",
+   "https://theprint.in/world/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported/3119362/",
+   "https://www.timeslive.co.za/news/world/2026-12-03-intercepted-missile-injures-four-in-riyadh-office-district/",
+   "https://www.yahoo.com/news/world/articles/riyadhs-tallest-tower-hit-suspected-112729419.html",
+   "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh",
+   "https://www.latintimes.com/houthi-strike-riyadh-financial-district-wounds-11-601831"
+  ]
+ },
+ "discord": {
+  "title": "Saudi Arabia / Yemen · Dec 9: They warned, then they hit Riyadh's Kingdom Tower",
+  "body": "**What happened**\n- Dec 8: Houthi spokesman Yahya Saree called Riyadh's Kingdom Tower a \"legitimate target\" and urged an evacuation.\n- Early Dec 9: a projectile hit the 99-story tower. Saudi Civil Defence says 13 were injured: 7 Saudis and 6 foreign residents. The coalition says it shot down two ballistic missiles fired at Riyadh.\n- It's the third building hit in Riyadh's Olaya business district in under a week: a tower near Faisaliah (Dec 3, 4 hurt), Faisaliah Tower (Dec 6, named the day before), now Kingdom Tower. November strikes hit the financial district (Nov 8, 19 and 24; 11 hurt on Nov 24).\n- The Houthis say the strikes answer Saudi attacks in Yemen.\n\n**My take** (opinion)\nThe warnings are the story. Twice in four days the Houthis named a building, told people to leave, and hit it within about a day. Experts quoted by Middle East Eye say Saudi defences stop at least 90% of drones and missiles. Announcing the target and still getting through is a message to the companies and workers Riyadh is trying to attract, not just to the Saudi military.\n\n**What I'm watching**\n- Whether the coalition answers with bigger strikes on Sanaa\n- Whether firms in Olaya and the financial district send staff home\n- Aramco's Riyadh HQ, which the Houthis also named on Dec 5\n\n**Sources**\n<https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site>\n<https://oilprice.com/Latest-Energy-News/World-News/Kingdom-Tower-Hit-as-Houthis-Take-Aim-at-Saudi-Arabias-Skyline.html>\n<https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded>\n<https://theprint.in/world/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported/3119362/>\n<https://www.latintimes.com/houthi-strike-riyadh-financial-district-wounds-11-601831>\n\nMap with every strike and its sources: {LINK}"
+ }
+}

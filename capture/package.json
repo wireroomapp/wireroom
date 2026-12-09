@@ -1,0 +1,17 @@
+{
+  "name": "wrcap",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "geojson-vt": "^5.0.4",
+    "vt-pbf": "^3.1.3",
+    "world-atlas": "^2.0.2"
+  }
+}
