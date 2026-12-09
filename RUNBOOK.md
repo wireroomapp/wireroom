@@ -1,0 +1,91 @@
+# Wire Room daily post: runbook (set up Dec 9, 2026, at Jango's request)
+
+The daily scheduled task follows this file top to bottom. Jango (owner of Wire Room) is not a programmer and
+is usually on his phone. He asked for this to run every morning without him, posting only after an
+independent fact-check passes.
+
+Posting order (Jango, Dec 9): Wire Room map post FIRST, then the Discord take, then the video (Claude's own
+soundtrack, no TikTok music step) on TikTok, Instagram, YouTube Shorts, X and Bluesky.
+
+## 0. Setup (every run; the workspace starts empty)
+```
+cd /home/claude && git clone -b daily-kit https://github.com/wireroomapp/wireroom daily   # or: git -C daily pull
+bash daily/setup.sh && bash daily/setup.sh serve
+```
+- If the clone fails for access, call the add_repo tool (owner `wireroomapp`, repo `wireroom`, access `push`) and retry.
+- Keep everything under /home/claude: Claude in Chrome can only upload files from there (max 3.8 MB per upload).
+- Story folder for today: `/home/claude/daily/stories/<YYYY-MM-DD>-<slug>/` (copy the example's story.json as a template).
+
+## 1. Pick the story (15-25 min)
+1. Read what's been posted recently so you don't repeat it:
+   - `ls daily/log/` and read the last 7 logs.
+   - Recent Wire Room posts: WebFetch
+     `https://beaafqeisqrxqhiuelit.supabase.co/rest/v1/posts?select=id,kind,title,created_at&order=created_at.desc&limit=10&apikey=sb_publishable_MQyfZ3wd_JTLK3PpyXyZrw_yZgwUrCP`
+   - Today's Wire Room AI Brief: `~/wr-main/data/briefs.json` (newest entry) is a good starting list.
+2. Search the last 24 hours of geopolitics news (several searches: conflicts, strikes, diplomacy, elections, sanctions, maritime, by region). Collect 4-6 candidates.
+3. Score each 1-5 on: reach (how many major outlets carry it; is it trending), map-ability (named places, distances, movement), a clear arc (warned then hit; claim vs. reality; who says what; a timeline), freshness (new in the last 24 h, not a repeat of the last 3 days unless there is a major new development), sourcing (at least 2 independent reputable outlets agree on the core facts), and audience fit (geopolitics/OSINT/news followers likely to follow Wire Room).
+   Avoid: stories whose core facts are only one side's unverified claims; graphic content; stories about private individuals.
+4. Pick the top one. Write the scores and the reason in the log (step 9).
+
+## 2. Research and write story.json (30-45 min)
+- Every fact must come from an article you opened (WebFetch) today, and match its text. Prefer wire reporting (Reuters, AP, AFP) and named officials. When outlets disagree (numbers, weapon types, timing), say so or use the cautious version, and note it in `notes` in story.json.
+- Frame it as a timeline or a changing narrative. Cut tangents.
+- Map (`map` section):
+  - markers at the real locations (look coordinates up; say where they came from in `notes`). Labels <= 60 chars so they fit on a phone.
+  - 2-4 source pins per marker (`pins`: url, exact headline, outlet, date).
+  - facts not tied to one place go in ONE note starting "Overview (not a location):", placed ON LAND, never over water. <= 500 chars.
+  - `view` [lon, lat, zoom] and `tap` (the marker to show tapped in the end card).
+- Video (`video` section): hook (title <= ~55 chars, sub, note), 4-7 timeline steps (chip, text <= ~140 chars, source, markers to show), closing, end card. Total <= 58 s. `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
+- Captions (`captions`), Discord take (`discord`), Wire Room post title/caption (`post`). Use `{LINK}` where the platform link goes. Hashtags: see PLATFORMS.md (limits are enforced by captions.py).
+- Build and look:
+```
+K=/home/claude/daily; D=$K/stories/<folder>
+python3 $K/wr/annotate.py $D
+python3 $K/capture/capture.py $D/end_map.png --ann $D/out/annotations.json --view LON,LAT,ZOOM
+python3 $K/capture/capture.py $D/end_tap.png --ann $D/out/annotations.json --view LON,LAT,ZOOM --tap LON,LAT
+python3 $K/video/render.py $D stills      # then Read $D/out/contact.jpg and $D/end_map.png
+```
+  Check on the phone capture: no label off-screen, no label overlap, note on land and fully visible. Fix and re-capture.
+  Set `endcard.focus_a` (markers + note) and `focus_b` (the tapped marker's sources panel) in device pixels of the 1081x1925 capture.
+
+## 3. Independent fact-check (QC) - REQUIRED before anything is posted
+Spawn a separate agent (Agent tool, subagent_type general-purpose) with the prompt in `QC.md`, filled in with today's
+paths. It has not seen your research. It must return PASS or FAIL with a list of issues.
+- FAIL: fix every blocker and fix-level issue, rebuild (step 2 commands), and run QC again with a NEW agent.
+- Two FAILs in a row: do not post anything. Go to "If something fails" below.
+
+## 4. Video
+`bash /home/claude/daily/make_video.sh $D` -> `$D/out/wireroom-<slug>-<date>.mp4` (full) and `...-upload.mp4` (< 3.8 MB, used for every browser upload). Look at the check frames it prints. Only one video exists now (with Claude's soundtrack).
+
+## 5. Wire Room (first)
+See PLATFORMS.md "Wire Room". Check Community first: if today's story is already posted, don't post again. Get the post id.
+Then: `python3 /home/claude/daily/wr/captions.py $D <POST_ID>` (fails if a limit is broken; fix story.json and re-run).
+
+## 6. Discord (second)
+PLATFORMS.md "Discord": #daily-takes forum post with `out/captions/discord_title.txt` and `discord.txt`. Confirm the map card shows.
+
+## 7. Video platforms (third): TikTok, Instagram, YouTube Shorts, X, Bluesky
+PLATFORMS.md has each flow. Upload `...-upload.mp4`, paste that platform's caption file. One platform failing twice: skip it, carry on, report it.
+
+## 8. Report to Jango
+Send ONE short message (SendUserMessage) with: the story and why it was picked, the QC result, links to every post
+(Wire Room /p/ link, Discord thread, TikTok, Instagram, YouTube, X, Bluesky), the soundtrack theme, and anything held or skipped.
+Attach the full video with SendUserFile.
+
+## 9. Log (always, even on failure)
+Write `daily/log/<YYYY-MM-DD>.md` (candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
+copy the story folder's `story.json` into `daily/stories/<folder>/` (outputs are git-ignored), then:
+`git -C /home/claude/daily add -A && git -C /home/claude/daily commit -m "daily: <date> <slug>" && git -C /home/claude/daily push origin daily-kit`
+If the Projects tool is available, also write `claude/wire-room-<slug>-<YYYY-MM-DD>.md` there (same content).
+
+## If something fails
+- QC fails twice, or a fact can't be pinned down: post nothing. Send Jango the QC report, the video and the captions, and ask him.
+- Claude in Chrome unreachable (Jango's computer asleep/off; his Wi-Fi adapter sometimes drops): finish steps 1-4, put the drawing in the mailbox (PLATFORMS.md "Mailbox"), and send Jango the mailbox link, the video, and all captions so he can post from his phone. Don't loop retrying; try Chrome twice, a few minutes apart.
+- Logged out of a site: never type passwords or codes. Skip that platform and tell Jango.
+- A duplicate went up: delete the extra one (Wire Room: keep the map post; see the confirm-dialog note in PLATFORMS.md) and report it.
+
+## Standing rules (Jango)
+- Every claim must match the cited article's text. No speculation presented as fact; opinion only in Discord's "My take", labeled.
+- One link per platform: `https://wireroom.onrender.com/p/<post id>?ref=<platform>` (tiktok, instagram, youtube, x, bluesky, discord). Never share `?drawing=` links.
+- Never merge to `main` or touch Render. Only push to the `daily-kit` and `drawings` branches.
+- Allowed public actions in this task: the QC-passed daily post on Wire Room, Discord #daily-takes, TikTok, Instagram, YouTube, X and Bluesky. Nothing else (no DMs, follows, replies to others, likes, profile or account changes).
