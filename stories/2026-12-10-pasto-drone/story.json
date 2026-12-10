@@ -1,0 +1,438 @@
+{
+ "slug": "pasto-drone",
+ "date": "2026-12-10",
+ "notes": [
+  "Coordinates: PASTO = Pasto city coordinates from Wikipedia (01°12'28\"N 77°16'38\"W). The exact impact house in El Bosque is not public, so the marker sits on the city, not the house.",
+  "CANO = 'Cano' toll (Concesion Devinar) listed at 1.42481, -77.28424 in the Waze Colombia toll list for Narino; the outlets place the Cano Bajo toll on the Panamericana in Chachagui municipality. Treated as approximate.",
+  "OVERVIEW note sits on land west of the Pasto-Chachagui road (no water anywhere in this view).",
+  "Accounts differ: the president said 'nos enviaron un dron' and it did not hit the helicopter (El Tiempo); NYT via QZ wrote it targeted the helicopter 'as it flew into' Pasto; Defense Minister Jorge Mora said the target was the site set up as a helipad, where the aircraft had landed hours earlier, and the president was holding a security council about 3 km away (Noticias Caracol, Colombia.com, El Tiempo). We report both, attributed, and do not repeat the 'as it flew in' version.",
+  "Blame differs: president -> Jacobo Arenas Western Bloc (CNN, EFE); Defense Minister -> Franco Benavides front of the 'Mordisco' faction (Noticias Caracol, El Colombiano, Latin Times says the front is part of that bloc). No group has claimed it (Latin Times); origin and responsibility under investigation (El Universal).",
+  "Toll: early reports said 1 dead; the 87-year-old father died the night of Dec 9 (El Universal 10:48 pm, Latin Times). UN rights office confirmed both deaths (EFE). One outlet (moncloa.com) says 15 injured; not used. Victims are private people: not named in our text.",
+  "Time: El Tiempo and Colombia.com say about 12:10 pm. Woman's age (about 65) is from police sources via El Tiempo; not used. Her first name is spelled differently across outlets; not used.",
+  "Drone-attack figure: AP (Dec 7) cites the Ideas for Peace Foundation: 323 attacks Jan-Sep 2026, up 95%. Portafolio/AFP has 358 Jan-Nov from a Defense Ministry document; we use AP's.",
+  "Cano Bajo: Dec 2 car bomb about 8 pm, staff evacuated, no injuries (Portafolio, Vanguardia, Noticias RCN). Nov 2: authorities foiled an earlier attack on the same toll and seized 78 homemade explosives (Vanguardia, Portafolio).",
+  "Raid: Vanguardia (Nov 29) - three 3D printers, two drones and parts, 8 drone-adapted explosive devices, five captured incl. alias 'Gafitas', Urias Rondon front; AP says Gafitas is accused of an Aug 7 drone attack on police in Pasto."
+ ],
+ "post": {
+  "title": "A drone hit a family home near the Colombian president's helipad in Pasto: 2 dead",
+  "caption": "Dec 9, Pasto, Colombia: a drone carrying explosives hit a family home and sewing workshop a few blocks from a helipad set up for President Abelardo de la Espriella's visit. A woman was killed; her 87-year-old father died that night. The president says \"they sent us a drone\" and it missed his helicopter. His defense minister says it apparently targeted the helipad, where the aircraft had landed hours earlier, and that the president was about 3 km away. No group has claimed it. Tap any marker for the sources.",
+  "countries": [
+   "Colombia"
+  ]
+ },
+ "places": {
+  "PASTO": [
+   -77.27722,
+   1.20778
+  ],
+  "CANO": [
+   -77.28424,
+   1.42481
+  ],
+  "OVERVIEW": [
+   -77.356,
+   1.316
+  ]
+ },
+ "map": {
+  "pins": {
+   "tiempo_id": {
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/esta-es-la-identidad-de-mujer-que-murio-en-atentado-con-dron-que-iba-dirigido-al-presidente-abelardo-de-la-espriella-hay-un-hombre-en-estado-critico-3608265",
+    "headline": "Esta es la identidad de mujer que murió en atentado con dron en Pasto que iba dirigido al presidente De La Espriella: hay un hombre en estado crítico",
+    "source": "El Tiempo",
+    "date": "Dec 9, 2026"
+   },
+   "caracol": {
+    "url": "https://www.noticiascaracol.com/politica/gobierno-se-pronuncia-por-intento-de-atentado-contra-presidente-de-la-espriella-en-pasto-con-un-dron-rg10",
+    "headline": "Gobierno se pronuncia por intento de atentado contra presidente De la Espriella en Pasto con un dron",
+    "source": "Noticias Caracol",
+    "date": "Dec 9, 2026"
+   },
+   "cnn": {
+    "url": "https://www.ksl.com/article/51650945/colombian-president-says-he-was-targeted-in-drone-attack-that-killed-one-person",
+    "headline": "Colombian president says he was targeted in drone attack that killed one person",
+    "source": "CNN, via KSL.com",
+    "date": "Dec 9, 2026"
+   },
+   "eluniversal": {
+    "url": "https://www.eluniversal.com.co/colombia/2026/12/09/fallece-la-segunda-victima-del-atentado-contra-de-la-espriella-en-pasto-era-un-adulto-mayor/",
+    "headline": "Fallece la segunda víctima del atentado contra De la Espriella en Pasto: era un adulto mayor",
+    "source": "El Universal (Cartagena)",
+    "date": "Dec 9, 2026"
+   },
+   "tiempo_pres": {
+    "url": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-confirmo-que-explosion-en-pasto-se-trato-de-un-atentado-en-su-contra-alerto-que-enviaron-un-dron-en-helipuerto-3608176",
+    "headline": "Presidente Abelardo De La Espriella confirmó que explosión en Pasto se trató de un atentado en su contra: alertó que 'enviaron un dron' a helipuerto",
+    "source": "El Tiempo",
+    "date": "Dec 9, 2026"
+   },
+   "latintimes": {
+    "url": "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502",
+    "headline": "Colombian President Says Explosive Drone Targeted His Helicopter, Killing Father and Daughter",
+    "source": "Latin Times",
+    "date": "Dec 10, 2026"
+   },
+   "ap": {
+    "url": "https://www.wlrn.org/americas/2026-12-07/colombia-races-to-counter-a-surge-in-drone-bomb-attacks-by-armed-groups",
+    "headline": "Colombia races to counter a surge in drone bomb attacks by armed groups",
+    "source": "AP, via WLRN",
+    "date": "Dec 7, 2026"
+   },
+   "vang_raid": {
+    "url": "https://www.vanguardia.com/colombia/2026/11/29/hallan-centro-de-fabricacion-de-drones-y-explosivos-de-las-disidencias-en-pasto/",
+    "headline": "Hallan centro de fabricación de drones y explosivos de las disidencias en Pasto",
+    "source": "Vanguardia",
+    "date": "Nov 29, 2026"
+   },
+   "portafolio_toll": {
+    "url": "https://www.portafolio.co/economia/infraestructura/dos-peajes-atacados-con-explosivos-en-menos-de-24-horas-ponen-bajo-presion-el-recaudo-vial-del-suroccidente-507648",
+    "headline": "Dos peajes atacados con explosivos en menos de 24 horas ponen bajo presión el recaudo vial del suroccidente",
+    "source": "Portafolio",
+    "date": "Dec 3, 2026"
+   },
+   "vang_toll": {
+    "url": "https://www.vanguardia.com/colombia/2026/12/03/asi-quedo-el-peaje-cano-bajo-tras-un-ataque-con-explosivos-en-narino/",
+    "headline": "Así quedó el peaje Cano Bajo tras un ataque con explosivos en Nariño",
+    "source": "Vanguardia",
+    "date": "Dec 3, 2026"
+   },
+   "rcn_toll": {
+    "url": "https://www.noticiasrcn.com/colombia/explosion-de-carro-bomba-en-peaje-de-chachagui-deja-graves-danos-materiales-1088137",
+    "headline": "Explosión de carro bomba en peaje de Chachagüí, Nariño, deja graves daños materiales",
+    "source": "Noticias RCN",
+    "date": "Dec 2, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "PASTO",
+    "color": "red",
+    "label": "Pasto, Dec 9: drone near president's helipad, 2 killed",
+    "pins": [
+     "tiempo_id",
+     "caracol",
+     "cnn",
+     "eluniversal"
+    ]
+   },
+   {
+    "place": "CANO",
+    "color": "orange",
+    "label": "Cano Bajo toll, Dec 2: car bomb, no one hurt",
+    "pins": [
+     "portafolio_toll",
+     "vang_toll",
+     "rcn_toll"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): The president says \"they sent us a drone\" and it missed his helicopter. His defense minister says it apparently targeted the helipad, where the aircraft had landed hours earlier, and that the president was about 3 km away. No group has claimed it. In late November police raided a dissident drone workshop in Pasto. Armed groups carried out 323 drone attacks in Colombia from January to September, up 95% (Ideas for Peace Foundation).",
+    "pins": [
+     "tiempo_pres",
+     "latintimes",
+     "vang_raid",
+     "ap"
+    ]
+   }
+  ],
+  "view": [
+   -77.19,
+   1.283,
+   9.6
+  ],
+  "tap": "PASTO"
+ },
+ "video": {
+  "date": "DEC 10, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     -81.0,
+     -66.0,
+     -5.0,
+     13.0
+    ],
+    "scale": 130,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "COLOMBIA",
+      -73.4,
+      4.2,
+      40,
+      "country"
+     ],
+     [
+      "ECUADOR",
+      -78.3,
+      -1.6,
+      32,
+      "country"
+     ],
+     [
+      "VENEZUELA",
+      -67.9,
+      7.4,
+      32,
+      "country"
+     ],
+     [
+      "PERU",
+      -74.6,
+      -3.6,
+      32,
+      "country"
+     ],
+     [
+      "Pacific\nOcean",
+      -79.8,
+      3.6,
+      30,
+      "sea"
+     ],
+     [
+      "Caribbean Sea",
+      -76.6,
+      12.1,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "city": {
+    "bounds": [
+     -77.75,
+     -76.8,
+     0.95,
+     1.7
+    ],
+    "scale": 4000,
+    "roads": 5,
+    "labels": []
+   }
+  },
+  "hook": {
+   "duration": 5.0,
+   "from": [
+    "region",
+    [
+     -73.6,
+     4.0,
+     14.0
+    ]
+   ],
+   "to": [
+    "city",
+    [
+     -77.29,
+     1.27,
+     0.34
+    ]
+   ],
+   "show": [
+    {
+     "place": "PASTO",
+     "color": "red",
+     "label": "Pasto",
+     "label_on": "city",
+     "at": 0.2
+    }
+   ],
+   "title": "“They sent us a drone,” said Colombia's president.",
+   "sub": "It didn't hit his helicopter. It hit a family home in Pasto, killing a woman and her 87-year-old father.",
+   "note": "Then his defense minister said the president was about 3 km away."
+  },
+  "timeline": {
+   "title": "PASTO, COLOMBIA",
+   "sub": "Late Nov → Dec 9",
+   "base": "city",
+   "view": [
+    -77.28,
+    1.358,
+    0.6
+   ],
+   "step_duration": 5.2,
+   "steps": [
+    {
+     "chip": "LATE NOV · PASTO",
+     "color": "orange",
+     "text": "Police raid a dissident drone workshop in Pasto and seize three 3D printers, drones and explosive devices made for drones.",
+     "source": "Vanguardia · AP",
+     "show": [
+      {
+       "place": "PASTO",
+       "color": "orange",
+       "label": "Drone workshop\nraided",
+       "dy": 20
+      }
+     ]
+    },
+    {
+     "chip": "DEC 2 · CANO BAJO TOLL",
+     "color": "orange",
+     "text": "A month after police foiled an attack on it, a car bomb destroys this toll on the Pasto–Popayán highway. Staff had left. No one is hurt.",
+     "source": "Portafolio · Vanguardia",
+     "show": [
+      {
+       "place": "CANO",
+       "color": "orange",
+       "label": "Cano Bajo toll"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 9 · ~12:10 PM",
+     "color": "red",
+     "text": "A drone carrying explosives hits a family home and sewing workshop in Pasto, a few blocks from a helipad set up for the president.",
+     "source": "El Tiempo · Noticias Caracol",
+     "show": [
+      {
+       "place": "PASTO",
+       "color": "red",
+       "label": "El Bosque, Pasto",
+       "dy": 20
+      }
+     ]
+    },
+    {
+     "chip": "THE PRESIDENT",
+     "color": "red",
+     "text": "“They sent us a drone,” President Abelardo de la Espriella says. It did not hit the helicopter; it fell a few blocks from the helipad.",
+     "source": "El Tiempo",
+     "show": [
+      {
+       "place": "PASTO",
+       "color": "red",
+       "label": "President: drone\nmissed helicopter",
+       "dy": 20
+      }
+     ]
+    },
+    {
+     "chip": "THE DEFENSE MINISTER",
+     "color": "red",
+     "text": "It apparently targeted the helipad, where the aircraft had landed hours earlier. The president was at a security council about 3 km away.",
+     "source": "Noticias Caracol · El Tiempo",
+     "show": [
+      {
+       "place": "PASTO",
+       "color": "red",
+       "label": "Minister: president\n~3 km away",
+       "dy": 20
+      }
+     ]
+    },
+    {
+     "chip": "DEC 9 · THAT NIGHT",
+     "color": "red",
+     "text": "The woman was killed at the scene. Her 87-year-old father, critically hurt, dies that night. Two people are dead.",
+     "source": "El Universal · Latin Times",
+     "show": [
+      {
+       "place": "PASTO",
+       "color": "red",
+       "label": "2 dead",
+       "dy": 20
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.6,
+   "chip": "WHO DID IT?",
+   "color": "orange",
+   "text": "The president blames a FARC dissident bloc. His defense minister names one of its fronts. No group has claimed the attack.",
+   "note": "In Colombia, armed groups carried out 323 drone attacks from January to September, up 95%, according to the Ideas for Peace Foundation.",
+   "source": "CNN · Noticias Caracol · Latin Times · AP",
+   "show": [
+    {
+     "place": "CANO",
+     "color": "orange"
+    },
+    {
+     "place": "PASTO",
+     "color": "red"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    540,
+    1010,
+    1000
+   ],
+   "focus_b": [
+    545,
+    1325,
+    1040
+   ],
+   "title_a": "Both accounts, and every source, on one Wire Room map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "\"They sent us a drone,\" said Colombia's president. It hit a family home in Pasto, killing a woman and her 87-year-old father.",
+  "timeline": [
+   "Late Nov: police raid a dissident drone workshop in Pasto and seize three 3D printers, drones and explosive devices (Vanguardia, AP)",
+   "Dec 2: a month after police foiled an attack on it, a car bomb destroys the Cano Bajo toll on the Pasto-Popayan highway. No one is hurt (Portafolio, Vanguardia)",
+   "Dec 9, about 12:10 pm: a drone carrying explosives hits a family home and sewing workshop a few blocks from a helipad set up for the president's visit (El Tiempo)",
+   "The president: \"They sent us a drone.\" It did not hit the helicopter (El Tiempo)",
+   "The defense minister: the attack apparently targeted the helipad, where the aircraft had landed hours earlier. The president was at a security council about 3 km away (Noticias Caracol)",
+   "That night: the woman's 87-year-old father dies of his injuries. 2 dead (El Universal, Latin Times)"
+  ],
+  "closing": "The president blames a FARC dissident bloc; his defense minister names one of its fronts. No group has claimed the attack.",
+  "youtube_title": "A drone hit a home near Colombia's presidential helipad: what the president and his minister said",
+  "x": "\"They sent us a drone,\" said Colombia's president.\n\nIt hit a family home in Pasto, killing a woman and her 87-year-old father.\n\nHis defense minister says it apparently targeted the helipad, and that the president was about 3 km away.\n\n{LINK}",
+  "bluesky": "A drone with explosives hit a family home in Pasto, Colombia, near the president's helipad. A woman and her 87-year-old father died.\n\nThe president: \"They sent us a drone.\" His defense minister: he was about 3 km away.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Colombia",
+    "#Pasto",
+    "#drones",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Colombia",
+    "#Pasto",
+    "#drones",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Colombia",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Colombia"
+   ],
+   "bluesky": []
+  },
+  "sources": [
+   "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-confirmo-que-explosion-en-pasto-se-trato-de-un-atentado-en-su-contra-alerto-que-enviaron-un-dron-en-helipuerto-3608176",
+   "https://www.noticiascaracol.com/politica/gobierno-se-pronuncia-por-intento-de-atentado-contra-presidente-de-la-espriella-en-pasto-con-un-dron-rg10",
+   "https://www.eltiempo.com/colombia/otras-ciudades/esta-es-la-identidad-de-mujer-que-murio-en-atentado-con-dron-que-iba-dirigido-al-presidente-abelardo-de-la-espriella-hay-un-hombre-en-estado-critico-3608265",
+   "https://www.ksl.com/article/51650945/colombian-president-says-he-was-targeted-in-drone-attack-that-killed-one-person",
+   "https://www.eluniversal.com.co/colombia/2026/12/09/fallece-la-segunda-victima-del-atentado-contra-de-la-espriella-en-pasto-era-un-adulto-mayor/",
+   "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502",
+   "https://www.portafolio.co/economia/infraestructura/dos-peajes-atacados-con-explosivos-en-menos-de-24-horas-ponen-bajo-presion-el-recaudo-vial-del-suroccidente-507648",
+   "https://www.vanguardia.com/colombia/2026/11/29/hallan-centro-de-fabricacion-de-drones-y-explosivos-de-las-disidencias-en-pasto/",
+   "https://www.wlrn.org/americas/2026-12-07/colombia-races-to-counter-a-surge-in-drone-bomb-attacks-by-armed-groups"
+  ]
+ },
+ "discord": {
+  "title": "Colombia · Dec 9: A drone hits a home near the president's helipad in Pasto, 2 dead",
+  "body": "**What happened**\n- Dec 9, about 12:10 pm: a drone carrying explosives hit a family home and sewing workshop in Pasto's El Bosque area, a few blocks from a helipad set up for President Abelardo de la Espriella's visit. A woman was killed; her 87-year-old father died that night.\n- The president: \"They sent us a drone.\" It did not hit the helicopter and fell a few blocks from the helipad. He has said it targeted his security and his aircraft.\n- Defense Minister Jorge Mora: the attack apparently targeted the helipad, where the aircraft had landed hours earlier. The president was at a security council about 3 km away. Mora preliminarily blames the Franco Benavides front of the FARC dissident faction led by \"Ivan Mordisco\"; the president named the wider Jacobo Arenas Western Bloc. No group has claimed it.\n- Dec 2: a car bomb destroyed the Cano Bajo toll north of Pasto. Late Nov: police raided a dissident drone workshop in Pasto.\n\n**My take** (opinion)\nWhether or not the president was the target, the people who died were a woman and her father in their own home. \"Attempt on the president\" is the headline that travels; the minister's account (3 km away, helicopter already parked) is the one that matters for judging the threat. A drone getting within a few blocks of a presidential landing site is the real escalation.\n\n**What I'm watching**\n- Arrests, and one settled account of the target\n- Promised anti-drone funding\n\n**Sources**\n<https://www.noticiascaracol.com/politica/gobierno-se-pronuncia-por-intento-de-atentado-contra-presidente-de-la-espriella-en-pasto-con-un-dron-rg10>\n<https://www.ksl.com/article/51650945/colombian-president-says-he-was-targeted-in-drone-attack-that-killed-one-person>\n<https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502>\n\nMap with both accounts and every source: {LINK}"
+ }
+}
