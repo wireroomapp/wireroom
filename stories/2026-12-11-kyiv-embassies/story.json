@@ -1,0 +1,433 @@
+{
+ "slug": "kyiv-embassies",
+ "date": "2026-12-11",
+ "notes": [
+  "Coordinates: U.S. Embassy (4 Sikorsky St) 50.4650N 30.4320E from Wikipedia 'Embassy of the United States, Kyiv'; German Embassy (25 Bohdana Khmelnytskoho St) 50.44611N 30.51111E from Wikipedia 'Embassy of Germany, Kyiv'; Pivdennyi (Southern) Bridge 50.39481N 30.58814E from Wikipedia 'Pivdennyi Bridge (Kyiv)' (via Wikiwand). The UK ambassador's residence is NOT mapped (location not public); it is only in the overview note.",
+  "Missile counts differ: Zelensky (via European Pravda, Kyiv Post) said 16 ballistic missiles at Kyiv AND Dnipro in under an hour on Dec 10; AP says the Kyiv region was hit with 16 ballistic missiles 'in a day-and-night onslaught', officials said. We use Zelensky's attributed version only.",
+  "Embassy reason: Kyiv Independent and European Pravda say the embassy gave no reason; Kyiv Post says it cited heightened security concerns without details of the threat. We say 'gives no details of any threat', which fits all three.",
+  "The bridge: AP quotes Zelensky that two missiles hit a bridge over the Dnipro in Kyiv on Thursday; The Independent (live blog, 08:30) names it as the Southern Bridge. NV (Oct 27) reports an earlier hit on the same bridge.",
+  "Excluded: the Dec 11 car explosion in central Kyiv (4 killed); police are investigating and Mayor Klitschko said it was not connected to the Russian strike. Excluded: Dec 11 morning cruise-missile totals (figures still changing; a search hit with '23 cruise missiles downed' turned out to be Dec 1).",
+  "Kyiv Post headline may have been updated during the day (a search listing showed 'US Embassy Closes to Public as Russia Launches 36 Missiles After Deadly 16-Missile Barrage'); the pin uses the H1 seen when the page was opened.",
+  "QC 1 (FAIL) fixes: removed quote marks around Russia's Dec 2 evacuation call (Reuters paraphrase, not a quote); 'Russia's top diplomat' -> envoy in London; hook 'no details why' -> 'no details of any threat'; end-card crop widened; residence damage attributed to Britain; U.S. quote attributed to a State Department official; closing attributed to The Independent; YouTube description no longer lists source URLs (one link per platform).",
+  "QC 2 (FAIL, one fix + nits): U.S. Embassy map label shortened to one line so it no longer overlaps its pin badge; May chip no longer says 'first'; Discord 'same day' clarified to Dec 2; RUSSIA label moved inside the hook frame. Per the runbook, two FAILs means nothing is posted and no third check is run."
+ ],
+ "post": {
+  "title": "The U.S. Embassy in Kyiv closed to the public. Here's the timeline around it",
+  "caption": "The U.S. Embassy in Kyiv declared a \"maximum telework day\" on Dec 11 and closed to the public until Monday, Dec 14, giving no details of any threat. Since May, Russia has repeatedly told diplomats to leave Kyiv; embassies stayed. On Dec 1 Britain said a Russian attack damaged its ambassador's residence (no one was hurt), and on Dec 2 a Russian drone crashed near Germany's embassy, damaging it. On Dec 10 Zelensky said Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour. Tap any marker for the sources.",
+  "countries": [
+   "Ukraine"
+  ]
+ },
+ "places": {
+  "USEMB": [
+   30.432,
+   50.465
+  ],
+  "GEREMB": [
+   30.51111,
+   50.44611
+  ],
+  "BRIDGE": [
+   30.58814,
+   50.39481
+  ],
+  "OVERVIEW": [
+   30.435,
+   50.5179
+  ]
+ },
+ "map": {
+  "pins": {
+   "ki_emb": {
+    "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
+    "headline": "US Embassy moves staff to remote work as Russia continues to attack Kyiv",
+    "source": "The Kyiv Independent",
+    "date": "Dec 11, 2026"
+   },
+   "ep_emb": {
+    "url": "https://www.eurointegration.com.ua/eng/news/2026/12/11/7251895/",
+    "headline": "US Embassy in Kyiv switches to remote working and urges US citizens to heed air-raid warnings",
+    "source": "European Pravda",
+    "date": "Dec 11, 2026"
+   },
+   "kp_emb": {
+    "url": "https://www.kyivpost.com/post/92673",
+    "headline": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
+    "source": "Kyiv Post",
+    "date": "Dec 11, 2026"
+   },
+   "indep": {
+    "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-044904456.html",
+    "headline": "Ukraine-Russia war latest: US shuts embassy in Kyiv as Moscow launches huge bombing raids",
+    "source": "The Independent, via Yahoo News UK",
+    "date": "Dec 11, 2026"
+   },
+   "ap11": {
+    "url": "https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+    "headline": "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say",
+    "source": "AP, via KSAT",
+    "date": "Dec 11, 2026"
+   },
+   "nv_oct27": {
+    "url": "https://english.nv.ua/amp/kyiv-pivdennyi-bridge-damaged-in-ballistic-strike-traffic-halted-50653651.html",
+    "headline": "Russian ballistic strike damages Kyiv Pivdennyi Bridge, shutting traffic and subway",
+    "source": "NV",
+    "date": "Oct 27, 2026"
+   },
+   "ki_dec7": {
+    "url": "https://kyivindependent.com/no-foreign-embassies-plan-to-leave-kyiv-despite-renewed-russian-threats-sybiha-says/",
+    "headline": "No foreign embassies plan to leave Kyiv despite renewed Russian threats, Sybiha says",
+    "source": "The Kyiv Independent",
+    "date": "Dec 7, 2026"
+   },
+   "u24_dec2": {
+    "url": "https://united24media.com/war-in-ukraine/russia-advises-foreign-embassies-to-leave-kyiv-hours-later-drone-explodes-near-german-embassy-24906",
+    "headline": "Russia Advises Foreign Embassies to Leave Kyiv—Hours Later, Drone Explodes Near German Embassy",
+    "source": "UNITED24 Media",
+    "date": "Dec 2, 2026"
+   },
+   "star_dec2": {
+    "url": "https://thestar.com.my/news/world/2026/12/02/russia-suggests-damage-to-uk-envoy039s-kyiv-residence-may-be-result-of-ukrainian-air-defences",
+    "headline": "Russia suggests damage to UK envoy's Kyiv residence may be result of Ukrainian air defences",
+    "source": "Reuters, via The Star",
+    "date": "Dec 2, 2026"
+   },
+   "itv_dec1": {
+    "url": "https://www.itv.com/news/2026-12-01/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments",
+    "headline": "UK summons Russian diplomat after British diplomatic residence in Kyiv damaged by drone fragments",
+    "source": "AP, via ITV News",
+    "date": "Dec 1, 2026"
+   },
+   "aj_may": {
+    "url": "https://www.aljazeera.com/news/2026/5/6/russia-tells-diplomats-to-leave-kyiv-in-case-moscow-launches-mass-strikes",
+    "headline": "Russia tells diplomats to leave Kyiv in case Moscow launches mass strikes",
+    "source": "Al Jazeera",
+    "date": "May 6, 2026"
+   },
+   "ki_may": {
+    "url": "https://kyivindependent.com/are-foreign-embassies-evacuating-from-kyiv-after-russian-threats/",
+    "headline": "Are foreign embassies evacuating from Kyiv after Russian threats?",
+    "source": "The Kyiv Independent",
+    "date": "May 27, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "USEMB",
+    "color": "red",
+    "label": "U.S. Embassy: closed Dec 11",
+    "pins": [
+     "ki_emb",
+     "ep_emb",
+     "kp_emb",
+     "indep"
+    ]
+   },
+   {
+    "place": "GEREMB",
+    "color": "orange",
+    "label": "German Embassy: damaged Dec 2",
+    "pins": [
+     "ki_dec7",
+     "u24_dec2"
+    ]
+   },
+   {
+    "place": "BRIDGE",
+    "color": "red",
+    "label": "Southern Bridge: hit Dec 10",
+    "pins": [
+     "ap11",
+     "indep",
+     "nv_oct27"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Since May, Russia has repeatedly told diplomats to leave Kyiv; embassies stayed. Dec 1: Britain said a Russian attack damaged its ambassador's residence (no one hurt). Dec 2: Moscow again told Britain and others to evacuate diplomats. Dec 10: Zelensky said Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour. Dec 11: the U.S. Embassy closed to the public until Dec 14.",
+    "pins": [
+     "aj_may",
+     "ki_may",
+     "itv_dec1",
+     "star_dec2"
+    ]
+   }
+  ],
+  "view": [
+   30.574,
+   50.4352,
+   9.75
+  ],
+  "tap": "USEMB"
+ },
+ "video": {
+  "date": "DEC 11, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     21.5,
+     41.5,
+     43.5,
+     53.5
+    ],
+    "scale": 160,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UKRAINE",
+      31.2,
+      49.0,
+      40,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      36.6,
+      51.4,
+      36,
+      "country"
+     ],
+     [
+      "Black Sea",
+      33.8,
+      44.2,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "city": {
+    "bounds": [
+     30.15,
+     30.85,
+     50.28,
+     50.6
+    ],
+    "scale": 3600,
+    "roads": 5,
+    "labels": [
+     [
+      "K Y I V",
+      30.4,
+      50.405,
+      40,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 4.8,
+   "from": [
+    "region",
+    [
+     31.5,
+     48.8,
+     14.0
+    ]
+   ],
+   "to": [
+    "city",
+    [
+     30.51,
+     50.449,
+     0.34
+    ]
+   ],
+   "show": [
+    {
+     "place": "USEMB",
+     "color": "red",
+     "label": "U.S. Embassy",
+     "label_on": "city",
+     "at": 0.2
+    }
+   ],
+   "title": "The U.S. Embassy in Kyiv closed its doors on Friday.",
+   "sub": "It gave no details of any threat. Since May, Russia has told diplomats to leave Kyiv.",
+   "note": "Here's the timeline."
+  },
+  "timeline": {
+   "title": "KYIV'S EMBASSIES",
+   "sub": "May → Dec 11",
+   "base": "city",
+   "view": [
+    30.51,
+    50.449,
+    0.34
+   ],
+   "step_duration": 5.2,
+   "steps": [
+    {
+     "chip": "MAY · RUSSIA'S WARNING",
+     "color": "orange",
+     "text": "Russia tells diplomats to evacuate Kyiv. Embassies stay. A State Department official: “There are no changes to embassy operations.”",
+     "source": "Al Jazeera · Kyiv Independent",
+     "show": [
+      {
+       "place": "USEMB",
+       "color": "orange",
+       "label": "U.S. Embassy",
+       "hollow": true
+      }
+     ]
+    },
+    {
+     "chip": "DEC 1 · UK ENVOY'S HOME",
+     "color": "red",
+     "text": "Britain says a Russian attack on Kyiv damaged its ambassador's residence. No one is hurt. It summons Russia's envoy in London.",
+     "source": "AP, via ITV News",
+     "show": []
+    },
+    {
+     "chip": "DEC 2 · EVACUATION CALL",
+     "color": "red",
+     "text": "Russia again urges Britain and others to evacuate their diplomats from Ukraine. The same day, a Russian drone crashes near Germany's embassy.",
+     "source": "Reuters, via The Star · Kyiv Independent",
+     "show": [
+      {
+       "place": "GEREMB",
+       "color": "orange",
+       "label": "German Embassy"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 6 · “NO ONE PLANS TO LEAVE”",
+     "color": "orange",
+     "text": "Ukraine's foreign minister on the embassies: “They are all staying here, and no one plans to leave.”",
+     "source": "Kyiv Independent",
+     "show": []
+    },
+    {
+     "chip": "DEC 10 · 16 BALLISTIC MISSILES",
+     "color": "red",
+     "text": "Zelensky says Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour. Missiles hit Kyiv's Southern Bridge.",
+     "source": "European Pravda · AP · The Independent",
+     "show": [
+      {
+       "place": "BRIDGE",
+       "color": "red",
+       "label": "Southern Bridge",
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 11 · DOORS CLOSED",
+     "color": "red",
+     "text": "The U.S. Embassy declares a “maximum telework day” and closes to the public until Monday, Dec 14. It gives no details of any threat.",
+     "source": "Kyiv Independent · Kyiv Post",
+     "show": [
+      {
+       "place": "USEMB",
+       "color": "red",
+       "label": "U.S. Embassy:\nclosed"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.4,
+   "chip": "NOT THE FIRST TIME",
+   "color": "orange",
+   "text": "The Independent says it's at least the third time the U.S. Embassy has closed since Russia's full-scale invasion began.",
+   "note": "Before: three months at the war's start, and November 2024.",
+   "source": "The Independent",
+   "show": [
+    {
+     "place": "USEMB",
+     "color": "red"
+    },
+    {
+     "place": "GEREMB",
+     "color": "orange"
+    },
+    {
+     "place": "BRIDGE",
+     "color": "red"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    541,
+    925,
+    1080
+   ],
+   "focus_b": [
+    538,
+    1375,
+    990
+   ],
+   "title_a": "Every event, and who said what, on one Wire Room map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "The U.S. Embassy in Kyiv closed its doors on Friday, giving no details of any threat. Since May, Russia has told diplomats to leave Kyiv. The timeline:",
+  "timeline": [
+   "May: Russia tells diplomats to evacuate Kyiv. Embassies stay; a State Department official says \"There are no changes to embassy operations\" (Al Jazeera, Kyiv Independent)",
+   "Dec 1: Britain says a Russian attack on Kyiv damaged its ambassador's residence. No one is hurt; London summons Russia's top diplomat in Britain (AP)",
+   "Dec 2: Russia again urges Britain and others to evacuate their diplomats from Ukraine for their own safety (Reuters). The same day, a Russian drone crashes near Germany's embassy, damaging it (Kyiv Independent)",
+   "Dec 6: Ukraine's foreign minister on the embassies: \"They are all staying here, and no one plans to leave\" (Kyiv Independent)",
+   "Dec 10: Zelensky says Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour. Missiles hit Kyiv's Southern Bridge (European Pravda, AP, The Independent)",
+   "Dec 11: the U.S. Embassy declares a \"maximum telework day\" and closes to the public until Monday, Dec 14, giving no details of any threat (Kyiv Independent, Kyiv Post)"
+  ],
+  "closing": "The Independent says it's at least the third time the U.S. Embassy has closed since Russia's full-scale invasion began.",
+  "youtube_title": "The U.S. Embassy in Kyiv closed its doors. The timeline of Russia's warnings to diplomats",
+  "x": "The U.S. Embassy in Kyiv closed to the public Friday, giving no details of any threat.\n\nMay: Russia tells diplomats to leave Kyiv\nDec 1: UK envoy's residence damaged\nDec 2: Russia repeats the call\nDec 10: 16 ballistic missiles, Zelensky says\n\n{LINK}",
+  "bluesky": "The U.S. Embassy in Kyiv closed to the public on Friday, giving no details of any threat. Since May Russia has told diplomats to leave Kyiv; on Dec 1 the UK said its envoy's residence was damaged.\n\nThe timeline, with sources:\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Ukraine",
+    "#Kyiv",
+    "#Russia",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Ukraine",
+    "#Kyiv",
+    "#Russia",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Ukraine",
+    "#Kyiv",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Ukraine"
+   ],
+   "bluesky": []
+  },
+  "sources": [
+   "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
+   "https://www.eurointegration.com.ua/eng/news/2026/12/11/7251895/",
+   "https://www.kyivpost.com/post/92673",
+   "https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+   "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-044904456.html",
+   "https://kyivindependent.com/no-foreign-embassies-plan-to-leave-kyiv-despite-renewed-russian-threats-sybiha-says/",
+   "https://thestar.com.my/news/world/2026/12/02/russia-suggests-damage-to-uk-envoy039s-kyiv-residence-may-be-result-of-ukrainian-air-defences",
+   "https://www.itv.com/news/2026-12-01/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments",
+   "https://www.aljazeera.com/news/2026/5/6/russia-tells-diplomats-to-leave-kyiv-in-case-moscow-launches-mass-strikes",
+   "https://kyivindependent.com/are-foreign-embassies-evacuating-from-kyiv-after-russian-threats/"
+  ]
+ },
+ "discord": {
+  "title": "Ukraine · Dec 11: The U.S. Embassy in Kyiv closes its doors, and the warnings before it",
+  "body": "**What happened**\n- Dec 11: the U.S. Embassy in Kyiv declared a \"maximum telework day\" and closed to the public until Monday, Dec 14. It gave no details of any threat (Kyiv Independent, Kyiv Post). The Independent says it's at least its third closure since the full-scale invasion.\n- Dec 10: Zelensky said Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour; missiles hit Kyiv's Southern Bridge.\n- Since May, Russia has repeatedly told diplomats to leave Kyiv. On Dec 2 it again urged Britain and others to evacuate their diplomats from Ukraine for their own safety (Reuters), a day after Britain said a Russian attack damaged its ambassador's residence (no one hurt). Also on Dec 2, a Russian drone crashed near Germany's embassy, damaging it.\n- Dec 6: Ukraine's foreign minister on the embassies: \"They are all staying here, and no one plans to leave.\"\n\n**My take** (opinion)\nA one-day telework order is not an evacuation; the embassy says it reopens Monday. But diplomats are no longer at the edge of this air war: a UK envoy's home and Germany's embassy were damaged on back-to-back days, and Moscow keeps saying it can't guarantee their safety.\n\n**What I'm watching**\n- Whether the U.S. Embassy reopens Monday as planned\n- Whether other embassies change their operations\n- Whether Moscow repeats its evacuation warning\n\n**Sources**\n<https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/>\n<https://www.kyivpost.com/post/92673>\n<https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/>\n<https://kyivindependent.com/no-foreign-embassies-plan-to-leave-kyiv-despite-renewed-russian-threats-sybiha-says/>\n<https://thestar.com.my/news/world/2026/12/02/russia-suggests-damage-to-uk-envoy039s-kyiv-residence-may-be-result-of-ukrainian-air-defences>\n\nMap with every source: {LINK}"
+ }
+}

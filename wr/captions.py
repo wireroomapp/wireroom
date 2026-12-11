@@ -28,8 +28,8 @@ def main(story_dir, post_id):
     T["tiktok"] = f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'tiktok')}\n\n{tags(HT['tiktok'])}"
     T["instagram"] = f"{body}\n\nThe map, with every source: {link(post_id, 'instagram')} (link in bio too)\n\n{tags(HT['instagram'])}"
     T["youtube_title"] = K["youtube_title"]
-    T["youtube"] = (f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'youtube')}\n\nSources:\n" +
-                    "\n".join(K["sources"]) + f"\n\n{tags(HT['youtube'])}")
+    # One link per platform (Jango's rule): the sources live on the map, not as raw URLs here (QC, Dec 11).
+    T["youtube"] = f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'youtube')}\n\n{tags(HT['youtube'])}"
     T["x"] = K["x"].replace("{LINK}", link(post_id, "x")) + (("\n\n" + tags(HT["x"])) if HT.get("x") else "")
     T["bluesky"] = K["bluesky"].replace("{LINK}", link(post_id, "bluesky")) + (("\n\n" + tags(HT["bluesky"])) if HT.get("bluesky") else "")
     T["discord_title"] = S["discord"]["title"]
