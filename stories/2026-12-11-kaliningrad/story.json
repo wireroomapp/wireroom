@@ -1,0 +1,471 @@
+{
+ "slug": "kaliningrad",
+ "date": "2026-12-11",
+ "notes": [
+  "Requested live by Jango on Dec 11 after a viral @WarMonitor3 post ('Something is definitely brewing'). Framed as what's confirmed vs. what's claimed; the WarMonitor post itself is not cited.",
+  "Coordinates: Kaliningrad city 54.70028N 20.45306E (Wikipedia 'Kaliningrad'); Panemune, Lithuania (border checkpoint opposite Sovetsk) 55.1N 21.9E (Wikipedia 'Panemune'); spy-flight marker 55.45N 19.95E is an APPROXIMATE point in international Baltic waters off the exclave, where TASS says the flights pass (no exact track is published in the sources).",
+  "Flights: Itamilradar (Dec 9) lists US RC-135U, US Army Artemis II, UK RC-135W ZZ666, Swedish S102B Korpen, NATO E-3A over the Baltic/eastern flank and says it 'does not necessarily indicate a single coordinated operation'. TASS (Russian state media, citing an air-traffic source) says the Artemis II circled Kaliningrad 9 times in November and 5 times in early December, and an RC-135U flew Dec 2, 5 and 9. Anti-submarine aircraft (in the viral post) were NOT found in any source and are not mentioned.",
+  "40,000: Zelensky's claim from Ukrainian intelligence (AP: 'could not be independently verified'). About 3,000 now is also Zelensky's figure (AP).",
+  "Lithuania: Meduza (Dec 4) quotes Defense Minister Kaunas to LRT; The Defense Post (Dec 6) says troops had helped border guards since Oct 8. Kyiv Independent dates the suspension Dec 3; Meduza says the mission was cancelled 'as of December 1'. We avoid a suspension date and use the Dec 4 report.",
+  "QC 1 (FAIL) fixes: Lithuania dated Dec 3 (Kaunas's statement; KI pin added); spy-plane step re-dated Dec 9 and limited to what Itamilradar says (eastern flank, US jets near Kaliningrad), Dec 2/5 flights left to TASS; September nuclear warning now states its condition (AP Sept 30 pin added); '3,000' wording; tap capture made without the note so it doesn't show through the sources panel; base label moved. UNN Dec 8 pin added: Russian media reports of urgent troop transfers, 'no independent confirmation'.",
+  "Overview note wording was tuned so its widest line fits the phone screen (the app's note box is about 1,040 device px wide and starts about 35 px right of its badge).",
+  "QC 2: PASS (5 nits). Applied after the pass, wording only: 'circled' -> 'flew around' for TASS's November count; closing chip 'CONFIRMED VS. CLAIMED'; 'UK PM Burnham' in captions/Discord; Discord take notes November was TASS's busiest month. Not applied: Lithuania's mixed messaging (Nauseda's Dec 1 pledge; LRT says extra troops left at the end of November)."
+ ],
+ "post": {
+  "title": "Is something brewing in Kaliningrad? What's confirmed, and what isn't",
+  "caption": "Putin said Dec 10 that Russia will \"strengthen the military component for the defence of Kaliningrad.\" The same day Zelensky said Ukrainian intelligence shows Russia plans a new army of over 40,000 there, where he says about 3,000 troops are now; AP could not verify that. Flight trackers logged US, British and Swedish spy planes along NATO's eastern flank on Dec 9, US jets among them near Kaliningrad, and Russia's TASS says one US jet flew around the exclave 9 times in November alone. On Dec 3 Lithuania said it had suspended its extra border troops, saying the threat assessment hasn't changed. Tap any marker for the sources.",
+  "countries": [
+   "Russia",
+   "Lithuania",
+   "Poland"
+  ]
+ },
+ "places": {
+  "KAL": [
+   20.45306,
+   54.70028
+  ],
+  "PANEMUNE": [
+   21.9,
+   55.1
+  ],
+  "FLIGHTS": [
+   19.95,
+   55.45
+  ],
+  "OVERVIEW": [
+   20.02,
+   54.153
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters_putin": {
+    "url": "https://uk.news.yahoo.com/putin-says-russia-strengthen-economic-234143700.html",
+    "headline": "Putin says Russia will strengthen economic and military resilience of Kaliningrad exclave",
+    "source": "Reuters, via Yahoo News UK",
+    "date": "Dec 10, 2026"
+   },
+   "ap_pbs": {
+    "url": "https://pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
+    "headline": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
+    "source": "AP, via PBS NewsHour",
+    "date": "Dec 10, 2026"
+   },
+   "ki_dec10": {
+    "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+    "headline": "Russia plans to form new army of over 40,000 troops in Kaliningrad, Zelensky says",
+    "source": "The Kyiv Independent",
+    "date": "Dec 10, 2026"
+   },
+   "dpost_dec11": {
+    "url": "https://thedefensepost.com/2026/12/11/russia-arms-force-kaliningrad/",
+    "headline": "Russia Preparing Combined Arms Force of Over 40,000 in Kaliningrad, Zelensky Warns",
+    "source": "The Defense Post",
+    "date": "Dec 11, 2026"
+   },
+   "itamil": {
+    "url": "https://www.itamilradar.com/2026/12/09/nato-expands-intelligence-surveillance-along-eastern-flank-as-us-british-and-swedish-aircraft-operate-simultaneously/",
+    "headline": "NATO Expands Intelligence Surveillance Along Eastern Flank as US, British and Swedish Aircraft Operate Simultaneously",
+    "source": "Itamilradar",
+    "date": "Dec 9, 2026"
+   },
+   "tass_artemis": {
+    "url": "https://tass.com/world/2231843",
+    "headline": "NATO recon aircraft detected at Kaliningrad Region for fifth time since early December",
+    "source": "TASS (Russian state media)",
+    "date": "Dec 9, 2026"
+   },
+   "tass_rc135": {
+    "url": "https://tass.com/world/2232013",
+    "headline": "Second reconnaissance plane spotted curling Russia's Kaliningrad Region in 24 hours",
+    "source": "TASS (Russian state media)",
+    "date": "Dec 9, 2026"
+   },
+   "meduza_lt": {
+    "url": "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
+    "headline": "Lithuania suspends deployment of additional troops to the Kaliningrad border",
+    "source": "Meduza",
+    "date": "Dec 4, 2026"
+   },
+   "dpost_lt": {
+    "url": "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+    "headline": "Lithuania Suspends Extra Troop Deployment on Kaliningrad Border",
+    "source": "The Defense Post",
+    "date": "Dec 6, 2026"
+   },
+   "meduza_fake": {
+    "url": "https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake",
+    "headline": "‘Russian propaganda doesn’t warrant a response’: Paris follows London in calling Macron–Burnham ‘conversation’ fake",
+    "source": "Meduza",
+    "date": "Dec 3, 2026"
+   },
+   "euronews_fake": {
+    "url": "https://euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
+    "headline": "France and Britain row with Russia over 'crude forgery' of Macron-Burnham call",
+    "source": "Euronews",
+    "date": "Dec 4, 2026"
+   },
+   "ki_lt": {
+    "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
+    "headline": "Lithuania suspends additional troop deployments along Kaliningrad border",
+    "source": "The Kyiv Independent",
+    "date": "Dec 4, 2026"
+   },
+   "ap_sept": {
+    "url": "https://abcnews.com/International/wireStory/russia-warns-nato-nuclear-response-kaliningrad-cut-off-136893915",
+    "headline": "Russia warns NATO of a possible nuclear response if Kaliningrad is cut off",
+    "source": "AP, via ABC News",
+    "date": "Sep 30, 2026"
+   },
+   "unn_dec8": {
+    "url": "https://unn.ua/en/news/russia-is-reportedly-urgently-transferring-troops-to-the-kaliningrad-region-amid-escalating-tensions-with-nato",
+    "headline": "Russia is reportedly urgently transferring troops to the Kaliningrad Region amid escalating tensions with NATO",
+    "source": "UNN",
+    "date": "Dec 8, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "KAL",
+    "color": "red",
+    "label": "Kaliningrad: buildup vowed",
+    "pins": [
+     "reuters_putin",
+     "ap_pbs",
+     "ki_dec10",
+     "unn_dec8"
+    ]
+   },
+   {
+    "place": "PANEMUNE",
+    "color": "green",
+    "label": "Lithuania: troops paused",
+    "pins": [
+     "ki_lt",
+     "meduza_lt",
+     "dpost_lt"
+    ]
+   },
+   {
+    "place": "FLIGHTS",
+    "color": "blue",
+    "label": "Spy flights, approx. area",
+    "pins": [
+     "itamil",
+     "tass_rc135",
+     "tass_artemis"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Zelensky says Ukrainian intelligence shows Russia plans a new 40,000-plus army in Kaliningrad, where he says about 3,000 troops are now. AP could not verify it. In September Russia warned it could use nuclear weapons if NATO tried to isolate Kaliningrad. On Dec 2 Russian state media spread a fake Macron–Burnham call about blockading it.",
+    "pins": [
+     "ap_sept",
+     "dpost_dec11",
+     "meduza_fake",
+     "euronews_fake"
+    ]
+   }
+  ],
+  "view": [
+   21.941,
+   54.431,
+   6.02
+  ],
+  "tap": "KAL"
+ },
+ "video": {
+  "date": "DEC 11, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     8.0,
+     36.0,
+     49.0,
+     60.5
+    ],
+    "scale": 160,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "POLAND",
+      19.3,
+      52.2,
+      34,
+      "country"
+     ],
+     [
+      "LITHUANIA",
+      24.0,
+      55.4,
+      30,
+      "country"
+     ],
+     [
+      "BELARUS",
+      28.0,
+      53.4,
+      32,
+      "country"
+     ],
+     [
+      "Baltic Sea",
+      18.0,
+      56.6,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "close": {
+    "bounds": [
+     18.3,
+     24.6,
+     53.6,
+     56.2
+    ],
+    "scale": 600,
+    "roads": 3,
+    "labels": [
+     [
+      "RUSSIA (KALININGRAD)",
+      21.6,
+      54.53,
+      28,
+      "country"
+     ],
+     [
+      "LITHUANIA",
+      22.9,
+      55.6,
+      32,
+      "country"
+     ],
+     [
+      "Baltic Sea",
+      19.4,
+      55.6,
+      30,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 4.8,
+   "from": [
+    "region",
+    [
+     20.0,
+     53.5,
+     22.0
+    ]
+   ],
+   "to": [
+    "close",
+    [
+     21.1,
+     55.33,
+     4.8
+    ]
+   ],
+   "show": [
+    {
+     "place": "KAL",
+     "color": "red",
+     "label": "Kaliningrad",
+     "label_on": "close",
+     "at": 0.2
+    }
+   ],
+   "title": "Is something brewing in Kaliningrad?",
+   "sub": "Spy planes, a 40,000-troop claim and Putin's pledge. What's confirmed, and what isn't.",
+   "note": "Here's the timeline."
+  },
+  "timeline": {
+   "title": "KALININGRAD",
+   "sub": "Sept → Dec 10",
+   "base": "close",
+   "view": [
+    21.1,
+    55.33,
+    4.8
+   ],
+   "step_duration": 5.2,
+   "steps": [
+    {
+     "chip": "SEPT · NUCLEAR WARNING",
+     "color": "orange",
+     "text": "Russia warns it is ready to use all its arsenal, including nuclear weapons, if NATO tries to isolate Kaliningrad.",
+     "source": "AP",
+     "show": [
+      {
+       "place": "KAL",
+       "color": "orange",
+       "label": "Kaliningrad",
+       "hollow": true
+      }
+     ]
+    },
+    {
+     "chip": "DEC 2 · THE FAKE CALL",
+     "color": "orange",
+     "text": "Russian state media spread a “transcript” of Macron and Burnham discussing blockading Kaliningrad. Paris: “It's a crude fabrication.”",
+     "source": "Meduza · Euronews",
+     "show": []
+    },
+    {
+     "chip": "DEC 3 · LITHUANIA",
+     "color": "green",
+     "text": "Lithuania says it has suspended its extra troops at the Kaliningrad border. Defense minister: “The threat assessment for our region hasn't changed.”",
+     "source": "Kyiv Independent · Meduza",
+     "show": [
+      {
+       "place": "PANEMUNE",
+       "color": "green",
+       "label": "Lithuanian border"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 9 · SPY PLANES",
+     "color": "blue",
+     "text": "Trackers log US, UK and Swedish spy planes on NATO's eastern flank, US jets near Kaliningrad. TASS: one flew around it 9 times in November.",
+     "source": "Itamilradar · TASS (Russian state media)",
+     "show": [
+      {
+       "place": "FLIGHTS",
+       "color": "blue",
+       "label": "Spy flights\n(approx. area)"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 10 · PUTIN",
+     "color": "red",
+     "text": "Putin: “We will strengthen the military component for the defence of Kaliningrad.”",
+     "source": "Reuters",
+     "show": [
+      {
+       "place": "KAL",
+       "color": "red",
+       "label": "Kaliningrad"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 10 · THE 40,000 CLAIM",
+     "color": "red",
+     "text": "Zelensky says Ukrainian intelligence shows Russia plans a new army of over 40,000 there, where he says about 3,000 troops are now.",
+     "source": "AP · Kyiv Independent",
+     "show": [
+      {
+       "place": "KAL",
+       "color": "red",
+       "label": "40,000 planned?\n(Kyiv's claim)"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.4,
+   "chip": "CONFIRMED VS. CLAIMED",
+   "color": "orange",
+   "text": "On the record: Putin's pledge. Logged by trackers: spy flights near Kaliningrad. Not verified: the 40,000-troop plan.",
+   "note": "AP says Zelensky's claims could not be independently verified.",
+   "source": "Reuters · AP · Itamilradar",
+   "show": [
+    {
+     "place": "KAL",
+     "color": "red"
+    },
+    {
+     "place": "PANEMUNE",
+     "color": "green"
+    },
+    {
+     "place": "FLIGHTS",
+     "color": "blue"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    541,
+    1010,
+    1080
+   ],
+   "focus_b": [
+    538,
+    1375,
+    990
+   ],
+   "title_a": "What's confirmed and what's claimed, on one Wire Room map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "Is something brewing in Kaliningrad? Spy planes, a 40,000-troop claim and Putin's pledge: what's confirmed, and what isn't.",
+  "timeline": [
+   "Sept: Russia warns it is ready to use all its arsenal, including nuclear weapons, if NATO tries to isolate Kaliningrad (AP)",
+   "Dec 2: Russian state media spread a \"transcript\" of Macron and UK PM Burnham discussing blockading Kaliningrad. France: \"It's a crude fabrication\" (Meduza, Euronews)",
+   "Dec 3: Lithuania says it has suspended its extra troops at the Kaliningrad border. Defense minister: \"The threat assessment for our region hasn't changed\" (Kyiv Independent, Meduza)",
+   "Dec 9: trackers log US, British and Swedish spy planes along NATO's eastern flank, US jets near Kaliningrad (Itamilradar). Russia's TASS says one US jet flew around Kaliningrad 9 times in November alone",
+   "Dec 10: Putin: \"We will strengthen the military component for the defence of Kaliningrad\" (Reuters)",
+   "Dec 10: Zelensky says Ukrainian intelligence shows Russia plans a new army of over 40,000 there, where he says about 3,000 troops are now. AP says his claims could not be independently verified (AP, Kyiv Independent)"
+  ],
+  "closing": "On the record: Putin's pledge. Logged by trackers: spy flights near Kaliningrad. Not verified: the 40,000-troop plan.",
+  "youtube_title": "Is something brewing in Kaliningrad? What's confirmed, and what isn't",
+  "x": "Is something brewing in Kaliningrad?\n\nConfirmed: Putin says Russia will \"strengthen the military component\" there\nLogged: US, UK and Swedish spy planes on NATO's eastern flank\nUnverified: Kyiv's claim of a 40,000-troop army plan\n\n{LINK}",
+  "bluesky": "Is something brewing in Kaliningrad?\n\nConfirmed: Putin vows to \"strengthen the military component\" there.\nLogged: US, UK and Swedish spy planes on NATO's eastern flank.\nUnverified: Kyiv's claim of a 40,000-troop army plan.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Kaliningrad",
+    "#Russia",
+    "#NATO",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Kaliningrad",
+    "#Russia",
+    "#NATO",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Kaliningrad",
+    "#NATO",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Kaliningrad"
+   ],
+   "bluesky": []
+  },
+  "sources": [
+   "https://uk.news.yahoo.com/putin-says-russia-strengthen-economic-234143700.html",
+   "https://pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
+   "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+   "https://www.itamilradar.com/2026/12/09/nato-expands-intelligence-surveillance-along-eastern-flank-as-us-british-and-swedish-aircraft-operate-simultaneously/",
+   "https://tass.com/world/2231843",
+   "https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border",
+   "https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake"
+  ]
+ },
+ "discord": {
+  "title": "Russia / NATO · Dec 10: Is something brewing in Kaliningrad? What's confirmed and what isn't",
+  "body": "**What happened**\n- Dec 10: Putin said \"We will strengthen the military component for the defence of Kaliningrad\" (Reuters).\n- Dec 10: Zelensky said Ukrainian intelligence shows Russia plans a new army of over 40,000 in Kaliningrad, where he says about 3,000 troops are now. AP says his claims could not be independently verified.\n- Dec 9: trackers logged US, British and Swedish spy planes along NATO's eastern flank, US jets near Kaliningrad (Itamilradar). Russia's TASS says one US jet flew around it 9 times in November.\n- Dec 8: UNN relayed Russian media reports of an urgent troop transfer to Kaliningrad, noting no independent confirmation.\n- Dec 3: Lithuania said it had suspended its extra border troops; \"The threat assessment for our region hasn't changed\" (Meduza).\n- Dec 2: Russian state media spread a fake \"transcript\" of Macron and UK PM Burnham about blockading Kaliningrad.\n\n**My take** (opinion)\nTwo things are true at once. Russia is openly signalling a buildup, and the flight-tracker panic is overdone: spy planes fly around Kaliningrad every month, even if TASS says November was the busiest yet. The bigger signal is political. Moscow spent a week accusing London and Paris of plotting against the exclave over a call both say never happened, and now Putin is answering that \"threat\". A 40,000-troop army takes time to build. Watch for real movements, not screenshots.\n\n**What I'm watching**\n- Whether Moscow declares the \"enhanced counterterrorism regime\" Zelensky warned about\n- Whether Lithuania sends its extra troops back\n- Any independent confirmation of the 40,000 figure\n\n**Sources**\n<https://uk.news.yahoo.com/putin-says-russia-strengthen-economic-234143700.html>\n<https://pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania>\n<https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border>\n\nMap with every source: {LINK}"
+ }
+}
