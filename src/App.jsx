@@ -216,8 +216,8 @@ export default function WireRoomV2() {
   const [pinning, setPinning] = useState(null); // a report waiting to be pinned to a marker
   const pinTapRef = useRef(null);
   const [storageWarn, setStorageWarn] = useState(false);
-  const [showWelcome, setShowWelcome] = useState(() => { try { return !localStorage.getItem("wireroom-welcomed-v3"); } catch { return true; } });
-  const dismissWelcome = () => { try { localStorage.setItem("wireroom-welcomed-v3", "1"); } catch { /* private mode: just close */ } setShowWelcome(false); };
+  const [showWelcome, setShowWelcome] = useState(() => { try { return !localStorage.getItem("wireroom-welcomed-v4"); } catch { return true; } });
+  const dismissWelcome = () => { try { localStorage.setItem("wireroom-welcomed-v4", "1"); } catch { /* private mode: just close */ } setShowWelcome(false); };
   const [annotationDraft, setAnnotationDraft] = useState(null);
   // Light or dark look. index.html sets the starting value before the page paints.
   const [theme, setTheme] = useState(() => (typeof document !== "undefined" && document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"));
@@ -1165,39 +1165,25 @@ export default function WireRoomV2() {
         <div className="welcome-card" role="dialog" aria-label="Welcome to Wire Room" onClick={e => e.stopPropagation()}>
           <div className="eyebrow">Early access</div>
           <h2>Wire <b>Room</b></h2>
-          <p>What a government says, next to what independent outlets report, for each country, on one map.</p>
-          <ul>
-            <li>Tap a country to open its brief. Switch <b>Official</b>, <b>News</b>, or <b>Both</b>.</li>
-            <li>Tap <b>Draw</b> (top-left of the map) to mark up the map, add notes and pin reports to markers. Tap it again to fold the tools away.</li>
-            <li>Some countries have no verified official source yet. The panel says so instead of guessing.</li>
-            <li>The <b>Trackers</b> box (bottom-left) has <b>Live</b> (military aircraft, ships at key chokepoints) and <b>Events</b> (military strikes and wars, terrorism, cyberattacks). Use the date bar to see the map on any past day. Tap ▾ to tuck the box away.</li>
-            <li>Tap <b>Feeds</b> (bottom-right) for the <b>Global feed</b>, <b>Community</b> and <b>Messages</b>.</li>
-            {ML && <li>Switch the map to <b>Satellite</b>, <b>Relief</b> or <b>Night</b> (NASA imagery), spin it as a <b>Globe</b>, or raise mountains in <b>3D</b>.</li>}
-          </ul>
-          <div className="welcome-note">
-            <h3>New: Community</h3>
+          <p>What a government says, next to what independent outlets report, on one map. Live now and free.</p>
+          <ol className="welcome-steps">
+            <li><b>Tap a country</b> to read its brief. Switch <b>Official</b>, <b>News</b> or <b>Both</b>.</li>
+            <li><b>Trackers</b> (bottom-left) shows strikes, terrorism, cyberattacks, aircraft and ships. Tap any marker for its sources.</li>
+            <li><b>Draw</b> (top-left) lets you mark up the map and pin reports to it.</li>
+            <li><b>Feeds</b> (bottom-right) has the global feed and other users' maps.</li>
+          </ol>
+          <details className="welcome-more">
+            <summary>More: what's new and current limits</summary>
             <ul>
-              <li>Sign in with Google to post updates, articles and <b>your maps</b>. Others can show your map on theirs, copy it to build on, and comment.</li>
-              <li>Reply to a post with your own map: tick <b>Attach my map</b> under the comment box.</li>
-              <li>Follow analysts, and send <b>direct messages</b> (text or a map). Block or report anyone, anytime.</li>
-              <li>Everything users post is labelled <b>Analyst</b>: their analysis, not verified by Wire Room. Reading needs no account.</li>
+              <li>Use the date bar to see the map on any past day.{ML && <> Switch to <b>Satellite</b>, <b>Relief</b>, <b>Night</b>, <b>Globe</b> or <b>3D</b>.</>}</li>
+              <li>Sign in with Google to post maps and analysis, follow analysts and send messages. Reading needs no account. User posts are labelled <b>Analyst</b>, not verified by Wire Room.</li>
+              <li>Draw circles with an exact radius in miles or km, and freeform areas.</li>
+              <li>An AI review hides off-topic news (sports, celebrity). Official statements are never hidden.</li>
+              <li>Some countries have no verified official source yet (20 of 29 have one). The panel says so instead of guessing.</li>
+              <li>Aircraft and ship positions come from volunteer networks, so coverage has gaps and ships are periodic snapshots. Some chokepoints, including Hormuz, show no ships yet.</li>
             </ul>
-            <h3>Also new</h3>
-            <ul>
-              <li>Draw <b>circles</b> with an exact radius in miles or km (a blast radius, a shelter zone, a missile's range) and freeform <b>areas</b> (tap the corners), in any color.</li>
-              <li>Worldwide cyberattacks that hit many countries at once now show under <b>Worldwide cyber</b> in Events.</li>
-              <li>An AI review hides off-topic news (sports, celebrity) from country feeds. Official statements are never hidden.</li>
-            </ul>
-            <h3>About the live layers</h3>
-            <p>Aircraft and ship positions come from free, volunteer-run networks, so coverage has gaps, and ship positions are periodic snapshots, not live. Many military aircraft don't broadcast their position, and some chokepoints, including the Strait of Hormuz, show no ships yet. The map labels these gaps instead of hiding them.</p>
-            <h3>What funding will add</h3>
-            <ul>
-              <li>Satellite ship tracking and licensed flight data for worldwide coverage</li>
-              <li>Verified official sources for every country (20 of 29 today)</li>
-              <li>Notifications, and maps you can edit together in real time</li>
-            </ul>
-          </div>
-          <p className="welcome-fine">Your drawing is saved in this browser; post it to Community to keep it with your account. This is an early version, so rough edges are expected and feedback is welcome.</p>
+          </details>
+          <p className="welcome-fine">Early version: rough edges expected, feedback welcome. Tap <b>?</b> anytime to see this again.</p>
           <div className="welcome-actions">
             <button className="welcome-go" onClick={dismissWelcome}>Enter the Wire Room</button>
             {FEEDBACK_URL && <a className="welcome-link" href={FEEDBACK_URL} target="_blank" rel="noreferrer">Give feedback</a>}
@@ -2203,6 +2189,8 @@ const CSS = `
 .welcome-note{border-left:2px solid var(--line)}.welcome-note h3{font:600 13px var(--font);color:var(--text);letter-spacing:0;text-transform:none}
 .welcome-go{background:var(--accent);color:var(--on-accent);border-radius:8px;font:600 14px var(--font);letter-spacing:0;padding:11px 18px}
 .welcome-link{color:var(--accent);font:500 14px var(--font)}
+.welcome-steps{margin:0 0 14px;padding-left:22px;color:var(--text);font-size:14.5px;line-height:1.5}.welcome-steps li{margin-bottom:8px;padding-left:2px}
+.welcome-more{margin:0 0 12px;border-top:1px solid var(--line);padding-top:10px}.welcome-more summary{cursor:pointer;color:var(--accent);font:500 13px var(--font)}.welcome-more ul{margin:10px 0 0;font-size:12.5px}
 .annotation-tools{position:absolute;top:12px;left:12px;z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .tools-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tool-btn{height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:500 14px var(--font);display:inline-flex;align-items:center;gap:7px;cursor:pointer;box-shadow:var(--shadow)}
