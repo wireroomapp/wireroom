@@ -24,3 +24,29 @@ Jango sent a viral @WarMonitor3 post (Dec 10, 268K views): "Incredibly heavy NAT
 - Claude in Chrome isn't available in this cloud session, so nothing was posted directly.
 - Mailbox: drawings branch `kaliningrad-dec11.json`. Jango's link: https://wireroom.onrender.com/?drawing=kaliningrad-dec11 (never share publicly).
 - Sent to Jango: the full video and the caption package (POST-ID-HERE placeholder).
+
+## Posting (live test, Dec 11 afternoon, Jango present, Claude in Chrome on his computer)
+| Platform | Result | Link / id |
+|---|---|---|
+| Wire Room | Posted (map: 3 markers, 1 note, 14 sources; countries Russia, Poland) | https://wireroom.onrender.com/p/3b0a49b0-4772-47c3-97ff-00518ee4803c (id 3b0a49b0-4772-47c3-97ff-00518ee4803c) |
+| Discord #daily-takes | Posted | https://discord.com/channels/1577055807034368061/1581079998280900739 (thread 1581079998280900739) |
+| TikTok @wireroomtt | Posted; "Content under review", privacy "Only me" until TikTok clears it | https://www.tiktok.com/@wireroomtt/video/7718182355235523854 |
+| Instagram wireroomig | Posted (Reel, Original 9:16 crop) | https://www.instagram.com/reel/Dg019loBFZB/ |
+| YouTube Shorts (Wire Room) | Posted, Public; checks found no issues | https://youtube.com/shorts/VHgydMHpf-A |
+| X @WireRoomHQ | Posted (one post; checked on the profile) | https://x.com/WireRoomHQ/status/2131523320374071681 |
+| Bluesky | NOT posted: Chrome disconnected after the video was attached, before the text | - |
+
+- Duplicate checks before posting: no Kaliningrad post on Wire Room Community, Discord #daily-takes or X.
+- Wire Room was signed out in Chrome. Jango okayed Google sign-in and picked dc.edwardp@gmail.com (@jangofett).
+- inject.js: Jango's local map was empty (0 items) before the inject; backup key wireroom-annotations-backup-2026-12-11.
+  Map data in the page matched inject.js exactly (SHA-256).
+- Limits: with the real post id, Discord was 2,021 chars (limit 2,000, no Nitro) and Bluesky 304 (limit 300).
+  Jango: "be aware of all limits ... write everything accordingly". No checked sentence was changed: Discord dropped
+  the 3rd raw Sources URL (Meduza; still credited in the Dec 3 line and pinned on the map) -> 1,905; Bluesky dropped
+  three line-end periods and the blank line before the link -> 300. story.json updated to match what was posted.
+- TikTok asked to turn on automatic content checks (an account setting): cancelled, no settings changed.
+- X: the first Post click (by coordinates) did nothing; the profile was checked (no post) before a second click by ref.
+- Every posted caption was read back from the page and matched the caption file (whitespace-normalized).
+- Not verified: the Discord map card (Chrome dropped before the check).
+- PLATFORMS.md updated (TikTok, Instagram, YouTube first runs; X and Bluesky notes; limits; where each app covers the
+  video). RUNBOOK step 2 now checks caption limits at the real id length before QC.

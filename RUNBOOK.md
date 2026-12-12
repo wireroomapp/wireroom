@@ -44,7 +44,10 @@ python3 $K/wr/annotate.py $D
 python3 $K/capture/capture.py $D/end_map.png --ann $D/out/annotations.json --view LON,LAT,ZOOM
 python3 $K/capture/capture.py $D/end_tap.png --ann $D/out/annotations.json --view LON,LAT,ZOOM --tap LON,LAT
 python3 $K/video/render.py $D stills      # then Read $D/out/contact.jpg and $D/end_map.png
+python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at the real 36-char id length (Dec 11)
 ```
+  Every caption must pass that check BEFORE QC, so nothing has to be re-worded after the fact-check (Jango, Dec 11:
+  respect every platform limit). Keep all video text inside the safe box in PLATFORMS.md ("Where each app covers the video").
   Check on the phone capture: no label off-screen, no label overlap, note on land and fully visible. Fix and re-capture.
   Set `endcard.focus_a` (markers + note) and `focus_b` (the tapped marker's sources panel) in device pixels of the 1081x1925 capture.
 

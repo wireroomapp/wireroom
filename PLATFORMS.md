@@ -15,9 +15,21 @@ General
 - Take a screenshot before every final Post/Publish click and check the caption, the video and the account.
 - After posting, record the post's URL/id for the report and log.
 
-## Hashtags and limits (checked Dec 9, 2026; captions.py enforces these)
+- Jango's Chrome window is short (about 1280x530 visible): scroll a lot and prefer find/read_page refs over coordinates.
+  A coordinate click on X's Post button missed once (Dec 11). Click final buttons by ref, and if nothing seems to
+  happen, check the profile for the post BEFORE clicking again (never risk a duplicate).
+
+## Hashtags and limits (checked Dec 9, 2026; re-checked live Dec 11; captions.py enforces these)
+- Jango (Dec 11): respect every platform limit (length, hashtags, links) when writing; write everything to fit.
+- Check the limits at the REAL post-id length before QC: the Wire Room id is a 36-character UUID, so run
+  `python3 wr/captions.py <D> 00000000-0000-0000-0000-000000000000` while writing. On Dec 11 the captions passed with
+  a short placeholder, then failed with the real id (Discord 2,021/2,000; Bluesky 304/300) and had to be trimmed.
+- Discord: 2,000 chars per message (Jango's account has no Nitro). Over the limit, the composer shows a negative
+  number (e.g. -21) next to Post. Never use the "send as file" option.
 - Instagram: hard cap of 5 hashtags per post/Reel since Dec 2025 (more get the caption rejected or suppressed). Use 5.
-- TikTok: caption <= 2,200 chars. Use 3-5 focused hashtags (reports say only the first five count).
+  Caption counter shows /2,200.
+- TikTok: TikTok Studio's counter shows /4,000 (Dec 11); captions.py keeps the safer 2,200. Use 3-5 focused hashtags
+  (reports say only the first five count).
 - YouTube: if a video has more than 60 hashtags YouTube ignores all of them; the first 3 show above the title.
   Use 3-5 including #Shorts.
 - X: 280 chars (links count 23). 0-2 hashtags. Bluesky: 300 chars. 0-2 hashtags.
@@ -26,12 +38,40 @@ General
   (#OSINT) when the post is about verification. Never unrelated trending tags (YouTube can remove videos with
   misleading hashtags).
 
+## Where each app covers the video (Dec 11; fractions of the 9:16 frame, px on 1080x1920)
+Keep every line of text and every important map label inside the CROSS-PLATFORM SAFE BOX:
+**y 15%-65% (px 288-1248), x 6%-82% (px 65-885).** The video is posted unchanged everywhere, so the strictest app wins.
+- TikTok (measured in TikTok Studio's phone preview, Dec 11): status bar + "Following / For You" tabs cover the top
+  0-12% (about 230 px); the button rail (avatar, follow, like, comment, save, share) covers x 84%-100% from y 50% to
+  91%; the username and caption start at y 87% (left 75% of the width) and the sound line sits at 96-98%. On tall
+  phones the preview crops about 5% off each side.
+- Instagram Reels (desktop can't show it: the desktop player puts caption and buttons BESIDE the video; only a mute
+  button sits on it, bottom-right). Meta's published Reels margins: top 14% (about 270 px), bottom 35% (672 px),
+  sides 6% (about 65 px), right rail about 120-130 px.
+- YouTube Shorts (not measured; Google's published vertical-video margins, which Shorts uses): top 15% (288 px),
+  bottom 35% (672 px), left 48 px, right 192 px (about 18%: like, dislike, comment, share, remix).
+- Where the Dec 11 template fell outside the box (measured on the Kaliningrad video): the Wire Room logo/date header
+  (y 9-11%) is under every app's top bar (branding only, acceptable); the timeline title starts at y 14% (edge of
+  Instagram/YouTube's top bar); timeline step text and the hook subtitle run to y 72-74%, so the last 2-3 lines and
+  the source line fall in Instagram/YouTube's bottom 35%; the end card's wireroom.onrender.com pill (y 75-79%) is
+  hidden on Instagram and YouTube; the end-card map panel reaches x 93%, under the TikTok/YouTube button rails.
+  Fix in video/render.py: end each text block by y 65%, keep text right edges at or before x 82%, and move the link
+  pill above y 65%.
+
 ## Wire Room (always first)
+0. Dec 11: Chrome was signed OUT of Wire Room (Community showed "Sign in with Google"). The correct Google account is
+   dc.edwardp@gmail.com (Jango Fett, @jangofett); the account chooser lists four accounts. Jango okayed that sign-in
+   live on Dec 11. Unattended runs still follow his rule: logged out = don't sign in, use the Mailbox fallback below
+   and tell him. A fresh load shows an "Early access" welcome dialog: click "Enter the Wire Room".
 1. Open https://wireroom.onrender.com/ in a new tab (this also wakes the free backend so link cards get the map picture).
 2. Duplicate check: Feeds -> Community. If today's story is already there, don't post; use that post's id.
 3. javascript_tool: paste the full contents of `<D>/out/inject.js` (backs up Jango's drawing and loads today's). Reload.
 4. Feeds (bottom right) -> Community tab -> New post -> Map. The form says "Your map: N markers, 1 note, M sources" (check it).
    Title = story.post.title; Caption = story.post.caption; Countries: form_input the "+ Add a country" select (only listed countries).
+   The country select only offers ~28 countries (no Lithuania on Dec 11); add only the listed ones. Typing into Title
+   and Caption with computer `type` works; confirm both with javascript_tool (input/textarea `.value`) against story.json.
+   inject.js integrity: compare a SHA-256 of `localStorage['wireroom-annotations-v2']` in the page to the file's (return
+   true/false, since hex/base64 results get blocked).
 5. Publish. The tab URL becomes `?post=<id>` (tabs_context shows it). Share link: https://wireroom.onrender.com/p/<id>
 - Deleting a duplicate: the Delete button uses window.confirm. First run
   `window.__c=window.confirm; window.confirm=(m)=>{window.confirm=window.__c; return /Delete this post/.test(m)}` then click Delete.
@@ -41,30 +81,54 @@ General
 - Click the Title field, type `discord_title.txt`. A long title wraps to two lines and pushes the message box down:
   click the box ("Enter a message..."), confirm activeElement aria-label is "Enter a message...", paste `discord.txt`.
 - Click Post. Scroll the opened thread: the Wire Room map card should appear under the link (backend may take ~1 min to wake).
+- Dec 11: worked. Ctrl+A then Delete clears only the message box (not the title). The tab URL becomes
+  `.../<forum id>/threads/<thread id>`; the thread link is https://discord.com/channels/<server id>/<thread id>.
 - Format: What happened (sourced) / My take (opinion, labeled) / What I'm watching (2-3 bullets) / Sources (<links>) / map link.
 
-## TikTok (untested as of Dec 9: go slowly, screenshot each step)
-- https://www.tiktok.com/tiktokstudio/upload (or https://www.tiktok.com/upload). Find the `input[type=file]` -> file_upload
-  (origin https://www.tiktok.com). Wait for the upload to finish (progress shows 100%/"Uploaded").
-- Caption box (Description, a rich text editor) is pre-filled with the file name: select all (ctrl+a) and delete, then paste `tiktok.txt`.
-  Hashtags pasted as text are fine.
-- Leave defaults (Everyone can view; comments on). Click Post. If TikTok asks to confirm content checks, wait for them.
+## TikTok (worked Dec 11, account @wireroomtt)
+- https://www.tiktok.com/tiktokstudio/upload. `find` "file input" gives a hidden file-input ref -> file_upload
+  (origin https://www.tiktok.com). It shows "Uploaded (3.41MB)" within a few seconds.
+- A modal "Turn on automatic content checks?" appears. That is an ACCOUNT SETTING: click Cancel (no settings changes).
+  Then a "New editing features added" tip: click "Got it".
+- Description (`find` "Description" -> a combobox, contenteditable, aria-label is null) is pre-filled with the file
+  name: click it, ctrl+a, Delete, then synthetic-paste `tiktok.txt`. Hashtags pasted as text count (5 detected). A
+  hashtag suggestion list pops open after the paste: press Escape, never pick a suggestion.
+- Leave defaults (When to post: Now; Everyone; the per-post Music copyright / Content check toggles stay off). Scroll to
+  the bottom and click Post. It redirects to tiktokstudio/content.
+- The new video is the first row, marked "Content under review" with privacy "Only me" while TikTok reviews it. Don't
+  change the privacy. Link: `document.querySelector('a[href*="/video/"]')` ->
+  https://www.tiktok.com/@wireroomtt/video/<id>.
 - If an "auto-generated sound"/"Add sound" prompt appears, keep the original audio (our soundtrack is the audio).
 
-## Instagram (untested as of Dec 9)
-- https://www.instagram.com/ -> Create (+) -> Post. Find `input[type=file]` -> file_upload (origin https://www.instagram.com).
-- Crop step: pick the original/9:16 ratio (not square). Next -> (filters) Next.
-- Caption box ("Write a caption..."): paste `instagram.txt` (max 5 hashtags). Share. Videos post as Reels.
+## Instagram (worked Dec 11, account wireroomig)
+- https://www.instagram.com/ -> the sidebar "New post / Create" link opens "Create new post" directly. `find` the
+  hidden file input in that dialog -> file_upload (origin https://www.instagram.com).
+- A notice "Video posts are now shared as reels" appears: click OK (information only).
+- Crop step DEFAULTS TO SQUARE (1:1), which cuts the top and bottom of our video. Click the crop icon (bottom-left of
+  the preview) -> "Original". Check the preview shows the whole 9:16 frame (logo header to bottom). Next.
+- Edit step (cover photo, trim): leave as is. Next.
+- Caption box (aria-label "Add a caption...", contenteditable): click, synthetic-paste `instagram.txt` (max 5 hashtags);
+  the counter shows /2,200. Share. "Sharing" took about 40 s, then "Your reel has been shared" -> Done.
+- Link: open https://www.instagram.com/wireroomig/reels/ ; the first `a[href*="/reel/"]` is the new one
+  (check its page mentions the story). Link form: https://www.instagram.com/reel/<code>/
 
-## YouTube Shorts (untested as of Dec 9)
-- https://studio.youtube.com -> Create -> Upload videos. Find `input[type=file]` -> file_upload (origin https://studio.youtube.com).
-- Title box: select all, type `youtube_title.txt` (<= 100 chars). Description box: paste `youtube.txt`.
-- Audience: "No, it's not made for kids". Next (Video elements) -> Next (Checks: wait) -> Visibility: Public -> Publish.
-- Vertical and under 3 minutes, so it becomes a Short automatically. Record the video link from the final dialog.
+## YouTube Shorts (worked Dec 11, channel Wire Room)
+- https://studio.youtube.com. A "Welcome to YouTube Studio" splash may show: click Continue. Then the upload icon
+  (top right) or Create -> Upload videos. `find` the hidden file input -> file_upload (origin https://studio.youtube.com).
+- Title box: click, ctrl+a, type `youtube_title.txt` (<= 100 chars; the counter shows /100). Description box: click,
+  synthetic-paste `youtube.txt`. Don't click "Add all" on the suggested hashtags.
+- The Shorts link appears in the Details panel right after upload (`a[href*="/shorts/"]`).
+- Audience: "No, it's not made for kids". Next (Video elements) -> Next (Initial check: copyright + Community
+  Guidelines, about 3 min on Dec 11; post other platforms meanwhile) -> Visibility: Public -> Publish.
+- Vertical and under 3 minutes, so it becomes a Short automatically. The "Video published" dialog shows the link.
 
-## X (@WireRoomHQ) (worked Dec 8)
-- https://x.com/compose/post. In the dialog find the `input[type=file]` -> file_upload (origin https://x.com).
-- Click the text box, type or paste `x.txt`. Wait for the video to finish processing, then Post.
+## X (@WireRoomHQ) (worked Dec 8 and Dec 11)
+- https://x.com/compose/post. The page has TWO "Post text" boxes and two file inputs (the dialog's and the home
+  timeline's). Use the ones inside `[role=dialog]` (the first refs `find` returns; confirm with
+  `document.activeElement.closest('[role=dialog]')`). file_upload (origin https://x.com).
+- Click the text box, synthetic-paste `x.txt`. The ring counter shows characters left (13 on Dec 11). Wait until the
+  dialog has a `video` and no upload %, then click Post BY REF (find "Post button" -> the one labelled "... characters
+  remaining"). A coordinate click missed on Dec 11; the profile showed nothing, and the ref click then posted once.
 - Get the post id from the profile (https://x.com/WireRoomHQ) via javascript_tool (first article's status link id).
 
 ## Bluesky (worked Dec 8 with a workaround)
@@ -77,6 +141,10 @@ General
   2. Click "Add media". Then find the input with `[data-wr]` (find "file input") and file_upload to it (origin https://bsky.app).
   3. Restore: `HTMLInputElement.prototype.click=window.__ic; HTMLInputElement.prototype.showPicker=window.__sp; EventTarget.prototype.dispatchEvent=window.__de;`
   4. Type/paste `bluesky.txt` (<= 300 chars), wait for the video to process, Post.
+- Dec 11: steps 1-3 worked again ("Compose new post" -> "Add media to post"; exactly one file input, moved to <body>
+  with data-wr; upload accepted; "Processing video..." showed, counter 300). Chrome then disconnected before the
+  text was added, so Bluesky was NOT posted that day. Untested so far: whether Bluesky's counter counts our long link
+  in full or shortened. Keep bluesky.txt <= 300 counting the full link (captions.py does).
 
 ## Mailbox (only when Chrome is unreachable)
 - `git clone -b drawings https://github.com/wireroomapp/wireroom /home/claude/drawings` (or pull), copy `<D>/out/mailbox.json`
