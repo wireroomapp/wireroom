@@ -1,0 +1,455 @@
+{
+ "slug": "ukraine-bus-truce",
+ "date": "2026-12-12",
+ "notes": [
+  "Coordinates: Zaporizhzhia marker at the Oleksandrivskyi District, Zaporizhzhia, 47.825N 35.16667E (Wikipedia 'Oleksandrivskyi District, Zaporizhzhia'; GeoNames 687052 gives 47.82199N 35.17040E), where officials say the minibus was hit. The city bus's location was not reported by any outlet we trust (one aggregator said a Dnipro bridge; not used), so the marker stands for both attacks in the city. Kyiv marker 50.4554N 30.5098E is 32 Velyka Zhytomyrska St (aroundus.com); Kyiv Post says the blast was on Velyka Zhytomyrska Street but the exact spot isn't published, so it is approximate. Kremlin 55.752121N 37.617664E (latlong.net 'The Moscow Kremlin').",
+  "Death toll moved all day: Interfax/AP/Guardian 20 on the city bus (11 then 13 then 16 wounded); minibus 5 dead, 7 wounded (Kyiv Post, Semikin) then 6 dead, 17 wounded (Kyiv Post/Kyiv Independent); Reuters 'at least 25'; Kyiv Independent/Kyiv Post 26; Dec 12: 27 killed, 50 injured (NV citing the State Emergency Service; Anadolu 'authorities said Saturday'). We use 20 for the city bus, 'at least 5' for the minibus and 'at least 27' for the total, attributed to officials.",
+  "Weapon on the city bus is disputed: AP says a missile; Ukraine's National Police (via Kyiv Post) say a drone; Reuters/Guardian/UPI don't say. We write 'a strike'. The minibus: a Russian drone (Semikin, via Kyiv Post; Anadolu).",
+  "Times of day differ by outlet (minibus 'morning' KI/NV vs 'middle of the day' Kyiv Post; city bus 'afternoon' HNGN vs 'evening' NV). We only use Kyiv Post's 'hours later' and Reuters' bus strikes 'hours after' the car bomb.",
+  "Car-bomb victims are named by law-enforcement sources (Reuters, AP, Guardian via Irish Examiner, RBC-Ukraine via Kyiv Post), not officially; we say 'a law-enforcement source says'. The suspect's route (into Poland, then through Belarus) is Zelensky's statement (Reuters, Türkiye Today, TVP World); no Polish comment found.",
+  "Truce: AP: according to Trump, Putin agreed to suspend fighting Dec 31-Jan 2 and Jan 6-8; Kyiv Post quotes Ushakov with the same dates; Reuters: the Kremlin said Putin proposed it and Trump agreed; Zelensky says Ukraine supports it and also proposes Dec 24-26 (Kyiv Post).",
+  "Theme: 'tension' (dark ambient) chosen instead of auto ('frontline' drums on Dec 12) because the story is about civilian deaths.",
+  "QC 1 (FAIL: 2 blockers, 3 fixes, 6 nits). Fixed: Discord no longer credits the Dec 24-26 idea to Zelensky (AP: 'also being discussed'; Trump says the US asked for it); Wire Room caption puts the truce on Dec 11 before the Dec 12 toll; Reuters pinned on the note (Russia's non-comment/denial); Kyiv Independent pin dropped (live headline now 27/50, cached copy 26/33, could not confirm). Nits applied: city-bus step says 'regional officials say' (caption: acting regional governor Semikin); Discord 'city bus strike'; hook and YouTube title attribute the 27 to officials; europe-base RUSSIA label moved into frame. Not applied: minibus 'at least 5' kept (Anadolu/AFP still 5, Semikin later 6; 'at least 5' true for both); Donetsk base-map label under the Zaporizhzhia label (geography; our label sits on top with a halo).",
+  "QC 2 (FAIL: 2 fixes, 5 nits): the hook note 'Here's how Dec 11 unfolded' plus the step order implied the car bomb came before the minibus strike, which the sources don't establish (SES/PM: minibus in the morning; KI: car bomb shortly before noon; Reuters: bus strikes 'hours after' the car bomb). Discord had two raw source URLs besides the map link. Per the runbook a factual issue at check 2 = HOLD: nothing posted. Fixes applied to the package for Jango (not re-checked by a third agent): hook note 'Here's Dec 11 in Ukraine, place by place.'; Discord sources as outlet names only; minibus 'at least 6' (Kyiv Post 92766, Semikin); closing 'bus-strike toll' with only the Zaporizhzhia marker; Dec 24-26 attributed to Zelensky via AP; Kremlin marker pins AP instead of UPI (UPI's headline says 20 across both buses)."
+ ],
+ "post": {
+  "title": "Dec 11 in Ukraine: a Kyiv car bomb, deadly bus strikes, then a holiday truce plan",
+  "caption": "On Dec 11 a car bomb killed four people in central Kyiv; a law-enforcement source told Reuters a brigadier general was among them. In Zaporizhzhia, officials say a Russian drone hit a minibus, and hours later a strike on a city bus killed 20. Zelensky called the city bus strike deliberate. Also on Dec 11, Trump said Putin agreed to pause fighting Dec 31-Jan 2 and Jan 6-8, and Zelensky said Ukraine supports a truce. By Dec 12, officials put the toll from both bus attacks at 27. Russia has not commented on the attacks and denies targeting civilians. Tap any marker for the sources.",
+  "countries": [
+   "Ukraine",
+   "Russia"
+  ]
+ },
+ "places": {
+  "KYIV": [
+   30.5098,
+   50.4554
+  ],
+  "ZAP": [
+   35.16667,
+   47.825
+  ],
+  "KREMLIN": [
+   37.617664,
+   55.752121
+  ],
+  "OVERVIEW": [
+   29.32,
+   53.18
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters": {
+    "url": "https://www.westhawaiitoday.com/2026/12/12/nation-world-news/kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-strikes/",
+    "headline": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
+    "source": "Reuters, via West Hawaii Today",
+    "date": "Dec 12, 2026"
+   },
+   "ap": {
+    "url": "https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+    "headline": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+    "source": "AP, via KSAT",
+    "date": "Dec 11, 2026"
+   },
+   "kp_suspect": {
+    "url": "https://www.kyivpost.com/post/92728",
+    "headline": "Kyiv Car Blast Suspect Identified as Retired Serviceman With Russia Ties",
+    "source": "Kyiv Post",
+    "date": "Dec 11, 2026"
+   },
+   "tt_suspect": {
+    "url": "https://www.turkiyetoday.com/world/kyiv-car-bombing-suspect-fled-via-poland-and-belarus-zelenskyy-says-3234350",
+    "headline": "Kyiv car bombing suspect fled via Poland and Belarus, Zelenskyy says",
+    "source": "Türkiye Today",
+    "date": "Dec 12, 2026"
+   },
+   "tvp": {
+    "url": "https://tvpworld.com/97008427/kyiv-car-bombing-suspect-escaped-through-poland-and-belarus",
+    "headline": "Deadly Kyiv car bombing suspect fled through Poland and Belarus, Zelenskyy says",
+    "source": "TVP World",
+    "date": "Dec 12, 2026"
+   },
+   "kp_toll": {
+    "url": "https://www.kyivpost.com/post/92766",
+    "headline": "Russia Kills 26 in Bus Strikes Hours Before Putin Agrees to Holiday Ceasefires",
+    "source": "Kyiv Post",
+    "date": "Dec 12, 2026"
+   },
+   "interfax": {
+    "url": "https://en.interfax.com.ua/news/general/1251048.html",
+    "headline": "Russian forces strike bus in Zaporizhia, killing 20 and injuring 11 – regional governor",
+    "source": "Interfax-Ukraine",
+    "date": "Dec 11, 2026"
+   },
+   "nv27": {
+    "url": "https://english.nv.ua/russian-war/death-toll-from-russian-strikes-on-zaporizhzhia-minibus-and-bus-rises-50667487.html",
+    "headline": "Child among 27 killed in Russian strikes on public transport in Zaporizhzhya",
+    "source": "NV (The New Voice of Ukraine)",
+    "date": "Dec 12, 2026"
+   },
+   "aa27": {
+    "url": "https://www.anews.com.tr/europe/2026/12/12/death-toll-from-russian-strikes-on-buses-in-ukraines-zaporizhzhia-rises-to-27",
+    "headline": "Death toll from Russian strikes on buses in Ukraine's Zaporizhzhia rises to 27",
+    "source": "Anadolu Agency, via A News",
+    "date": "Dec 12, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "KYIV",
+    "color": "red",
+    "label": "Kyiv: car bomb kills 4",
+    "pins": [
+     "reuters",
+     "ap",
+     "kp_suspect",
+     "tvp"
+    ]
+   },
+   {
+    "place": "ZAP",
+    "color": "red",
+    "label": "Zaporizhzhia: 2 buses hit",
+    "pins": [
+     "nv27",
+     "aa27",
+     "kp_toll",
+     "interfax"
+    ]
+   },
+   {
+    "place": "KREMLIN",
+    "color": "blue",
+    "label": "Kremlin: truce plan",
+    "pins": [
+     "kp_toll",
+     "ap",
+     "reuters"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): The same day as the bus strikes, Trump said Putin agreed to pause fighting Dec 31-Jan 2 and Jan 6-8; Zelensky says Ukraine supports a truce. Zelensky says the Kyiv car-bomb suspect crossed into Poland and was taken through Belarus. Russia has not commented on the attacks and denies targeting civilians.",
+    "pins": [
+     "ap",
+     "kp_toll",
+     "tt_suspect",
+     "reuters"
+    ]
+   }
+  ],
+  "view": [
+   35.57,
+   51.12,
+   4.3
+  ],
+  "tap": "ZAP"
+ },
+ "video": {
+  "date": "DEC 11, 2026",
+  "theme": "tension",
+  "bases": {
+   "europe": {
+    "bounds": [
+     8.0,
+     50.0,
+     38.0,
+     62.0
+    ],
+    "scale": 110,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UKRAINE",
+      31.5,
+      49.0,
+      34,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      36.0,
+      55.5,
+      36,
+      "country"
+     ],
+     [
+      "POLAND",
+      19.3,
+      52.0,
+      30,
+      "country"
+     ],
+     [
+      "Black Sea",
+      34.0,
+      43.3,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "ukraine": {
+    "bounds": [
+     21.0,
+     46.0,
+     42.0,
+     57.0
+    ],
+    "scale": 230,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "UKRAINE",
+      30.0,
+      48.6,
+      34,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      38.6,
+      51.2,
+      32,
+      "country"
+     ],
+     [
+      "BELARUS",
+      28.0,
+      52.6,
+      28,
+      "country"
+     ],
+     [
+      "Black Sea",
+      32.0,
+      45.2,
+      30,
+      "sea"
+     ],
+     [
+      "Sea of Azov",
+      36.8,
+      46.25,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "europe",
+    [
+     26.0,
+     50.5,
+     30.0
+    ]
+   ],
+   "to": [
+    "ukraine",
+    [
+     33.5,
+     49.84,
+     14.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "ZAP",
+     "color": "red",
+     "label": "Zaporizhzhia",
+     "label_on": "ukraine",
+     "at": 0.2
+    },
+    {
+     "place": "KYIV",
+     "color": "red",
+     "label": "Kyiv",
+     "label_on": "ukraine",
+     "at": 0.6
+    }
+   ],
+   "title": "Strikes on 2 buses kill at least 27, officials say. Same day: a truce plan.",
+   "sub": "Plus a car bomb in Kyiv. One day in Ukraine.",
+   "note": "Here's Dec 11 in Ukraine, place by place."
+  },
+  "timeline": {
+   "title": "DEC 11 IN UKRAINE",
+   "sub": "Kyiv · Zaporizhzhia · the truce plan",
+   "base": "ukraine",
+   "view": [
+    33.5,
+    49.84,
+    14.0
+   ],
+   "step_duration": 5.2,
+   "steps": [
+    {
+     "chip": "DEC 11 · KYIV",
+     "color": "red",
+     "duration": 6.0,
+     "text": "A car bomb kills four in central Kyiv. A law-enforcement source says a general was among them.",
+     "source": "Reuters · AP",
+     "show": [
+      {
+       "place": "KYIV",
+       "color": "red",
+       "label": "Kyiv: car bomb"
+      }
+     ]
+    },
+    {
+     "chip": "ZAPORIZHZHIA · FIRST BUS",
+     "color": "orange",
+     "text": "A Russian drone hits a minibus in Zaporizhzhia, officials say. At least 6 killed.",
+     "source": "Kyiv Post",
+     "show": [
+      {
+       "place": "ZAP",
+       "color": "orange",
+       "label": "Minibus hit"
+      }
+     ]
+    },
+    {
+     "chip": "HOURS LATER · CITY BUS",
+     "color": "red",
+     "text": "A strike on a city bus in Zaporizhzhia kills 20, regional officials say.",
+     "source": "Interfax-Ukraine · Kyiv Post",
+     "show": [
+      {
+       "place": "ZAP",
+       "color": "red",
+       "label": "City bus: 20 killed"
+      }
+     ]
+    },
+    {
+     "chip": "ZELENSKY",
+     "color": "red",
+     "text": "Zelensky calls the strike deliberate. He says more strikes hit nearby as rescuers worked.",
+     "source": "AP · Kyiv Post",
+     "show": [
+      {
+       "place": "ZAP",
+       "color": "red",
+       "label": "Zaporizhzhia"
+      }
+     ]
+    },
+    {
+     "chip": "SAME DAY · TRUCE PLAN",
+     "color": "blue",
+     "duration": 6.0,
+     "text": "Trump says Putin agreed to pause fighting Dec 31–Jan 2 and Jan 6–8. Zelensky backs a truce.",
+     "source": "AP · Reuters",
+     "show": []
+    },
+    {
+     "chip": "THE CAR-BOMB SUSPECT",
+     "color": "orange",
+     "text": "Zelensky says the suspect crossed into Poland and was then taken through Belarus.",
+     "source": "Reuters · Türkiye Today",
+     "show": [
+      {
+       "place": "KYIV",
+       "color": "orange",
+       "label": "Kyiv"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.4,
+   "chip": "DEC 12 · THE TOLL",
+   "color": "red",
+   "text": "The bus-strike toll is now 27, officials say. The region mourns on Dec 12.",
+   "note": "Russia has not commented. It denies targeting civilians.",
+   "source": "NV · Anadolu · Kyiv Post · Reuters",
+   "show": [
+    {
+     "place": "ZAP",
+     "color": "red"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    540,
+    1000,
+    1090
+   ],
+   "focus_b": [
+    541,
+    1370,
+    900
+   ],
+   "title_a": "A car bomb, two bus strikes and a truce plan, on one map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "Strikes on two buses in Zaporizhzhia on Dec 11 killed at least 27, officials say. That same day, a holiday truce plan was announced.",
+  "timeline": [
+   "Dec 11: a car bomb kills four in central Kyiv. A law-enforcement source names Brig. Gen. Serhii Sirchenko among them (Reuters, AP)",
+   "Dec 11: a Russian drone hits a minibus in Zaporizhzhia's Oleksandrivskyi district, officials say. At least 6 killed (Kyiv Post)",
+   "Hours later: a strike on a city bus in Zaporizhzhia kills 20, acting regional governor Mykhailo Semikin says (Interfax-Ukraine, Kyiv Post)",
+   "Zelensky calls the city bus strike deliberate and says more strikes hit nearby as rescuers worked (AP, Kyiv Post)",
+   "Same day: Trump says Putin agreed to pause fighting Dec 31-Jan 2 and Jan 6-8. Zelensky says Ukraine supports a truce (AP, Reuters)",
+   "Zelensky says the car-bomb suspect, a military retiree with ties to Russia, crossed into Poland and was then taken through Belarus (Reuters, Türkiye Today)",
+   "Dec 12: officials say the toll from the two bus strikes has risen to 27 (NV, Anadolu)"
+  ],
+  "closing": "Russia has not commented on the attacks; it denies targeting civilians (Reuters).",
+  "youtube_title": "Strikes on two buses kill at least 27 in Ukraine, officials say. Same day: a holiday truce plan",
+  "x": "On Dec 11, strikes on two buses in Zaporizhzhia killed at least 27, Ukrainian officials say. A car bomb in Kyiv killed four.\n\nThe same day, Trump said Putin agreed to holiday truces: Dec 31-Jan 2 and Jan 6-8.\n\nOne day in Ukraine, mapped:\n{LINK}",
+  "bluesky": "Dec 11 in Ukraine: strikes on two buses in Zaporizhzhia killed at least 27, officials say, and a car bomb in Kyiv killed four.\n\nThe same day, Trump said Putin agreed to holiday truces: Dec 31-Jan 2 and Jan 6-8.\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Ukraine",
+    "#Zaporizhzhia",
+    "#Kyiv",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Ukraine",
+    "#Zaporizhzhia",
+    "#Kyiv",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Ukraine",
+    "#Zaporizhzhia",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Ukraine"
+   ],
+   "bluesky": []
+  },
+  "sources": [
+   "https://www.westhawaiitoday.com/2026/12/12/nation-world-news/kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-strikes/",
+   "https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+   "https://www.kyivpost.com/post/92766",
+   "https://english.nv.ua/russian-war/death-toll-from-russian-strikes-on-zaporizhzhia-minibus-and-bus-rises-50667487.html"
+  ]
+ },
+ "discord": {
+  "title": "Ukraine · Dec 11: a Kyiv car bomb, deadly bus strikes, then a holiday truce plan",
+  "body": "**What happened**\n- A car bomb killed four people in central Kyiv. A law-enforcement source told Reuters that Brig. Gen. Serhii Sirchenko was among them. The SBU called it a terrorist attack and blamed Russia.\n- In Zaporizhzhia, officials say a Russian drone hit a minibus (at least 6 killed). Hours later a strike on a city bus killed 20 (Kyiv Post). By Dec 12 officials put the toll at 27 (NV, Anadolu).\n- Zelensky called the city bus strike deliberate and said more strikes hit nearby as rescuers worked.\n- The same day Trump said Putin agreed to pause fighting Dec 31-Jan 2 and Jan 6-8, plus a 1,702-for-1,702 prisoner swap (AP). Zelensky said Ukraine supports a truce and that a Dec 24-26 pause was also being discussed (AP).\n- Zelensky says the bombing suspect, a military retiree with ties to Russia, crossed into Poland and was taken through Belarus.\n- Russia has not commented on the attacks and denies targeting civilians (Reuters).\n\n**My take** (opinion)\nThe truce dates are real news, but Dec 11 shows the gap between the phone calls and the war. A pause that starts in under three weeks did nothing for the people on those buses. Two short windows are a test, not a peace deal. If they hold, and the swap happens, that would say more than any call.\n\n**What I'm watching**\n- Whether the Dec 31-Jan 2 pause is observed along the front\n- Whether a Dec 24-26 pause is added\n- Any Polish account of the suspect's border crossing\n\n**Sources**\nReuters, AP, Kyiv Post, Interfax-Ukraine, NV, Anadolu (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
