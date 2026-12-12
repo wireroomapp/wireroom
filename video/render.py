@@ -14,9 +14,17 @@ import json, math, sys, subprocess, os, pathlib
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-MAP_Y, MAP_H = 240, 760
-TEXT_Y = 1035
-MAXW = 840
+# Platform-safe area (PLATFORMS.md "Where each app covers the video", Dec 11): TikTok, Instagram and YouTube cover
+# the top ~15%, the bottom ~35% and, from ~45% down, a button rail on the right. All text stays inside it:
+#   y SAFE_TOP..SAFE_BOTTOM; x SAFE_LEFT..SAFE_RIGHT_UPPER above RAIL_TOP, SAFE_LEFT..SAFE_RIGHT_LOWER below it.
+SAFE_TOP, SAFE_BOTTOM, SAFE_LEFT = 288, 1248, 65
+SAFE_RIGHT_UPPER, SAFE_RIGHT_LOWER, RAIL_TOP = 1015, 885, 864
+MAP_Y, MAP_H = 270, 620
+TEXT_X, TEXT_Y = 72, 902
+MAXW = SAFE_RIGHT_LOWER - TEXT_X - 8
+WARN = {}           # scene -> problems found while drawing (printed by `stills`, which then exits 3)
+SCENE = [""]        # name of the scene being drawn
+def warn(msg): WARN.setdefault(SCENE[0], set()).add(msg)
 FONT_DIR = "/usr/share/fonts/opentype/inter/"
 DATA = pathlib.Path(os.environ.get("WR_DATA", str(pathlib.Path.home() / "wr-data")))
 def F(name, size): return ImageFont.truetype(FONT_DIR + name, size)
@@ -159,7 +167,8 @@ def labels(panel, base_name, box, alpha=1.0):
         for i, ln in enumerate(s.split("\n")):
             tw = d.textlength(ln, font=f); d.text((x - tw / 2, y + i * size * 1.2), ln, font=f, fill=col)
 
-def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", pulse=True, hollow=False, dy=0, dim=1.0):
+HEADER_H = 162      # the timeline header covers the top of the map panel
+def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", pulse=True, hollow=False, dy=0, dim=1.0, check_top=None):
     a = fade(t, t_on, 0.3) * dim
     if a <= 0: return
     d = ImageDraw.Draw(panel, "RGBA"); x, y = to_panel(base, lon, lat, box)
@@ -172,7 +181,11 @@ def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", puls
         f = F("Inter-Bold.otf", 34); lines = label.split("\n")
         tw = max(d.textlength(l, font=f) for l in lines); bh = 46 * len(lines) + 18
         bx = x - tw - 64 if side == "left" else x + 34; by = y - bh / 2 + dy
-        bx = max(12, min(W - tw - 44, bx))
+        right = SAFE_RIGHT_LOWER if MAP_Y + by + bh > RAIL_TOP else SAFE_RIGHT_UPPER
+        bx = max(SAFE_LEFT, min(right - tw - 32, bx))
+        if check_top is not None and (by < check_top or by + bh > MAP_H - 24 or y < check_top or y > MAP_H - 30):
+            where = "under the timeline header" if (by < check_top or y < check_top) else "cut by the map's bottom edge"
+            warn(f"marker label \"{label.replace(chr(10), ' ')}\" is {where}: change the view or the marker's \"dy\"")
         d.rounded_rectangle((bx, by, bx + tw + 32, by + bh), radius=12, fill=(8, 12, 20, int(225 * a)), outline=color + (int(255 * a),), width=3)
         for i, l in enumerate(lines): d.text((bx + 16, by + 10 + i * 46), l, font=f, fill=WHITE + (int(255 * a),))
 
@@ -227,34 +240,57 @@ def compose(map_img, dim=0.0):
         od.line((0, MAP_Y + i, W, MAP_Y + i), fill=BG + (a,)); od.line((0, MAP_Y + MAP_H - 1 - i, W, MAP_Y + MAP_H - 1 - i), fill=BG + (a,))
     frame.paste(ov, (0, 0), ov); return frame
 
-def fit_size(text, font, sizes, max_lines):
-    meas = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    for s in sizes:
-        if len(wrap(meas, text, F(font, s), MAXW)) <= max_lines: return s
-    return sizes[-1]
-
-def overlay_text(frame, items, t):
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cursor = TEXT_Y
+_MEAS = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+def _layout(items, scale):
+    """Positions of the text items at a font scale; returns ([(item, y, font, lines)], bottom y, right x)."""
+    out = []; cursor = TEXT_Y; right = 0
     for it in items:
-        if "gap" in it: it = dict(it, y=cursor + it["gap"])
-        a = fade(t, it.get("at", 0), 0.35)
+        y = cursor + it["gap"] if "gap" in it else it["y"]
         if it.get("kind") == "chip":
-            cursor = it["y"] + it["size"] + 26
-            if a > 0:
-                d = ImageDraw.Draw(layer); f = F("Inter-Bold.otf", it["size"]); tw = d.textlength(it["text"], font=f)
-                d.rounded_rectangle((it["x"], it["y"], it["x"] + tw + 36, it["y"] + it["size"] + 26), radius=10, fill=it["color"] + (int(255 * a),))
-                d.text((it["x"] + 18, it["y"] + 10), it["text"], font=f, fill=(8, 12, 20, int(255 * a)))
-            continue
-        f_ = F(it["font"], it["size"]); meas = ImageDraw.Draw(layer)
-        cursor = it["y"] + len(wrap(meas, it["text"], f_, it.get("maxw", MAXW))) * f_.size * 1.16
-        if a > 0: text_block(layer, it["x"], it["y"], it["text"], f_, it["color"], a, it.get("maxw", MAXW))
+            f = F("Inter-Bold.otf", it["size"]); cursor = y + it["size"] + 26
+            right = max(right, it["x"] + _MEAS.textlength(it["text"], font=f) + 36); out.append((it, y, f, None)); continue
+        f = F(it["font"], max(24, round(it["size"] * scale))); lines = wrap(_MEAS, it["text"], f, it.get("maxw", MAXW))
+        right = max([right] + [it["x"] + _MEAS.textlength(l, font=f) for l in lines])
+        cursor = y + len(lines) * f.size * 1.16; out.append((it, y, f, lines))
+    return out, cursor, right
+
+_fit = {}
+def overlay_text(frame, items, t):
+    """Draw the scene's text, shrinking the fonts (down to 77%) until it ends inside the platform-safe area."""
+    key = json.dumps([[it.get(k) for k in ("text", "font", "size", "x", "y", "gap", "kind", "maxw")] for it in items])
+    if key not in _fit:
+        for scale in (1.0, 0.94, 0.88, 0.82, 0.77):
+            lay, bottom, right = _layout(items, scale)
+            if bottom <= SAFE_BOTTOM: break
+        if bottom > SAFE_BOTTOM:
+            warn(f"text ends at y={bottom:.0f}, below the safe area (y {SAFE_BOTTOM}): shorten it")
+        if right > SAFE_RIGHT_LOWER: warn(f"text reaches x={right:.0f}, under the button rail (x {SAFE_RIGHT_LOWER})")
+        _fit[key] = lay
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
+    for it, y, f, lines in _fit[key]:
+        a = fade(t, it.get("at", 0), 0.35)
+        if a <= 0: continue
+        if it.get("kind") == "chip":
+            tw = d.textlength(it["text"], font=f)
+            d.rounded_rectangle((it["x"], y, it["x"] + tw + 36, y + it["size"] + 26), radius=10, fill=it["color"] + (int(255 * a),))
+            d.text((it["x"] + 18, y + 10), it["text"], font=f, fill=(8, 12, 20, int(255 * a)))
+        else:
+            for i, ln in enumerate(lines): d.text((it["x"], y + i * f.size * 1.16), ln, font=f, fill=it["color"] + (int(255 * a),))
     frame.paste(layer, (0, 0), layer); return frame
 
-def draw_marks(m, base, box, t, show, t_on=0.3, dim=1.0, labels_on=True):
+def read_check(name, text, shown_at, dur):
+    """Jango's rule: text stays on screen long enough to read at about 3 words per second."""
+    need = shown_at + len(text.split()) / 3.0
+    if need > dur + 0.05:
+        warn(f"{len(text.split())} words need {need:.1f} s on screen at 3 words/s; the scene is {dur:.1f} s: "
+             f"cut to ~{int(max(1, dur - shown_at) * 3)} words or set this scene's \"duration\" (keep the video <= 58 s)")
+
+def draw_marks(m, base, box, t, show, t_on=0.3, dim=1.0, labels_on=True, check_top=None):
     for s in show:
         lon, lat = place(s["place"])
         marker(m, base, box, lon, lat, C(s.get("color", "red")), s.get("label") if labels_on else None, s.get("at", t_on), t,
-               side=s.get("side", "right"), pulse=s.get("pulse", True), hollow=s.get("hollow", False), dy=s.get("dy", 0), dim=dim)
+               side=s.get("side", "right"), pulse=s.get("pulse", True), hollow=s.get("hollow", False), dy=s.get("dy", 0), dim=dim,
+               check_top=check_top)
 
 def draw_extras(m, base, box, t, spec, default_on=0.3):
     for ln in spec.get("lines", []):
@@ -275,9 +311,9 @@ def s_hook(t):
         lon, lat = place(s["place"])
         marker(m, base, box, lon, lat, C(s.get("color", "red")), lab, s.get("at", 0.2), t, side=s.get("side", "right"), dy=s.get("dy", 0))
     fr = compose(m); brand(fr)
-    items = [{"text": HK["title"], "font": "Inter-ExtraBold.otf", "size": HK.get("title_size", 70), "color": WHITE, "x": 60, "y": TEXT_Y + 20, "at": -1}]
-    if HK.get("sub"): items.append({"text": HK["sub"], "font": "Inter-SemiBold.otf", "size": 44, "color": ORANGE, "x": 60, "gap": 24, "at": HK.get("sub_at", 1.0)})
-    if HK.get("note"): items.append({"text": HK["note"], "font": "Inter-Medium.otf", "size": 38, "color": MUTED, "x": 60, "gap": 20, "at": HK.get("note_at", 2.4)})
+    items = [{"text": HK["title"], "font": "Inter-ExtraBold.otf", "size": HK.get("title_size", 70), "color": WHITE, "x": TEXT_X, "y": TEXT_Y, "at": -1}]
+    if HK.get("sub"): items.append({"text": HK["sub"], "font": "Inter-SemiBold.otf", "size": 44, "color": ORANGE, "x": TEXT_X, "gap": 24, "at": HK.get("sub_at", 1.0)})
+    if HK.get("note"): items.append({"text": HK["note"], "font": "Inter-Medium.otf", "size": 38, "color": MUTED, "x": TEXT_X, "gap": 20, "at": HK.get("note_at", 2.4)})
     return overlay_text(fr, items, t)
 
 # ---------------------------------------------------------------- timeline
@@ -285,10 +321,15 @@ TL = V["timeline"]; STEPS = TL["steps"]; N = len(STEPS)
 def header(fr, i):
     title, sub = TL["title"], TL.get("sub", "")
     hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(hdr)
-    hd.rectangle((0, MAP_Y, W, MAP_Y + 190), fill=BG + (150,))
-    hf = F("Inter-ExtraBold.otf", 56); hd.text(((W - hd.textlength(title, font=hf)) / 2, MAP_Y + 18), title, font=hf, fill=WHITE)
-    sf = F("Inter-SemiBold.otf", 32); hd.text(((W - hd.textlength(sub, font=sf)) / 2, MAP_Y + 88), sub, font=sf, fill=MUTED)
-    y = MAP_Y + 156; x0, x1 = W / 2 - 260, W / 2 + 260
+    hd.rectangle((0, MAP_Y, W, MAP_Y + HEADER_H), fill=BG + (150,))
+    maxw = 2 * (SAFE_RIGHT_UPPER - W / 2)   # centered, so it stays inside the side margins
+    for size in (54, 48, 42, 36):
+        hf = F("Inter-ExtraBold.otf", size)
+        if hd.textlength(title, font=hf) <= maxw: break
+    else: warn(f"timeline title is too wide for the safe area: shorten \"{title}\"")
+    hd.text(((W - hd.textlength(title, font=hf)) / 2, SAFE_TOP + 2), title, font=hf, fill=WHITE)
+    sf = F("Inter-SemiBold.otf", 30); hd.text(((W - hd.textlength(sub, font=sf)) / 2, MAP_Y + 86), sub, font=sf, fill=MUTED)
+    y = MAP_Y + 138; x0, x1 = W / 2 - 260, W / 2 + 260
     hd.line((x0, y, x1, y), fill=(60, 74, 96), width=6)
     if i >= 1 and N > 1: hd.line((x0, y, x0 + (x1 - x0) * i / (N - 1), y), fill=(150, 168, 190), width=6)
     for k in range(N):
@@ -305,7 +346,7 @@ def step(i):
     for prev in STEPS[:i]:
         if prev.get("base", TL["base"]) != bname: continue
         for s in prev.get("show", []): earlier[json.dumps(s["place"])] = s
-    size = fit_size(st["text"], "Inter-ExtraBold.otf", [52, 48, 44, 40], 5)
+    size = 52   # overlay_text shrinks it (to 40 at most) until the block fits the safe area
     def sc(t):
         m, box = map_panel(base, view); labels(m, bname, box, alpha=0.8)
         if TL.get("keep_lines", True):
@@ -316,11 +357,11 @@ def step(i):
             if key in current: continue
             lon, lat = place(s["place"])
             marker(m, base, box, lon, lat, C(s.get("color", "orange")), None, -10, t, pulse=False, hollow=s.get("hollow", False), dim=0.75)
-        draw_marks(m, base, box, t, st.get("show", []))
+        draw_marks(m, base, box, t, st.get("show", []), check_top=HEADER_H)
         fr = compose(m, dim=0.2); brand(fr); header(fr, i)
-        items = [{"kind": "chip", "text": st["chip"], "size": 32, "color": C(st.get("color", "orange")), "x": 60, "y": TEXT_Y, "at": 0.05},
-                 {"text": st["text"], "font": "Inter-ExtraBold.otf", "size": size, "color": WHITE, "x": 60, "gap": 28, "at": 0.25}]
-        if st.get("source"): items.append({"text": "Source: " + st["source"], "font": "Inter-Medium.otf", "size": 34, "color": MUTED, "x": 60, "gap": 22, "at": 0.9})
+        items = [{"kind": "chip", "text": st["chip"], "size": 32, "color": C(st.get("color", "orange")), "x": TEXT_X, "y": TEXT_Y, "at": 0.05},
+                 {"text": st["text"], "font": "Inter-ExtraBold.otf", "size": size, "color": WHITE, "x": TEXT_X, "gap": 28, "at": 0.25}]
+        if st.get("source"): items.append({"text": "Source: " + st["source"], "font": "Inter-Medium.otf", "size": 34, "color": MUTED, "x": TEXT_X, "gap": 22, "at": 0.9})
         return overlay_text(fr, items, t)
     return sc
 
@@ -332,18 +373,21 @@ def s_closing(t):
     draw_extras(m, base, box, 99, CL)
     for s in CL.get("show", []):
         lon, lat = place(s["place"])
-        marker(m, base, box, lon, lat, C(s.get("color", "red")), s.get("label"), -10, t, pulse=False, side=s.get("side", "right"), dy=s.get("dy", 0))
+        marker(m, base, box, lon, lat, C(s.get("color", "red")), s.get("label"), -10, t, pulse=False, side=s.get("side", "right"), dy=s.get("dy", 0), check_top=40)
     fr = compose(m, dim=0.35); brand(fr)
-    size = fit_size(CL["text"], "Inter-ExtraBold.otf", [50, 46, 42], 5)
-    items = [{"kind": "chip", "text": CL["chip"], "size": 32, "color": C(CL.get("color", "orange")), "x": 60, "y": TEXT_Y, "at": 0.05},
-             {"text": CL["text"], "font": "Inter-ExtraBold.otf", "size": size, "color": WHITE, "x": 60, "gap": 28, "at": 0.25}]
-    if CL.get("note"): items.append({"text": CL["note"], "font": "Inter-SemiBold.otf", "size": 38, "color": ORANGE, "x": 60, "gap": 22, "at": 1.6})
-    if CL.get("source"): items.append({"text": "Source: " + CL["source"], "font": "Inter-Medium.otf", "size": 34, "color": MUTED, "x": 60, "gap": 20, "at": 0.9})
+    items = [{"kind": "chip", "text": CL["chip"], "size": 32, "color": C(CL.get("color", "orange")), "x": TEXT_X, "y": TEXT_Y, "at": 0.05},
+             {"text": CL["text"], "font": "Inter-ExtraBold.otf", "size": 50, "color": WHITE, "x": TEXT_X, "gap": 28, "at": 0.25}]
+    if CL.get("note"): items.append({"text": CL["note"], "font": "Inter-SemiBold.otf", "size": 38, "color": ORANGE, "x": TEXT_X, "gap": 22, "at": 1.6})
+    if CL.get("source"): items.append({"text": "Source: " + CL["source"], "font": "Inter-Medium.otf", "size": 34, "color": MUTED, "x": TEXT_X, "gap": 20, "at": 0.9})
     return overlay_text(fr, items, t)
 
 # ---------------------------------------------------------------- end cards: the real app with this map loaded
 EC = V["endcard"]
-WIN = (40, 420, 1040, 1400); WW, WH = WIN[2] - WIN[0], WIN[3] - WIN[1]
+# The app window sits inside the safe area (its lower half reaches the button rail's height, so it stops at x 885);
+# the title goes above it and the site link below it, both inside the safe area.
+WIN = (100, 432, SAFE_RIGHT_LOWER, 1118); WW, WH = WIN[2] - WIN[0], WIN[3] - WIN[1]
+END_CX = (WIN[0] + WIN[2]) / 2   # title and link pill are centered on the window
+PILL_Y = 1140
 _app = {}
 def app(name):
     if name not in _app: _app[name] = Image.open(STORY_DIR / name).convert("RGB")
@@ -362,12 +406,16 @@ def end_frame(win_img, title, t, title_at=0.0):
     d = ImageDraw.Draw(fr, "RGBA")
     d.rounded_rectangle((WIN[0] - 2, WIN[1] - 2, WIN[2] + 2, WIN[3] + 2), radius=36, outline=(70, 88, 112), width=3)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
-    a = fade(t, title_at, 0.35); f = F("Inter-ExtraBold.otf", 54)
-    for k, ln in enumerate(wrap(ld, title, f, 960)):
-        ld.text(((W - ld.textlength(ln, font=f)) / 2, 262 + k * 64), ln, font=f, fill=WHITE + (int(255 * a),))
-    uf = F("Inter-Bold.otf", 50); url = "wireroom.onrender.com"; uw = ld.textlength(url, font=uf)
-    ld.rounded_rectangle(((W - uw) / 2 - 32, 1432, (W + uw) / 2 + 32, 1526), radius=47, fill=BLUE + (255,))
-    ld.text(((W - uw) / 2, 1450), url, font=uf, fill=(8, 12, 20, 255))
+    a = fade(t, title_at, 0.35)
+    for size in (52, 48, 44):   # two lines at most, centered inside the side margins
+        f = F("Inter-ExtraBold.otf", size); lines = wrap(ld, title, f, WW + 40)
+        if len(lines) <= 2: break
+    else: warn(f"end-card title needs {len(lines)} lines (2 fit): shorten \"{title}\"")
+    for k, ln in enumerate(lines):
+        ld.text((END_CX - ld.textlength(ln, font=f) / 2, SAFE_TOP + 4 + k * round(size * 1.2)), ln, font=f, fill=WHITE + (int(255 * a),))
+    uf = F("Inter-Bold.otf", 48); url = "wireroom.onrender.com"; uw = ld.textlength(url, font=uf)
+    ld.rounded_rectangle((END_CX - uw / 2 - 32, PILL_Y, END_CX + uw / 2 + 32, PILL_Y + 90), radius=45, fill=BLUE + (255,))
+    ld.text((END_CX - uw / 2, PILL_Y + 17), url, font=uf, fill=(8, 12, 20, 255))
     fr.paste(layer, (0, 0), layer); return fr
 
 def e1(t):
@@ -386,10 +434,35 @@ SCENES += [(f"t{i+1}", step(i), STEPS[i].get("duration", TL.get("step_duration",
 if CL: SCENES.append(("closing", s_closing, CL.get("duration", 5.4)))
 SCENES += [("e1", e1, EC.get("durations", [4.4, 4.6])[0]), ("e2", e2, EC.get("durations", [4.4, 4.6])[1])]
 
+def read_checks():
+    D = {n: d for n, _, d in SCENES}
+    SCENE[0] = "hook"; read_check("hook", HK["title"], 0.0, D["hook"])
+    if HK.get("sub"): read_check("hook", HK["sub"], HK.get("sub_at", 1.0), D["hook"])
+    if HK.get("note"): read_check("hook", HK["note"], HK.get("note_at", 2.4), D["hook"])
+    for i, st in enumerate(STEPS):
+        SCENE[0] = f"t{i+1}"; read_check(SCENE[0], st["text"], 0.25, D[SCENE[0]])
+    if CL:
+        SCENE[0] = "closing"; read_check("closing", CL["text"], 0.25, D["closing"])
+        if CL.get("note"): read_check("closing", CL["note"], 1.6, D["closing"])
+    total = sum(D.values())
+    if total > 58.05: SCENE[0] = "video"; warn(f"video is {total:.1f} s; keep it <= 58 s")
+
+def safe_overlay(im):
+    """Draw the platform-safe area on a copy of a frame (for the readability check)."""
+    im = im.copy(); d = ImageDraw.Draw(im, "RGBA"); col = (255, 0, 255, 200)
+    d.line((SAFE_LEFT, SAFE_TOP, SAFE_RIGHT_UPPER, SAFE_TOP), fill=col, width=4)
+    d.line((SAFE_RIGHT_UPPER, SAFE_TOP, SAFE_RIGHT_UPPER, RAIL_TOP), fill=col, width=4)
+    d.line((SAFE_RIGHT_UPPER, RAIL_TOP, SAFE_RIGHT_LOWER, RAIL_TOP), fill=col, width=4)
+    d.line((SAFE_RIGHT_LOWER, RAIL_TOP, SAFE_RIGHT_LOWER, SAFE_BOTTOM), fill=col, width=4)
+    d.line((SAFE_LEFT, SAFE_BOTTOM, SAFE_RIGHT_LOWER, SAFE_BOTTOM), fill=col, width=4)
+    d.line((SAFE_LEFT, SAFE_TOP, SAFE_LEFT, SAFE_BOTTOM), fill=col, width=4)
+    return im
+
 def render_scene(name, fn, dur):
     final = OUT / f"{name}.mp4"; tmp = OUT / f"{name}.part.mp4"; n = int(round(dur * FPS))
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-f", "mp4", str(tmp)], stdin=subprocess.PIPE)
+    SCENE[0] = name
     for k in range(n): p.stdin.write(fn(k / FPS).convert("RGB").tobytes())
     p.stdin.close()
     if p.wait() == 0: os.replace(tmp, final)
@@ -406,12 +479,28 @@ if __name__ == "__main__":
                 shots.append((name + tag, fn, t))
         names = []
         for name, fn, t in shots:
-            if not only or name in only: fn(t).convert("RGB").save(OUT / f"still_{name}.jpg", quality=88); names.append(name)
-        ims = [Image.open(OUT / f"still_{n}.jpg").resize((270, 480)) for n in names]
-        cols = 6; rows = (len(ims) + cols - 1) // cols
-        sheet = Image.new("RGB", (cols * 280, rows * 490), (0, 0, 0))
-        for i, im in enumerate(ims): sheet.paste(im, ((i % cols) * 280, (i // cols) * 490))
-        sheet.save(OUT / "contact.jpg", quality=85); print("contact sheet:", OUT / "contact.jpg")
+            if not only or name in only:
+                SCENE[0] = name.rstrip("a") if name == "hooka" else name
+                fn(t).convert("RGB").save(OUT / f"still_{name}.jpg", quality=88); names.append(name)
+        cols = 6; rows = (len(names) + cols - 1) // cols
+        for fname, over in (("contact.jpg", False), ("contact_safe.jpg", True)):
+            sheet = Image.new("RGB", (cols * 280, rows * 490), (0, 0, 0))
+            for i, n in enumerate(names):
+                im = Image.open(OUT / f"still_{n}.jpg")
+                sheet.paste((safe_overlay(im) if over else im).resize((270, 480)), ((i % cols) * 280, (i // cols) * 490))
+            sheet.save(OUT / fname, quality=85)
+        print("contact sheet:", OUT / "contact.jpg", "| with the platform-safe area drawn on:", OUT / "contact_safe.jpg")
+        if not only:
+            # Every scene's text is laid out even if its still was taken before the text faded in.
+            for name, fn, dur in SCENES: SCENE[0] = name; fn(dur - 0.01)
+            read_checks()
+        if WARN:
+            print("\nREADABILITY CHECK FAILED (fix story.json, then run stills again):")
+            for scene, msgs in WARN.items():
+                for m_ in sorted(msgs): print(f"  {scene}: {m_}")
+            (OUT / "readability.txt").write_text("\n".join(f"{s}: {m_}" for s, ms in WARN.items() for m_ in sorted(ms)) + "\n")
+            sys.exit(3)
+        (OUT / "readability.txt").write_text("OK\n"); print("readability check: OK (text inside the platform-safe area, read time OK)")
     elif cmd == "render":
         only = sys.argv[3:] or [s[0] for s in SCENES]
         for name, fn, dur in SCENES:
@@ -420,3 +509,6 @@ if __name__ == "__main__":
             for name, _, _ in SCENES: fl.write(f"file '{name}.mp4'\n")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(OUT / "list.txt"), "-c", "copy", str(OUT / "silent.mp4")], check=True)
         print("wrote", OUT / "silent.mp4", "durations", ",".join(str(d) for _, _, d in SCENES))
+        read_checks()
+        for scene, msgs in WARN.items():
+            for m_ in sorted(msgs): print(f"WARNING {scene}: {m_}")

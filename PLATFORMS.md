@@ -39,8 +39,9 @@ General
   misleading hashtags).
 
 ## Where each app covers the video (Dec 11; fractions of the 9:16 frame, px on 1080x1920)
-Keep every line of text and every important map label inside the CROSS-PLATFORM SAFE BOX:
-**y 15%-65% (px 288-1248), x 6%-82% (px 65-885).** The video is posted unchanged everywhere, so the strictest app wins.
+Keep every line of text and every important map label inside the CROSS-PLATFORM SAFE AREA (px on 1080x1920):
+**y 288-1248 (15%-65%); x 65-1015 above y 864 (45%), x 65-885 below it (the button rails start around 45-50%).**
+The video is posted unchanged everywhere, so the strictest app wins. video/render.py uses exactly this area (SAFE_*).
 - TikTok (measured in TikTok Studio's phone preview, Dec 11): status bar + "Following / For You" tabs cover the top
   0-12% (about 230 px); the button rail (avatar, follow, like, comment, save, share) covers x 84%-100% from y 50% to
   91%; the username and caption start at y 87% (left 75% of the width) and the sound line sits at 96-98%. On tall
@@ -55,8 +56,11 @@ Keep every line of text and every important map label inside the CROSS-PLATFORM 
   Instagram/YouTube's top bar); timeline step text and the hook subtitle run to y 72-74%, so the last 2-3 lines and
   the source line fall in Instagram/YouTube's bottom 35%; the end card's wireroom.onrender.com pill (y 75-79%) is
   hidden on Instagram and YouTube; the end-card map panel reaches x 93%, under the TikTok/YouTube button rails.
-  Fix in video/render.py: end each text block by y 65%, keep text right edges at or before x 82%, and move the link
-  pill above y 65%.
+  FIXED in video/render.py (Dec 11, at Jango's request): map 270-890, timeline header from y 288, text block from
+  y 902 with fonts shrinking (to 77% at most) until it ends by y 1248, text right edge <= 885, end-card app window
+  x 100-885 / y 432-1118 with the title above it and the link pill at y 1140-1230. `render.py stills` now fails (exit 3)
+  if any text leaves the safe area, a marker label is cut by the map edge or header, or text needs more read time
+  than its scene (3 words/s); contact_safe.jpg shows the safe area.
 
 ## Wire Room (always first)
 0. Dec 11: Chrome was signed OUT of Wire Room (Community showed "Sign in with Google"). The correct Google account is

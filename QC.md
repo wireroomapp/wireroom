@@ -27,7 +27,8 @@ Check, and open every source yourself with WebFetch (don't trust headlines or th
 5. Narrative: the order of events is right, the framing is fair to the facts (no implied causation the sources
    don't support, no loaded language), the hook doesn't overstate. Opinion appears only in the Discord
    "My take" section and is labeled.
-6. Video frames: the text on screen matches story.json and nothing is cut off or unreadable.
+6. Video frames: the text on screen matches story.json and nothing is cut off or unreadable. <D>/out/readability.txt
+   must say OK (text inside the platform-safe area, enough read time); <D>/out/contact_safe.jpg shows that area.
 7. Captions: each platform has one link only (filled in later as wireroom.onrender.com/p/<id>?ref=...), and
    hashtags are relevant (not misleading or unrelated).
 

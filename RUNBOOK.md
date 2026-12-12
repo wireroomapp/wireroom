@@ -17,7 +17,8 @@ bash daily/setup.sh && bash daily/setup.sh serve
   push again with `git -c push.negotiate=true push origin daily-kit`. Scheduled tasks can't carry repo access
   themselves, so this call is how a run gets push access.
 - Keep everything under /home/claude: Claude in Chrome can only upload files from there (max 3.8 MB per upload).
-- Story folder for today: `/home/claude/daily/stories/<YYYY-MM-DD>-<slug>/` (copy the example's story.json as a template).
+- Story folder for today: `/home/claude/daily/stories/<YYYY-MM-DD>-<slug>/` (copy the example's story.json as a template;
+  it predates the Dec 11 read-time and safe-area checks, so copy its structure, not its text lengths).
 
 ## 1. Pick the story (15-25 min)
 1. Read what's been posted recently so you don't repeat it:
@@ -38,7 +39,9 @@ bash daily/setup.sh && bash daily/setup.sh serve
   - 2-4 source pins per marker (`pins`: url, exact headline, outlet, date).
   - facts not tied to one place go in ONE note starting "Overview (not a location):", placed ON LAND, never over water. <= 500 chars.
   - `view` [lon, lat, zoom] and `tap` (the marker to show tapped in the end card).
-- Video (`video` section): hook (title <= ~55 chars, sub, note), 4-7 timeline steps (chip, text <= ~140 chars, source, markers to show), closing, end card. Total <= 58 s. `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
+- Video (`video` section): hook (title <= ~55 chars, sub <= ~11 words, note), 4-7 timeline steps (chip, text about 14 words / ~90 chars, source, markers to show), closing, end card. Total <= 58 s.
+  Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
+  keeping the whole video <= 58 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
 - Captions (`captions`), Discord take (`discord`), Wire Room post title/caption (`post`). Use `{LINK}` where the platform link goes. Hashtags: see PLATFORMS.md (limits are enforced by captions.py).
 - Build and look:
 ```
@@ -46,11 +49,15 @@ K=/home/claude/daily; D=$K/stories/<folder>
 python3 $K/wr/annotate.py $D
 python3 $K/capture/capture.py $D/end_map.png --ann $D/out/annotations.json --view LON,LAT,ZOOM
 python3 $K/capture/capture.py $D/end_tap.png --ann $D/out/annotations.json --view LON,LAT,ZOOM --tap LON,LAT
-python3 $K/video/render.py $D stills      # then Read $D/out/contact.jpg and $D/end_map.png
+python3 $K/video/render.py $D stills      # then Read $D/out/contact_safe.jpg and $D/end_map.png (exit 3 = fix list below)
 python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at the real 36-char id length (Dec 11)
 ```
   Every caption must pass that check BEFORE QC, so nothing has to be re-worded after the fact-check (Jango, Dec 11:
-  respect every platform limit). Keep all video text inside the safe box in PLATFORMS.md ("Where each app covers the video").
+  respect every platform limit). Keep all video text inside the safe area in PLATFORMS.md ("Where each app covers the video").
+  `render.py stills` prints "READABILITY CHECK FAILED" and exits 3 (list also in out/readability.txt) when any text ends
+  outside the platform-safe area, needs more read time than its scene, a marker label is cut by the map edge or the
+  timeline header, or the video runs past 58 s. Fix story.json (shorter text, a step `"duration"`, the view or a marker's
+  `"dy"`) and run stills again until it says OK. contact_safe.jpg shows the safe area in magenta; text must sit inside it.
   Check on the phone capture: no label off-screen, no label overlap, note on land and fully visible. Fix and re-capture.
   Set `endcard.focus_a` (markers + note) and `focus_b` (the tapped marker's sources panel) in device pixels of the 1081x1925 capture.
 
