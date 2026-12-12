@@ -34,7 +34,7 @@ Jango sent a viral @WarMonitor3 post (Dec 10, 268K views): "Incredibly heavy NAT
 | Instagram wireroomig | Posted (Reel, Original 9:16 crop) | https://www.instagram.com/reel/Dg019loBFZB/ |
 | YouTube Shorts (Wire Room) | Posted, Public; checks found no issues | https://youtube.com/shorts/VHgydMHpf-A |
 | X @WireRoomHQ | Posted (one post; checked on the profile) | https://x.com/WireRoomHQ/status/2131523320374071681 |
-| Bluesky | NOT posted: Chrome disconnected after the video was attached, before the text | - |
+| Bluesky @wireroom.bsky.social | Posted at about 6:30 pm, after Chrome reconnected (the composer had kept the video) | https://bsky.app/profile/wireroom.bsky.social/post/3n4gugi2fos2w |
 
 - Duplicate checks before posting: no Kaliningrad post on Wire Room Community, Discord #daily-takes or X.
 - Wire Room was signed out in Chrome. Jango okayed Google sign-in and picked dc.edwardp@gmail.com (@jangofett).
@@ -47,6 +47,7 @@ Jango sent a viral @WarMonitor3 post (Dec 10, 268K views): "Incredibly heavy NAT
 - TikTok asked to turn on automatic content checks (an account setting): cancelled, no settings changed.
 - X: the first Post click (by coordinates) did nothing; the profile was checked (no post) before a second click by ref.
 - Every posted caption was read back from the page and matched the caption file (whitespace-normalized).
-- Not verified: the Discord map card (Chrome dropped before the check).
+- Chrome disconnected for about 2 hours (computer/extension) between X and Bluesky. Profile checked before posting: no duplicate.
+- Discord map card: confirmed showing under the link (checked at 6:30 pm).
 - PLATFORMS.md updated (TikTok, Instagram, YouTube first runs; X and Bluesky notes; limits; where each app covers the
   video). RUNBOOK step 2 now checks caption limits at the real id length before QC.

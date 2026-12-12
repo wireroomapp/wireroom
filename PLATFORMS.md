@@ -131,7 +131,7 @@ Keep every line of text and every important map label inside the CROSS-PLATFORM 
   remaining"). A coordinate click missed on Dec 11; the profile showed nothing, and the ref click then posted once.
 - Get the post id from the profile (https://x.com/WireRoomHQ) via javascript_tool (first article's status link id).
 
-## Bluesky (worked Dec 8 with a workaround)
+## Bluesky (worked Dec 8 and Dec 11 with a workaround; account @wireroom.bsky.social)
 - https://bsky.app -> New post. The "Add media" button opens a native file picker that hangs Chrome. Workaround:
   1. javascript_tool: patch so file inputs never open a picker:
      `window.__ic=HTMLInputElement.prototype.click; window.__sp=HTMLInputElement.prototype.showPicker; window.__de=EventTarget.prototype.dispatchEvent;`
@@ -143,8 +143,10 @@ Keep every line of text and every important map label inside the CROSS-PLATFORM 
   4. Type/paste `bluesky.txt` (<= 300 chars), wait for the video to process, Post.
 - Dec 11: steps 1-3 worked again ("Compose new post" -> "Add media to post"; exactly one file input, moved to <body>
   with data-wr; upload accepted; "Processing video..." showed, counter 300). Chrome then disconnected before the
-  text was added, so Bluesky was NOT posted that day. Untested so far: whether Bluesky's counter counts our long link
-  in full or shortened. Keep bluesky.txt <= 300 counting the full link (captions.py does).
+  text was added. Chrome came back about 2 hours later: the composer was still open with the video, so the text was
+  pasted and it posted fine (check the profile first so nothing goes up twice).
+- Bluesky's counter counts links SHORTENED: our 300-character text (full link) showed 43 characters left. captions.py
+  still counts the full link, which is safe; there's room to spare.
 
 ## Mailbox (only when Chrome is unreachable)
 - `git clone -b drawings https://github.com/wireroomapp/wireroom /home/claude/drawings` (or pull), copy `<D>/out/mailbox.json`
