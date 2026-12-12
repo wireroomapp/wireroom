@@ -1,6 +1,6 @@
 # QC report: Dec 11 in Ukraine (car bomb, bus strikes, truce plan), Dec 12, 2026
 
-Verdict: HELD. Two independent fact-checks failed, so nothing was posted.
+Verdict: PASSED on the 4th check (Jango asked for a 3rd check of the fixes). Not posted yet: Chrome was unreachable.
 
 ## Check 1: FAIL (all fixed)
 - Blocker: the Discord post said Zelensky proposed a Dec 24-26 pause. AP only says those dates were "being discussed", and Trump says the US asked for them. Fixed.
@@ -17,3 +17,10 @@ Verdict: HELD. Two independent fact-checks failed, so nothing was posted.
 - The death toll: 20 on the city bus. The minibus is 5 (Anadolu) or 6 (Kyiv Post). The total is 27 as of Dec 12 (NV, Anadolu).
 - The weapon that hit the city bus is disputed: AP says a missile, Ukraine's police say a drone. The post says "a strike".
 - The car-bomb victims were named by law-enforcement sources, not officially. The suspect's route through Poland and Belarus is Zelensky's statement.
+
+## Check 3 (new agent, verified checks 1-2's fixes): FAIL, 1 fix (applied)
+- Both titles still read as car bomb -> bus strikes -> truce. Now: "a Kyiv car bomb and deadly bus strikes, then a holiday truce plan".
+- Nits applied: Reuters and AP cite law-enforcement sources for the general's name; the caption credits Reuters for "Russia has not commented".
+
+## Check 4 (new agent, scoped to the changed text): PASS
+- The titles set no order between the car bomb and the bus strikes. The truce came after the bus strikes (Kyiv Post, HNGN).

@@ -65,7 +65,10 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
 Spawn a separate agent (Agent tool, subagent_type general-purpose) with the prompt in `QC.md`, filled in with today's
 paths. It has not seen your research. It must return PASS or FAIL with a list of issues.
 - FAIL: fix every blocker and fix-level issue, rebuild (step 2 commands), and run QC again with a NEW agent.
-- Two FAILs in a row: do not post anything. Go to "If something fails" below.
+- Second check FAILs (any issue, factual or visual): fix everything it lists, rebuild, and run ONE third check with a
+  NEW agent that verifies the fixes and re-checks the whole post (tell it what the earlier checks raised). Post only
+  if the third check PASSes (Jango, Dec 12, 2026: "Add a 3rd check to check fixes if any occur").
+- Third check FAILs: do not post anything. Go to "If something fails" below.
 
 ## 4. Video
 `bash /home/claude/daily/make_video.sh $D` -> `$D/out/wireroom-<slug>-<date>.mp4` (full) and `...-upload.mp4` (< 3.8 MB, used for every browser upload). Look at the check frames it prints. Only one video exists now (with Claude's soundtrack).
@@ -92,7 +95,7 @@ copy the story folder's `story.json` into `daily/stories/<folder>/` (outputs are
 If the Projects tool is available, also write `claude/wire-room-<slug>-<YYYY-MM-DD>.md` there (same content).
 
 ## If something fails
-- QC fails twice, or a fact can't be pinned down: post nothing. Send Jango the QC report, the video and the captions, and ask him.
+- QC fails three times (see step 3), or a fact can't be pinned down: post nothing. Send Jango the QC report, the video and the captions, and ask him.
 - Claude in Chrome unreachable (Jango's computer asleep/off; his Wi-Fi adapter sometimes drops): finish steps 1-4, put the drawing in the mailbox (PLATFORMS.md "Mailbox"), and send Jango the mailbox link, the video, and all captions so he can post from his phone. Don't loop retrying; try Chrome twice, a few minutes apart.
 - Logged out of a site: never type passwords or codes. Skip that platform and tell Jango.
 - A duplicate went up: delete the extra one (Wire Room: keep the map post; see the confirm-dialog note in PLATFORMS.md) and report it.
