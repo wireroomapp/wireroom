@@ -13,6 +13,9 @@ cd /home/claude && git clone -b daily-kit https://github.com/wireroomapp/wireroo
 bash daily/setup.sh && bash daily/setup.sh serve
 ```
 - If the clone fails for access, call the add_repo tool (owner `wireroomapp`, repo `wireroom`, access `push`) and retry.
+  Do the same if a `git push` to daily-kit or drawings is refused (403/permission): add_repo with access `push`, then
+  push again with `git -c push.negotiate=true push origin daily-kit`. Scheduled tasks can't carry repo access
+  themselves, so this call is how a run gets push access.
 - Keep everything under /home/claude: Claude in Chrome can only upload files from there (max 3.8 MB per upload).
 - Story folder for today: `/home/claude/daily/stories/<YYYY-MM-DD>-<slug>/` (copy the example's story.json as a template).
 
