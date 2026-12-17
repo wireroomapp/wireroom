@@ -1,0 +1,444 @@
+{
+ "slug": "golan-un-post",
+ "date": "2026-12-17",
+ "notes": [
+  "Coordinates: UN Position 12A at 33.363N 35.835E, measured on the UN's own UNDOF deployment map (UN Geospatial, map 2916 R143, September 2026, un.org/geospatial/en/content/undof) against its lat/lon ticks and the village of Arnah (33.36694N 35.87889E, Wikipedia). 12 and 12A sit side by side, about 4 km west of Arnah. Ynet and National Herald: 'near the village of Arnah', eastern slopes of Mount Hermon. Accuracy about 300 m.",
+  "Camp Faouar (UNDOF headquarters) at 33.237N 35.923E, measured the same way on the same UN map. Damascus 33.513N 36.292E (city centre).",
+  "Position number: UN peacekeeping chief Lacroix and two UN sources say '12A' (Daily Sabah/AFP-Reuters), Kan says 12A (BBC); Ynet, JFeed and Syrian Observer say Post/Position 12. We use 12A.",
+  "Wounded counts differ: UNDOF 11 under treatment (CNN, JNS, Daily Sabah); Guterres first said 12; UN News 10; Al Jazeera/Kathmandu Post 15. We use UNDOF's 11, its latest.",
+  "Distance: initial IDF probe about 1.3 km (Times of Israel); Army Radio says more than 1,400 m (Daily Sabah). We use 1.3 km, attributed to Israel's army.",
+  "Kan, citing military sources, says the shell was fired in an exercise (BBC, JNS); the IDF first said 'operational activity' (BBC/Yahoo, Times of Israel). Both given in the captions.",
+  "The firing base is not named beyond 'an army base in the Golan Heights some 10 km away' (Times of Israel), so it is not marked.",
+  "Reuters pin: The Standard (Hong Kong) shows only a relative time; it went up about 22:59 UTC on Dec 16, which is Dec 17 in Hong Kong.",
+  "QC 1 (FAIL: 3 fixes, 8 nits; no wrong facts). Fixes: the 1.3 km shortfall is now attributed to Israel's army in video step 2 and the captions; Position 12A is credited to BBC; Discord bullet 1 credits UN News, AP, BBC and Reuters. Nits applied: 10 km attributed to the army; Kan's 'wrong amount of explosives' report added to Discord; other wounded counts noted; buffer-zone wording; Golan Heights label moved east.",
+  "QC 2 (FAIL: 2 fixes, 6 nits). (1) The MP4s on disk were from before the QC 1 fixes: the new render was still running while the checker looked; re-rendered since. (2) Number issue: Discord's 'Nepal's army 12 (Al Jazeera)' is contradicted by Asharq Al-Awsat (same spokesperson, 11), Kathmandu Post and Arab News (11). Replaced with Guterres's 12 (BBC). A number issue at check 2 = HOLD under the task's rule: nothing posted. Fixes applied to the package; not re-checked by a third agent."
+ ],
+ "post": {
+  "title": "4 UN peacekeepers killed in Syria: what's known about the Israeli shell that hit their post",
+  "caption": "On Dec 16 an Israeli artillery shell hit UN Position 12A near Mount Hermon in southern Syria. Four Nepali peacekeepers were killed, and the UN mission says 11 wounded are being treated. Israel's army says the shell was meant to pass over the post and land on open ground, but fell about 1.3 km short for reasons that aren't clear yet. Israel voiced \"deep regret\". Syria accuses it of \"targeting\" the post, and Nepal wants an impartial investigation. On Dec 17 Israel's northern command halted artillery and mortar fire until a first probe is done. Tap any marker for the sources.",
+  "countries": [
+   "Israel",
+   "Syria"
+  ]
+ },
+ "places": {
+  "POST": [
+   35.835,
+   33.363
+  ],
+  "FAOUAR": [
+   35.923,
+   33.237
+  ],
+  "DAMASCUS": [
+   36.292,
+   33.513
+  ],
+  "OVERVIEW": [
+   35.759,
+   33.037
+  ]
+ },
+ "map": {
+  "pins": {
+   "toi_probe": {
+    "url": "https://www.timesofisrael.com/liveblog_entry/initial-idf-probe-of-syria-strike-finds-shell-deviated-almost-a-mile-from-target-reason-unclear/",
+    "headline": "Initial IDF probe of Syria strike finds shell deviated almost a mile from target, reason unclear",
+    "source": "The Times of Israel",
+    "date": "Dec 16, 2026"
+   },
+   "toi_halt": {
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/",
+    "headline": "IDF halts all artillery fire in north until fatal strike on UN base probed",
+    "source": "The Times of Israel",
+    "date": "Dec 17, 2026"
+   },
+   "bbc": {
+    "url": "https://capitalfm.africa/four-un-peacekeepers-killed-by-israeli-artillery-in-southern-syria-agency-says/",
+    "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "source": "BBC, via Capital FM",
+    "date": "Dec 17, 2026"
+   },
+   "ap": {
+    "url": "https://www.ctvnews.ca/world/article/israeli-artillery-hits-a-un-facility-in-syria-killing-4-un-personnel/",
+    "headline": "Israeli artillery hits a UN facility in Syria, killing 4 UN personnel",
+    "source": "AP, via CTV News",
+    "date": "Dec 16, 2026"
+   },
+   "un": {
+    "url": "https://news.un.org/en/story/2026/12/1169017",
+    "headline": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+    "source": "UN News",
+    "date": "Dec 16, 2026"
+   },
+   "jns": {
+    "url": "https://jns.org/news/israel-news/4-nepalese-peacekeepers-killed-by-errant-idf-shell-un-says",
+    "headline": "4 Nepalese peacekeepers killed by errant IDF shell, UN says",
+    "source": "JNS",
+    "date": "Dec 17, 2026"
+   },
+   "cnn": {
+    "url": "https://www.egyptindependent.com/israeli-artillery-fire-kills-four-nepali-un-peacekeepers-in-syria/",
+    "headline": "Israeli artillery fire kills four Nepali UN peacekeepers in Syria",
+    "source": "CNN, via Egypt Independent",
+    "date": "Dec 17, 2026"
+   },
+   "reuters": {
+    "url": "https://www.thestandard.com.hk/world/article/351636/Israeli-strike-kills-at-least-four-Nepalese-peacekeepers-at-UN-facility-in-Syria",
+    "headline": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+    "source": "Reuters, via The Standard",
+    "date": "Dec 17, 2026"
+   },
+   "aj_nepal": {
+    "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
+    "headline": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+    "source": "Al Jazeera",
+    "date": "Dec 17, 2026"
+   },
+   "toi_main": {
+    "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
+    "headline": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers",
+    "source": "The Times of Israel",
+    "date": "Dec 16, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "POST",
+    "color": "red",
+    "label": "UN post hit: 4 killed",
+    "pins": [
+     "toi_probe",
+     "bbc",
+     "ap",
+     "un"
+    ]
+   },
+   {
+    "place": "FAOUAR",
+    "color": "blue",
+    "label": "UN base: 7 wounded treated",
+    "pins": [
+     "jns",
+     "cnn"
+    ]
+   },
+   {
+    "place": "DAMASCUS",
+    "color": "orange",
+    "label": "Syria condemns strike",
+    "pins": [
+     "reuters",
+     "bbc",
+     "toi_main"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Israel's army says the shell was meant to pass over the UN post and land on open ground, but fell about 1.3 km short. Israel voiced regret; Syria accuses it of \"targeting\" the post. Nepal wants an impartial probe. On Dec 17 Israel's northern command halted artillery fire. A UN Security Council vote on renewing the mission was due the same day.",
+    "pins": [
+     "toi_halt",
+     "bbc",
+     "cnn",
+     "aj_nepal"
+    ]
+   }
+  ],
+  "view": [
+   36.206,
+   33.135,
+   8.07
+  ],
+  "tap": "POST"
+ },
+ "video": {
+  "date": "DEC 17, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     32.5,
+     39.5,
+     30.5,
+     35.5
+    ],
+    "scale": 400,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "SYRIA",
+      36.75,
+      33.62,
+      34,
+      "country"
+     ],
+     [
+      "LEBANON",
+      35.62,
+      33.75,
+      24,
+      "country"
+     ],
+     [
+      "ISRAEL",
+      34.95,
+      32.55,
+      26,
+      "country"
+     ]
+    ]
+   },
+   "golan": {
+    "bounds": [
+     35.0,
+     37.0,
+     32.6,
+     34.0
+    ],
+    "scale": 1500,
+    "roads": 2,
+    "urban": true,
+    "labels": [
+     [
+      "SYRIA",
+      36.24,
+      33.33,
+      34,
+      "country"
+     ],
+     [
+      "LEBANON",
+      35.67,
+      33.5,
+      26,
+      "country"
+     ],
+     [
+      "Golan Heights",
+      35.755,
+      33.275,
+      28,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "region",
+    [
+     35.9,
+     33.25,
+     3.0
+    ]
+   ],
+   "to": [
+    "golan",
+    [
+     36.02,
+     33.4,
+     1.05
+    ]
+   ],
+   "show": [
+    {
+     "place": "POST",
+     "color": "red",
+     "label": "UN post",
+     "label_on": "golan",
+     "at": -1
+    }
+   ],
+   "title": "4 UN peacekeepers killed. Israel says its shell missed by about 1.3 km.",
+   "sub": "It hit their post near Mount Hermon, in Syria.",
+   "note": "Here's what's known so far."
+  },
+  "timeline": {
+   "title": "THE SHELL THAT HIT A UN POST",
+   "sub": "Southern Syria · Dec 16-17",
+   "base": "golan",
+   "view": [
+    36.02,
+    33.436,
+    1.05
+   ],
+   "step_duration": 5.2,
+   "keep_lines": false,
+   "steps": [
+    {
+     "chip": "DEC 16 · THE SHOT",
+     "color": "orange",
+     "duration": 6.2,
+     "text": "Israel's army says the shell was meant to pass over a UN post and land on open ground.",
+     "source": "Times of Israel",
+     "show": [
+      {
+       "place": "POST",
+       "color": "orange",
+       "label": "UN Position 12A"
+      }
+     ]
+    },
+    {
+     "chip": "THE MISS",
+     "color": "red",
+     "duration": 6.4,
+     "text": "Israel's army says it fell about 1.3 km short and hit the post. It's not yet clear why.",
+     "source": "Times of Israel",
+     "show": [
+      {
+       "place": "POST",
+       "color": "red",
+       "label": "Post hit"
+      }
+     ]
+    },
+    {
+     "chip": "THE TOLL",
+     "color": "red",
+     "text": "Four Nepali peacekeepers are killed. The UN mission says 11 wounded are being treated.",
+     "source": "CNN · JNS",
+     "show": [
+      {
+       "place": "POST",
+       "color": "red",
+       "label": "4 killed"
+      },
+      {
+       "place": "FAOUAR",
+       "color": "blue",
+       "label": "7 treated at UN base",
+       "at": 1.0
+      }
+     ]
+    },
+    {
+     "chip": "TWO ACCOUNTS",
+     "color": "blue",
+     "duration": 5.6,
+     "text": "Israel calls it unintended and voices “deep regret”. Syria accuses it of “targeting” the post.",
+     "source": "BBC",
+     "show": [
+      {
+       "place": "DAMASCUS",
+       "color": "orange",
+       "label": "Damascus",
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "chip": "NEPAL'S DEMAND",
+     "color": "orange",
+     "text": "Nepal's prime minister calls it “unacceptable” and wants an impartial investigation.",
+     "source": "CNN · Al Jazeera",
+     "show": [
+      {
+       "place": "POST",
+       "color": "orange",
+       "label": "Nepali troops' post"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 17 · FIRE HALTED",
+     "color": "blue",
+     "duration": 5.8,
+     "text": "Israel's northern command halts all artillery and mortar fire until a first probe is done.",
+     "source": "Times of Israel",
+     "show": [
+      {
+       "place": "POST",
+       "color": "blue",
+       "label": "UN Position 12A"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 6.2,
+   "chip": "DEC 17 · UN VOTE DUE",
+   "color": "orange",
+   "text": "The UN Security Council was due to vote on renewing the mission for six more months.",
+   "note": "The mission has watched this buffer zone since 1974.",
+   "source": "Al Jazeera",
+   "show": [
+    {
+     "place": "POST",
+     "color": "red"
+    },
+    {
+     "place": "FAOUAR",
+     "color": "blue"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    541,
+    1000,
+    940
+   ],
+   "focus_b": [
+    541,
+    1120,
+    940
+   ],
+   "title_a": "Who says what about the shell, on one map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "Four UN peacekeepers from Nepal were killed on Dec 16 when an Israeli artillery shell hit their post in southern Syria. Israel's army says it missed its target by about 1.3 km.",
+  "timeline": [
+   "Dec 16: Israel's army says a reserve artillery battery fired from a base in the Golan Heights, about 10 km away. The shell was meant to pass over the UN post and land on open ground (Times of Israel)",
+   "Israel's army says it fell about 1.3 km short, for reasons not yet clear (Times of Israel). It hit UN Position 12A near Mount Hermon (BBC)",
+   "Israel's army called it \"operational activity\" (Times of Israel); public broadcaster Kan, citing military sources, says it was an exercise (BBC)",
+   "The UN mission says 11 wounded are being treated: 4 in Israeli hospitals, 7 at its own base (CNN, JNS)",
+   "Israel voices \"deep regret\". Syria accuses it of \"targeting\" the post (BBC). Nepal's prime minister wants an impartial investigation (CNN)",
+   "Dec 17: Israel's northern command halts all artillery and mortar fire on the Syrian and Lebanese fronts until a first probe is done (Times of Israel)"
+  ],
+  "closing": "A UN Security Council vote on renewing the mission for six months was due Dec 17 (Al Jazeera).",
+  "youtube_title": "4 UN peacekeepers killed in Syria. Israel says its shell missed by about 1.3 km",
+  "x": "An Israeli shell hit a UN post in southern Syria on Dec 16, killing 4 Nepali peacekeepers.\n\nIsrael's army says it fell about 1.3 km short of its target. Syria accuses it of \"targeting\" the post. Nepal wants an impartial probe.\n\nWho says what, mapped:\n{LINK}",
+  "bluesky": "An Israeli shell hit a UN post in southern Syria on Dec 16, killing 4 Nepali peacekeepers.\n\nIsrael's army says it fell about 1.3 km short of its target. Syria accuses it of \"targeting\" the post.\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Syria",
+    "#Israel",
+    "#Nepal",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Syria",
+    "#Israel",
+    "#Nepal",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Syria",
+    "#Israel",
+    "#Nepal",
+    "#geopolitics"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Syria · Dec 16: an Israeli shell hits a UN post and kills 4 Nepali peacekeepers",
+  "body": "**What happened**\n- On Dec 16 an Israeli artillery shell hit UN Position 12A near Mount Hermon, in the buffer zone in southern Syria. Four Nepali peacekeepers were killed (UN News, AP, BBC, Reuters).\n- Israel's army says the shell was fired from about 10 km away, was meant to pass over the post and land on open ground, and fell about 1.3 km short. It says the reason isn't clear yet (Times of Israel).\n- The army called it \"operational activity\" (Times of Israel). Public broadcaster Kan, citing military sources, says it was an exercise (BBC). Kan also reports the crew apparently used the wrong amount of explosives; the army's inquiry is still under way (JNS).\n- The UN mission says 11 wounded are being treated: 4 in Israeli hospitals, 7 at its own base (CNN, JNS). Other counts differ: UN News says 10, and the UN secretary-general said 12 (BBC).\n- Israel voiced \"deep regret\". Syria accuses it of \"targeting\" the post (BBC). Nepal's prime minister wants an impartial investigation (CNN).\n- On Dec 17 Israel's northern command halted all artillery and mortar fire until a first probe is done (Times of Israel).\n\n**My take** (opinion)\nThe 1.3 km miss isn't the only question. If the army's first account is right, the plan was to send a live shell over a staffed UN post. A good investigation should explain that choice too, not just why the shell fell short. Halting fire is a real step. Publishing the findings would be a bigger one.\n\n**What I'm watching**\n- The UN Security Council vote on renewing the mission for six months, due Dec 17\n- Whether the findings are made public\n- Whether artillery fire in the buffer zone resumes, and whether shells are sent over UN posts again\n\n**Sources**\nUN News, AP, Reuters, BBC, CNN, Times of Israel, JNS, Al Jazeera (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
