@@ -4,7 +4,7 @@ General
 - Load the Chrome tools in ONE ToolSearch call (tabs_context_mcp, tabs_create_mcp, navigate, computer, find,
   read_page, javascript_tool, form_input, file_upload, browser_batch, tabs_close_mcp). Call tabs_context_mcp first,
   work in a NEW tab, close your tabs at the end.
-- Upload `<D>/out/wireroom-<slug>-<date>-upload.mp4` (under 3.8 MB; must live under /home/claude). Never click a file
+- Upload `<D>/out/wireroom-<slug>-<date>-upload.mp4` (under 3.8 MB; must live under /home/claude). If file_upload refuses it, copy it to the session scratchpad and upload from there (Dec 12, Dec 17). Never click a file
   button: it opens a native picker that hangs Chrome. Find the `input[type=file]` (find/read_page ref) and use file_upload.
 - javascript_tool results can't contain query strings (they get blocked): return booleans, counts or ids, not URLs.
 - Rich text boxes (Discord, TikTok, Instagram, YouTube, X, Bluesky): typing works for short single-line text; for

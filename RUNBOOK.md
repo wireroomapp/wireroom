@@ -64,6 +64,7 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
 ## 3. Independent fact-check (QC) - REQUIRED before anything is posted
 Spawn a separate agent (Agent tool, subagent_type general-purpose) with the prompt in `QC.md`, filled in with today's
 paths. It has not seen your research. It must return PASS or FAIL with a list of issues.
+Finish rendering the video (step 4) BEFORE starting the agent, or it checks old files (Dec 17).
 - FAIL: fix every blocker and fix-level issue, rebuild (step 2 commands), and run QC again with a NEW agent.
 - Second check FAILs (any issue, factual or visual): fix everything it lists, rebuild, and run ONE third check with a
   NEW agent that verifies the fixes and re-checks the whole post (tell it what the earlier checks raised). Post only
