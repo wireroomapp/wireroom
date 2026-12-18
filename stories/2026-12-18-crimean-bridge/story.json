@@ -1,0 +1,520 @@
+{
+ "slug": "crimean-bridge",
+ "date": "2026-12-18",
+ "notes": [
+  "Coordinates: the bridge's arches at 45.3086N 36.5061E (Wikipedia, Crimean Bridge). Cross-checked on OpenStreetMap data inside the Wire Room map on Dec 18: the road deck has a gap between 45.3078N 36.5070E and 45.3095N 36.5054E, whose midpoint is 45.3086N 36.5062E (the road arch that fell on Nov 17). The rail arch stands right beside it.",
+  "Kerch 45.3568N 36.4754E (geodatos.net). Taman 45.2117N 36.7161E (latitude.to). The video's dashed line follows the bridge's route in OpenStreetMap (shore at 45.328N 36.471E to 45.211N 36.609E).",
+  "Who attacked: Reuters reports it as a Ukrainian attack; Russia's transport ministry blames Ukrainian drones (Interfax, Euromaidan Press). Kyiv Post: 'The Ukrainian side has not yet confirmed the attack'; NV at 14:20 Kyiv time: no General Staff comment; the navy spokesman said results need time to verify (24 Kanal). So the text says 'was attacked' and gives each side's position.",
+  "Train resumption: Reuters 'shortly after 1:30 p.m.'; Meduza, citing the transport ministry, 1:36 pm Moscow time; Interfax posted at 13:42; Kyiv Post 12:36 pm Kyiv time (the same moment). Local time in Crimea is Moscow time.",
+  "3:38 a.m. hits: only from the Telegram channel Crimean Wind, citing readers. Kyiv Post and Kyiv Independent could not verify it. Always labelled.",
+  "Satellite images: first published by the Telegram channel 'Absolutely Reliable Source', provider not named. Meduza: authenticity 'has not been confirmed'; a black mark is visible on the rail arch; the claimed 100+ m of damaged track is not visible. NV and Militarnyi reported the damage from the same single channel, so it is not treated as confirmed.",
+  "Nov 17 and Nov 19: NV gives both dates; Reuters says the car section shut while rail kept running; Euronews quotes Ukraine's Defence Ministry on the Neptune strike and Russia's transport ministry on the temporary halt.",
+  "QC 1 (FAIL: 1 fix, 7 nits; no wrong facts). Fix: added the Kremlin's statement on repairs (Reuters) to the video, note and captions; the chip no longer says the damage itself is unverified. Nits applied: Kerch and Taman pins back their labels; the road arch is credited to NV and Meduza; Nov 17 wording; Putin's route wording; Discord take; time zone in captions; Kerch Strait label removed.",
+  "QC 2 (new agent; FAIL: 1 fix, 4 nits; no wrong facts). Fix: the rail arch already had burn marks in November (UK Ministry of Defence images dated Nov 22, via LIGA.net), so the black mark may be old. Added to the video, note, captions and Discord, with a new pin. Nits applied: 'new damage' on X and Bluesky; Taman and Kerch pins; Discord take wording.",
+  "QC 3 (new agent, told what checks 1-2 raised): PASS, 4 nits. Applied its wording for the Discord burn-marks sentence (text only). Video unchanged.",
+  "Left out: explosions at Feodosia (one channel), 341 drones (Russian claim, all regions), the length of the fallen deck (200 m, 227 m, 270 m: outlets differ)."
+ ],
+ "post": {
+  "title": "The Crimean Bridge was attacked again: what's confirmed, and what isn't (Dec 18)",
+  "caption": "The bridge linking Russia to occupied Crimea was attacked overnight, six days before a planned holiday truce. Crimea's Russia-installed leader confirmed the attack and said traffic was suspended, but gave no details of any damage. The Kremlin says repairs will be finished as soon as possible. Trains were running again shortly after 1:30 p.m. Moscow time. A Telegram channel citing local readers reported hits on the rail arch, and satellite images shared online show a black mark there. Neither has been verified, and the arch already had burn marks in November. Russia blames Ukrainian drones; Ukraine did not immediately confirm the strike. The road arch next to it fell after a Ukrainian strike on Nov 17. Tap any marker for the sources.",
+  "countries": [
+   "Ukraine",
+   "Russia"
+  ]
+ },
+ "places": {
+  "BRIDGE": [
+   36.5061,
+   45.3086
+  ],
+  "KERCH": [
+   36.4754,
+   45.3568
+  ],
+  "TAMAN": [
+   36.7161,
+   45.2117
+  ],
+  "B0": [
+   36.4714,
+   45.3279
+  ],
+  "B1": [
+   36.4962,
+   45.3192
+  ],
+  "B2": [
+   36.5189,
+   45.2931
+  ],
+  "B3": [
+   36.5652,
+   45.2545
+  ],
+  "B4": [
+   36.5907,
+   45.2446
+  ],
+  "B5": [
+   36.6089,
+   45.2111
+  ],
+  "OVERVIEW": [
+   36.3826,
+   45.07
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters": {
+    "url": "https://theprint.in/world/ukraine-attacks-crimean-bridge-a-week-before-us-negotiated-holiday-ceasefire/3130437/",
+    "headline": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+    "source": "Reuters, via ThePrint",
+    "date": "Dec 18, 2026"
+   },
+   "meduza_sat": {
+    "url": "https://meduza.io/en/news/2026/12/18/satellite-images-of-crimean-bridge-emerge-after-latest-ukrainian-strike",
+    "headline": "Satellite images of Crimean Bridge emerge after latest Ukrainian strike",
+    "source": "Meduza",
+    "date": "Dec 18, 2026"
+   },
+   "kyivpost": {
+    "url": "https://www.kyivpost.com/post/93304",
+    "headline": "Kerch Bridge Reportedly Struck by Ukraine's Neptune Missiles Overnight",
+    "source": "Kyiv Post",
+    "date": "Dec 18, 2026"
+   },
+   "nv": {
+    "url": "https://english.nv.ua/russian-war/crimean-bridge-attacked-by-missiles-aksyonov-confirms-new-strike-and-closure-50669168.html",
+    "headline": "Crimean Bridge hit again, Russian occupation authorities confirm",
+    "source": "The New Voice of Ukraine",
+    "date": "Dec 18, 2026"
+   },
+   "mt": {
+    "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561",
+    "headline": "Ukraine Attacks Crimean Bridge, Halting Traffic",
+    "source": "The Moscow Times",
+    "date": "Dec 18, 2026"
+   },
+   "meduza_attack": {
+    "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
+    "headline": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
+    "source": "Meduza",
+    "date": "Dec 18, 2026"
+   },
+   "interfax": {
+    "url": "https://www.interfax.ru/russia/1137481",
+    "headline": "Движение поездов по Крымскому мосту открыто",
+    "source": "Interfax (in Russian)",
+    "date": "Dec 18, 2026"
+   },
+   "euronews": {
+    "url": "https://www.euronews.com/2026/11/19/ukraine-strikes-key-bridge-linking-russia-and-crimea-for-third-time-this-week-halting-rail",
+    "headline": "Ukraine strikes key bridge linking Russia and Crimea for third time this week, halting rail traffic",
+    "source": "Euronews",
+    "date": "Nov 19, 2026"
+   },
+   "liga": {
+    "url": "https://news.liga.net/en/war/news/britain-has-released-satellite-images-of-the-crimean-bridge-following-ukraines-attacks",
+    "headline": "Britain has released satellite images of the Crimean Bridge following Ukraine's attacks",
+    "source": "LIGA.net",
+    "date": "Nov 28, 2026"
+   },
+   "meduza_putin": {
+    "url": "https://meduza.io/en/news/2026/12/10/putin-admits-russia-may-not-be-able-to-repair-the-crimean-bridge-in-time-for-next-summer-s-tourist-season",
+    "headline": "Putin admits Russia may not be able to repair the Crimean Bridge in time for next summer’s tourist season",
+    "source": "Meduza",
+    "date": "Dec 10, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "BRIDGE",
+    "color": "red",
+    "label": "Bridge attacked again Dec 18",
+    "pins": [
+     "reuters",
+     "meduza_sat",
+     "liga",
+     "kyivpost",
+     "nv"
+    ]
+   },
+   {
+    "place": "KERCH",
+    "color": "orange",
+    "label": "Kerch: trains stop for hours",
+    "pins": [
+     "meduza_sat",
+     "mt",
+     "meduza_attack"
+    ]
+   },
+   {
+    "place": "TAMAN",
+    "color": "blue",
+    "label": "Taman: trains run again",
+    "pins": [
+     "interfax",
+     "reuters",
+     "meduza_sat"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Crimea's Russia-installed leader confirmed the attack but gave no damage details. The Kremlin says repairs will be done as soon as possible. Unverified images show a black mark on the rail arch, which already had burn marks in November. Holiday truces are due from Dec 24.",
+    "pins": [
+     "reuters",
+     "meduza_sat",
+     "liga",
+     "euronews",
+     "meduza_putin"
+    ]
+   }
+  ],
+  "view": [
+   36.67,
+   45.1625,
+   8.7
+  ],
+  "tap": "BRIDGE"
+ },
+ "video": {
+  "date": "DEC 18, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     30.5,
+     42.0,
+     42.5,
+     49.0
+    ],
+    "scale": 260,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UKRAINE",
+      34.75,
+      46.62,
+      32,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      38.75,
+      45.35,
+      32,
+      "country"
+     ],
+     [
+      "CRIMEA",
+      34.3,
+      45.35,
+      26,
+      "country"
+     ],
+     [
+      "Black Sea",
+      35.0,
+      43.8,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "strait": {
+    "bounds": [
+     35.9,
+     37.3,
+     44.8,
+     45.75
+    ],
+    "scale": 2200,
+    "roads": 2,
+    "urban": true,
+    "labels": [
+     [
+      "CRIMEA",
+      36.345,
+      45.24,
+      28,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      36.79,
+      45.335,
+      28,
+      "country"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 6.4,
+   "from": [
+    "region",
+    [
+     36.5,
+     45.6,
+     6.5
+    ]
+   ],
+   "to": [
+    "strait",
+    [
+     36.57,
+     45.285,
+     0.62
+    ]
+   ],
+   "show": [
+    {
+     "place": "BRIDGE",
+     "color": "red",
+     "label": "Crimean Bridge",
+     "label_on": "strait",
+     "at": -1
+    }
+   ],
+   "title": "Crimea's bridge was attacked again, 6 days before a planned truce.",
+   "sub": "Russia says trains are already running.",
+   "note": "What's confirmed, and what isn't."
+  },
+  "timeline": {
+   "title": "THE CRIMEAN BRIDGE",
+   "sub": "Kerch Strait · Nov 17 - Dec 18",
+   "base": "strait",
+   "view": [
+    36.57,
+    45.31,
+    0.62
+   ],
+   "step_duration": 5.4,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "NOV 17 · ROAD ARCH FALLS",
+     "color": "orange",
+     "text": "A Ukrainian strike brings down the road arch. The road stays shut. Trains still run.",
+     "source": "NV · Meduza · Reuters",
+     "lines": [
+      {
+       "from": "B0",
+       "to": "B1",
+       "at": 0.3,
+       "dur": 0.8,
+       "color": "white"
+      },
+      {
+       "from": "B1",
+       "to": "BRIDGE",
+       "at": 0.3,
+       "dur": 0.8,
+       "color": "white"
+      },
+      {
+       "from": "BRIDGE",
+       "to": "B2",
+       "at": 0.3,
+       "dur": 0.8,
+       "color": "white"
+      },
+      {
+       "from": "B2",
+       "to": "B3",
+       "at": 0.3,
+       "dur": 0.8,
+       "color": "white"
+      },
+      {
+       "from": "B3",
+       "to": "B4",
+       "at": 0.3,
+       "dur": 0.8,
+       "color": "white"
+      },
+      {
+       "from": "B4",
+       "to": "B5",
+       "at": 0.3,
+       "dur": 0.8,
+       "color": "white"
+      }
+     ],
+     "show": [
+      {
+       "place": "BRIDGE",
+       "color": "orange",
+       "label": "Road arch down"
+      }
+     ]
+    },
+    {
+     "chip": "NOV 19 · RAIL TARGETED",
+     "color": "orange",
+     "text": "Ukraine says its Neptune missiles hit the railway section. Trains are halted for a time.",
+     "source": "Euronews",
+     "show": [
+      {
+       "place": "BRIDGE",
+       "color": "orange",
+       "label": "Rail section"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 18 · UNVERIFIED",
+     "color": "red",
+     "duration": 6.6,
+     "text": "3:38 a.m.: a Telegram channel, citing local readers, reports hits on the rail arch. Not verified.",
+     "source": "Kyiv Post",
+     "show": [
+      {
+       "place": "BRIDGE",
+       "color": "red",
+       "label": "Hits reported"
+      }
+     ]
+    },
+    {
+     "chip": "CONFIRMED: THE ATTACK",
+     "color": "red",
+     "duration": 5.8,
+     "text": "Crimea's Russia-installed leader says the bridge was attacked again and traffic is suspended.",
+     "source": "Reuters",
+     "show": [
+      {
+       "place": "BRIDGE",
+       "color": "red",
+       "label": "Traffic suspended"
+      }
+     ]
+    },
+    {
+     "chip": "1:36 PM · TRAINS RETURN",
+     "color": "blue",
+     "text": "Russia says trains are running again. The Kremlin promises quick repairs.",
+     "source": "Meduza · Reuters",
+     "show": [
+      {
+       "place": "KERCH",
+       "color": "blue",
+       "label": "Kerch"
+      },
+      {
+       "place": "TAMAN",
+       "color": "blue",
+       "label": "Taman",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "chip": "UNCLEAR: HOW MUCH DAMAGE",
+     "color": "orange",
+     "duration": 6.2,
+     "text": "Unverified images show a black mark on the rail arch. It already had burn marks in November.",
+     "source": "Meduza · LIGA.net",
+     "show": [
+      {
+       "place": "BRIDGE",
+       "color": "orange",
+       "label": "Damage unclear"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 6.6,
+   "chip": "DEC 24 · TRUCE DUE",
+   "color": "blue",
+   "text": "The first of three 48-hour holiday truces is due to start Dec 24.",
+   "note": "Neither side has said if the attack changes that.",
+   "source": "Reuters",
+   "show": [
+    {
+     "place": "BRIDGE",
+     "color": "red"
+    },
+    {
+     "place": "KERCH",
+     "color": "blue"
+    },
+    {
+     "place": "TAMAN",
+     "color": "blue"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    541,
+    1045,
+    944
+   ],
+   "focus_b": [
+    541,
+    1160,
+    900
+   ],
+   "title_a": "What's confirmed, and what isn't, on one map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "The bridge linking Russia to occupied Crimea was attacked again overnight, six days before a planned holiday truce. Here's what's confirmed, and what isn't.",
+  "timeline": [
+   "Nov 17: a Ukrainian strike brings down the bridge's road arch (NV, Meduza). The road has been shut since; trains still run (Reuters)",
+   "Nov 19: Ukraine says its Neptune missiles hit the railway section. Russia says trains are halted for a time (Euronews)",
+   "Dec 18, 3:38 a.m.: a Telegram channel, citing local readers, reports hits on the rail arch. Not independently verified (Kyiv Post)",
+   "Confirmed: Crimea's Russia-installed leader says the bridge was attacked again and traffic is suspended. He gives no details of any damage (Reuters)",
+   "1:36 p.m. Moscow time: Russia says trains are running again (Meduza)",
+   "The Kremlin says repairs will be finished as soon as possible (Reuters)",
+   "Not confirmed: satellite images shared online show a black mark on the rail arch. Their authenticity hasn't been verified (Meduza), and the arch already had burn marks in November (LIGA.net)",
+   "Russia blames Ukrainian drones (Interfax). Ukraine did not immediately confirm the strike (Kyiv Post)"
+  ],
+  "closing": "Three 48-hour holiday truces are due between Dec 24 and Jan 8. Neither side has said if the attack changes that (Reuters).",
+  "youtube_title": "The Crimean Bridge was attacked again. What's confirmed, and what isn't",
+  "x": "The bridge to Crimea was attacked again overnight, six days before a planned holiday truce.\n\nConfirmed: traffic stopped, and trains were back by early afternoon.\nNot confirmed: whether the rail arch has new damage.\n\nEvery claim and its source, mapped:\n{LINK}",
+  "bluesky": "The bridge to Crimea was attacked again overnight, six days before a planned truce.\n\nConfirmed: traffic stopped; trains were back by early afternoon.\nNot confirmed: new damage to the rail arch.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Crimea",
+    "#Ukraine",
+    "#Russia",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Crimea",
+    "#Ukraine",
+    "#Russia",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Crimea",
+    "#Ukraine",
+    "#Russia",
+    "#geopolitics"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Crimean Bridge · Dec 18: attacked again. What's confirmed, and what isn't",
+  "body": "**What happened**\n- The bridge linking Russia to occupied Crimea was attacked overnight. Sergei Aksyonov, Crimea's Russia-installed leader, confirmed it and said traffic was suspended. He gave no details of any damage. The Kremlin said repairs would be finished as soon as possible (Reuters).\n- Russia blames Ukrainian drones (Interfax). Ukraine did not immediately confirm the strike (Kyiv Post).\n- Trains were running again at 1:36 p.m. Moscow time, Russia's transport ministry says (Meduza).\n- Not verified: the Telegram channel Crimean Wind, citing local readers, reported hits on the rail arch at 3:38 a.m. (Kyiv Post).\n- Not verified: satellite images shared online show a black mark on the rail arch. The channels that posted them also claim 100+ meters of track were damaged, but Meduza says the images don't show that. The arch already had burn marks in satellite images the UK released in November (LIGA.net).\n- Background: the road arch fell after a Ukrainian strike on Nov 17 (NV, Meduza). Putin said on Dec 10 that food and fuel reach Crimea through occupied southern Ukraine, not over the bridge (Meduza).\n\n**My take** (opinion)\nIf trains are running again within hours, as Russia says, the bridge can still carry them. That doesn't show what shape the rail arch is in. I'd trust a dated image from a named satellite company over either side's word. The timing matters too: an attack six days before a truce suggests the fighting isn't winding down early.\n\n**What I'm watching**\n- Satellite images from a named provider\n- Whether trains keep to a normal schedule this weekend\n- Whether the first 48-hour truce starts on Dec 24\n\n**Sources**\nReuters, Meduza, Interfax, Kyiv Post, NV, LIGA.net (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
