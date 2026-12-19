@@ -1,0 +1,553 @@
+{
+ "slug": "romania-ships",
+ "date": "2026-12-19",
+ "notes": [
+  "Coordinates: the Sulina Canal's sea entrance (end of the jetties) 45.1457N 29.7677E, Sulina town 45.1558N 29.6550E, Snake Island 45.2565N 30.2064E and Fetesti air base (Baza 86 Aeriana, Borcea) 44.3896N 27.7244E were all read on Dec 19 from OpenStreetMap data inside the live Wire Room map.",
+  "Ship positions are APPROXIMATE, worked out from officials' distances. Oris Sofi: 13 km southeast of Sulina (DSU head Raed Arafat, via Kyiv Independent and Puterea) gives 45.073N 29.772E; 6 nautical miles south of the Sulina bar (Romanian Naval Authority, via RRI) gives 45.046N 29.768E; we use 45.060N 29.770E. GMA Sultan: 4.3 km southeast of the canal entrance (Arafat, via TASS) = 45.118N 29.806E. Queen B II: 8.7 km southwest of the entrance (TASS) = 45.090N 29.689E. The app marker SHIPS is the middle of the three.",
+  "Reuters gives different distances: the Oris Sofi was 1 nautical mile OUTSIDE national waters, while Romanian officials say all three were in Romanian waters. So the text says 'off Romania' and never 'in Romanian waters'.",
+  "CRIMEA marker: centre of the peninsula, because President Dan named only 'the Crimean Peninsula', not a launch site.",
+  "Captain: Reuters (Dec 19) says still missing. Kyiv Independent (2:18 am Dec 19) says he was found injured and rescued; ARSVOM's clarification (ZIUA de Constanta, 21:59 Dec 18) says the injured patient was another crew member and the captain is still missing. He is not named here.",
+  "Timing: 13:14 radar contacts (defence ministry, via RRI). 13:39 alert received by the Constanta maritime coordination centre (Puterea); Radio Constanta says the hit was 'around noon', so the text gives 1:39 pm as the time of the alert, not of the hit. Second wave: Puterea 18:42 and 18:44; Radio Constanta's rescue ship left at 18:40-18:45; so 'about 6:40 pm'.",
+  "18 ships since October: Reuters ('have been hit'; it does not say all by drones, so neither do we). TVR counts 19 ships damaged in Romania in all of 2026, a different count, not used.",
+  "Evidence: Reuters says Dan cited Friday's drones' flight paths; the wreckage proof he mentioned is from PAST incidents, not Friday's. Only Discord mentions the wreckage, worded that way.",
+  "QC 1 (FAIL: 2 fixes, nits; no wrong facts). Fixes: the tanker's cargo/route is now credited to Puterea and RRI, not Reuters; the second explosion's timing was confirmed as during the ORIS SOFI rescue in two texts. Puterea puts it between the 13:39 alert and 'Ulterior, interventia ... de la bordul Oris Sofi a fost oprita'; Realitatea puts it after the Oris Sofi attack and before 'Ulterior, alte doua nave comerciale, GMA SULTAN ... si QUEEN B II'. Nits applied: Russia's denial of the recent attacks (Keystone-SDA), injured sailor, Fetesti pins, Ukrinform pin dropped, Oris Sofi labelled in the 6:40 pm step.",
+  "QC 2 (new agent): PASS, 6 nits. One applied in its own wording (Discord: officials' claim credited to Puterea). Map, video and other captions unchanged.",
+  "Left out: ship cargo and route of the GMA Sultan (sources disagree), Friday's second radar contact at 15:02, sabotage plots, the crew's nationalities."
+ ],
+ "post": {
+  "title": "Drones hit three ships off Romania in one day: hour by hour (Dec 18)",
+  "caption": "Drones hit three merchant ships off Romania, a NATO member, on Friday, Dec 18. The first, a tanker sailing empty to Ukraine, caught fire. Thirteen of its 14 crew were rescued; the captain was still missing on Dec 19. During the rescue, another drone exploded in the sea near a rescue ship. Two more ships were hit within minutes of each other that evening; both crews are safe. On Dec 19, Romania's president said the drones were Russian and were launched from Crimea, citing their flight paths. Russia has repeatedly denied targeting NATO states. Ship positions are approximate. Tap any marker for the sources.",
+  "countries": [
+   "Romania",
+   "Ukraine",
+   "Russia"
+  ]
+ },
+ "places": {
+  "SHIPS": [
+   29.77,
+   45.08
+  ],
+  "ORIS": [
+   29.77,
+   45.06
+  ],
+  "GMA": [
+   29.806,
+   45.118
+  ],
+  "QUEEN": [
+   29.689,
+   45.09
+  ],
+  "SNAKE": [
+   30.2064,
+   45.2565
+  ],
+  "FETESTI": [
+   27.7244,
+   44.3896
+  ],
+  "CRIMEA": [
+   34.3,
+   45.25
+  ],
+  "OVERVIEW": [
+   28.15,
+   49.25
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters": {
+    "url": "https://www.1049thewolf.com/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/",
+    "headline": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+    "source": "Reuters, via 104.9 The Wolf",
+    "date": "Dec 19, 2026"
+   },
+   "afp": {
+    "url": "https://arabnews.com/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships-3017074",
+    "headline": "Romania accuses Russia over Black Sea drone attacks on ships",
+    "source": "AFP, via Arab News",
+    "date": "Dec 19, 2026"
+   },
+   "aljazeera": {
+    "url": "https://www.yahoo.com/news/world/articles/drones-hit-three-ships-off-232458901.html",
+    "headline": "Drones hit three ships off Romania, leaving one captain missing",
+    "source": "Al Jazeera, via Yahoo News",
+    "date": "Dec 18, 2026"
+   },
+   "puterea": {
+    "url": "https://www.puterea.ro/atac-cu-drone-in-marea-neagra-trei-nave-lovite-un-comandant-de-vas-disparut-f-16-ridicate-sub-comanda-nato/",
+    "headline": "Atac cu drone în Marea Neagră: trei nave lovite, un comandant de vas dispărut. F-16 ridicate sub comandă NATO",
+    "source": "Puterea (in Romanian)",
+    "date": "Dec 18, 2026"
+   },
+   "tass": {
+    "url": "https://tass.com/world/2238207",
+    "headline": "Three vessels attacked by drones in Romania’s territorial waters — interior ministry",
+    "source": "TASS (Russian state media)",
+    "date": "Dec 19, 2026"
+   },
+   "ziua": {
+    "url": "https://www.ziuaconstanta.ro/stiri/actualitate/arsvom-clarifica-oficial-interventia-la-petrolierul-oris-sofi-comandantul-este-in-continuare-dat-disparut-iar-pacientul-predat-la-sulina-este-un-membru-al-964669.html",
+    "headline": "ARSVOM clarifică oficial intervenția la petrolierul ORIS SOFI: Comandantul este în continuare dat dispărut, iar pacientul predat la Sulina este un membru al echipajului",
+    "source": "ZIUA de Constanța (in Romanian)",
+    "date": "Dec 18, 2026"
+   },
+   "rri": {
+    "url": "https://www.rri.ro/actualitate/stiri/incendiu-izbuncnit-la-o-nava-din-marea-neagra-id1096129.html",
+    "headline": "Incendiu izbuncnit la o navă din Marea Neagră",
+    "source": "Radio Romania International (in Romanian)",
+    "date": "Dec 18, 2026"
+   },
+   "constanta": {
+    "url": "https://www.radioconstanta.ro/2026/12/19/bilantul-zilei-de-vineri-la-sulina-trei-nave-lovite-de-drone-un-comandant-disparut-rusia-acuzata-de-o-noua-escaladare-iresponsabila/",
+    "headline": "Bilanțul zilei de vineri la SULINA: Trei nave lovite de drone, un comandant dispărut. Rusia acuzată de „o nouă escaladare iresponsabilă”",
+    "source": "Radio România Constanța (in Romanian)",
+    "date": "Dec 19, 2026"
+   },
+   "unn": {
+    "url": "https://unn.ua/en/news/a-meeting-involving-the-president-was-convened-in-romania-after-russian-drone-strikes-on-three-vessels",
+    "headline": "In Romania, a meeting was convened with the participation of the president after Russian drone strikes on three vessels",
+    "source": "UNN (Ukraine)",
+    "date": "Dec 19, 2026"
+   },
+   "bluewin": {
+    "url": "https://www.bluewin.ch/en/news/romania-accuses-russia-of-drone-attacks-on-merchant-ships-li.3720276",
+    "headline": "Romania Accuses Russia of Drone Attacks on Merchant Ships",
+    "source": "Keystone-SDA, via blue News",
+    "date": "Dec 19, 2026"
+   },
+   "realitatea": {
+    "url": "https://www.realitatea.net/stiri/politica/nicusor-dan-briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-lovite-de-drone-pe-marea-neagra-langa-sulina-vc46pu",
+    "headline": "Nicușor Dan, după ședința de la MAI: „Fără îndoială, dronele care au lovit la Marea Neagră au fost rusești”",
+    "source": "Realitatea.NET (in Romanian)",
+    "date": "Dec 19, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "SHIPS",
+    "color": "red",
+    "label": "3 ships hit, Dec 18",
+    "pins": [
+     "reuters",
+     "aljazeera",
+     "puterea",
+     "realitatea",
+     "tass",
+     "ziua"
+    ]
+   },
+   {
+    "place": "CRIMEA",
+    "color": "orange",
+    "label": "Claimed launch area",
+    "pins": [
+     "reuters",
+     "bluewin",
+     "unn"
+    ]
+   },
+   {
+    "place": "FETESTI",
+    "color": "blue",
+    "label": "F-16s take off from Fetești",
+    "pins": [
+     "rri",
+     "constanta"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Romania's president says the drones were Russian and came from Crimea. Russia has repeatedly denied targeting NATO states. The tanker's captain was still missing on Dec 19. Since October, 18 ships have been hit off Romania and Bulgaria. Ship positions are approximate.",
+    "pins": [
+     "reuters",
+     "afp",
+     "bluewin"
+    ]
+   }
+  ],
+  "view": [
+   33.46,
+   45.3,
+   4.45
+  ],
+  "tap": "SHIPS"
+ },
+ "video": {
+  "date": "DEC 19, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     24.0,
+     38.5,
+     41.8,
+     48.6
+    ],
+    "scale": 260,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "ROMANIA",
+      27.0,
+      45.35,
+      32,
+      "country"
+     ],
+     [
+      "UKRAINE",
+      31.6,
+      46.95,
+      32,
+      "country"
+     ],
+     [
+      "BULGARIA",
+      26.6,
+      43.1,
+      28,
+      "country"
+     ],
+     [
+      "CRIMEA",
+      34.35,
+      44.95,
+      26,
+      "country"
+     ],
+     [
+      "Black Sea",
+      31.6,
+      43.9,
+      32,
+      "sea"
+     ]
+    ]
+   },
+   "wide": {
+    "bounds": [
+     24.0,
+     38.5,
+     41.8,
+     48.6
+    ],
+    "scale": 260,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "ROMANIA",
+      27.0,
+      45.35,
+      32,
+      "country"
+     ],
+     [
+      "UKRAINE",
+      31.6,
+      46.75,
+      32,
+      "country"
+     ],
+     [
+      "Black Sea",
+      31.6,
+      44.2,
+      32,
+      "sea"
+     ]
+    ]
+   },
+   "delta": {
+    "bounds": [
+     29.3,
+     30.6,
+     44.75,
+     45.55
+    ],
+    "scale": 2400,
+    "roads": 2,
+    "urban": true,
+    "labels": [
+     [
+      "SULINA",
+      29.6,
+      45.14,
+      28,
+      "country"
+     ],
+     [
+      "Black Sea",
+      29.93,
+      45.045,
+      32,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 6.2,
+   "from": [
+    "region",
+    [
+     31.0,
+     45.2,
+     9.0
+    ]
+   ],
+   "to": [
+    "region",
+    [
+     31.4,
+     45.2,
+     6.4
+    ]
+   ],
+   "show": [
+    {
+     "place": "SHIPS",
+     "color": "red",
+     "label": "3 ships hit",
+     "at": -1
+    }
+   ],
+   "title": "3 ships hit by drones off a NATO country in one day.",
+   "sub": "Romania blames Russia. Russia denies targeting NATO states.",
+   "note": "Here's what happened, hour by hour."
+  },
+  "timeline": {
+   "title": "DRONES OFF ROMANIA",
+   "sub": "Dec 18-19 · Romanian time · positions approximate",
+   "base": "delta",
+   "view": [
+    29.78,
+    45.115,
+    0.52
+   ],
+   "step_duration": 5.6,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "1:14 PM · RADAR CONTACTS",
+     "color": "blue",
+     "base": "region",
+     "view": [
+      29.3,
+      45.05,
+      4.6
+     ],
+     "text": "Radar spots two targets east of Snake Island. Two Turkish F-16s take off from Romania.",
+     "source": "Radio Romania International",
+     "show": [
+      {
+       "place": "SNAKE",
+       "color": "orange",
+       "label": "Snake Island"
+      },
+      {
+       "place": "FETESTI",
+       "color": "blue",
+       "label": "Fetești air base",
+       "at": 0.7
+      }
+     ]
+    },
+    {
+     "chip": "1:39 PM · TANKER ALERT",
+     "color": "red",
+     "duration": 6.2,
+     "text": "A drone has hit the tanker Oris Sofi. 13 of 14 crew are rescued. The captain is missing.",
+     "source": "Puterea · Reuters",
+     "show": [
+      {
+       "place": "ORIS",
+       "color": "red",
+       "label": "Oris Sofi"
+      }
+     ]
+    },
+    {
+     "chip": "DURING THE RESCUE",
+     "color": "orange",
+     "duration": 5.2,
+     "text": "Another drone falls into the sea and explodes near a rescue ship.",
+     "source": "Puterea · Realitatea",
+     "show": [
+      {
+       "place": "ORIS",
+       "color": "orange",
+       "label": "Near the rescue ship"
+      }
+     ]
+    },
+    {
+     "chip": "ABOUT 6:40 PM · TWO MORE",
+     "color": "red",
+     "duration": 5.8,
+     "text": "Two more ships are hit within minutes. One catches fire. Both crews are safe.",
+     "source": "Puterea · AFP · Reuters",
+     "show": [
+      {
+       "place": "ORIS",
+       "color": "orange",
+       "label": "Oris Sofi",
+       "pulse": false,
+       "at": -10
+      },
+      {
+       "place": "GMA",
+       "color": "red",
+       "label": "GMA Sultan",
+       "dy": -14
+      },
+      {
+       "place": "QUEEN",
+       "color": "red",
+       "label": "Queen B II",
+       "side": "left",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "chip": "DEC 19 · ROMANIA SAYS",
+     "color": "orange",
+     "duration": 6.2,
+     "base": "wide",
+     "view": [
+      32.2,
+      45.15,
+      7.6
+     ],
+     "text": "President Dan says the drones were Russian, launched from Crimea. He cites their flight paths.",
+     "source": "Reuters",
+     "show": [
+      {
+       "place": "SHIPS",
+       "color": "red",
+       "label": "3 ships hit"
+      },
+      {
+       "place": "CRIMEA",
+       "color": "orange",
+       "label": "Crimea",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "chip": "RUSSIA'S POSITION",
+     "color": "blue",
+     "duration": 5.8,
+     "base": "wide",
+     "view": [
+      32.2,
+      45.15,
+      7.6
+     ],
+     "text": "Russia has repeatedly denied targeting NATO states, and accuses Ukraine of escalating tensions.",
+     "source": "Reuters",
+     "show": [
+      {
+       "place": "SHIPS",
+       "color": "red"
+      },
+      {
+       "place": "CRIMEA",
+       "color": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.8,
+   "chip": "SINCE OCTOBER",
+   "color": "red",
+   "base": "region",
+   "view": [
+    29.8,
+    44.5,
+    6.4
+   ],
+   "text": "18 ships have been hit off Romania and Bulgaria, both NATO members.",
+   "note": "The tanker's captain was still missing on Dec 19.",
+   "source": "Reuters",
+   "show": [
+    {
+     "place": "SHIPS",
+     "color": "red"
+    }
+   ]
+  },
+  "endcard": {
+   "durations": [
+    4.4,
+    4.6
+   ],
+   "focus_a": [
+    541,
+    880,
+    944
+   ],
+   "focus_b": [
+    541,
+    1115,
+    900
+   ],
+   "title_a": "The whole day, and every source, on one map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "Drones hit three merchant ships off Romania, a NATO member, in a single day. Romania blames Russia. Here's Friday, Dec 18, hour by hour (Romanian time).",
+  "timeline": [
+   "1:14 p.m.: radar picks up two targets east of Snake Island. Two Turkish F-16s take off from Romania's Fetești air base (Radio Romania International)",
+   "1:39 p.m.: rescuers get the alert. A drone has hit the Oris Sofi, a tanker sailing empty to Ukraine's port of Izmail. 13 of its 14 crew are rescued, one of them injured; the captain is missing (Puterea, Radio Romania International, Reuters)",
+   "During the rescue, another drone falls into the sea and explodes near a rescue ship (Puterea, Realitatea)",
+   "About 6:40 p.m.: the GMA Sultan and the Queen B II are hit minutes apart near the Sulina Canal entrance. One catches fire. Both crews are safe (Puterea, AFP, Reuters)",
+   "Dec 19: President Nicusor Dan says the drones were Russian and were launched from Crimea. He cites their flight paths (Reuters)",
+   "Russia has repeatedly denied targeting NATO states, and accuses Ukraine of escalating tensions in the Black Sea (Reuters)"
+  ],
+  "closing": "18 ships have been hit off Romania and Bulgaria since October. The Sulina Canal nearby has become Ukraine's main export route (Reuters).",
+  "youtube_title": "3 ships hit by drones off a NATO country in one day: hour by hour",
+  "x": "Drones hit three merchant ships off Romania, a NATO member, in one day.\n\nRomania's president says they were Russian and came from Crimea. Russia has repeatedly denied targeting NATO states.\n\nHour by hour, with every source on the map:\n{LINK}",
+  "bluesky": "Drones hit three merchant ships off Romania, a NATO member, in one day.\n\nRomania says they were Russian, launched from Crimea. Russia denies targeting NATO states.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Romania",
+    "#NATO",
+    "#BlackSea",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Romania",
+    "#NATO",
+    "#BlackSea",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Romania",
+    "#NATO",
+    "#BlackSea",
+    "#geopolitics"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Romania · Dec 18: drones hit three ships in one day. Who says what",
+  "body": "**What happened** (times are Romanian)\n- 1:14 p.m. Friday: radar picked up two targets east of Snake Island, and two Turkish F-16s took off from Fetești air base (Radio Romania International).\n- 1:39 p.m.: rescuers got the alert that the tanker Oris Sofi had been hit. It was sailing empty to Izmail, Ukraine. 13 of its 14 crew were rescued (Puterea). One sailor was injured, and the captain was still missing on Dec 19 (Reuters).\n- During the rescue, another drone fell into the sea and exploded near a rescue ship (Puterea, Realitatea).\n- About 6:40 p.m.: two more ships, the GMA Sultan and the Queen B II, were hit minutes apart (Puterea, AFP). Their crews were unharmed (Reuters).\n- Dec 19: President Nicusor Dan said the drones were Russian and were launched from Crimea, citing their flight paths. For past incidents, he said, examined wreckage gives scientific proof. Russia denies responsibility for the recent attacks (Keystone-SDA), has repeatedly denied targeting NATO states, and accuses Ukraine of escalating tensions in the Black Sea (Reuters).\n- Where exactly: Romanian officials say all three ships were in Romanian waters (Puterea). Reuters puts the tanker 1 nautical mile outside them.\n\n**My take** (opinion)\nOne bad day can be called spillover. 18 ships off Romania and Bulgaria since October (Reuters) looks like a pattern to me. Romania says it has proof. Publishing the radar tracks would do more to settle the argument than another round of statements.\n\n**What I'm watching**\n- Whether Romania publishes its evidence\n- Whether NATO changes how it patrols this stretch of the Black Sea\n- Whether ships start avoiding the Sulina Canal, which Reuters calls Ukraine's primary export route\n\n**Sources**\nReuters, AFP, Al Jazeera, Keystone-SDA, Puterea, Realitatea, Radio Romania International (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
