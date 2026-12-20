@@ -5,6 +5,7 @@ Tools and instructions for the daily Wire Room post. This branch holds tools and
 
 - `RUNBOOK.md`: the daily procedure (pick a story, build the map, fact-check, post, report, log).
 - `QC.md`: the prompt for the independent fact-check agent.
+- `POSTER.md`: the prompt for the helper agent that does the posting.
 - `PLATFORMS.md`: how to post on Wire Room, Discord, TikTok, Instagram, YouTube, X and Bluesky; hashtag limits.
 - `setup.sh`: one-time setup in a fresh workspace (map data, app build); `setup.sh serve` starts the capture servers.
 - `wr/annotate.py`: story.json -> Wire Room drawing (+ checks, browser inject script, mailbox file).

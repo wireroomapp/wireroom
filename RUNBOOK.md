@@ -74,15 +74,21 @@ Finish rendering the video (step 4) BEFORE starting the agent, or it checks old 
 ## 4. Video
 `bash /home/claude/daily/make_video.sh $D` -> `$D/out/wireroom-<slug>-<date>.mp4` (full) and `...-upload.mp4` (< 3.8 MB, used for every browser upload). Look at the check frames it prints. Only one video exists now (with Claude's soundtrack).
 
-## 5. Wire Room (first)
-See PLATFORMS.md "Wire Room". Check Community first: if today's story is already posted, don't post again. Get the post id.
-Then: `python3 /home/claude/daily/wr/captions.py $D <POST_ID>` (fails if a limit is broken; fix story.json and re-run).
-
-## 6. Discord (second)
-PLATFORMS.md "Discord": #daily-takes forum post with `out/captions/discord_title.txt` and `discord.txt`. Confirm the map card shows.
-
-## 7. Video platforms (third): TikTok, Instagram, YouTube Shorts, X, Bluesky
-PLATFORMS.md has each flow. Upload `...-upload.mp4`, paste that platform's caption file. One platform failing twice: skip it, carry on, report it.
+## 5-7. Post with a fresh helper (Jango, Dec 19, 2026)
+Posting here re-reads the whole morning at every browser step, so a NEW agent does it with only the finished files.
+Order stays: Wire Room, Discord, TikTok, Instagram, YouTube Shorts, X, Bluesky.
+1. Only after QC returned PASS, and after any last nit fixes and rebuilds, lock the approved files:
+   `cd $D && sha256sum story.json out/inject.js out/*-upload.mp4 > out/qc_passed.sha256`
+   Never write this file without a PASS. Change nothing in the story folder afterwards.
+2. Spawn ONE general-purpose agent (Agent tool, `run_in_background: false`, so this run waits for it) with the prompt
+   in `POSTER.md`, paths filled in. Don't paste in research, logs or sources. Don't post anything while it runs.
+3. When it returns, read `$D/out/post_status.md` and use its links for steps 8 and 9.
+   - "NO CHROME TOOLS", or it stopped partway for a reason other than a rule, a failed file check or Chrome being
+     unreachable: finish ONLY the platforms not marked "posted" or "skipped" from this run, the old way, following
+     PLATFORMS.md. For any marked "clicking", check the profile first. Say in the log that the helper didn't finish and why.
+   - File check failed: post nothing until you know why. If the approved files changed, they need a new QC PASS.
+   - "CHROME UNREACHABLE": use the Mailbox fallback ("If something fails" below).
+   - A caption limit failed: don't reword approved text without a new check; report what was and wasn't posted.
 
 ## 8. Report to Jango
 Send ONE short message (SendUserMessage) with: the story and why it was picked, the QC result, links to every post
@@ -91,9 +97,16 @@ Attach the full video with SendUserFile.
 
 ## 9. Log (always, even on failure)
 Write `daily/log/<YYYY-MM-DD>.md` (candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
-copy the story folder's `story.json` into `daily/stories/<folder>/` (outputs are git-ignored), then:
+copy the story folder's `story.json` into `daily/stories/<folder>/` (outputs are git-ignored), then do the token total below, then:
 `git -C /home/claude/daily add -A && git -C /home/claude/daily commit -m "daily: <date> <slug>" && git -C /home/claude/daily push origin daily-kit`
 If the Projects tool is available, also write `claude/wire-room-<slug>-<YYYY-MM-DD>.md` there (same content).
+
+Token total (Jango, Dec 19, 2026; before the commit): run the `explain-usage` skill once with the Skill tool. Use only its
+numbers; skip its chart and don't message Jango about it. Add a "## Usage" section to the log: total tokens (input + cache
+write + cache read + output), each of those four numbers, the number of requests, the biggest groups with their percent,
+whether the posting helper finished the job, and whether the total appears to include the helper and fact-check agents.
+Baseline: Dec 19 was about 27 million tokens with posting done in the main run (counted from that session's own log, so
+the method may differ). If the skill isn't available or gives no numbers, write "not available"; never estimate.
 
 ## If something fails
 - QC fails three times (see step 3), or a fact can't be pinned down: post nothing. Send Jango the QC report, the video and the captions, and ask him.
