@@ -165,13 +165,34 @@ def labels(panel, base_name, box, alpha=1.0):
         else:
             f = F("Inter-Italic.otf", size); s = name; col = (84, 124, 170, int(255 * alpha))
         for i, ln in enumerate(s.split("\n")):
-            tw = d.textlength(ln, font=f); d.text((x - tw / 2, y + i * size * 1.2), ln, font=f, fill=col)
+            tw = d.textlength(ln, font=f); ly = y + i * size * 1.2
+            if _hits_site(x - tw / 2, ly, x + tw / 2, ly + size): continue   # base-map label under the site tag: skip it
+            d.text((x - tw / 2, ly), ln, font=f, fill=col)
 
+MAX_LEN = 45.0      # longest allowed video, s (was 58 until Dec 20)
 HEADER_H = 162      # the timeline header covers the top of the map panel
+# Site address shown on every map scene (Jango, Dec 20: optimize for Wire Room traffic). Most viewers leave before
+# the end card, and links in TikTok captions and Shorts descriptions can't be tapped, so the address has to be ON the
+# video, early. Bottom-right of the map panel, above the button rail (RAIL_TOP), inside the safe area.
+SITE = "wireroom.onrender.com"
+_sf = F("Inter-Bold.otf", 30)
+_sw = ImageDraw.Draw(Image.new("RGB", (10, 10))).textlength(SITE, font=_sf)
+SITE_BOX = (SAFE_RIGHT_UPPER - _sw - 36, MAP_Y + MAP_H - 98, SAFE_RIGHT_UPPER, MAP_Y + MAP_H - 50)   # frame coords
+def site_tag(frame):
+    d = ImageDraw.Draw(frame, "RGBA"); x0, y0, x1, y1 = SITE_BOX
+    d.rounded_rectangle(SITE_BOX, radius=24, fill=(8, 12, 20, 215), outline=BLUE + (255,), width=2)
+    d.text((x0 + 18, y0 + 8), SITE, font=_sf, fill=BLUE + (255,))
+    return frame
+def _hits_site(x0, y0, x1, y1):   # panel coords -> overlaps the site tag?
+    X0, Y0, X1, Y1 = SITE_BOX; y0 += MAP_Y; y1 += MAP_Y
+    return x0 < X1 + 6 and x1 > X0 - 6 and y0 < Y1 + 6 and y1 > Y0 - 6
+
 def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", pulse=True, hollow=False, dy=0, dim=1.0, check_top=None):
     a = fade(t, t_on, 0.3) * dim
     if a <= 0: return
     d = ImageDraw.Draw(panel, "RGBA"); x, y = to_panel(base, lon, lat, box)
+    if (label or pulse) and _hits_site(x - 17, y - 17, x + 17, y + 17):
+        warn("a marker sits under the wireroom.onrender.com tag (bottom-right of the map): change the view")
     if pulse:
         ph = ((t - t_on) % 1.4) / 1.4; r = 18 + 46 * ph
         d.ellipse((x - r, y - r, x + r, y + r), outline=color + (int(200 * (1 - ph) * a),), width=5)
@@ -183,6 +204,8 @@ def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", puls
         bx = x - tw - 64 if side == "left" else x + 34; by = y - bh / 2 + dy
         right = SAFE_RIGHT_LOWER if MAP_Y + by + bh > RAIL_TOP else SAFE_RIGHT_UPPER
         bx = max(SAFE_LEFT, min(right - tw - 32, bx))
+        if _hits_site(bx, by, bx + tw + 32, by + bh):
+            warn(f"marker label \"{label.replace(chr(10), ' ')}\" runs under the wireroom.onrender.com tag: change the view, \"side\" or \"dy\"")
         if check_top is not None and (by < check_top or by + bh > MAP_H - 24 or y < check_top or y > MAP_H - 30):
             where = "under the timeline header" if (by < check_top or y < check_top) else "cut by the map's bottom edge"
             warn(f"marker label \"{label.replace(chr(10), ' ')}\" is {where}: change the view or the marker's \"dy\"")
@@ -283,7 +306,7 @@ def read_check(name, text, shown_at, dur):
     need = shown_at + len(text.split()) / 3.0
     if need > dur + 0.05:
         warn(f"{len(text.split())} words need {need:.1f} s on screen at 3 words/s; the scene is {dur:.1f} s: "
-             f"cut to ~{int(max(1, dur - shown_at) * 3)} words or set this scene's \"duration\" (keep the video <= 58 s)")
+             f"cut to ~{int(max(1, dur - shown_at) * 3)} words or set this scene's \"duration\" (keep the video <= {MAX_LEN:.0f} s)")
 
 def draw_marks(m, base, box, t, show, t_on=0.3, dim=1.0, labels_on=True, check_top=None):
     for s in show:
@@ -310,7 +333,7 @@ def s_hook(t):
         lab = s.get("label") if (s.get("label_on") in (None, bname)) else None
         lon, lat = place(s["place"])
         marker(m, base, box, lon, lat, C(s.get("color", "red")), lab, s.get("at", 0.2), t, side=s.get("side", "right"), dy=s.get("dy", 0))
-    fr = compose(m); brand(fr)
+    fr = compose(m); brand(fr); site_tag(fr)
     items = [{"text": HK["title"], "font": "Inter-ExtraBold.otf", "size": HK.get("title_size", 70), "color": WHITE, "x": TEXT_X, "y": TEXT_Y, "at": -1}]
     if HK.get("sub"): items.append({"text": HK["sub"], "font": "Inter-SemiBold.otf", "size": 44, "color": ORANGE, "x": TEXT_X, "gap": 24, "at": HK.get("sub_at", 1.0)})
     if HK.get("note"): items.append({"text": HK["note"], "font": "Inter-Medium.otf", "size": 38, "color": MUTED, "x": TEXT_X, "gap": 20, "at": HK.get("note_at", 2.4)})
@@ -358,7 +381,7 @@ def step(i):
             lon, lat = place(s["place"])
             marker(m, base, box, lon, lat, C(s.get("color", "orange")), None, -10, t, pulse=False, hollow=s.get("hollow", False), dim=0.75)
         draw_marks(m, base, box, t, st.get("show", []), check_top=HEADER_H)
-        fr = compose(m, dim=0.2); brand(fr); header(fr, i)
+        fr = compose(m, dim=0.2); brand(fr); header(fr, i); site_tag(fr)
         items = [{"kind": "chip", "text": st["chip"], "size": 32, "color": C(st.get("color", "orange")), "x": TEXT_X, "y": TEXT_Y, "at": 0.05},
                  {"text": st["text"], "font": "Inter-ExtraBold.otf", "size": size, "color": WHITE, "x": TEXT_X, "gap": 28, "at": 0.25}]
         if st.get("source"): items.append({"text": "Source: " + st["source"], "font": "Inter-Medium.otf", "size": 34, "color": MUTED, "x": TEXT_X, "gap": 22, "at": 0.9})
@@ -374,7 +397,7 @@ def s_closing(t):
     for s in CL.get("show", []):
         lon, lat = place(s["place"])
         marker(m, base, box, lon, lat, C(s.get("color", "red")), s.get("label"), -10, t, pulse=False, side=s.get("side", "right"), dy=s.get("dy", 0), check_top=40)
-    fr = compose(m, dim=0.35); brand(fr)
+    fr = compose(m, dim=0.35); brand(fr); site_tag(fr)
     items = [{"kind": "chip", "text": CL["chip"], "size": 32, "color": C(CL.get("color", "orange")), "x": TEXT_X, "y": TEXT_Y, "at": 0.05},
              {"text": CL["text"], "font": "Inter-ExtraBold.otf", "size": 50, "color": WHITE, "x": TEXT_X, "gap": 28, "at": 0.25}]
     if CL.get("note"): items.append({"text": CL["note"], "font": "Inter-SemiBold.otf", "size": 38, "color": ORANGE, "x": TEXT_X, "gap": 22, "at": 1.6})
@@ -432,7 +455,8 @@ def e2(t):
 SCENES = [("hook", s_hook, HK.get("duration", 4.8))]
 SCENES += [(f"t{i+1}", step(i), STEPS[i].get("duration", TL.get("step_duration", 5.2))) for i in range(N)]
 if CL: SCENES.append(("closing", s_closing, CL.get("duration", 5.4)))
-SCENES += [("e1", e1, EC.get("durations", [4.4, 4.6])[0]), ("e2", e2, EC.get("durations", [4.4, 4.6])[1])]
+# End cards shortened Dec 20 (were 4.4 + 4.6 s) for the 35-45 s target.
+SCENES += [("e1", e1, EC.get("durations", [3.8, 3.8])[0]), ("e2", e2, EC.get("durations", [3.8, 3.8])[1])]
 
 def read_checks():
     D = {n: d for n, _, d in SCENES}
@@ -444,8 +468,11 @@ def read_checks():
     if CL:
         SCENE[0] = "closing"; read_check("closing", CL["text"], 0.25, D["closing"])
         if CL.get("note"): read_check("closing", CL["note"], 1.6, D["closing"])
+    SCENE[0] = "e1"; read_check("e1", EC.get("title_a", "Every claim and its source, on one Wire Room map."), 0.0, D["e1"])
+    SCENE[0] = "e2"; read_check("e2", EC.get("title_b", "Tap any marker to read the sources behind it."), 0.35, D["e2"])
     total = sum(D.values())
-    if total > 58.05: SCENE[0] = "video"; warn(f"video is {total:.1f} s; keep it <= 58 s")
+    # Jango, Dec 20: shorter videos, optimized for growth and Wire Room traffic. Target 35-45 s.
+    if total > MAX_LEN + 0.05: SCENE[0] = "video"; warn(f"video is {total:.1f} s; keep it 35-{MAX_LEN:.0f} s: use 3-4 steps, drop the closing or shorten scenes")
 
 def safe_overlay(im):
     """Draw the platform-safe area on a copy of a frame (for the readability check)."""

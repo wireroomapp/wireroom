@@ -43,9 +43,22 @@ bash daily/setup.sh && bash daily/setup.sh serve
   - 2-4 source pins per marker (`pins`: url, exact headline, outlet, date).
   - facts not tied to one place go in ONE note starting "Overview (not a location):", placed ON LAND, never over water. <= 500 chars.
   - `view` [lon, lat, zoom] and `tap` (the marker to show tapped in the end card).
-- Video (`video` section): hook (title <= ~55 chars, sub <= ~11 words, note), 4-7 timeline steps (chip, text about 14 words / ~90 chars, source, markers to show), closing, end card. Total <= 58 s.
+- Video (`video` section): hook (title <= ~55 chars, sub <= ~11 words, note), **3-4 timeline steps** (chip, text about 14 words / ~90 chars, source, markers to show), closing only if it adds a needed fact or qualifier, end card. **Total 35-45 s.**
+  SHORTER VIDEOS (Jango, Dec 20: "make the videos shorter and optimize for growth and wireroom traffic"). Most viewers
+  leave in the first 10-15 s, and 0-2.6% watched to the end of the old 50-57 s videos. Fewer steps, NOT fewer words per
+  step: the read-time rule stays. Pick the 3-4 steps that carry the story; facts that don't fit go in the map note,
+  captions and Discord. Never drop a qualifier or the other side's response to save time.
+  The template has 6 steps and a closing: copy its structure, not its length. `render.py stills` fails above 45 s.
   Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
-  keeping the whole video <= 58 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
+  keeping the whole video <= 45 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
+- Wire Room traffic (Dec 20): every map scene now shows a small "wireroom.onrender.com" tag at the bottom-right of the
+  map, because links can't be tapped in TikTok captions or Shorts descriptions and few viewers reach the end card.
+  Keep markers and labels clear of it (`stills` fails if one sits under it; base-map names there are skipped).
+  captions.py now puts the link line right under the first line on TikTok, Instagram and YouTube. Never write "tap the
+  link" or "click below" there (PLATFORMS.md "Where people can actually tap our link").
+- Monetization note (Jango, Dec 20: he wants these accounts to earn for Wire Room once big enough): TikTok's Creator
+  Rewards pays only for videos of at least 1 minute, and needs 10,000 followers and 100,000 views in 30 days. When
+  TikTok passes about 8,000 followers, tell Jango so he can decide on 61 s+ TikTok versions. YouTube Shorts has no length rule.
 - Hook (weekly review, Dec 20; early signal from 3 Shorts, and topic is mixed in): lead with who was hurt or what was
   lost, then who says what, and keep the hook scene near 5 s. Golan ("4 UN peacekeepers killed. Israel says its shell
   missed by about 1.3 km.", 5.2 s): 71% stayed, 0:32 watched on average. Crimean Bridge (6.4 s) and Romania ships
@@ -65,7 +78,7 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
   respect every platform limit). Keep all video text inside the safe area in PLATFORMS.md ("Where each app covers the video").
   `render.py stills` prints "READABILITY CHECK FAILED" and exits 3 (list also in out/readability.txt) when any text ends
   outside the platform-safe area, needs more read time than its scene, a marker label is cut by the map edge or the
-  timeline header, or the video runs past 58 s. Fix story.json (shorter text, a step `"duration"`, the view or a marker's
+  timeline header, or the video runs past 45 s, or a marker sits under the site tag. Fix story.json (shorter text, a step `"duration"`, the view or a marker's
   `"dy"`) and run stills again until it says OK. contact_safe.jpg shows the safe area in magenta; text must sit inside it.
   Check on the phone capture: no label off-screen, no label overlap, note on land and fully visible. Fix and re-capture.
   Set `endcard.focus_a` (markers + note) and `focus_b` (the tapped marker's sources panel) in device pixels of the 1081x1925 capture.

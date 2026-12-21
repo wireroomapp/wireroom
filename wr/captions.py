@@ -36,13 +36,16 @@ def ntags(s): return len(re.findall(r"(?<!\w)#\w+", s))
 def main(story_dir, post_id):
     d = pathlib.Path(story_dir); S = json.load(open(d / "story.json")); K = S["captions"]; HT = K["hashtags"]
     out = d / "out" / "captions"; out.mkdir(parents=True, exist_ok=True)
-    body = K["hook"] + "\n\n" + "\n".join(K["timeline"]) + ("\n\n" + K["closing"] if K.get("closing") else "")
+    # The site address goes right under the first line (Jango, Dec 20: optimize for Wire Room traffic). TikTok and
+    # Instagram show only the first lines before "more", and the link can't be tapped there, so it has to be seen early.
+    rest = "\n".join(K["timeline"]) + ("\n\n" + K["closing"] if K.get("closing") else "")
+    def body(line): return f"{K['hook']}\n\n{line}\n\n{rest}"
     T = {}
-    T["tiktok"] = f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'tiktok')}\n\n{tags(HT['tiktok'])}"
-    T["instagram"] = f"{body}\n\nThe map, with every source: {link(post_id, 'instagram')} (link in bio too)\n\n{tags(HT['instagram'])}"
+    T["tiktok"] = body(f"Every claim and its source, on one map: {link(post_id, 'tiktok')}") + f"\n\n{tags(HT['tiktok'])}"
+    T["instagram"] = body(f"The map, with every source: {link(post_id, 'instagram')} (link in bio too)") + f"\n\n{tags(HT['instagram'])}"
     T["youtube_title"] = K["youtube_title"]
     # One link per platform (Jango's rule): the sources live on the map, not as raw URLs here (QC, Dec 11).
-    T["youtube"] = f"{body}\n\nEvery claim and its source, on one map: {link(post_id, 'youtube')}\n\n{tags(HT['youtube'])}"
+    T["youtube"] = body(f"Every claim and its source, on one map: {link(post_id, 'youtube')}") + f"\n\n{tags(HT['youtube'])}"
     T["x"] = K["x"].replace("{LINK}", link(post_id, "x")) + (("\n\n" + tags(HT["x"])) if HT.get("x") else "")
     T["bluesky"] = K["bluesky"].replace("{LINK}", link(post_id, "bluesky")) + (("\n\n" + tags(HT["bluesky"])) if HT.get("bluesky") else "")
     T["discord_title"] = S["discord"]["title"]
