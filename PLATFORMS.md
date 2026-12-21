@@ -39,8 +39,19 @@ General
   attack today", "reko diq attack real video"). The first line must still be true and carry its attribution.
 - Picking tags: 1-2 broad discovery tags (#geopolitics, #news, #worldnews), 2-3 story tags people actually search
   (the country, the group/leader, the city: #Houthis #SaudiArabia #Riyadh), optionally one niche community tag
-  (#OSINT) when the post is about verification. Never unrelated trending tags (YouTube can remove videos with
-  misleading hashtags).
+  (#OSINT) when the post is about verification. If the people hurt or most affected are from a country other than the one
+  on the map, name that nationality in the first line and use its tag (early signal, one post: Golan's #Nepal video had
+  19.9% of its TikTok viewers in Nepal, and its top search was "nepali peacekeepers in syria").
+  Never unrelated trending tags (YouTube can remove videos with misleading hashtags).
+
+## Where people can actually tap our link (weekly review, Dec 20)
+- YouTube Shorts: NOT in the description or comments (YouTube Help: URLs there are non-clickable). Tappable places are the
+  channel's profile links and "related video". On Dec 20 the channel had no profile link, only the address as plain text.
+- TikTok: the caption link is plain text, and so is the address in our bio (the clickable website field needs more
+  followers or a registered business account).
+- X, Bluesky, Discord: tappable, but those posts reach few people (X: 0 link clicks on Dec 17-19).
+- So for most viewers the link in the caption is only an address to read. Keep it (one-link rule), keep the end card's
+  wireroom.onrender.com pill, and never write "tap the link" or "click below" on TikTok, Instagram or YouTube.
 
 ## Where each app covers the video (Dec 11; fractions of the 9:16 frame, px on 1080x1920)
 Keep every line of text and every important map label inside the CROSS-PLATFORM SAFE AREA (px on 1080x1920):
@@ -128,7 +139,16 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   /videos/short (views and comments per Short; read rows with `ytcp-video-row`).
 - X: x.com/WireRoomHQ (followers); x.com/WireRoomHQ/status/<id>/analytics (impressions, engagements, link clicks, video views).
 - Bluesky: bsky.app/profile/wireroom.bsky.social (followers; replies/reposts/likes per post via the buttons' aria-labels).
-- Wire Room: no per-post view counter exists. Visits by ?ref= are in GoatCounter, but its site address isn't in the kit.
+- Wire Room visits (found Dec 20): https://wireroomapp.goatcounter.com, signed in in Jango's Chrome. Read only; never touch
+  Settings. Add `?period-start=YYYY-MM-DD&period-end=YYYY-MM-DD&filter=<first 8 characters of the post id>` to see one
+  post's visits, referrers, systems and countries. The tag shows under "Top referrers" (YouTube, Instagram...), not
+  "Campaigns". Don't report the raw count as people: on Dec 17-19, 13 of the 14 visits to the three new posts fell in
+  the same hour we posted, and the YouTube-tagged ones match visits from Australia, mostly desktop PCs. That looks like
+  automatic link checks (plus our own browser). Report visits OUTSIDE the posting hour as the number that matters.
+- More per-post numbers: YouTube Studio `/video/<id>/analytics/tab-overview/period-default` (stayed to watch vs. swiped
+  away, subscribers, traffic) and `/tab-interest_viewers/period-default` (average view duration, shares); get_page_text
+  finds nothing there, so scroll and take screenshots. TikTok `/tiktokstudio/analytics/<video id>/viewers` (countries).
+  Instagram `/p/<code>/`: the numbers beside the heart and the paper plane are likes and shares.
 - Followers: Dec 14: TikTok 8, Instagram 5, YouTube 3, X 4, Bluesky 61.
   Dec 20 (evening PT): TikTok 10, Instagram 6, YouTube 8, X 5, Bluesky 73.
 

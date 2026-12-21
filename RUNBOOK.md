@@ -46,6 +46,11 @@ bash daily/setup.sh && bash daily/setup.sh serve
 - Video (`video` section): hook (title <= ~55 chars, sub <= ~11 words, note), 4-7 timeline steps (chip, text about 14 words / ~90 chars, source, markers to show), closing, end card. Total <= 58 s.
   Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
   keeping the whole video <= 58 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
+- Hook (weekly review, Dec 20; early signal from 3 Shorts, and topic is mixed in): lead with who was hurt or what was
+  lost, then who says what, and keep the hook scene near 5 s. Golan ("4 UN peacekeepers killed. Israel says its shell
+  missed by about 1.3 km.", 5.2 s): 71% stayed, 0:32 watched on average. Crimean Bridge (6.4 s) and Romania ships
+  (6.2 s), which led with a place or an object: 62% and 59% stayed, 0:18 and 0:19 watched. Viewers leave mostly in the
+  first 10-15 seconds. The read-time check and every qualifier still come first: cut words, never "says" or "about".
 - Captions (`captions`), Discord take (`discord`), Wire Room post title/caption (`post`). Use `{LINK}` where the platform link goes. Hashtags: see PLATFORMS.md (limits are enforced by captions.py).
 - Build and look:
 ```
@@ -116,7 +121,8 @@ Send ONE short message (SendUserMessage) with: the story and why it was picked, 
 Attach the full video with SendUserFile.
 
 ## 9. Log (always, even on failure)
-Write `daily/log/<YYYY-MM-DD>.md` (candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
+Write `daily/log/<YYYY-MM-DD>.md` (first line under the title: `Run: started HH:MM UTC, finished HH:MM UTC, N min`, with the
+start time from step 0's line; then candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
 copy the story folder's `story.json` into `daily/stories/<folder>/` (outputs are git-ignored), then do the token total below, then:
 `git -C /home/claude/daily add -A && git -C /home/claude/daily commit -m "daily: <date> <slug>" && git -C /home/claude/daily push origin daily-kit`
 If the Projects tool is available, also write `claude/wire-room-<slug>-<YYYY-MM-DD>.md` there (same content).
