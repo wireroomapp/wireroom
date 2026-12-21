@@ -11,10 +11,23 @@ Limits enforced (checked Dec 9, 2026; see PLATFORMS.md):
   X           280 weighted chars (every link counts 23); 0-2 hashtags
   Bluesky     300 chars, counting the full link; 0-2 hashtags
   Discord     forum title <= 100; body < 2,000
+  All         exactly ONE link per platform text, and it is the /p/<post id>?ref=<platform> link (Jango's one-link rule;
+              added by the Dec 14 weekly review after raw source URLs reached Discord on Dec 11 and failed QC on Dec 12)
+
+If POST_ID is not a real post id (POST-ID-HERE, or the all-zero id used for the pre-QC limit check), package.md starts
+with a warning that the captions are NOT ready to post: on Dec 10 a held package was posted by hand with POST-ID-HERE
+still in it, so the link was dead on TikTok, Instagram, X and Bluesky.
 """
 import json, re, sys, pathlib
 
 BASE = "https://wireroom.onrender.com/p/"
+UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
+URL = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|org|net|news|app|io|co\.uk|ua|ru|gov)/\S*", re.I)
+
+def is_real_id(post_id): return bool(UUID.match(post_id)) and set(post_id) != {"0", "-"}
+NOT_READY = ("> **NOT READY TO POST.** Every caption below links to `{pid}`, which is a placeholder, so the link is dead.\n"
+             "> Publish the Wire Room map first, then send Claude the post link (reply in this chat) to get finished\n"
+             "> captions, or replace `{pid}` with your post id (the part after `/p/` in Copy link) in EVERY caption.\n")
 
 def link(post_id, ref): return f"{BASE}{post_id}?ref={ref}"
 def tags(lst): return " ".join(lst)
@@ -51,8 +64,18 @@ def main(story_dir, post_id):
     chk(ntags(T["bluesky"]) <= 2, "Bluesky: more than 2 hashtags")
     chk(len(T["discord_title"]) <= 100, f"Discord title {len(T['discord_title'])} > 100")
     chk(len(T["discord"]) < 2000, f"Discord body {len(T['discord'])} >= 2000")
+    for k in ["tiktok", "instagram", "youtube", "x", "bluesky", "discord"]:
+        urls = URL.findall(T[k])
+        chk(len(urls) == 1 and urls[0].startswith(BASE),
+            f"{k}: {len(urls)} links ({', '.join(u[:40] for u in urls)}); one-link rule: only the /p/ link (name outlets, no URLs)")
+    for k in ["youtube_title", "discord_title"]:
+        chk(not URL.findall(T[k]), f"{k} contains a link")
     for k, v in T.items(): (out / f"{k}.txt").write_text(v)
-    md = [f"# {S['post']['title']} ({S['date']})", "", f"Wire Room post: {BASE}{post_id}", ""]
+    md = [f"# {S['post']['title']} ({S['date']})", ""]
+    if not is_real_id(post_id):
+        md += [NOT_READY.format(pid=post_id), ""]
+        print(f"NOTE: {post_id} is a placeholder; package.md is marked NOT READY TO POST (fine for the pre-QC limit check)")
+    md += [f"Wire Room post: {BASE}{post_id}", ""]
     for k in ["tiktok", "instagram", "youtube_title", "youtube", "x", "bluesky", "discord_title", "discord"]:
         md += [f"## {k}", "```", T[k], "```", ""]
     (d / "out" / "package.md").write_text("\n".join(md))

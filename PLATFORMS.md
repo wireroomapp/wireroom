@@ -33,6 +33,10 @@ General
 - YouTube: if a video has more than 60 hashtags YouTube ignores all of them; the first 3 show above the title.
   Use 3-5 including #Shorts.
 - X: 280 chars (links count 23). 0-2 hashtags. Bluesky: 300 chars. 0-2 hashtags.
+- First line of the TikTok and YouTube text (weekly review, Dec 20; early signal from ~8 posts): name the PLACE and the
+  plain EVENT words people type into search ("Riyadh tower attack", "Reko Diq mine attack", "drone attack in Pasto").
+  TikTok search brought 36% of all views Dec 7-13, and 54-63% on the two most-searched posts (top queries: "riyadh
+  attack today", "reko diq attack real video"). The first line must still be true and carry its attribution.
 - Picking tags: 1-2 broad discovery tags (#geopolitics, #news, #worldnews), 2-3 story tags people actually search
   (the country, the group/leader, the city: #Houthis #SaudiArabia #Riyadh), optionally one niche community tag
   (#OSINT) when the post is about verification. Never unrelated trending tags (YouTube can remove videos with
@@ -103,6 +107,26 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   change the privacy. Link: `document.querySelector('a[href*="/video/"]')` ->
   https://www.tiktok.com/@wireroomtt/video/<id>.
 - If an "auto-generated sound"/"Add sound" prompt appears, keep the original audio (our soundtrack is the audio).
+- Near-zero reach (weekly review, Dec 20): Kaliningrad (Dec 11) and Crimean Bridge (Dec 18) got 1-2 TikTok views each,
+  while every other video got 420-810 and the same two videos did well on YouTube (1,097 and 1.2K). Both are public
+  with no warning in TikTok Studio. Both, and only these two, used "not verified"/"unverified"/"not confirmed" wording
+  and a "what's confirmed, and what isn't" frame. Cause unknown (2 cases); a framing test is a proposal to Jango in
+  log/weekly-2026-12-13.md. Until he decides, change nothing about qualifiers; just report the next day's TikTok
+  views if they are under 10.
+
+## Weekly stats: where to read them (read only; checked Dec 14)
+- TikTok: tiktokstudio/content (views, likes, comments per post); tiktokstudio/analytics (7-day views, likes,
+  comments, shares, traffic source, search queries); Followers tab (total, net 7 days);
+  tiktokstudio/analytics/<video id> (avg watch time, % full, new followers, search queries).
+- Instagram (personal account, no insights): instagram.com/wireroomig/reels/ shows plays per reel (match by order,
+  confirm on /p/<code>/); each post page shows likes (none shown = 0) and "No comments yet". Followers in the header.
+- YouTube: studio.youtube.com dashboard (subscribers, 28-day views, latest Short's likes and % viewed);
+  /videos/short (views and comments per Short; read rows with `ytcp-video-row`).
+- X: x.com/WireRoomHQ (followers); x.com/WireRoomHQ/status/<id>/analytics (impressions, engagements, link clicks, video views).
+- Bluesky: bsky.app/profile/wireroom.bsky.social (followers; replies/reposts/likes per post via the buttons' aria-labels).
+- Wire Room: no per-post view counter exists. Visits by ?ref= are in GoatCounter, but its site address isn't in the kit.
+- Follower baselines (Dec 14): TikTok 8, Instagram 5, YouTube 3, X 4, Bluesky 61.
+  Daily logs since: Dec 19 Instagram 6, YouTube 7, Bluesky 70; Dec 17 X 5.
 
 ## Instagram (worked Dec 11, account wireroomig)
 - https://www.instagram.com/ -> the sidebar "New post / Create" link opens "Create new post" directly. `find` the

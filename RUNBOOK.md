@@ -60,6 +60,22 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
   `"dy"`) and run stills again until it says OK. contact_safe.jpg shows the safe area in magenta; text must sit inside it.
   Check on the phone capture: no label off-screen, no label overlap, note on land and fully visible. Fix and re-capture.
   Set `endcard.focus_a` (markers + note) and `focus_b` (the tapped marker's sources panel) in device pixels of the 1081x1925 capture.
+- Pre-QC self-check (weekly review, Dec 20). Of 31 blocker/fix issues the checkers raised Dec 10-12 and Dec 17-19, 24
+  were wording/sourcing, 4 visual, 2 one-link and 1 a stale render. Go through this list on story.json (every text: labels, note, video,
+  captions, Discord, Wire Room caption) before starting QC. It doesn't replace QC; it stops the repeat failures.
+  1. Credit: each bracketed source covers EVERY fact in its sentence. A statement (UN, ministry) is credited to the
+     outlet that quotes it directly, and that outlet is pinned. (Dec 10, Dec 17, Dec 19)
+  2. Quote marks only around words the source itself puts in quotes; a wire paraphrase is not a quote. Titles exact
+     ("envoy in London", not "top diplomat"). (Dec 11)
+  3. Dates and order: every date checked against the article (event date, not publish date). Words like "then",
+     "hours later", "same day", "first" and the order of the steps only when two outlets give the times. (Dec 11, Dec 12 x3)
+  4. Numbers: newest figure, attributed ("officials say"); if outlets differ, the cautious one or say so. (Dec 12, Dec 17)
+  5. Keep conditions and qualifiers: a threat keeps its "if ...", a claim keeps "says"/"could not be verified". (Dec 11)
+  6. Context the checkers asked for: did the other side respond (denial, repair pledge, "no comment")? Was the damage
+     already there in earlier images? (Dec 12, Dec 18)
+  7. Pins: each pin's headline matches a fresh copy of the page (WebFetch can serve stale copies). (Dec 12)
+  8. One link: no URLs anywhere except `{LINK}`; Discord's Sources line names outlets. captions.py now fails otherwise.
+  9. Don't add a new fact while fixing a nit between checks; delete or attribute instead. (Dec 17)
 
 ## 3. Independent fact-check (QC) - REQUIRED before anything is posted
 Spawn a separate agent (Agent tool, subagent_type general-purpose) with the prompt in `QC.md`, filled in with today's
@@ -111,6 +127,12 @@ the method may differ). If the skill isn't available or gives no numbers, write 
 ## If something fails
 - QC fails three times (see step 3), or a fact can't be pinned down: post nothing. Send Jango the QC report, the video and the captions, and ask him.
 - Claude in Chrome unreachable (Jango's computer asleep/off; his Wi-Fi adapter sometimes drops): finish steps 1-4, put the drawing in the mailbox (PLATFORMS.md "Mailbox"), and send Jango the mailbox link, the video, and all captions so he can post from his phone. Don't loop retrying; try Chrome twice, a few minutes apart.
+- Any caption package sent to Jango before the Wire Room post exists (held OR mailbox): build it with
+  `captions.py $D POST-ID-HERE`, so out/package.md starts with "NOT READY TO POST", and put this line first in the
+  message: "These captions have a placeholder link. Publish the map, then reply here with its link and I'll send
+  finished captions." On Dec 10 a held package was posted by hand with POST-ID-HERE still in it: the link is dead on
+  TikTok, Instagram, X and Bluesky (seen by the weekly review). If Jango replies with the link, re-run captions.py with
+  the real id and send the finished package.md.
 - Logged out of a site: never type passwords or codes. Skip that platform and tell Jango.
 - A duplicate went up: delete the extra one (Wire Room: keep the map post; see the confirm-dialog note in PLATFORMS.md) and report it.
 
