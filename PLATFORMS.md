@@ -107,12 +107,16 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   change the privacy. Link: `document.querySelector('a[href*="/video/"]')` ->
   https://www.tiktok.com/@wireroomtt/video/<id>.
 - If an "auto-generated sound"/"Add sound" prompt appears, keep the original audio (our soundtrack is the audio).
-- Near-zero reach (weekly review, Dec 20): Kaliningrad (Dec 11) and Crimean Bridge (Dec 18) got 1-2 TikTok views each,
-  while every other video got 420-810 and the same two videos did well on YouTube (1,097 and 1.2K). Both are public
-  with no warning in TikTok Studio. Both, and only these two, used "not verified"/"unverified"/"not confirmed" wording
-  and a "what's confirmed, and what isn't" frame. Cause unknown (2 cases); a framing test is a proposal to Jango in
-  log/weekly-2026-12-13.md. Until he decides, change nothing about qualifiers; just report the next day's TikTok
-  views if they are under 10.
+- Near-zero reach (weekly review of Dec 12-19, read Dec 20): 3 of the last 5 TikToks got 1-2 views: Kaliningrad
+  (Dec 11), Crimean Bridge (Dec 18), Romania ships (Dec 19). Every other video got 420-810, and the same three got
+  1.1-1.4K each on YouTube. All are public with no warning in TikTok Studio. What the three share: Russia's military
+  near NATO or in the Black Sea, and #NATO or #Russia among the tags. Wording doesn't explain it (Romania had no
+  "unverified"-type wording), and #Russia alone doesn't either (the Dec 6 fake-call video used it and got 487).
+  Cause unknown.
+  TEST for the next 2 TikToks about Russia/NATO/Black Sea military events (TikTok only; other platforms unchanged):
+  use the place tags (#Crimea, #BlackSea, #Romania...) plus #geopolitics and #news, and leave out #Russia and #NATO.
+  The caption text and every qualifier stay exactly as approved. Log the tags used, and the next day's TikTok views.
+  The weekly review judges the test. Always report a TikTok under 10 views after 24 h.
 
 ## Weekly stats: where to read them (read only; checked Dec 14)
 - TikTok: tiktokstudio/content (views, likes, comments per post); tiktokstudio/analytics (7-day views, likes,
@@ -125,8 +129,8 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 - X: x.com/WireRoomHQ (followers); x.com/WireRoomHQ/status/<id>/analytics (impressions, engagements, link clicks, video views).
 - Bluesky: bsky.app/profile/wireroom.bsky.social (followers; replies/reposts/likes per post via the buttons' aria-labels).
 - Wire Room: no per-post view counter exists. Visits by ?ref= are in GoatCounter, but its site address isn't in the kit.
-- Follower baselines (Dec 14): TikTok 8, Instagram 5, YouTube 3, X 4, Bluesky 61.
-  Daily logs since: Dec 19 Instagram 6, YouTube 7, Bluesky 70; Dec 17 X 5.
+- Followers: Dec 14: TikTok 8, Instagram 5, YouTube 3, X 4, Bluesky 61.
+  Dec 20 (evening PT): TikTok 10, Instagram 6, YouTube 8, X 5, Bluesky 73.
 
 ## Instagram (worked Dec 11, account wireroomig)
 - https://www.instagram.com/ -> the sidebar "New post / Create" link opens "Create new post" directly. `find` the

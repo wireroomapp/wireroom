@@ -12,6 +12,10 @@ soundtrack, no TikTok music step) on TikTok, Instagram, YouTube Shorts, X and Bl
 cd /home/claude && git clone -b daily-kit https://github.com/wireroomapp/wireroom daily   # or: git -C daily pull
 bash daily/setup.sh && bash daily/setup.sh serve
 ```
+- Leave a trace right away (weekly review, Dec 20: Dec 13, 15 and 16 left no log at all, so nobody can tell whether
+  the run started): write `daily/log/<YYYY-MM-DD>.md` with one line, `# <date>: run started <HH:MM> UTC (if this is
+  all there is, the run stopped early)`, then commit and push it (step 9's commands, message `daily: <date> started`).
+  Step 9 replaces the file.
 - If the clone fails for access, call the add_repo tool (owner `wireroomapp`, repo `wireroom`, access `push`) and retry.
   Do the same if a `git push` to daily-kit or drawings is refused (403/permission): add_repo with access `push`, then
   push again with `git -c push.negotiate=true push origin daily-kit`. Scheduled tasks can't carry repo access
