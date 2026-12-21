@@ -1,0 +1,448 @@
+{
+ "slug": "jazan-port",
+ "date": "2026-12-21",
+ "notes": [
+  "JAZAN marker: the port of Jazan City for Primary and Downstream Industries (the industrial port near Baysh, not the old port in Jizan city, 16.9N 42.55E). 17.256N 42.3289E from the header data on ports.marinelink.com (its description text repeats Jizan city's coordinates); checked on Dec 21 against the coastline and the industrial road grid in the live Wire Room map (OpenStreetMap).",
+  "RAS_ISA marker: the Ras Isa headland, 15.19N 42.64E, read from OpenStreetMap in the live Wire Room map (the headland where the road ends). LogCluster gives the offshore terminal as 15.14417N 42.60778E, about 6 km away.",
+  "JEDDAH marker: the city (Jeddah's port area, 21.48N 39.17E). Reports name the Khazeen gas company but give no site, so the note says the marker shows the city.",
+  "Dates: Reuters says the attack on the pier was on Sunday (Dec 20) and the Houthi threat on Saturday (Dec 19). No outlet gives an hour, so the text never says which Sunday attack came first ('also Sunday').",
+  "Nationality: the energy ministry official told SPA the dead worker was Filipino (Turkiye Today quotes it; AFP, Anadolu and Arab News repeat it). Nothing says the two wounded are Filipino, so the text says 'two others'.",
+  "Who did it: the energy ministry named nobody. The coalition blames the Houthis (Reuters). The Houthis claimed an attack on Jazan port on Sunday (AFP, Shafaq). So both sides point to the Houthis.",
+  "Ras Isa: the coalition says it acted against three vessels it accuses of smuggling; it gave no details (Reuters). The text uses 'targeted' (The National) and never says how many were hit.",
+  "Sanaa: the 10 deaths are the Houthis' figure (AFP), always attributed.",
+  "Left out: the East-West pipeline pumping station claim (not confirmed by Saudi Arabia), the Dec 18 Jazan power station attack, casualties in Dhalea and Hodeida (Houthi TV only), Iran's role."
+ ],
+ "post": {
+  "title": "Jazan port attack: a Filipino worker killed a day after a Houthi warning (Dec 20)",
+  "caption": "A projectile hit a pier at Saudi Arabia's Jazan port on Sunday, Dec 20. A Filipino worker was killed and two others were hurt, the Saudi energy ministry says. The Saudi-led coalition blames Yemen's Houthis, who claimed an attack on the port. The day before, the Houthis had threatened all Saudi Red Sea ports and told workers to leave, after the coalition targeted three ships at Ras Isa in Yemen. Also on Sunday, a Houthi drone hit a gas company in Jeddah, the coalition says. Tap any marker for the sources.",
+  "countries": [
+   "Saudi Arabia"
+  ]
+ },
+ "places": {
+  "JAZAN": [
+   42.3289,
+   17.256
+  ],
+  "RAS_ISA": [
+   42.64,
+   15.19
+  ],
+  "JEDDAH": [
+   39.17,
+   21.48
+  ],
+  "OVERVIEW": [
+   38.98,
+   23.5
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters": {
+    "url": "https://kelo.com/2026/12/21/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port/",
+    "headline": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+    "source": "Reuters, via KELO",
+    "date": "Dec 21, 2026"
+   },
+   "afp": {
+    "url": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1013316/saudi-says-filipino-killed-in-strike-on-jazan-port-on-sunday/story/",
+    "headline": "Saudi Arabia says Filipino killed in strike on Jazan port on Sunday",
+    "source": "AFP, via GMA News",
+    "date": "Dec 21, 2026"
+   },
+   "turkiye": {
+    "url": "https://www.turkiyetoday.com/region/filipino-worker-killed-as-projectile-hits-saudi-jazan-port-3234967",
+    "headline": "Filipino worker killed as projectile hits Saudi Jazan port",
+    "source": "Türkiye Today (quotes Saudi state agency SPA)",
+    "date": "Dec 21, 2026"
+   },
+   "arabnews": {
+    "url": "https://www.arabnews.pk/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3010606",
+    "headline": "One dead, two injured in Houthi attack on Jazan port",
+    "source": "Arab News",
+    "date": "Dec 21, 2026"
+   },
+   "threat": {
+    "url": "https://theprint.in/world/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/3131561/",
+    "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+    "source": "Reuters, via ThePrint",
+    "date": "Dec 20, 2026"
+   },
+   "anadolu": {
+    "url": "https://en.yenisafak.com/world/houthis-threaten-to-target-jeddah-and-all-saudi-red-sea-ports-3726928",
+    "headline": "Houthis threaten to target Jeddah and all Saudi Red Sea ports",
+    "source": "Anadolu, via Yeni Şafak",
+    "date": "Dec 20, 2026"
+   },
+   "national": {
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
+    "headline": "Filipino worker killed and two others injured in Houthi attack on Saudi port of Jazan",
+    "source": "The National",
+    "date": "Dec 21, 2026"
+   },
+   "baird": {
+    "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/houthi-drone-strike-jeddah-lpg",
+    "headline": "Houthi drone strikes Jeddah LPG facility, Saudi-led coalition says",
+    "source": "Baird Maritime",
+    "date": "Dec 21, 2026"
+   },
+   "malay": {
+    "url": "https://www.malaymail.com/news/world/2026/12/21/houthis-claim-fresh-strikes-on-saudi-ports-and-energy-facilities-as-yemen-conflict-flares/247964",
+    "headline": "Houthis claim fresh strikes on Saudi ports and energy facilities as Yemen conflict flares",
+    "source": "AFP, via Malay Mail",
+    "date": "Dec 21, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "JAZAN",
+    "color": "red",
+    "label": "Worker killed at Jazan port",
+    "pins": [
+     "reuters",
+     "afp",
+     "turkiye",
+     "arabnews"
+    ]
+   },
+   {
+    "place": "JEDDAH",
+    "color": "orange",
+    "label": "Drone hits Jeddah gas company",
+    "pins": [
+     "baird",
+     "malay",
+     "reuters"
+    ]
+   },
+   {
+    "place": "RAS_ISA",
+    "color": "blue",
+    "label": "3 ships targeted at Ras Isa",
+    "pins": [
+     "threat",
+     "national",
+     "anadolu"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Saudi Arabia and Yemen's Houthis have traded strikes since a truce collapsed in July. The Houthis call Sunday's attacks retaliation for strikes on Ras Isa. They also say strikes on Sanaa killed 10 people on Friday, and blame Saudi Arabia. The Jeddah marker shows the city, not the exact site.",
+    "pins": [
+     "afp"
+    ]
+   }
+  ],
+  "view": [
+   44.2,
+   18.2,
+   4.5
+  ],
+  "tap": "JAZAN"
+ },
+ "video": {
+  "date": "DEC 21, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     26,
+     58,
+     7,
+     29
+    ],
+    "scale": 170,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "SAUDI ARABIA",
+      45.6,
+      20.6,
+      32,
+      "country"
+     ],
+     [
+      "YEMEN",
+      46.2,
+      15.6,
+      32,
+      "country"
+     ],
+     [
+      "Red Sea",
+      38.3,
+      19.2,
+      30,
+      "sea"
+     ],
+     [
+      "ERITREA",
+      38.2,
+      15.6,
+      26,
+      "country"
+     ],
+     [
+      "SUDAN",
+      33.8,
+      18.2,
+      28,
+      "country"
+     ]
+    ]
+   },
+   "south": {
+    "bounds": [
+     34,
+     52,
+     11,
+     23
+    ],
+    "scale": 300,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "SAUDI ARABIA",
+      44.4,
+      18.35,
+      32,
+      "country"
+     ],
+     [
+      "YEMEN",
+      44.6,
+      15.7,
+      32,
+      "country"
+     ],
+     [
+      "Red Sea",
+      40.6,
+      17.2,
+      30,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "region",
+    [
+     43.0,
+     18.2,
+     20.0
+    ]
+   ],
+   "to": [
+    "south",
+    [
+     42.7,
+     17.0,
+     8.5
+    ]
+   ],
+   "show": [
+    {
+     "place": "JAZAN",
+     "color": "red",
+     "label": "Jazan port",
+     "at": -1
+    }
+   ],
+   "title": "Filipino worker killed at a Saudi port.",
+   "sub": "Yemen's Houthis had told port workers to leave."
+  },
+  "timeline": {
+   "title": "JAZAN PORT ATTACK",
+   "sub": "Dec 19-20 · Saudi Arabia and Yemen",
+   "base": "south",
+   "view": [
+    43.2,
+    16.1,
+    9.5
+   ],
+   "step_duration": 5.4,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "SAT, DEC 19 · YEMEN",
+     "color": "blue",
+     "duration": 5.8,
+     "text": "The Saudi-led coalition says it targeted three ships it accuses of smuggling to the Houthis.",
+     "source": "Reuters · The National",
+     "show": [
+      {
+       "place": "RAS_ISA",
+       "color": "blue",
+       "label": "Ras Isa port"
+      }
+     ]
+    },
+    {
+     "chip": "SAT, DEC 19 · THE WARNING",
+     "color": "orange",
+     "duration": 5.2,
+     "base": "region",
+     "view": [
+      42.6,
+      19.75,
+      19.0
+     ],
+     "text": "The Houthis threaten all Saudi Red Sea ports and tell workers to leave.",
+     "source": "Reuters · Anadolu",
+     "show": [
+      {
+       "place": "JEDDAH",
+       "color": "orange",
+       "label": "Jeddah"
+      },
+      {
+       "place": "JAZAN",
+       "color": "orange",
+       "label": "Jazan",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "chip": "SUN, DEC 20 · JAZAN PORT",
+     "color": "red",
+     "duration": 6.4,
+     "view": [
+      43.2,
+      16.75,
+      9.5
+     ],
+     "text": "A projectile hits a pier: one killed, two hurt, Saudi Arabia says. The Houthis claim an attack there.",
+     "source": "AFP",
+     "show": [
+      {
+       "place": "JAZAN",
+       "color": "red",
+       "label": "1 killed, 2 hurt"
+      }
+     ]
+    },
+    {
+     "chip": "ALSO SUNDAY · JEDDAH",
+     "color": "orange",
+     "duration": 5.6,
+     "base": "region",
+     "view": [
+      42.6,
+      19.75,
+      19.0
+     ],
+     "text": "A Houthi drone hits a gas company, the coalition says. It promises a firm response.",
+     "source": "AFP",
+     "show": [
+      {
+       "place": "JEDDAH",
+       "color": "orange",
+       "label": "Gas company hit"
+      },
+      {
+       "place": "JAZAN",
+       "color": "red",
+       "label": "Jazan port",
+       "at": -10,
+       "pulse": false
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 6.2,
+   "chip": "THE HOUTHIS SAY",
+   "color": "blue",
+   "base": "south",
+   "view": [
+    43.2,
+    15.9,
+    9.5
+   ],
+   "text": "The attacks are retaliation for strikes on Ras Isa port.",
+   "note": "They also say strikes on Sanaa killed 10 people on Friday.",
+   "source": "AFP",
+   "show": [
+    {
+     "place": "RAS_ISA",
+     "color": "blue",
+     "label": "Ras Isa port"
+    },
+    {
+     "place": "JAZAN",
+     "color": "red",
+     "label": "Jazan port"
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    541,
+    945,
+    960
+   ],
+   "focus_b": [
+    541,
+    1202,
+    858
+   ],
+   "title_a": "Every claim and its source, on one map.",
+   "title_b": "Tap any marker to read the sources behind it."
+  }
+ },
+ "captions": {
+  "hook": "Jazan port attack: a Filipino worker was killed and two others were hurt at a Saudi port on Sunday, Dec 20, Saudi Arabia says. The day before, Yemen's Houthis had told port workers to leave.",
+  "timeline": [
+   "Sat, Dec 19: the Saudi-led coalition says it targeted three ships it accuses of smuggling supplies to Ras Isa, a Houthi-held port in Yemen (Reuters, The National)",
+   "Sat, Dec 19: the Houthis threaten Jeddah and every Saudi Red Sea port. They tell workers to leave and shipping companies to pull out their ships (Anadolu)",
+   "Sun, Dec 20: a projectile hits a dock at Jazan port. A Filipino worker is killed and two others are wounded. The fire is quickly controlled and the port keeps operating, the Saudi energy ministry says (AFP)",
+   "Who did it: the Saudi-led coalition blames the Houthis, who claimed an attack on the port (AFP)",
+   "Also Sunday: a Houthi drone hits a gas company in Jeddah, the coalition says. It promises a \"firm response\" (Reuters, AFP)"
+  ],
+  "closing": "The Houthis call the attacks retaliation for strikes on Ras Isa. They also say strikes on Sanaa killed 10 people on Friday, and blame Saudi Arabia (AFP).",
+  "youtube_title": "Jazan port attack: Filipino worker killed a day after Houthi warning",
+  "x": "Saudi Arabia says a Filipino worker was killed and two others hurt in an attack on its Jazan port on Sunday.\n\nThe day before, the Houthis told workers to leave Saudi Red Sea ports. They claimed an attack on Jazan port.\n\nTimeline and sources:\n{LINK}",
+  "bluesky": "Saudi Arabia says a Filipino worker was killed and two others hurt in an attack on its Jazan port on Sunday.\n\nThe day before, the Houthis told workers to leave Saudi ports.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Philippines",
+    "#SaudiArabia",
+    "#Houthis",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Philippines",
+    "#SaudiArabia",
+    "#Houthis",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Philippines",
+    "#SaudiArabia",
+    "#Houthis",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Philippines"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Jazan port, Dec 20: a Filipino worker killed a day after a Houthi warning",
+  "body": "**What happened**\n- Sat, Dec 19: the Saudi-led coalition said it had targeted three ships it accuses of smuggling supplies to Ras Isa, a Houthi-held port in Yemen (Reuters, The National). Ras Isa is the main entry point for fuel into Houthi-held areas (Reuters).\n- Same day: the Houthis threatened Jeddah and every Saudi Red Sea port. They told workers to leave and shipping companies to pull out their ships (Anadolu).\n- Sun, Dec 20: a projectile hit a dock at Jazan port. A Filipino worker was killed and two others were wounded. The fire was quickly controlled and the port kept operating, the Saudi energy ministry said (AFP).\n- Who did it: the ministry didn't say (Reuters). The coalition blames the Houthis, who claimed an attack on the port (AFP).\n- Also Sunday: a Houthi drone hit a gas company in Jeddah, the coalition said, promising a \"firm response\" (Reuters, AFP). The damage there is unclear (Baird Maritime).\n- The Houthis call the attacks retaliation for strikes on Ras Isa. They also say strikes on Sanaa killed 10 people on Friday, and blame Saudi Arabia (AFP).\n\n**My take** (opinion)\nA warning doesn't make a port worker a fair target. Both sides are now going after the ports the other one depends on, and the people paying for it are the ones who go to work there.\n\n**What I'm watching**\n- What the coalition's \"firm response\" turns out to be\n- Whether shipping companies start avoiding Jeddah\n- What the Philippines says to its workers in Saudi Arabia\n\n**Sources**\nReuters, AFP, Anadolu, The National, Baird Maritime (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}

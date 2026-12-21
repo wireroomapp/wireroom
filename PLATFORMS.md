@@ -4,7 +4,7 @@ General
 - Load the Chrome tools in ONE ToolSearch call (tabs_context_mcp, tabs_create_mcp, navigate, computer, find,
   read_page, javascript_tool, form_input, file_upload, browser_batch, tabs_close_mcp). Call tabs_context_mcp first,
   work in a NEW tab, close your tabs at the end.
-- Upload `<D>/out/wireroom-<slug>-<date>-upload.mp4` (under 3.8 MB; must live under /home/claude). If file_upload refuses it, copy it to the session scratchpad and upload from there (Dec 12, Dec 17). Never click a file
+- Upload `<D>/out/wireroom-<slug>-<date>-upload.mp4` (under 3.8 MB; must live under /home/claude). file_upload refuses the story folder (Dec 12, 17, 21): copy it to the session scratchpad first and upload from there. Never click a file
   button: it opens a native picker that hangs Chrome. Find the `input[type=file]` (find/read_page ref) and use file_upload.
 - javascript_tool results can't contain query strings (they get blocked): return booleans, counts or ids, not URLs.
 - Rich text boxes (Discord, TikTok, Instagram, YouTube, X, Bluesky): typing works for short single-line text; for
@@ -181,6 +181,7 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 - Click the text box, synthetic-paste `x.txt`. The ring counter shows characters left (13 on Dec 11). Wait until the
   dialog has a `video` and no upload %, then click Post BY REF (find "Post button" -> the one labelled "... characters
   remaining"). A coordinate click missed on Dec 11; the profile showed nothing, and the ref click then posted once.
+- Text ending in a hashtag opens a suggestion list over the composer: click the first line of the text to close it (Dec 21).
 - Get the post id from the profile (https://x.com/WireRoomHQ) via javascript_tool (first article's status link id).
 
 ## Bluesky (worked Dec 8 and Dec 11 with a workaround; account @wireroom.bsky.social)

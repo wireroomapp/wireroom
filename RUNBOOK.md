@@ -12,6 +12,8 @@ soundtrack, no TikTok music step) on TikTok, Instagram, YouTube Shorts, X and Bl
 cd /home/claude && git clone -b daily-kit https://github.com/wireroomapp/wireroom daily   # or: git -C daily pull
 bash daily/setup.sh && bash daily/setup.sh serve
 ```
+- Don't pipe `setup.sh serve` into tail or another command: its background servers keep the pipe open and the call hangs
+  until it times out (Dec 21, 10 minutes lost).
 - Leave a trace right away (weekly review, Dec 20: Dec 13, 15 and 16 left no log at all, so nobody can tell whether
   the run started): write `daily/log/<YYYY-MM-DD>.md` with one line, `# <date>: run started <HH:MM> UTC (if this is
   all there is, the run stopped early)`, then commit and push it (step 9's commands, message `daily: <date> started`).
