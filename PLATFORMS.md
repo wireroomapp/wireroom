@@ -123,7 +123,7 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   1.1-1.4K each on YouTube. All are public with no warning in TikTok Studio. What the three share: Russia's military
   near NATO or in the Black Sea, and #NATO or #Russia among the tags. Wording doesn't explain it (Romania had no
   "unverified"-type wording), and #Russia alone doesn't either (the Dec 6 fake-call video used it and got 487).
-  Cause unknown.
+  Cause unknown. Jango checked the TikTok app (Dec 20): no notice or warning on the Crimean Bridge or Romania videos.
   TEST for the next 2 TikToks about Russia/NATO/Black Sea military events (TikTok only; other platforms unchanged):
   use the place tags (#Crimea, #BlackSea, #Romania...) plus #geopolitics and #news, and leave out #Russia and #NATO.
   The caption text and every qualifier stay exactly as approved. Log the tags used, and the next day's TikTok views.
