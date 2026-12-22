@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:21:04.260Z",
+  "generatedAt": "2026-12-22T11:46:48.712Z",
   "countries": {
     "us": {
       "official": [
@@ -10816,7 +10816,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:18:46.510Z",
+      "officialLastOkAt": "2026-12-22T11:44:25.848Z",
       "officialLastError": null
     },
     "ca": {
@@ -13528,6 +13528,19 @@
       ],
       "independent": [
         {
+          "id": "ca-independent-54b2557861495e15",
+          "countryId": "ca",
+          "sourceType": "independent",
+          "source": "The Globe and Mail",
+          "headline": "Alberta begins digging out as winter storm batters Saskatchewan, Manitoba",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:22 AM",
+          "publishedAt": "2026-12-22T11:22:25.000Z",
+          "dateOnly": false,
+          "url": "https://www.theglobeandmail.com/canada/article-winter-storm-alberta-saskatchewan-manitoba-newfoundland-and-labrador/",
+          "importance": 2
+        },
+        {
           "id": "ca-independent-48e65b371c851223",
           "countryId": "ca",
           "sourceType": "independent",
@@ -13610,7 +13623,7 @@
           "countryId": "ca",
           "sourceType": "independent",
           "source": "The Globe and Mail",
-          "headline": "Health Canada redacts negative findings in Grifols reports because of potential ‘financial loss’",
+          "headline": "Ottawa redacts key findings in Grifols site reports, citing financial risk",
           "summary": "",
           "date": "Dec 22, 2026 · 10:00 AM",
           "publishedAt": "2026-12-22T10:00:00.000Z",
@@ -20013,24 +20026,11 @@
           "dateOnly": false,
           "url": "https://www.theglobeandmail.com/canada/alberta/article-two-boys-dead-after-they-were-struck-by-a-school-bus-in-southern/",
           "importance": 2
-        },
-        {
-          "id": "ca-independent-917877daff505012",
-          "countryId": "ca",
-          "sourceType": "independent",
-          "source": "CBC",
-          "headline": "Why Canadian businesses like Chapman’s Ice Cream are looking for suppliers outside the U.S. - CBC",
-          "summary": "Why Canadian businesses like Chapman’s Ice Cream are looking for suppliers outside the U.S. CBC",
-          "date": "Dec 10, 2026 · 9:45 PM",
-          "publishedAt": "2026-12-10T21:45:46.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN216eFVTTDZmWnpYUW1BVVpyYVo5aU43TVV2VWFYWGtsTnpBV1I4cEZyczFMMHIzbFpLNUMwaTRzQ281TGRKbGk0TTU2dnBEUmRCMFBqMUxDMWdKYkIxbjVvUHJtVXppWDF3QlExZkZjenVsWHJyZVFvM1JTelB0NzRzanBTUVU0M01mb0RFRkJFSE1IWXdiUEdJZ3hkemNIN1E?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:18:50.921Z",
+      "officialLastOkAt": "2026-12-22T11:44:30.314Z",
       "officialLastError": null
     },
     "mx": {
@@ -27873,6 +27873,19 @@
       ],
       "independent": [
         {
+          "id": "mx-independent-f5627b1dd5566f59",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "Bolsa de EU alcanza su mejor racha en 20 meses",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:19 AM",
+          "publishedAt": "2026-12-22T11:19:09.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/cartera/bolsa-de-eu-alcanza-su-mejor-racha-en-20-meses/",
+          "importance": 2
+        },
+        {
           "id": "mx-independent-13863117ee7709a0",
           "countryId": "mx",
           "sourceType": "independent",
@@ -34358,24 +34371,11 @@
           "dateOnly": false,
           "url": "https://www.eluniversal.com.mx/nacion/descuido-legislativo-la-antinomia-para-elegir-presidente-de-la-suprema-corte-monreal-asegura-que-sera-revisado/",
           "importance": 2
-        },
-        {
-          "id": "mx-independent-6632bb02f8058608",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "Cortocircuito en restaurante de Coyoacán provoca evacuación; desalojan a 40 personas preventivamente",
-          "summary": "",
-          "date": "Dec 19, 2026 · 3:23 AM",
-          "publishedAt": "2026-12-19T03:23:25.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/metropoli/cortocircuito-en-restaurante-de-coyoacan-provoca-evacuacion-desalojan-a-40-personas-preventivamente/",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:18:56.619Z",
+      "officialLastOkAt": "2026-12-22T11:44:36.046Z",
       "officialLastError": null
     },
     "br": {
@@ -40171,8 +40171,8 @@
           "countryId": "br",
           "sourceType": "official",
           "source": "Presidência",
-          "headline": "Agenda de Presidente da República para 25/11/2024 — Planalto - Governo Federal",
-          "summary": "Agenda de Presidente da República para 25/11/2024 — Planalto Governo Federal",
+          "headline": "Agenda de Presidente da República para 25/11/2024 — Planalto - www.gov.br",
+          "summary": "Agenda de Presidente da República para 25/11/2024 — Planalto www.gov.br",
           "date": "Nov 25, 2024",
           "publishedAt": "2024-11-24T08:00:00.000Z",
           "dateOnly": true,
@@ -41247,6 +41247,201 @@
         }
       ],
       "independent": [
+        {
+          "id": "br-independent-773ff75acf7ef0f7",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:43 AM",
+          "publishedAt": "2026-12-22T11:43:57.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-dcb28079ae784a7d",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "TV Integração de Uberaba ao vivo: assista aos telejornais",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:43 AM",
+          "publishedAt": "2026-12-22T11:43:42.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-562bb4491ca84ede",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Testemunha que apontou motorista de UTV que matou empresário temeu represálias da família do suspeito, diz MP",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:43 AM",
+          "publishedAt": "2026-12-22T11:43:40.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/22/testemunha-que-apontou-motorista-de-utv-que-matou-empresario-temeu-represalias-da-familia-do-suspeito-diz-mp.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-ada91e9df7790e4e",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Homem é morto a tiros ao tentar impedir assalto à própria casa em MG",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:43 AM",
+          "publishedAt": "2026-12-22T11:43:37.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/22/homem-e-morto-a-tiros-ao-tentar-impedir-assalto-a-propria-casa-em-mg.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-bdc9f8f18ebcdaef",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:43 AM",
+          "publishedAt": "2026-12-22T11:43:28.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberlandia.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-b0b8181a6385fc40",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "VÍDEO: Militares chineses treinam sem camisa em temperatura negativa na Mongólia",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:38 AM",
+          "publishedAt": "2026-12-22T11:38:50.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/22/video-militares-chineses-treinam-sem-camisa-em-temperatura-negativa-na-mongolia.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-4ad9afd826d00c4e",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Dono de propriedade rural multado em R$ 10 mil por arrancar árvores nativas construiu três tanques em área de preservação no Paraná",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:38 AM",
+          "publishedAt": "2026-12-22T11:38:18.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/22/dono-de-propriedade-rural-multado-em-r-10-mil-por-arrancar-arvores-nativas-construiu-tres-tanques.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-5da8880e866a464b",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Força Penal Nacional vai atuar em dois presídios de MS até o fim do ano",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:37 AM",
+          "publishedAt": "2026-12-22T11:37:46.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/forca-penal-nacional-vai-atuar-em-dois-presidios-de-ms-ate-o-fim-do-ano.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-06dd5ab2c4bfdee6",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Festival Virada Salvador 2027 tem inscrições abertas para Camarote Acessível; saiba como participar",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:35 AM",
+          "publishedAt": "2026-12-22T11:35:58.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/inscricoes-camarote-acessivel-festival-virada-salvador.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-442d09bb90b6c8b8",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Chuva causa alagamentos, queda de postes e árvores em Bocaina de Minas, MG",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:34 AM",
+          "publishedAt": "2026-12-22T11:34:23.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/22/chuva-causa-alagamentos-queda-de-postes-e-arvores-em-bocaina-de-minas-mg.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-b7bc85aa94ddd02d",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Papa Leão XIV nomeia cardeal Sergio da Rocha como novo arcebispo de São Paulo; posse será em fevereiro de 2027",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:33 AM",
+          "publishedAt": "2026-12-22T11:33:58.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/papa-leao-xiv-nomeia-cardeal-sergio-da-rocha-como-novo-arcebispo-de-sao-paulo-posse-sera-em-fevereiro-de-2027.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-61ee78689c2a3298",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Ação combate ratos nas praias de Natal; entenda",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:32 AM",
+          "publishedAt": "2026-12-22T11:32:50.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/22/acao-combate-ratos-praias-natal.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-5bdb9d0391d485bd",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Assista aos telejornais da TV Bahia",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:31 AM",
+          "publishedAt": "2026-12-22T11:31:06.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-8debffbc5018d20f",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Bom Dia Cidade",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:30 AM",
+          "publishedAt": "2026-12-22T11:30:01.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-677378b4c5375bdc",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Homem é encontrado morto na carroceria de caminhonete em estrada rural de MT",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:29 AM",
+          "publishedAt": "2026-12-22T11:29:39.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/22/homem-e-encontrado-morto-na-carroceria-de-caminhonete-em-estrada-rural-de-mt.ghtml",
+          "importance": 2
+        },
         {
           "id": "br-independent-d4c8f782466d739b",
           "countryId": "br",
@@ -43211,45 +43406,6 @@
           "importance": 2
         },
         {
-          "id": "br-independent-773ff75acf7ef0f7",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
-          "summary": "",
-          "date": "Dec 21, 2026 · 7:51 PM",
-          "publishedAt": "2026-12-21T22:51:15.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-dcb28079ae784a7d",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "TV Integração de Uberaba ao vivo: assista aos telejornais",
-          "summary": "",
-          "date": "Dec 21, 2026 · 7:50 PM",
-          "publishedAt": "2026-12-21T22:50:57.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-bdc9f8f18ebcdaef",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
-          "summary": "",
-          "date": "Dec 21, 2026 · 7:50 PM",
-          "publishedAt": "2026-12-21T22:50:36.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberlandia.ghtml",
-          "importance": 2
-        },
-        {
           "id": "br-independent-8f14fe883a3351ae",
           "countryId": "br",
           "sourceType": "independent",
@@ -45028,19 +45184,6 @@
           "publishedAt": "2026-12-21T11:36:06.000Z",
           "dateOnly": false,
           "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/21/engavetamento-br-135-saida-sao-luis.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-5bdb9d0391d485bd",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Assista aos telejornais da TV Bahia",
-          "summary": "",
-          "date": "Dec 21, 2026 · 8:33 AM",
-          "publishedAt": "2026-12-21T11:33:41.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
           "importance": 2
         },
         {
@@ -47603,154 +47746,11 @@
           "dateOnly": false,
           "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/20/oeste-do-para-concentra-maior-parte-dos-inqueritos-sobre-incendios-florestais-no-balanco-da-policia-civil-santarem-soma-14.ghtml",
           "importance": 2
-        },
-        {
-          "id": "br-independent-00cc687ec52b0bfd",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Advogado é assassinado a tiros dentro de carro em Itabuna",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:56 PM",
-          "publishedAt": "2026-12-20T16:56:54.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/20/advogado-e-assassinado-a-tiros-dentro-de-carro-em-itabuna.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-f087b0b8a7a45ba1",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:46 PM",
-          "publishedAt": "2026-12-20T16:46:31.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/quem-ganha-mais-com-a-diplomacia-dos-pandas-a-china-ou-os-animais.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-7815f68547d646d5",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Menino de 6 anos morre afogado em Pinheiros, no Norte do ES",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:45 PM",
-          "publishedAt": "2026-12-20T16:45:38.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/20/menino-de-6-anos-morre-afogado-em-pinheiros-no-norte-do-es.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-f99afa1fd3b5d1e2",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Vai e vem de buraco na Avenida Independência em Ribeirão Preto: o que explica problema repetido",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:43 PM",
-          "publishedAt": "2026-12-20T16:43:32.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/20/vai-e-vem-de-buraco-na-avenida-independencia-em-ribeirao-preto-o-que-explica-problema-repetido.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-a48ffd7a666ce699",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "VÍDEOS: Estação Agrícola, 20 de dezembro de 2026",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:42 PM",
-          "publishedAt": "2026-12-20T16:42:40.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/se/sergipe/playlist/videos-estacao-agricola-20-de-dezembro-de-2026.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-e5eba033874a2ffd",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:28 PM",
-          "publishedAt": "2026-12-20T16:28:20.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/mpox-alto-tiete-registra-15-casos-e-recebe-27-doses-de-vacina-em-2026.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-a6f42cb5c8bc0cd4",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Motociclista morre após acidente na SE-230 no interior de Sergipe",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:27 PM",
-          "publishedAt": "2026-12-20T16:27:44.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/20/motociclista-morre-apos-acidente-no-interior-de-sergipe.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-0540f83c354a21c4",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Parte do piso de condomínio desaba na Vila Formosa, na Zona Leste de SP, e 26 famílias deixam seus apartamentos",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:27 PM",
-          "publishedAt": "2026-12-20T16:27:18.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/20/parte-do-piso-de-condominio-desaba-na-vila-formosa-na-zona-leste-de-sp-e-26-familias-deixam-seus-apartamentos.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-408e18fd7841708d",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Jovem morre afogado em córrego que ficou inundado após temporal em Sorocaba",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:26 PM",
-          "publishedAt": "2026-12-20T16:26:55.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/jovem-morre-afogado-em-corrego-que-ficou-inundado-apos-temporal-em-sorocaba.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-198d9ee3d131c5fb",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Mulher de 36 anos é morta a tiros em Rio Branco; dupla foge de moto",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:24 PM",
-          "publishedAt": "2026-12-20T16:24:44.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/ac/acre/noticia/2026/12/20/mulher-de-36-anos-e-morta-a-tiros-em-rio-branco-dupla-foge-de-moto.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-0ba9a13d8f8836ef",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
-          "summary": "",
-          "date": "Dec 20, 2026 · 1:17 PM",
-          "publishedAt": "2026-12-20T16:17:35.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/20/deltan-dallagnol-eleitos-diplomados-candidaturas-recurso-justica-eleitoral.ghtml",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:01.665Z",
+      "officialLastOkAt": "2026-12-22T11:44:41.107Z",
       "officialLastError": null
     },
     "ar": {
@@ -49487,6 +49487,201 @@
       ],
       "independent": [
         {
+          "id": "ar-independent-2a6fde77350226aa",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:41 AM",
+          "publishedAt": "2026-12-22T11:41:12.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-16dac92732864a2b",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana de Navidad 2026",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:37 AM",
+          "publishedAt": "2026-12-22T11:37:53.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-por-la-tormenta-con-ola-de-frio-polar-que-se-acerca-a-eeuu-en-plena-semana-de-nid21122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-eb5f21bb3dfaba69",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Tom Homan, sobre las redadas del ICE: “En los próximos dos años, seguimos haciendo operaciones masivas en ciudades santuario”",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:35 AM",
+          "publishedAt": "2026-12-22T11:35:37.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/tom-homan-sobre-las-redadas-del-ice-en-los-proximos-dos-anos-seguimos-haciendo-operaciones-masivas-nid20122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-8b8bc1019b19c5f6",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:34 AM",
+          "publishedAt": "2026-12-22T11:34:52.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-1e95cdf4e62d31d0",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar las redes sociales de manera responsable”",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:34 AM",
+          "publishedAt": "2026-12-22T11:34:50.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-cf45ed3ed8c41d2e",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones a cargo",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:32 AM",
+          "publishedAt": "2026-12-22T11:32:51.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/politica/el-gobierno-reestructuro-la-anmat-le-cambio-el-nombre-y-tendra-nuevas-funciones-a-su-cargo-nid21122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-0e50bcc391503ac1",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "De California a Colorado: por dónde avanza la tormenta de nieve y ola de frío polar con vuelos afectados en EE.UU. hoy",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:32 AM",
+          "publishedAt": "2026-12-22T11:32:19.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/estados-unidos/de-california-a-colorado-por-donde-avanza-la-tormenta-de-nieve-y-ola-de-frio-polar-con-vuelos-nid21122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-8243078e7994033b",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. en el día de la cadena nacional de Milei",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:31 AM",
+          "publishedAt": "2026-12-22T11:31:31.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-03222d301761c374",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Javier Milei hablará por cadena nacional; se conoce hoy el veredicto en el juicio por la muerte de Diego Maradona",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:28 AM",
+          "publishedAt": "2026-12-22T11:28:12.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/sociedad/javier-milei-hablara-por-cadena-nacional-se-conoce-hoy-el-veredicto-en-el-juicio-por-la-muerte-de-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-058c67977cd460bf",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "La exorbitante cifra que habría gastado la China Suárez en los regalos para Navidad",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:22 AM",
+          "publishedAt": "2026-12-22T11:22:17.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/espectaculos/la-exorbitante-cifra-que-habria-gastado-la-china-suarez-en-los-regalos-para-navidad-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-c8f66d61b8aaba3a",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidro con seis imputados",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:21 AM",
+          "publishedAt": "2026-12-22T11:21:53.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-en-vivo-se-conoce-la-sentencia-en-el-tribunal-de-san-isidro-con-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-c716e90c3ba2c322",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron facturar US$1 millón y hasta ser socios de River",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:18 AM",
+          "publishedAt": "2026-12-22T11:18:45.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/salud/vida_sana/cuatro-companeros-de-facultad-crearon-un-negocio-desde-cero-en-un-ano-y-medio-lograron-facturar-us1-nid22122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-605276cac0de73c6",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:12 AM",
+          "publishedAt": "2026-12-22T11:12:58.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-8d71aabc40788b75",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:12 AM",
+          "publishedAt": "2026-12-22T11:12:55.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-2dc91db735065282",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:12 AM",
+          "publishedAt": "2026-12-22T11:12:53.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
+          "importance": 2
+        },
+        {
           "id": "ar-independent-c91e75bd1af3ae1d",
           "countryId": "ar",
           "sourceType": "independent",
@@ -49812,19 +50007,6 @@
           "importance": 2
         },
         {
-          "id": "ar-independent-c8f66d61b8aaba3a",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidro con seis imputados",
-          "summary": "",
-          "date": "Dec 22, 2026 · 9:48 AM",
-          "publishedAt": "2026-12-22T09:48:37.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-en-vivo-se-conoce-la-sentencia-en-el-tribunal-de-san-isidro-con-nid22122026/",
-          "importance": 2
-        },
-        {
           "id": "ar-independent-ae6f1448f7256b18",
           "countryId": "ar",
           "sourceType": "independent",
@@ -49835,32 +50017,6 @@
           "publishedAt": "2026-12-22T09:48:00.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/recetas/navidad-2026-como-preparar-galletitas-de-jengibre-sin-harina-ni-azucar-nid22122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-2a6fde77350226aa",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre",
-          "summary": "",
-          "date": "Dec 22, 2026 · 9:42 AM",
-          "publishedAt": "2026-12-22T09:42:12.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-8243078e7994033b",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando bien”, dijo el Presidente",
-          "summary": "",
-          "date": "Dec 22, 2026 · 9:40 AM",
-          "publishedAt": "2026-12-22T09:40:37.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
           "importance": 2
         },
         {
@@ -50745,19 +50901,6 @@
           "publishedAt": "2026-12-22T02:43:23.000Z",
           "dateOnly": false,
           "url": "https://www.clarin.com/fama/susana-gimenez-invitada-sorpresa-mirtha-legrand-despedida-mensajes-carinosos-hacen-revivir_0_wsi6VWNVnb.html",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-16dac92732864a2b",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana de Navidad 2026",
-          "summary": "",
-          "date": "Dec 22, 2026 · 2:41 AM",
-          "publishedAt": "2026-12-22T02:41:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-por-la-tormenta-con-ola-de-frio-polar-que-se-acerca-a-eeuu-en-plena-semana-de-nid21122026/",
           "importance": 2
         },
         {
@@ -53244,19 +53387,6 @@
           "importance": 2
         },
         {
-          "id": "ar-independent-0e50bcc391503ac1",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "De California a Colorado: por dónde avanza la tormenta de nieve y ola de frío polar con vuelos afectados en EE.UU. hoy",
-          "summary": "",
-          "date": "Dec 21, 2026 · 2:12 PM",
-          "publishedAt": "2026-12-21T14:12:06.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/estados-unidos/de-california-a-colorado-por-donde-avanza-la-tormenta-de-nieve-y-ola-de-frio-polar-con-vuelos-nid21122026/",
-          "importance": 2
-        },
-        {
           "id": "ar-independent-e516af71437a0da8",
           "countryId": "ar",
           "sourceType": "independent",
@@ -53894,19 +54024,6 @@
           "importance": 2
         },
         {
-          "id": "ar-independent-eb5f21bb3dfaba69",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Tom Homan, sobre las redadas del ICE: “En los próximos dos años, seguimos haciendo operaciones masivas en ciudades santuario”",
-          "summary": "",
-          "date": "Dec 21, 2026 · 10:34 AM",
-          "publishedAt": "2026-12-21T10:34:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/tom-homan-sobre-las-redadas-del-ice-en-los-proximos-dos-anos-seguimos-haciendo-operaciones-masivas-nid20122026/",
-          "importance": 2
-        },
-        {
           "id": "ar-independent-e62591824c0f7a8b",
           "countryId": "ar",
           "sourceType": "independent",
@@ -54255,19 +54372,6 @@
           "publishedAt": "2026-12-21T06:56:00.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/revista-hola/monica-ayos-y-diego-oliver-hablan-de-sus-25-anos-de-amor-su-vida-entre-mexico-y-miami-y-sus-ganas-de-nid21122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-cf45ed3ed8c41d2e",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones a cargo",
-          "summary": "",
-          "date": "Dec 21, 2026 · 6:36 AM",
-          "publishedAt": "2026-12-21T06:36:30.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/politica/el-gobierno-reestructuro-la-anmat-le-cambio-el-nombre-y-tendra-nuevas-funciones-a-su-cargo-nid21122026/",
           "importance": 2
         },
         {
@@ -55428,19 +55532,6 @@
           "importance": 2
         },
         {
-          "id": "ar-independent-1e95cdf4e62d31d0",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar las redes sociales de manera responsable”",
-          "summary": "",
-          "date": "Dec 20, 2026 · 10:40 PM",
-          "publishedAt": "2026-12-20T22:40:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/",
-          "importance": 2
-        },
-        {
           "id": "ar-independent-51b225cec5af4fcf",
           "countryId": "ar",
           "sourceType": "independent",
@@ -55894,102 +55985,11 @@
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/el-mundo/el-pp-y-vox-presionan-a-sanchez-para-que-no-indulte-al-ex-fiscal-general-antes-de-dejar-el-poder-nid20122026/",
           "importance": 2
-        },
-        {
-          "id": "ar-independent-31a3b18d5c0e8347",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Quiénes juegan el partido despedida de Tevez: esta es la lista de los invitados que confirmaron su presencia",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:20 PM",
-          "publishedAt": "2026-12-20T20:20:55.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/deportes/futbol/quienes-juegan-el-partido-despedida-de-tevez-esta-es-la-lista-de-los-invitados-que-confirmaron-su-nid20122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-0abeb9ce8acf1a3e",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "Clarin",
-          "headline": "La historia y los nexos del Kirchner que quedó involucrado en el caso de corrupción y muerte en Santa Cruz",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:16 PM",
-          "publishedAt": "2026-12-20T20:16:24.000Z",
-          "dateOnly": false,
-          "url": "https://www.clarin.com/politica/historia-nexos-kirchner-quedo-involucrado-caso-corrupcion-muerte-santa-cruz_0_HuhECCiFt1.html",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-f14e402333e3bf57",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "Clarin",
-          "headline": "Economía de la innovación, un motor oculto detrás de nuestra matriz productiva",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:16 PM",
-          "publishedAt": "2026-12-20T20:16:02.000Z",
-          "dateOnly": false,
-          "url": "https://www.clarin.com/opinion/economia-innovacion-motor-oculto-detras-matriz-productiva_0_8LbEJJXaZu.html",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-9afa2be022e0c09b",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "Clarin",
-          "headline": "El Foro de Davos puso a la salud del cerebro humano en la agenda: el expositor argentino y las pérdidas que ya se sienten en la economía",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:15 PM",
-          "publishedAt": "2026-12-20T20:15:18.000Z",
-          "dateOnly": false,
-          "url": "https://www.clarin.com/economia/foro-davos-puso-salud-cerebro-humano-agenda-expositor-argentino-perdidas-sienten-economia_0_ZY0azJHJFW.html",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-fb4e3620eee5204b",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Ingresos Brutos, el impuesto que enfrenta a Caputo con los gobernadores, suma el reclamo de los mayoristas por el precio de los alimentos",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:13 PM",
-          "publishedAt": "2026-12-20T20:13:16.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/economia/ingresos-brutos-el-impuesto-que-enfrenta-a-caputo-con-los-gobernadores-suma-el-reclamo-de-los-nid20122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-d0f75bd101962ddf",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Al filo del fin de año, el peronismo no resigna su jugada por la reelección indefinida de los intendentes",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:12 PM",
-          "publishedAt": "2026-12-20T20:12:31.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/politica/al-filo-del-fin-de-ano-el-peronismo-no-resigna-su-jugada-por-la-reeleccion-indefinida-de-los-nid20122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-300d2dfeaeff13fd",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Abel Pintos sorprendió a los fieles en la Basílica de San Nicolás",
-          "summary": "",
-          "date": "Dec 20, 2026 · 8:10 PM",
-          "publishedAt": "2026-12-20T20:10:12.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/espectaculos/musica/abel-pintos-sorprendio-a-los-fieles-en-la-basilica-de-san-nicolas-nid20122026/",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:05.356Z",
+      "officialLastOkAt": "2026-12-22T11:44:44.886Z",
       "officialLastError": null
     },
     "gb": {
@@ -58296,6 +58296,45 @@
       ],
       "independent": [
         {
+          "id": "gb-independent-7abdd137d52f6bf1",
+          "countryId": "gb",
+          "sourceType": "independent",
+          "source": "BBC",
+          "headline": "Sixth man jailed for sexual abuse of Joanne Young",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:43 AM",
+          "publishedAt": "2026-12-22T11:43:52.000Z",
+          "dateOnly": false,
+          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+          "importance": 2
+        },
+        {
+          "id": "gb-independent-695680a0c242dd39",
+          "countryId": "gb",
+          "sourceType": "independent",
+          "source": "BBC",
+          "headline": "Banksy artwork covered by wooden box next to a portable toilet",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:39 AM",
+          "publishedAt": "2026-12-22T11:39:14.000Z",
+          "dateOnly": false,
+          "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
+          "importance": 2
+        },
+        {
+          "id": "gb-independent-ba604ecafd136d84",
+          "countryId": "gb",
+          "sourceType": "independent",
+          "source": "BBC",
+          "headline": "PM says smartphones for young children like giving them cigarettes",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:33 AM",
+          "publishedAt": "2026-12-22T11:33:04.000Z",
+          "dateOnly": false,
+          "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
+          "importance": 2
+        },
+        {
           "id": "gb-independent-38e9adb39149869a",
           "countryId": "gb",
           "sourceType": "independent",
@@ -58306,19 +58345,6 @@
           "publishedAt": "2026-12-22T11:15:34.000Z",
           "dateOnly": false,
           "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-          "importance": 2
-        },
-        {
-          "id": "gb-independent-7abdd137d52f6bf1",
-          "countryId": "gb",
-          "sourceType": "independent",
-          "source": "BBC",
-          "headline": "Sixth man jailed for sexual abuse of Joanne Young",
-          "summary": "",
-          "date": "Dec 22, 2026 · 11:03 AM",
-          "publishedAt": "2026-12-22T11:03:09.000Z",
-          "dateOnly": false,
-          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
           "importance": 2
         },
         {
@@ -58358,6 +58384,19 @@
           "publishedAt": "2026-12-22T10:06:49.000Z",
           "dateOnly": false,
           "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+          "importance": 2
+        },
+        {
+          "id": "gb-independent-0f150ab546c064da",
+          "countryId": "gb",
+          "sourceType": "independent",
+          "source": "BBC",
+          "headline": "Watch: Winter solstice sunrise celebrations at Stonehenge",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:03 AM",
+          "publishedAt": "2026-12-22T10:03:59.000Z",
+          "dateOnly": false,
+          "url": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko?at_medium=RSS&at_campaign=rss",
           "importance": 2
         },
         {
@@ -58709,19 +58748,6 @@
           "publishedAt": "2026-12-21T21:09:44.000Z",
           "dateOnly": false,
           "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
-          "importance": 2
-        },
-        {
-          "id": "gb-independent-695680a0c242dd39",
-          "countryId": "gb",
-          "sourceType": "independent",
-          "source": "BBC",
-          "headline": "Banksy artwork covered by wooden box with portable toilet next to it",
-          "summary": "",
-          "date": "Dec 21, 2026 · 7:33 PM",
-          "publishedAt": "2026-12-21T19:33:03.000Z",
-          "dateOnly": false,
-          "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
           "importance": 2
         },
         {
@@ -64768,37 +64794,11 @@
           "dateOnly": false,
           "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
           "importance": 2
-        },
-        {
-          "id": "gb-independent-4c6c4359c1ebe1db",
-          "countryId": "gb",
-          "sourceType": "independent",
-          "source": "BBC",
-          "headline": "Eamonn Holmes death like losing a member of my family, says Hunniford",
-          "summary": "",
-          "date": "Dec 11, 2026 · 5:07 PM",
-          "publishedAt": "2026-12-11T17:07:37.000Z",
-          "dateOnly": false,
-          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
-          "importance": 2
-        },
-        {
-          "id": "gb-independent-6eb23dc41d0fb79e",
-          "countryId": "gb",
-          "sourceType": "independent",
-          "source": "Financial Times",
-          "headline": "Home Office refuses to tell universities new visa criteria",
-          "summary": "",
-          "date": "Dec 11, 2026 · 3:55 PM",
-          "publishedAt": "2026-12-11T15:55:13.000Z",
-          "dateOnly": false,
-          "url": "https://www.ft.com/content/97fd8449-b820-4f97-b431-10669b7ae74a?syn-25a6b1a6=1",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:07.902Z",
+      "officialLastOkAt": "2026-12-22T11:44:47.407Z",
       "officialLastError": null
     },
     "fr": {
@@ -73748,7 +73748,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:12.477Z",
+      "officialLastOkAt": "2026-12-22T11:44:51.917Z",
       "officialLastError": null
     },
     "de": {
@@ -74449,6 +74449,19 @@
       ],
       "independent": [
         {
+          "id": "de-independent-7b9385f7cfa05f0d",
+          "countryId": "de",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Germany's Merz opposes push to examine AfD party ban - Reuters",
+          "summary": "Germany's Merz opposes push to examine AfD party ban Reuters",
+          "date": "Dec 22, 2026 · 11:17 AM",
+          "publishedAt": "2026-12-22T11:17:16.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0F0Vzc5Y0hmbVA2cjlOd3dSbnVhSHJvR05fNDdCLXFILU9lcUFqYWdhR3ppZTZDSjA1dkY1bjh5N0psN0xtUWxRZUdaaVplaWU4MXozWG85MjdYak4wVVZTbkJkeGUxNmU5SnNTY0QyWmM1bVo4QmZSUFVBUWV6SmVtNzJhM0hSWmRsMjVBVnV6cVZVTTB0a1ZOMGNwUGFMSzRvTEpJQS1NTElJdUVwb0NB?oc=5",
+          "importance": 2
+        },
+        {
           "id": "de-independent-28724924fd143480",
           "countryId": "de",
           "sourceType": "independent",
@@ -74514,6 +74527,19 @@
           "importance": 2
         },
         {
+          "id": "de-independent-e0e816f5cebc8512",
+          "countryId": "de",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Germany makes scant digital progress since 2021, trails EU peers, institute says - Reuters",
+          "summary": "Germany makes scant digital progress since 2021, trails EU peers, institute says Reuters",
+          "date": "Dec 22, 2026 · 8:45 AM",
+          "publishedAt": "2026-12-22T08:45:30.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWk9Pb1pOMmF6SUlaZ2dSUWduUlZfMnAxVWZJNVdxdjV1TXFpVXRkRVM1X2xYNXNWTUMxanUwTkhjN2xhTkNFTFhCc3ZVMzNSd2hTOGxXX2FDSGVENm9ibHRXVzdDM19hS0E0WXVZNXVhYVlqLXdxY3hQT1dqQ24wOHZ3UU1WUnE3RkFrVmxrYXRoM0dPeFBHOURRbXZBYTZqZmZiVTM2djV4X1JHTVowbmJXbFNLeFlfcnladTNmNFQ2eVE?oc=5",
+          "importance": 2
+        },
+        {
           "id": "de-independent-159d275f3cc6a971",
           "countryId": "de",
           "sourceType": "independent",
@@ -74537,19 +74563,6 @@
           "publishedAt": "2026-12-22T08:06:00.000Z",
           "dateOnly": false,
           "url": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
-          "importance": 2
-        },
-        {
-          "id": "de-independent-7b9385f7cfa05f0d",
-          "countryId": "de",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Germany's Merz rejects idea of federal-state working group to examine AfD ban - Reuters",
-          "summary": "Germany's Merz rejects idea of federal-state working group to examine AfD ban Reuters",
-          "date": "Dec 22, 2026 · 6:56 AM",
-          "publishedAt": "2026-12-22T06:56:17.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0F0Vzc5Y0hmbVA2cjlOd3dSbnVhSHJvR05fNDdCLXFILU9lcUFqYWdhR3ppZTZDSjA1dkY1bjh5N0psN0xtUWxRZUdaaVplaWU4MXozWG85MjdYak4wVVZTbkJkeGUxNmU5SnNTY0QyWmM1bVo4QmZSUFVBUWV6SmVtNzJhM0hSWmRsMjVBVnV6cVZVTTB0a1ZOMGNwUGFMSzRvTEpJQS1NTElJdUVwb0NB?oc=5",
           "importance": 2
         },
         {
@@ -80971,24 +80984,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
           "importance": 2
-        },
-        {
-          "id": "de-independent-5894dc6bf169c98f",
-          "countryId": "de",
-          "sourceType": "independent",
-          "source": "Deutsche Welle",
-          "headline": "German Catholic Church abuse victims may receive higher compensation",
-          "summary": "",
-          "date": "Nov 27, 2026 · 10:08 AM",
-          "publishedAt": "2026-11-27T10:08:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.dw.com/en/german-catholic-church-abuse-victims-may-receive-higher-compensation/a-80071917?maca=en-rss-en-all-1573-rdf",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:15.035Z",
+      "officialLastOkAt": "2026-12-22T11:44:54.525Z",
       "officialLastError": null
     },
     "it": {
@@ -84049,8 +84049,8 @@
           "source": "ANSA",
           "headline": "Italian electricity, gas prices up 50.3% year-on-year in November says Istat",
           "summary": "",
-          "date": "Dec 22, 2026 · 10:37 AM",
-          "publishedAt": "2026-12-22T10:37:53.000Z",
+          "date": "Dec 22, 2026 · 11:27 AM",
+          "publishedAt": "2026-12-22T11:27:08.000Z",
           "dateOnly": false,
           "url": "https://www.ansa.it/english/news/business/2026/12/22/italian-electricity-gas-prices-up-50.3-year-on-year-in-november-says-istat_40e722ad-a27b-43ee-8759-7eac04fab386.html",
           "importance": 2
@@ -84062,10 +84062,36 @@
           "source": "ANSA",
           "headline": "Industrial producer prices up 15.2% year-on-year in November -Istat",
           "summary": "",
-          "date": "Dec 22, 2026 · 10:26 AM",
-          "publishedAt": "2026-12-22T10:26:03.000Z",
+          "date": "Dec 22, 2026 · 11:27 AM",
+          "publishedAt": "2026-12-22T11:27:06.000Z",
           "dateOnly": false,
           "url": "https://www.ansa.it/english/news/2026/12/22/industrial-producer-prices-up-15.2-year-on-year-in-november-istat_a48d7d8a-2cb5-4a85-a7e3-6ccf0d27ff45.html",
+          "importance": 2
+        },
+        {
+          "id": "it-independent-c5e4947be2627c1a",
+          "countryId": "it",
+          "sourceType": "independent",
+          "source": "ANSA",
+          "headline": "Former MPS chiefs Viola, Profumo, Tononi acquitted in bad loans case",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:27 AM",
+          "publishedAt": "2026-12-22T11:27:04.000Z",
+          "dateOnly": false,
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/22/former-mps-chiefs-viola-profumo-tononi-acquitted-in-bad-loans-case_cf945414-a103-49cf-af51-2ccd5e956081.html",
+          "importance": 2
+        },
+        {
+          "id": "it-independent-f8c527c0b8b6fac3",
+          "countryId": "it",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Italy's opposition agrees common platform to challenge Meloni in 2027 election - Reuters",
+          "summary": "Italy's opposition agrees common platform to challenge Meloni in 2027 election Reuters",
+          "date": "Dec 22, 2026 · 11:10 AM",
+          "publishedAt": "2026-12-22T11:10:45.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTNzVFZ4YlpNQ1JIVWVDRTNCajltZ1hhbHV6WTRiUTVIdzF1eUdyaWdST3dzOF9IZW16clZ0QllyY1hXYjBFLTBWV0JLSkYtbXFXRUlVeWhsTmxtS0RPVFFCcGVHVjA2enlvMTkxWXljdGlIZ1BUMmFxWnNmMXpHdkJtX0FiUEx2dV95OXpvUDVZZndBMlU1WDAzUFZxT3RNaG91SEJURDE3dXRGdkRvWE5uMnVvcGdBbDhPVg?oc=5",
           "importance": 2
         },
         {
@@ -84105,19 +84131,6 @@
           "publishedAt": "2026-12-22T08:19:58.000Z",
           "dateOnly": false,
           "url": "https://www.ilpost.it/2026/12/22/bombe-carta-roma-est-criminallita-organizzata-senese/",
-          "importance": 2
-        },
-        {
-          "id": "it-independent-f8c527c0b8b6fac3",
-          "countryId": "it",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Italy's opposition agrees common platform to challenge Meloni in 2027 election - Reuters",
-          "summary": "Italy's opposition agrees common platform to challenge Meloni in 2027 election Reuters",
-          "date": "Dec 22, 2026 · 8:17 AM",
-          "publishedAt": "2026-12-22T08:17:01.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTNzVFZ4YlpNQ1JIVWVDRTNCajltZ1hhbHV6WTRiUTVIdzF1eUdyaWdST3dzOF9IZW16clZ0QllyY1hXYjBFLTBWV0JLSkYtbXFXRUlVeWhsTmxtS0RPVFFCcGVHVjA2enlvMTkxWXljdGlIZ1BUMmFxWnNmMXpHdkJtX0FiUEx2dV95OXpvUDVZZndBMlU1WDAzUFZxT3RNaG91SEJURDE3dXRGdkRvWE5uMnVvcGdBbDhPVg?oc=5",
           "importance": 2
         },
         {
@@ -90478,24 +90491,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVRuNHE5RkVzMjVoMlhUOFFMQ3pLR1VVVzgtcF9ncktZNlNfTGZROUpiLXgtblBFZDJZWUhTSVJlZHRTbjBYYzRSanA1ZEZlWUJqSUVSM3RNaXliU00zSlJMLTZHRC1wcWkxNkw2c2hadlIwdnJvRHdHbkIxUUhrWVhSRmk0ei1nTzQwclJDZlJGMUJjN1U2OGJJWkxWZw?oc=5",
           "importance": 2
-        },
-        {
-          "id": "it-independent-7fe87da09a0afc57",
-          "countryId": "it",
-          "sourceType": "independent",
-          "source": "ANSA",
-          "headline": "Athens: Ambassador Cuculi Meets with Italian Companies at The Architect Show 2026",
-          "summary": "",
-          "date": "Dec 7, 2026 · 10:02 AM",
-          "publishedAt": "2026-12-07T10:02:24.000Z",
-          "dateOnly": false,
-          "url": "https://www.ansa.it/english/news/news_from_embassies/2026/12/07/athens-ambassador-cuculi-meets-with-italian-companies-at-the-architect-show_49ba8221-e148-4d98-889a-8e4d972bcc9b.html",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:19.658Z",
+      "officialLastOkAt": "2026-12-22T11:44:58.998Z",
       "officialLastError": null
     },
     "es": {
@@ -93267,6 +93267,19 @@
         }
       ],
       "independent": [
+        {
+          "id": "es-independent-d77a53604ace27cc",
+          "countryId": "es",
+          "sourceType": "independent",
+          "source": "El Mundo",
+          "headline": "Yolanda Díaz se despide de la política activa \"con la conciencia muy tranquila\" y reclama a PP y Vox que \"abandonen el odio\"",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:23 AM",
+          "publishedAt": "2026-12-22T11:23:03.000Z",
+          "dateOnly": false,
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a5d63fc6c83113c8b4582.html",
+          "importance": 2
+        },
         {
           "id": "es-independent-d0021c3d1f6dbca4",
           "countryId": "es",
@@ -99937,28 +99950,11 @@
             "from": "es",
             "headline": "The PSOE begins its recovery without Sánchez: \"People are in a tough spot. There are 14 million votes on the right.\""
           }
-        },
-        {
-          "id": "es-independent-44011b83d180fd58",
-          "countryId": "es",
-          "sourceType": "independent",
-          "source": "El Mundo",
-          "headline": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
-          "summary": "",
-          "date": "Dec 5, 2026 · 12:40 PM",
-          "publishedAt": "2026-12-05T12:40:54.000Z",
-          "dateOnly": false,
-          "url": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html",
-          "importance": 2,
-          "tr": {
-            "from": "es",
-            "headline": "Armengol, the PSOE's new figurehead: a manager of defeats, an expert in political alliances, and with no successor in her stronghold of the Balearic Islands"
-          }
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:25.720Z",
+      "officialLastOkAt": "2026-12-22T11:45:04.699Z",
       "officialLastError": null
     },
     "pl": {
@@ -110082,11 +110078,37 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:29.796Z",
+      "officialLastOkAt": "2026-12-22T11:45:09.717Z",
       "officialLastError": null
     },
     "ua": {
       "official": [
+        {
+          "id": "ua-official-39cc2b20f546d945",
+          "countryId": "ua",
+          "sourceType": "official",
+          "source": "Office of the President",
+          "headline": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1241/2026 — Офіційне інтернет-представництво Президента України - Офіційне інтернет-представництво Президента України",
+          "summary": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1241/2026 — Офіційне інтернет-представництво Президента України Офіційне інтернет-представництво Президента України",
+          "date": "Dec 22, 2026 · 11:03 AM",
+          "publishedAt": "2026-12-22T11:03:45.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhYzhUQ2pzMDVla0ZPbnpTa1A2c09BY1pyNDZrNlJOMlVYV2M0RWxTLU4zVkFJTWFseHR0OTNlZ3NlLUxuckRUVG9VTTNvcVVwOFQ2TnNYS19ST0ZlZ3AzeWxHdw?oc=5",
+          "importance": 3
+        },
+        {
+          "id": "ua-official-6de56693e2799753",
+          "countryId": "ua",
+          "sourceType": "official",
+          "source": "Office of the President",
+          "headline": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1245/2026 — Офіційне інтернет-представництво Президента України - Офіційне інтернет-представництво Президента України",
+          "summary": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1245/2026 — Офіційне інтернет-представництво Президента України Офіційне інтернет-представництво Президента України",
+          "date": "Dec 22, 2026 · 10:33 AM",
+          "publishedAt": "2026-12-22T10:33:44.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSC0wNVZNYlNRb28tRXM0SzI3Q3VxeE1LUkZSbS03dy02T3JxQlJKTEwzUDBJZ1NiMjIzVC1Ed2QwVmItb3Q2YjVzR0tzM2c3dWZES3BIWndodXc0d0p2NkZWSQ?oc=5",
+          "importance": 3
+        },
         {
           "id": "ua-official-34501a215d0bb272",
           "countryId": "ua",
@@ -110153,19 +110175,6 @@
           "importance": 3
         },
         {
-          "id": "ua-official-39cc2b20f546d945",
-          "countryId": "ua",
-          "sourceType": "official",
-          "source": "Office of the President",
-          "headline": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1241/2026 — Офіційне інтернет-представництво Президента України - Офіційне інтернет-представництво Президента України",
-          "summary": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1241/2026 — Офіційне інтернет-представництво Президента України Офіційне інтернет-представництво Президента України",
-          "date": "Dec 22, 2026 · 10:24 AM",
-          "publishedAt": "2026-12-22T10:24:08.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhYzhUQ2pzMDVla0ZPbnpTa1A2c09BY1pyNDZrNlJOMlVYV2M0RWxTLU4zVkFJTWFseHR0OTNlZ3NlLUxuckRUVG9VTTNvcVVwOFQ2TnNYS19ST0ZlZ3AzeWxHdw?oc=5",
-          "importance": 3
-        },
-        {
           "id": "ua-official-267d3f498906f7cb",
           "countryId": "ua",
           "sourceType": "official",
@@ -110176,19 +110185,6 @@
           "publishedAt": "2026-12-22T10:24:03.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02WVpMQlkwQmJlX3Zpei0zeDVvMWwtMERpazlCQTM2NXpvUWVBVVZzMVZuaDB1aU5TTEI3MnhXS1FyTnJDeEpjaVBCa1pZcnlTRlhiTDVPVkppZEdXSFJNdkhndw?oc=5",
-          "importance": 3
-        },
-        {
-          "id": "ua-official-6de56693e2799753",
-          "countryId": "ua",
-          "sourceType": "official",
-          "source": "Office of the President",
-          "headline": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1245/2026 — Офіційне інтернет-представництво Президента України - Офіційне інтернет-представництво Президента України",
-          "summary": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1245/2026 — Офіційне інтернет-представництво Президента України Офіційне інтернет-представництво Президента України",
-          "date": "Dec 22, 2026 · 10:23 AM",
-          "publishedAt": "2026-12-22T10:23:57.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSC0wNVZNYlNRb28tRXM0SzI3Q3VxeE1LUkZSbS03dy02T3JxQlJKTEwzUDBJZ1NiMjIzVC1Ed2QwVmItb3Q2YjVzR0tzM2c3dWZES3BIWndodXc0d0p2NkZWSQ?oc=5",
           "importance": 3
         },
         {
@@ -110241,6 +110237,19 @@
           "publishedAt": "2026-12-22T10:12:28.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBySmY3X2hjYzZxMW9TWWMtVFRyQmdQdW1ZWm52M2dteFpDOTFnV2Fpa3BNZnZKRjRzVVRENGZ1Vm9WYVlyRExMdU95QzNCTmQ2UmNYUHkzZmVFV2N2cmJaSXV1TQ?oc=5",
+          "importance": 3
+        },
+        {
+          "id": "ua-official-287f77cb4d05ebf5",
+          "countryId": "ua",
+          "sourceType": "official",
+          "source": "Office of the President",
+          "headline": "Більше дронів для фронту: обсяги контрактування БпЛА у 2026 році зросли у понад два рази - Міністерство оборони України",
+          "summary": "Більше дронів для фронту: обсяги контрактування БпЛА у 2026 році зросли у понад два рази Міністерство оборони України",
+          "date": "Dec 22, 2026 · 7:15 AM",
+          "publishedAt": "2026-12-22T07:15:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1BhOXBhd1lMRHoxVEhoOTVjUjNmQ1BtVUZ4cU5oVTBBQjBkdXpsQ2FUay1zaERjU18xVjYwWVNXLW5NVGFnTEVFTE5sOUo3T1V3Q2wydHgxRU9vT3kyZ29HWDlCUjdwSVpKQXc4SktSdFFkaWZycDcyd3I0U2xiemE4VUtQaV9aRzVrMkdtanZUQzJzeVg5dW1SX1dPcll1ZWlLR2ExQ0ZMVndtaVlvVVBMVTR6ZTA?oc=5",
           "importance": 3
         },
         {
@@ -117348,27 +117357,48 @@
             "headline": "The Danish Model: How Audits and Financial Oversight Work - Ministry of Defense of Ukraine",
             "summary": "The Danish Model: How Audits and Oversight of Funds Work at the Ukrainian Ministry of Defense"
           }
-        },
-        {
-          "id": "ua-official-3a6982ed16939c83",
-          "countryId": "ua",
-          "sourceType": "official",
-          "source": "Office of the President",
-          "headline": "Уражено Керченський міст, 8 російських НПЗ і 5 аеродромів: підсумки deep strike у листопаді - Міністерство оборони України",
-          "summary": "Уражено Керченський міст, 8 російських НПЗ і 5 аеродромів: підсумки deep strike у листопаді Міністерство оборони України",
-          "date": "Dec 3, 2026 · 11:13 AM",
-          "publishedAt": "2026-12-03T11:13:19.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdDlQLTFUX2NtMDN0R2NOZjdKeVFaUHAzeFNGdkV2MUpMMTd0RWIwUFhJMFd3U2pmcVlLSC16V3BwcDNUeW1iLXZMMl9KUEpZV2hTZVhIRmpocDlwcVpZNUhsb3NKODRSajZHUHpEWmt6eXZkQWVfVG9aV2VkV2ZTOFU1V2kxWFIyTGdud2FmZE5NRm41MHRLaDJNYm1RWUsyU3J3VEF4QzhfRDZFYWdHd2ZqR1I?oc=5",
-          "importance": 3,
-          "tr": {
-            "from": "uk",
-            "headline": "The Kerch Bridge, 8 Russian oil refineries, and 5 airfields were struck: Results of the “deep strike” in November — Ukrainian Ministry of Defense",
-            "summary": "The Kerch Bridge, 8 Russian oil refineries, and 5 airfields were hit: Results of the “deep strike” in November—Ukrainian Ministry of Defense"
-          }
         }
       ],
       "independent": [
+        {
+          "id": "ua-independent-62f8c177b551f3f9",
+          "countryId": "ua",
+          "sourceType": "independent",
+          "source": "The Kyiv Independent",
+          "headline": "Ukraine more than doubles drone procurement over 2026",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:22 AM",
+          "publishedAt": "2026-12-22T11:22:22.000Z",
+          "dateOnly": false,
+          "url": "https://kyivindependent.com/ukraine-more-than-doubles-drone-procurement-over-2026/",
+          "importance": 2
+        },
+        {
+          "id": "ua-independent-c69aa25e6b162d25",
+          "countryId": "ua",
+          "sourceType": "independent",
+          "source": "Ukrainska Pravda",
+          "headline": "Russian forces strike house in Chuhuiv, injuring five people, including two children",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:54 AM",
+          "publishedAt": "2026-12-22T10:54:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068891/",
+          "importance": 2
+        },
+        {
+          "id": "ua-independent-ea40697d58c0fe21",
+          "countryId": "ua",
+          "sourceType": "independent",
+          "source": "Ukrainska Pravda",
+          "headline": "Zelenskyy to appoint new ambassador to France",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:52 AM",
+          "publishedAt": "2026-12-22T10:52:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068890/",
+          "importance": 2
+        },
         {
           "id": "ua-independent-47d91696bdfa7b0b",
           "countryId": "ua",
@@ -117380,6 +117410,19 @@
           "publishedAt": "2026-12-22T10:36:02.000Z",
           "dateOnly": false,
           "url": "https://www.kyivpost.com/post/93653",
+          "importance": 2
+        },
+        {
+          "id": "ua-independent-33ec3e734aac08d8",
+          "countryId": "ua",
+          "sourceType": "independent",
+          "source": "Ukrainska Pravda",
+          "headline": "Zelenskyy decides ambassadors to Norway and Denmark will be Ukraine's new envoys to US and UK",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:25 AM",
+          "publishedAt": "2026-12-22T10:25:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068883/",
           "importance": 2
         },
         {
@@ -117419,6 +117462,19 @@
           "publishedAt": "2026-12-22T10:18:38.000Z",
           "dateOnly": false,
           "url": "https://kyivindependent.com/zelensky-announces-new-us-envoy-after-months-of-uncertainty/",
+          "importance": 2
+        },
+        {
+          "id": "ua-independent-ebbf77e994b4e89f",
+          "countryId": "ua",
+          "sourceType": "independent",
+          "source": "Ukrainska Pravda",
+          "headline": "Russian attack damages Sumy Oblast library for second time – photos",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:11 AM",
+          "publishedAt": "2026-12-22T10:11:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068882/",
           "importance": 2
         },
         {
@@ -123803,76 +123859,11 @@
           "dateOnly": false,
           "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068228/",
           "importance": 2
-        },
-        {
-          "id": "ua-independent-2906dd0ae9abea2f",
-          "countryId": "ua",
-          "sourceType": "independent",
-          "source": "Kyiv Post",
-          "headline": "Russian Scheme Using AI to Trick Foreigners Into Army Mostly a Big Flop",
-          "summary": "",
-          "date": "Dec 17, 2026 · 3:52 PM",
-          "publishedAt": "2026-12-17T15:52:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.kyivpost.com/post/93270",
-          "importance": 2
-        },
-        {
-          "id": "ua-independent-24c56c873d18e0a5",
-          "countryId": "ua",
-          "sourceType": "independent",
-          "source": "Ukrainska Pravda",
-          "headline": "Ukrainian strike on Morozov Plant in Russia disrupts production of 250 Iskander and Yars missiles",
-          "summary": "",
-          "date": "Dec 17, 2026 · 3:41 PM",
-          "publishedAt": "2026-12-17T15:41:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068235/",
-          "importance": 2
-        },
-        {
-          "id": "ua-independent-e8e463a3f09be04f",
-          "countryId": "ua",
-          "sourceType": "independent",
-          "source": "The Kyiv Independent",
-          "headline": "Ukrainian top prosecutor fired several months after being charged in major graft case",
-          "summary": "",
-          "date": "Dec 17, 2026 · 3:34 PM",
-          "publishedAt": "2026-12-17T15:34:17.000Z",
-          "dateOnly": false,
-          "url": "https://kyivindependent.com/ukrainian-top-prosecutor-fired-several-months-after-being-charged-in-major-graft-case/",
-          "importance": 2
-        },
-        {
-          "id": "ua-independent-17af9a3a8fc608e9",
-          "countryId": "ua",
-          "sourceType": "independent",
-          "source": "Ukrainska Pravda",
-          "headline": "Estonia bans Russian and Belarusian citizens from buying property",
-          "summary": "",
-          "date": "Dec 17, 2026 · 3:22 PM",
-          "publishedAt": "2026-12-17T15:22:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068229/",
-          "importance": 2
-        },
-        {
-          "id": "ua-independent-90d1653f155c9b34",
-          "countryId": "ua",
-          "sourceType": "independent",
-          "source": "The Kyiv Independent",
-          "headline": "Zelensky says Modi invited him to India as leaders discuss peace efforts",
-          "summary": "",
-          "date": "Dec 17, 2026 · 3:03 PM",
-          "publishedAt": "2026-12-17T15:03:30.000Z",
-          "dateOnly": false,
-          "url": "https://kyivindependent.com/zelensky-says-modi-invited-him-to-india-as-leaders-discuss-peace-efforts/",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:34.641Z",
+      "officialLastOkAt": "2026-12-22T11:45:14.705Z",
       "officialLastError": null
     },
     "ru": {
@@ -136947,12 +136938,38 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:40.873Z",
+      "officialLastOkAt": "2026-12-22T11:45:20.878Z",
       "officialLastError": null
     },
     "tr": {
       "official": [],
       "independent": [
+        {
+          "id": "tr-independent-263235d208186901",
+          "countryId": "tr",
+          "sourceType": "independent",
+          "source": "Hurriyet Daily News",
+          "headline": "Türkiye condemns Houthi attacks on Saudi Arabia",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:24 AM",
+          "publishedAt": "2026-12-22T11:24:43.000Z",
+          "dateOnly": false,
+          "url": "https://www.hurriyetdailynews.com/turkiye-condemns-houthi-attacks-on-saudi-arabia-230881",
+          "importance": 2
+        },
+        {
+          "id": "tr-independent-a133f917fadb39b9",
+          "countryId": "tr",
+          "sourceType": "independent",
+          "source": "Hurriyet Daily News",
+          "headline": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:23 AM",
+          "publishedAt": "2026-12-22T11:23:42.000Z",
+          "dateOnly": false,
+          "url": "https://www.hurriyetdailynews.com/main-opposition-to-lobby-for-turkiyes-inclusion-into-made-in-eu-230880",
+          "importance": 2
+        },
         {
           "id": "tr-independent-06f21902290d13e3",
           "countryId": "tr",
@@ -137110,6 +137127,19 @@
           "importance": 2
         },
         {
+          "id": "tr-independent-47597cf220571162",
+          "countryId": "tr",
+          "sourceType": "independent",
+          "source": "Daily Sabah",
+          "headline": "Galatasaray's cup ambitions battle Muşspor's giant-killing hopes",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:42 AM",
+          "publishedAt": "2026-12-22T08:42:43.000Z",
+          "dateOnly": false,
+          "url": "https://www.dailysabah.com/sports/football/galatasarays-cup-ambitions-battle-musspors-giant-killing-hopes",
+          "importance": 2
+        },
+        {
           "id": "tr-independent-dd3a5167efd74f91",
           "countryId": "tr",
           "sourceType": "independent",
@@ -137172,6 +137202,19 @@
           "publishedAt": "2026-12-22T08:32:00.000Z",
           "dateOnly": false,
           "url": "https://www.dailysabah.com/business/economy/slovakia-oks-nearly-75m-deal-for-turkiyes-sungur-air-defense-system",
+          "importance": 2
+        },
+        {
+          "id": "tr-independent-e5b0d95e691ffe03",
+          "countryId": "tr",
+          "sourceType": "independent",
+          "source": "Daily Sabah",
+          "headline": "Record-breaking El Nino fuels extreme weather worldwide",
+          "summary": "",
+          "date": "Dec 22, 2026 · 8:31 AM",
+          "publishedAt": "2026-12-22T08:31:27.000Z",
+          "dateOnly": false,
+          "url": "https://www.dailysabah.com/life/environment/record-breaking-el-nino-fuels-extreme-weather-worldwide",
           "importance": 2
         },
         {
@@ -143400,58 +143443,6 @@
           "dateOnly": false,
           "url": "https://www.dailysabah.com/world/mid-east/irish-pm-calls-for-more-efforts-to-ease-misery-of-children-in-gaza",
           "importance": 2
-        },
-        {
-          "id": "tr-independent-11bbb1bee8d5607a",
-          "countryId": "tr",
-          "sourceType": "independent",
-          "source": "Daily Sabah",
-          "headline": "EU without Türkiye would weaken Europe's competitiveness: Erdoğan",
-          "summary": "",
-          "date": "Dec 14, 2026 · 7:35 PM",
-          "publishedAt": "2026-12-14T19:35:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.dailysabah.com/business/economy/eu-without-turkiye-would-weaken-europes-competitiveness-erdogan",
-          "importance": 2
-        },
-        {
-          "id": "tr-independent-27dc32c87f80df02",
-          "countryId": "tr",
-          "sourceType": "independent",
-          "source": "Daily Sabah",
-          "headline": "Warren Buffett leaves millions for close family, awards staff at HQs",
-          "summary": "",
-          "date": "Dec 14, 2026 · 7:18 PM",
-          "publishedAt": "2026-12-14T19:18:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.dailysabah.com/business/economy/warren-buffett-leaves-millions-for-close-family-awards-staff-at-hqs",
-          "importance": 2
-        },
-        {
-          "id": "tr-independent-f6fecc0341e15b8a",
-          "countryId": "tr",
-          "sourceType": "independent",
-          "source": "Daily Sabah",
-          "headline": "Türkiye’s envoy to Libya meets Saddam Haftar in Benghazi",
-          "summary": "",
-          "date": "Dec 14, 2026 · 6:14 PM",
-          "publishedAt": "2026-12-14T18:14:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.dailysabah.com/politics/diplomacy/turkiyes-envoy-to-libya-meets-saddam-haftar-in-benghazi",
-          "importance": 2
-        },
-        {
-          "id": "tr-independent-fe58f5c622cc688a",
-          "countryId": "tr",
-          "sourceType": "independent",
-          "source": "Daily Sabah",
-          "headline": "Russia announces 3 holiday cease-fires in Ukraine",
-          "summary": "",
-          "date": "Dec 14, 2026 · 5:53 PM",
-          "publishedAt": "2026-12-14T17:53:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.dailysabah.com/world/europe/russia-announces-3-holiday-cease-fires-in-ukraine",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -147793,6 +147784,32 @@
       ],
       "independent": [
         {
+          "id": "il-independent-4a25dd535a93484f",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Jerusalem Post",
+          "headline": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:26 AM",
+          "publishedAt": "2026-12-22T11:26:04.000Z",
+          "dateOnly": false,
+          "url": "https://www.jpost.com/israel-news/article-918981",
+          "importance": 2
+        },
+        {
+          "id": "il-independent-585b71aba9ba6e3d",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Jerusalem Post",
+          "headline": "Jewish National Fund grows, delivers Christmas trees to diplomatic missions across Israel",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:19 AM",
+          "publishedAt": "2026-12-22T11:19:56.000Z",
+          "dateOnly": false,
+          "url": "https://www.jpost.com/israel-news/article-918971",
+          "importance": 2
+        },
+        {
           "id": "il-independent-76be5ee5e17445d0",
           "countryId": "il",
           "sourceType": "independent",
@@ -147868,6 +147885,19 @@
           "publishedAt": "2026-12-22T10:00:11.000Z",
           "dateOnly": false,
           "url": "https://www.haaretz.com/opinion/2026-12-22/ty-article-opinion/.premium/camouflaging-genocide-how-israel-hides-behind-the-war-on-terror/000001a2-9982-d738-adb7-ffea12f30000",
+          "importance": 2
+        },
+        {
+          "id": "il-independent-53080a7f9b732d3c",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Times of Israel",
+          "headline": "En route to US, Eisenkot says Netanyahu didn’t tell him during handover of Iran attack plan - The Times of Israel",
+          "summary": "En route to US, Eisenkot says Netanyahu didn’t tell him during handover of Iran attack plan The Times of Israel",
+          "date": "Dec 22, 2026 · 9:56 AM",
+          "publishedAt": "2026-12-22T09:56:43.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd181alFoVXRFeEk1SjJVZjJtbDVlZmFtNzlleU55Yk9iMnJfbDNtY2lLM2tuQ2lfMmMzU05TNkhsSEF1eWZzNUZ0NG9kRzlIZndIMllnZkQzbjRBdEFrUDFXZ09qVW1XUk1kXzdkdFRJaVk1VFNadmk0bUlaUHdxRTZoWC15bGItLWxldmNfbHplNC13Y2NLeGctUlRuWm1IOEZ1NDBWdUM1VkV4cWpaU0RoZUJFc0RfZnZRdg?oc=5",
           "importance": 2
         },
         {
@@ -147994,8 +148024,8 @@
           "source": "AP",
           "headline": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks - AP News",
           "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks AP News",
-          "date": "Dec 22, 2026 · 7:15 AM",
-          "publishedAt": "2026-12-22T07:15:00.000Z",
+          "date": "Dec 22, 2026 · 7:21 AM",
+          "publishedAt": "2026-12-22T07:21:36.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "importance": 2
@@ -148011,6 +148041,19 @@
           "publishedAt": "2026-12-22T07:02:05.000Z",
           "dateOnly": false,
           "url": "https://www.jpost.com/israel-news/article-918962",
+          "importance": 2
+        },
+        {
+          "id": "il-independent-b1363341f3058a2b",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Times of Israel",
+          "headline": "Man sentenced to 14 years, deported from Denmark for arson attack on Jewish woman’s home - The Times of Israel",
+          "summary": "Man sentenced to 14 years, deported from Denmark for arson attack on Jewish woman’s home The Times of Israel",
+          "date": "Dec 22, 2026 · 6:35 AM",
+          "publishedAt": "2026-12-22T06:35:21.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVZxc285dllXal9kY0o4RTMxaG40XzVUdHVhdHlWUHZRNlh5eEk1LUJGSDNDMWphRTM1WjUzR3pwLXNPdHNrV3JjWVNoS0FTbkphdHp1c2E3V2RvQlR1anQxNjBkLWxnOXgyS1g4SmVQQ2JDTnAwU1VqMUIyNUwxZk4xREhPZ0t5XzFoUU9Xck42eVJLdzhpYnpFTml2YVNLT2dLVDBUSFNxeFk2dVBGdU43ZTVqSGhl0gG-AUFVX3lxTE5RUzVENmdIUGlRWW9OcTFsWURKNHN4alRMcFVuOWJuSVR1b3NiMnpKUFh3UHRZd2tyemNNZlVOdGhBNUlfRGl6ZkhYUFpscHA5LUp1Mk85QWx5eHZYVnBOT0JfTTd3ZThlWnpFa2dRdnl6WG1ZcTVIN1hCR1FvR0YwNDZtUDFmZjJNUzhUaGt3WXE3clQ4ZWlwN2NnSkRIRE1ITGNoU21mZWtBM09vVG5fSXJFOGU3TVhHSzRPcVE?oc=5",
           "importance": 2
         },
         {
@@ -154239,63 +154282,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXR1cDctMFVOX2REYW43Ukh2R1I4RnNfZ0Q1djZBOExPaWduWEM3dHd1QW9xVDFiTDVmNXp6aUQ0dEN6QkhIVlRVN3UwWTRfeWVjNHlkcHktZ0dZMjNfUk42N2hNM1BFSDJRWDZVdERidHd3Y1FkTU55YVlmYjN6MENNcjVKWWpPRnBCZk1uMGZkZjZidlZDQS1Idjc0dGtfQ3Jlb0Nsb0hzTm5BYlc5bEFJVQ?oc=5",
           "importance": 2
-        },
-        {
-          "id": "il-independent-55781fa086c563c3",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "The Times of Israel",
-          "headline": "In Eisenkot’s hometown, mixed feelings over Israel’s first PM of Middle Eastern descent - The Times of Israel",
-          "summary": "In Eisenkot’s hometown, mixed feelings over Israel’s first PM of Middle Eastern descent The Times of Israel",
-          "date": "Dec 16, 2026 · 6:09 PM",
-          "publishedAt": "2026-12-16T18:09:50.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDhCb2pyNk9SRnMxRnZQWFVJNUxfcDh2clYtWTZzZVVNNy1LN24xNjZMdS00T3NXNnZZdTIxeWZqazcwYUtvdm04MWtiSWRjMmRVUDRWa2FOM25jN1FGSFI4LU5Rd184WS1adEEwUlpQbVRBMmt3a1dfQnhjaEdrMXF3WUJxX3NFZlEwdzc4ckJhUdIBlwFBVV95cUxOcWRkZHp2bEU4M0d5LWlXUW5rOW9SVnRJRGZsVUwzTUFmRUhaUzk2TTZ0NjNzamVuNndSOW10d2FaUDZ5U0duQjV5Rk9hVWxYVFQ0VzRtTTRsX0drUFZ6UF9BSWRMWjA3WVEyYkhsMWhUTHZDZlNKZm5pb2xoMFlQNTMyYVpudGtkT0FPbGpmWW1ZVTVBa3Fv?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "il-independent-8f297142dc3903f5",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "The Times of Israel",
-          "headline": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers - The Times of Israel",
-          "summary": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers The Times of Israel",
-          "date": "Dec 16, 2026 · 5:57 PM",
-          "publishedAt": "2026-12-16T17:57:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXRDMWoxRVczeEF3RWx0dENUQnNXWUFtdXNMVHdYQXp3dUxzMTB3RmpLbFc0T2IzZXZYWTc0QjhkNUFJNHo2c3ZINHBtMVlfS21GTE9jdUNYSl9zZ0NjQWdsYzVuU09RN3hFemJ5RDE4S2lQSThhTTY2RkFIR2dzRVZFRG5GdmYtRnA5X0NheVFNSVphM3ZtbE5kLTdobEdmaWxWcXY0aU42cW1tMTJDb0x2dnHSAboBQVVfeXFMUFFRSEFpWmhWeEJvSG83cHppSHd3dXVjLWk5Ty16LURsZTVGdF9xQ0hjUTkzWDR6cXpIQTBleEZmXzVUVk54WWw4ZUZScFAyX2NYTGxDRXFJUHVtSUY1M09fQm9uU3gwNkFCZkFyQU9za2swVTFod0dFNkpXOWVlclRNQktvdEg4d21Va2k3cWZDeFBQSTBYX0VWN2w2VHA4UVduVjFtRFZKT0h1dHJaVGlocDlrdUUxazNB?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "il-independent-dcb2cdee1558e8b3",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "Haaretz",
-          "headline": "Israeli teen faces online abuse after making FC Barcelona debut",
-          "summary": "",
-          "date": "Dec 16, 2026 · 5:32 PM",
-          "publishedAt": "2026-12-16T17:32:26.000Z",
-          "dateOnly": false,
-          "url": "https://www.haaretz.com/jewish/2026-12-16/ty-article/.premium/israeli-teen-faces-online-abuse-after-making-fc-barcelona-debut/000001a2-7f1e-de8a-abe2-7f1e2afe0000",
-          "importance": 2
-        },
-        {
-          "id": "il-independent-7b036106bdd3e621",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "The Times of Israel",
-          "headline": "Space farming experiment named for Galilee cradle of crops reaches orbit - The Times of Israel",
-          "summary": "Space farming experiment named for Galilee cradle of crops reaches orbit The Times of Israel",
-          "date": "Dec 16, 2026 · 5:25 PM",
-          "publishedAt": "2026-12-16T17:25:03.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHNwYWh0d2tPbE41TDUxSE5vaVBoMnBWTVR5ZWxmeFpYbTJvR29zYjE2VmY5eDNidzhBZzVTRmtvQUEzN1VTVU1Sa3F6Z3RKNzEwMDB6V2s1RXZZb3Z0VDM0U2pTc0NWdzFyQktVOFFlYk5SNzE1NkJhUzFhc2ctaHhkMVU2ZmxWdG1PR2VPUS1GaGhZN2dhS3pyUWFTalJXMUREWDZR0gGrAUFVX3lxTE9HTkc0ZkZjTmE3LWxOZzJwZnAzZlloeEdyUnU1Q2dwdjYzcy1PTHVRaDN2cHVTTzdodktta093RHRXZTJkOW5fa0ZyeXBONUZxajF3Zk45ZGtTaTRmOW94bEY3SWJLVkd3cW5tZjhHSGFlM3RQZURBdHIyenA0aGpGRGhZdEV6dTNFLTlrNXdEX29nODJtVDNPcUJya1JyLVk1bU1PR0hZUmhaTQ?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:19:51.574Z",
+      "officialLastOkAt": "2026-12-22T11:45:31.653Z",
       "officialLastError": null
     },
     "ir": {
@@ -154312,6 +154303,19 @@
           "publishedAt": "2026-12-22T11:06:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-6d43bbd0907ed7ad",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Al Jazeera",
+          "headline": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:54 AM",
+          "publishedAt": "2026-12-22T10:54:11.000Z",
+          "dateOnly": false,
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
           "importance": 2
         },
         {
@@ -154377,6 +154381,19 @@
           "publishedAt": "2026-12-22T10:09:04.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-dadde66096578e01",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+          "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters",
+          "date": "Dec 22, 2026 · 9:57 AM",
+          "publishedAt": "2026-12-22T09:57:19.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
           "importance": 2
         },
         {
@@ -154471,6 +154488,19 @@
           "importance": 2
         },
         {
+          "id": "ir-independent-51408d5991a4d7da",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
+          "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal Reuters",
+          "date": "Dec 22, 2026 · 8:28 AM",
+          "publishedAt": "2026-12-22T08:28:21.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
+          "importance": 2
+        },
+        {
           "id": "ir-independent-b6e96f51c5578c7d",
           "countryId": "ir",
           "sourceType": "independent",
@@ -154523,6 +154553,19 @@
           "importance": 2
         },
         {
+          "id": "ir-independent-5cafa86711c153de",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks - AP News",
+          "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks AP News",
+          "date": "Dec 22, 2026 · 7:21 AM",
+          "publishedAt": "2026-12-22T07:21:36.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+          "importance": 2
+        },
+        {
           "id": "ir-independent-a8bd6e8038103d9a",
           "countryId": "ir",
           "sourceType": "independent",
@@ -154533,19 +154576,6 @@
           "publishedAt": "2026-12-22T07:20:54.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-5cafa86711c153de",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks - AP News",
-          "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks AP News",
-          "date": "Dec 22, 2026 · 7:15 AM",
-          "publishedAt": "2026-12-22T07:15:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "importance": 2
         },
         {
@@ -155446,19 +155476,6 @@
           "importance": 2
         },
         {
-          "id": "ir-independent-51408d5991a4d7da",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
-          "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal Reuters",
-          "date": "Dec 21, 2026 · 7:57 PM",
-          "publishedAt": "2026-12-21T19:57:10.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
-          "importance": 2
-        },
-        {
           "id": "ir-independent-c3df17ef74da8db4",
           "countryId": "ir",
           "sourceType": "independent",
@@ -155612,6 +155629,19 @@
           "publishedAt": "2026-12-21T18:00:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDdZM3M1c2QzeHF4YlFlRVVRRndqdkItZi1yMmJCdHh6bS1wUnlKb1A3UXQ4NGRvTGM4cWRteHZkQlJBdWtLbkg2cENfR21HMzVFQmVhMzEwUzE5OVA5aXg3VmtwN3ZiN2hOLTFiTnJDckY0a18zeGJwSmFRSENxclZob1cwb09idldTaVQyZjNvVG1VZE9OeXFzZFl0Rm8?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-e366168002f038ba",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Libya's Khalifa Haftar cements family rule in east with handover to son - Reuters",
+          "summary": "Libya's Khalifa Haftar cements family rule in east with handover to son Reuters",
+          "date": "Dec 21, 2026 · 5:56 PM",
+          "publishedAt": "2026-12-21T17:56:42.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHBlZkdqSW1yTjlfR001dDkybmZxLWYyQnR4TzlfLXBZUURGYUo4dHFtQkdCR2Q2VWNCcDdEaDJXTG0weDZzQS1IallPajVoRHBycDFiaFRpQ1hpYWpGc1VUWmdKUUNXeE1FTjhna2ZFd1JRdXBURnd0UktvNVZaSXYtdjJXUkVHa2V6dEJsQzgtNk9aTG5MOFFhTnZUdWdnNHBMT2UxcnVQc19qNVJvWFphUQ?oc=5",
           "importance": 2
         },
         {
@@ -160761,45 +160791,6 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjNidVRpWnlZV2RaVThzcmNjZHdsaFZveVJ4cDN5ME5vQ1p6aWh2bHcySTBQSjVFWklaX3RZMkdUZi16eEcxVUJweVBYdW1XYVIxLXhyd1VvYzFVWE5GOE1JZ1pXeGZGTmV0ZE5oSUt1ZzhwanluZ0J2dXV2c0pNNTBGamJUWXJyLU4zdXJZYlQ1Q3p1MlEzSE5melZ0ZHRJZWpmZjVfRzRQQkVaTTJWYlplR3ZvZw?oc=5",
           "importance": 2
-        },
-        {
-          "id": "ir-independent-45a01f6d7fdccc0d",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-          "summary": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
-          "date": "Dec 17, 2026 · 8:01 PM",
-          "publishedAt": "2026-12-17T20:01:35.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-40fe108fae030eb7",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "House ethics panel refers Rep. Andy Ogles for possible prosecution - AP News",
-          "summary": "House ethics panel refers Rep. Andy Ogles for possible prosecution AP News",
-          "date": "Dec 17, 2026 · 7:46 PM",
-          "publishedAt": "2026-12-17T19:46:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-7553a9ad8ca77703",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Al Jazeera",
-          "headline": "Iran attacks most tankers in single day since start of war",
-          "summary": "",
-          "date": "Dec 17, 2026 · 7:44 PM",
-          "publishedAt": "2026-12-17T19:44:09.000Z",
-          "dateOnly": false,
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -160810,6 +160801,32 @@
     "sa": {
       "official": [],
       "independent": [
+        {
+          "id": "sa-independent-27c6d3cfa2f08a4a",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "US welcomes Saddam Haftar’s appointment as east Libya army chief",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:36 AM",
+          "publishedAt": "2026-12-22T11:36:23.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/middle-east/us-welcomes-saddam-haftars-appointment-as-east-libya-army-chief-3017394",
+          "importance": 2
+        },
+        {
+          "id": "sa-independent-09d72c3256481abf",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Saudi Cabinet approves Citibank branch license, boosting banking sector",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:34 AM",
+          "publishedAt": "2026-12-22T11:34:30.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/business/saudi-cabinet-approves-citibank-branch-license-boosting-banking-sector-3017390",
+          "importance": 2
+        },
         {
           "id": "sa-independent-f58e6f2b0f70628e",
           "countryId": "sa",
@@ -167257,32 +167274,6 @@
           "dateOnly": false,
           "url": "https://www.arabnews.com/world/police-search-madrid-office-of-spanish-far-right-party-vox-3016901",
           "importance": 2
-        },
-        {
-          "id": "sa-independent-b2dac83f72b7c9c2",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Milinkovic-Savic the hero as Al-Hilal beat Abha to reclaim Saudi Pro League top spot",
-          "summary": "",
-          "date": "Dec 17, 2026 · 7:53 PM",
-          "publishedAt": "2026-12-17T19:53:48.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/sport/milinkovic-savic-the-hero-as-al-hilal-beat-abha-to-reclaim-saudi-pro-league-top-spot-3016892",
-          "importance": 2
-        },
-        {
-          "id": "sa-independent-e590d7769d74366c",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Rodman back with the USWNT for January camp to kick off Women’s World Cup year",
-          "summary": "",
-          "date": "Dec 17, 2026 · 7:44 PM",
-          "publishedAt": "2026-12-17T19:44:42.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/football/rodman-back-with-the-uswnt-for-january-camp-to-kick-off-womens-world-cup-year-3016899",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -167294,11 +167285,24 @@
       "official": [],
       "independent": [
         {
+          "id": "ae-independent-0689a7e4c892a23f",
+          "countryId": "ae",
+          "sourceType": "independent",
+          "source": "The National",
+          "headline": "Dubai to deploy 10,000 police officers for New Year's Eve celebrations",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:26 AM",
+          "publishedAt": "2026-12-22T11:26:32.000Z",
+          "dateOnly": false,
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/22/dubai-to-deploy-10000-police-officers-for-new-years-eve-celebrations/",
+          "importance": 2
+        },
+        {
           "id": "ae-independent-6faaa8f1eb047afc",
           "countryId": "ae",
           "sourceType": "independent",
           "source": "The National",
-          "headline": "Iraqi anger mounts over deadly strike on Iranian operatives",
+          "headline": "Iranians killed in Iraqi strike were IRGC members, officials say",
           "summary": "",
           "date": "Dec 22, 2026 · 11:12 AM",
           "publishedAt": "2026-12-22T11:12:40.000Z",
@@ -167356,6 +167360,19 @@
           "publishedAt": "2026-12-22T10:54:29.000Z",
           "dateOnly": false,
           "url": "https://www.khaleejtimes.com/world/mena/eisenkot-meeting-trump-seeks-show-right-ally",
+          "importance": 2
+        },
+        {
+          "id": "ae-independent-d90e169af54a4651",
+          "countryId": "ae",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters",
+          "summary": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say Reuters",
+          "date": "Dec 22, 2026 · 10:50 AM",
+          "publishedAt": "2026-12-22T10:50:49.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlZvdldZcUVsMXNVTl9ycWNzNEJOc3BVRW9RV2RhaURqcXJBa2FwZUtoSldlTXk0em1rQUExZGxzWUtGaVQ2YTAzNk9hUHlISmREUXpHZGY1b2lsV0NqUzR5NVl3NXpZZ1hWNGxGZHg3V1BiR1JCcGd0cUQzQXBETUxZWEZyZ1hIa1ZXTXlLM0h5ZHpOLVNSaWZoaVdwSld2Z0VpeXdGenVDWWNucXFMVGZDTk5PUmk1M1B1X2dLcFZvdjA?oc=5",
           "importance": 2
         },
         {
@@ -167668,6 +167685,19 @@
           "publishedAt": "2026-12-22T08:31:22.000Z",
           "dateOnly": false,
           "url": "https://www.khaleejtimes.com/videos/dia-al-azzawi-the-iraqi-artist-who-paints-hope",
+          "importance": 2
+        },
+        {
+          "id": "ae-independent-51408d5991a4d7da",
+          "countryId": "ae",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
+          "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal Reuters",
+          "date": "Dec 22, 2026 · 8:28 AM",
+          "publishedAt": "2026-12-22T08:28:21.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
           "importance": 2
         },
         {
@@ -168110,19 +168140,6 @@
           "publishedAt": "2026-12-22T05:01:42.000Z",
           "dateOnly": false,
           "url": "https://www.khaleejtimes.com/business/tech/honor-magic9-pro-max-hollywood-comes-pocket-sized",
-          "importance": 2
-        },
-        {
-          "id": "ae-independent-d90e169af54a4651",
-          "countryId": "ae",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters",
-          "summary": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say Reuters",
-          "date": "Dec 22, 2026 · 4:40 AM",
-          "publishedAt": "2026-12-22T04:40:53.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlZvdldZcUVsMXNVTl9ycWNzNEJOc3BVRW9RV2RhaURqcXJBa2FwZUtoSldlTXk0em1rQUExZGxzWUtGaVQ2YTAzNk9hUHlISmREUXpHZGY1b2lsV0NqUzR5NVl3NXpZZ1hWNGxGZHg3V1BiR1JCcGd0cUQzQXBETUxZWEZyZ1hIa1ZXTXlLM0h5ZHpOLVNSaWZoaVdwSld2Z0VpeXdGenVDWWNucXFMVGZDTk5PUmk1M1B1X2dLcFZvdjA?oc=5",
           "importance": 2
         },
         {
@@ -168721,19 +168738,6 @@
           "publishedAt": "2026-12-21T20:19:03.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ae-independent-51408d5991a4d7da",
-          "countryId": "ae",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal - Reuters",
-          "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal Reuters",
-          "date": "Dec 21, 2026 · 7:57 PM",
-          "publishedAt": "2026-12-21T19:57:10.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkpUWW9OSTFvaWJnNHFGY3F3MGRMa0FfUFhmLUNxWEpwTlRrdEtPcm9takxqV2xjbWQ2LWVCTkNPMXVlM3pJTUN0ZEVGVHRRbmY4NTJFS1dBRjB2SHJkdW9Rc0JyRlBmMFJzMTVsTTRaRzZSNWxTS0JTVFcwbDRobGJHZTFmeGdnMjFQNWFVWkR6aGI2anVvR01QVW1EMUdoSFR3NzN6d2NzeFdUTDZuREFoQWw?oc=5",
           "importance": 2
         },
         {
@@ -173778,19 +173782,6 @@
           "publishedAt": "2026-12-18T13:33:03.000Z",
           "dateOnly": false,
           "url": "https://www.khaleejtimes.com/uae/transport/dubai-road-closure-e311-dec-18-to-dec-21-2026",
-          "importance": 2
-        },
-        {
-          "id": "ae-independent-143b229ddee2d378",
-          "countryId": "ae",
-          "sourceType": "independent",
-          "source": "The National",
-          "headline": "Dubai Police fine motorists for improper use of car horns",
-          "summary": "",
-          "date": "Dec 18, 2026 · 1:31 PM",
-          "publishedAt": "2026-12-18T13:31:41.000Z",
-          "dateOnly": false,
-          "url": "https://www.thenationalnews.com/news/uae/2026/12/18/dubai-police-fine-motorists-for-improper-use-of-car-horns/",
           "importance": 2
         }
       ],
@@ -180286,6 +180277,19 @@
       "official": [],
       "independent": [
         {
+          "id": "za-independent-52ef8dffdbd3633d",
+          "countryId": "za",
+          "sourceType": "independent",
+          "source": "The Citizen",
+          "headline": "Loan plan ‘thwarted’: No escape from prison sentence as SCA rejects FNB fraudster’s appeal",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:42 AM",
+          "publishedAt": "2026-12-22T11:42:58.000Z",
+          "dateOnly": false,
+          "url": "https://www.citizen.co.za/news/south-africa/courts/fnb-fraudster-sca-appeal-prison-sentence/",
+          "importance": 2
+        },
+        {
           "id": "za-independent-c11c3717a6de169e",
           "countryId": "za",
           "sourceType": "independent",
@@ -186771,19 +186775,6 @@
           "dateOnly": false,
           "url": "https://www.citizen.co.za/lifestyle/entertainment/what-to-watch-best-of-2026-and-getting-festive-on-comedy/",
           "importance": 2
-        },
-        {
-          "id": "za-independent-890e2410fc801066",
-          "countryId": "za",
-          "sourceType": "independent",
-          "source": "The Citizen",
-          "headline": "Eastern Cape-based Zimbabwean attorney jailed for R2.5m RAF fraud",
-          "summary": "",
-          "date": "Dec 15, 2026 · 3:15 AM",
-          "publishedAt": "2026-12-15T03:15:22.000Z",
-          "dateOnly": false,
-          "url": "https://www.citizen.co.za/news/south-africa/courts/eastern-cape-based-zimbabwean-attorney-jailed-for-r2-5m-raf-fraud/",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -186794,6 +186785,45 @@
     "ng": {
       "official": [],
       "independent": [
+        {
+          "id": "ng-independent-2b6d0481beb18ae4",
+          "countryId": "ng",
+          "sourceType": "independent",
+          "source": "Premium Times",
+          "headline": "‘I can no longer take personal jobs for security reasons’ — Callistus Obinna",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:45 AM",
+          "publishedAt": "2026-12-22T11:45:17.000Z",
+          "dateOnly": false,
+          "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934140-i-can-no-longer-take-personal-jobs-for-security-reasons-callistus-obinna.html",
+          "importance": 2
+        },
+        {
+          "id": "ng-independent-82c040af1458835e",
+          "countryId": "ng",
+          "sourceType": "independent",
+          "source": "Channels TV",
+          "headline": "EU Delegates Meet INEC For Briefing Ahead Of 2027 Elections",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:43 AM",
+          "publishedAt": "2026-12-22T11:43:49.000Z",
+          "dateOnly": false,
+          "url": "https://www.channelstv.com/2026/12/22/eu-delegates-meet-inec-for-briefing-ahead-of-2027-elections/",
+          "importance": 2
+        },
+        {
+          "id": "ng-independent-3f95777d98647c4f",
+          "countryId": "ng",
+          "sourceType": "independent",
+          "source": "Premium Times",
+          "headline": "Access Bank names Abraham Aziegbe to executive director role",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:21 AM",
+          "publishedAt": "2026-12-22T11:21:44.000Z",
+          "dateOnly": false,
+          "url": "https://www.premiumtimesng.com/news/top-news/934137-access-bank-names-abraham-aziegbe-to-executive-director-role.html",
+          "importance": 2
+        },
         {
           "id": "ng-independent-5e99aa6869bb1ede",
           "countryId": "ng",
@@ -193253,45 +193283,6 @@
           "publishedAt": "2026-12-16T06:53:30.000Z",
           "dateOnly": false,
           "url": "https://www.premiumtimesng.com/sports/nigeria-sports-news/932814-african-100m-bronze-medallist-chidera-ezeakor-joins-auburn-university.html",
-          "importance": 2
-        },
-        {
-          "id": "ng-independent-a1d20af535f177cf",
-          "countryId": "ng",
-          "sourceType": "independent",
-          "source": "Premium Times",
-          "headline": "Philip Asiodu dies at 92, Tinubu mourns",
-          "summary": "",
-          "date": "Dec 16, 2026 · 5:45 AM",
-          "publishedAt": "2026-12-16T05:45:04.000Z",
-          "dateOnly": false,
-          "url": "https://www.premiumtimesng.com/news/more-news/932482-philip-asiodu-dies-at-92-tinubu-mourns.html",
-          "importance": 2
-        },
-        {
-          "id": "ng-independent-92c132781ad6b029",
-          "countryId": "ng",
-          "sourceType": "independent",
-          "source": "Premium Times",
-          "headline": "Why Nigeria sustained OPEC quota for seven months – NUPENG",
-          "summary": "",
-          "date": "Dec 16, 2026 · 4:35 AM",
-          "publishedAt": "2026-12-16T04:35:20.000Z",
-          "dateOnly": false,
-          "url": "https://www.premiumtimesng.com/news/more-news/932788-why-nigeria-sustained-opec-quota-for-seven-months-nupeng.html",
-          "importance": 2
-        },
-        {
-          "id": "ng-independent-da01cd0d1164d738",
-          "countryId": "ng",
-          "sourceType": "independent",
-          "source": "Premium Times",
-          "headline": "I meant no disrespect for Emir – Awoniyi clarifies stance on Ilorin property",
-          "summary": "",
-          "date": "Dec 16, 2026 · 4:15 AM",
-          "publishedAt": "2026-12-16T04:15:05.000Z",
-          "dateOnly": false,
-          "url": "https://www.premiumtimesng.com/news/top-news/932792-i-meant-no-disrespect-for-emir-awoniyi-clarifies-stance-on-ilorin-property.html",
           "importance": 2
         }
       ],
@@ -199805,6 +199796,97 @@
       ],
       "independent": [
         {
+          "id": "in-independent-0464fa6a0fc6b4a9",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
+          "summary": "",
+          "date": "Dec 22, 2026 · 5:13 PM",
+          "publishedAt": "2026-12-22T11:43:20.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/lambasingi-gets-15-geodesic-dome-retreats-for-overnight-tourists-in-andhra-pradesh/article71844578.ece",
+          "importance": 2
+        },
+        {
+          "id": "in-independent-5c103983f0162ab3",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "KWA gears up for summer preparedness in Kochi",
+          "summary": "",
+          "date": "Dec 22, 2026 · 5:11 PM",
+          "publishedAt": "2026-12-22T11:41:11.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
+          "importance": 2
+        },
+        {
+          "id": "in-independent-a12e356faeb032b3",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "I did not say elephant was shot with pellets: Karnataka Forest Minister Ramalinga Reddy",
+          "summary": "",
+          "date": "Dec 22, 2026 · 5:04 PM",
+          "publishedAt": "2026-12-22T11:34:47.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
+          "importance": 2
+        },
+        {
+          "id": "in-independent-78f9049788245149",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches at multiple locations",
+          "summary": "",
+          "date": "Dec 22, 2026 · 4:53 PM",
+          "publishedAt": "2026-12-22T11:23:16.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
+          "importance": 2
+        },
+        {
+          "id": "in-independent-30fa5f449030a220",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "Parliament Winter Session LIVE: 83 teams, including foreigners, working on Asansol mining workers rescue operation, says Minister",
+          "summary": "",
+          "date": "Dec 22, 2026 · 4:52 PM",
+          "publishedAt": "2026-12-22T11:22:38.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+          "importance": 2
+        },
+        {
+          "id": "in-independent-a9e66802439589f8",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+          "summary": "",
+          "date": "Dec 22, 2026 · 4:48 PM",
+          "publishedAt": "2026-12-22T11:18:33.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+          "importance": 2
+        },
+        {
+          "id": "in-independent-0e9345f977680314",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "Hindustan Times",
+          "headline": "Trade pacts with US, EU, Canada among India’s most consequential decisions: Jaishankar",
+          "summary": "",
+          "date": "Dec 22, 2026 · 4:48 PM",
+          "publishedAt": "2026-12-22T11:18:33.000Z",
+          "dateOnly": false,
+          "url": "https://www.hindustantimes.com/india-news/trade-pacts-with-us-eu-canada-among-india-s-most-consequential-decisions-jaishankar-101797938314112.html",
+          "importance": 2
+        },
+        {
           "id": "in-independent-0d1973475b40788b",
           "countryId": "in",
           "sourceType": "independent",
@@ -199818,6 +199900,19 @@
           "importance": 2
         },
         {
+          "id": "in-independent-ef298de2d708ebcd",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "Hindustan Times",
+          "headline": "Only 188 special NDPS courts; 468 required for over 400,000 pending cases: Govt tells Supreme Court",
+          "summary": "",
+          "date": "Dec 22, 2026 · 4:46 PM",
+          "publishedAt": "2026-12-22T11:16:33.000Z",
+          "dateOnly": false,
+          "url": "https://www.hindustantimes.com/india-news/only-188-special-ndps-courts-468-required-for-over-400-000-pending-cases-govt-tells-supreme-court-101797938193857.html",
+          "importance": 2
+        },
+        {
           "id": "in-independent-6d1126231db6dd79",
           "countryId": "in",
           "sourceType": "independent",
@@ -199828,19 +199923,6 @@
           "publishedAt": "2026-12-22T11:13:42.000Z",
           "dateOnly": false,
           "url": "https://www.hindustantimes.com/india-news/modi-reacts-to-samajwadi-party-congress-memes-on-his-us-visit-says-jibes-mocked-india-s-artisans-not-him-101797936806980.html",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-a9e66802439589f8",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
-          "summary": "",
-          "date": "Dec 22, 2026 · 4:43 PM",
-          "publishedAt": "2026-12-22T11:13:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
           "importance": 2
         },
         {
@@ -199893,19 +199975,6 @@
           "publishedAt": "2026-12-22T11:06:05.000Z",
           "dateOnly": false,
           "url": "https://www.hindustantimes.com/india-news/look-within-indias-reminder-to-pak-after-maligning-allegations-over-reko-diq-mine-attack-101797936944523.html",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-30fa5f449030a220",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "Parliament Winter Session LIVE: 83 teams, including foreigners, working on Asansol mining workers rescue operation, says Minister",
-          "summary": "",
-          "date": "Dec 22, 2026 · 4:31 PM",
-          "publishedAt": "2026-12-22T11:01:20.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
           "importance": 2
         },
         {
@@ -200140,19 +200209,6 @@
           "publishedAt": "2026-12-22T10:25:12.000Z",
           "dateOnly": false,
           "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-assembly-vandalism-congress-leaders-meet-governor-seek-government-dismissal-and-judicial-probe/article71844567.ece",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-78f9049788245149",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches at multiple locations",
-          "summary": "",
-          "date": "Dec 22, 2026 · 3:52 PM",
-          "publishedAt": "2026-12-22T10:22:07.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
           "importance": 2
         },
         {
@@ -200546,6 +200602,19 @@
           "importance": 2
         },
         {
+          "id": "in-independent-b7f0d9aa231cfd22",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Indian Express",
+          "headline": "The Indian Express - The Indian Express",
+          "summary": "The Indian Express The Indian Express",
+          "date": "Dec 22, 2026 · 2:25 PM",
+          "publishedAt": "2026-12-22T08:55:06.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTWZSVnE2ZElJLXdqTnJfd3VDTG9LUjFsejJzTjZNbjFKandjM3RrV19JTHM1YzFlTjBwR1M4N0lCYXlVekxybGlpYUNEN3Br?oc=5",
+          "importance": 2
+        },
+        {
           "id": "in-independent-777c7d42695282a2",
           "countryId": "in",
           "sourceType": "independent",
@@ -200907,19 +200976,6 @@
           "publishedAt": "2026-12-22T07:28:20.000Z",
           "dateOnly": false,
           "url": "https://www.hindustantimes.com/india-news/navy-halts-work-of-bmc-staff-building-in-south-mumbai-over-security-concerns-101797923159070.html",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-b7f0d9aa231cfd22",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Indian Express",
-          "headline": "The Indian Express - The Indian Express",
-          "summary": "The Indian Express The Indian Express",
-          "date": "Dec 22, 2026 · 12:55 PM",
-          "publishedAt": "2026-12-22T07:25:06.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTWZSVnE2ZElJLXdqTnJfd3VDTG9LUjFsejJzTjZNbjFKandjM3RrV19JTHM1YzFlTjBwR1M4N0lCYXlVekxybGlpYUNEN3Br?oc=5",
           "importance": 2
         },
         {
@@ -206238,81 +206294,29 @@
           "dateOnly": false,
           "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
           "importance": 2
-        },
-        {
-          "id": "in-independent-392806a43d467f76",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi beachfront",
-          "summary": "",
-          "date": "Dec 21, 2026 · 1:05 AM",
-          "publishedAt": "2026-12-20T19:35:37.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/kerala/tourism-stakeholders-flag-delay-in-renovating-chinese-fishing-nets-on-fort-kochi-beachfront/article71838638.ece",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-5a1090d32e33f580",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "Hindustan Times",
-          "headline": "Tourist bus skids off road in Jammu and Kashmir's Sonamarg, injuring 21 | Video",
-          "summary": "",
-          "date": "Dec 21, 2026 · 12:28 AM",
-          "publishedAt": "2026-12-20T18:58:27.000Z",
-          "dateOnly": false,
-          "url": "https://www.hindustantimes.com/india-news/tourist-vehicle-skids-in-j-ks-sonamarg-injuring-21-one-critical-101797792696514.html",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-e06bd30525f29008",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
-          "summary": "",
-          "date": "Dec 21, 2026 · 12:25 AM",
-          "publishedAt": "2026-12-20T18:55:38.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-c280c1ab36b5e6fe",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
-          "summary": "",
-          "date": "Dec 21, 2026 · 12:21 AM",
-          "publishedAt": "2026-12-20T18:51:32.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
-          "importance": 2
-        },
-        {
-          "id": "in-independent-b964f519d9715273",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "Karnataka: JD(S) leader H.D Kumaraswamy urges women to prepare to contest 112 Assembly seats in 2028",
-          "summary": "",
-          "date": "Dec 21, 2026 · 12:21 AM",
-          "publishedAt": "2026-12-20T18:51:04.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:20:15.062Z",
+      "officialLastOkAt": "2026-12-22T11:45:56.156Z",
       "officialLastError": null
     },
     "pk": {
       "official": [],
       "independent": [
+        {
+          "id": "pk-independent-6858efa3ee2c981f",
+          "countryId": "pk",
+          "sourceType": "independent",
+          "source": "Dawn",
+          "headline": "All those involved in Reko Diq attack will be ‘fully accounted for’, vows military’s top brass",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:37 AM",
+          "publishedAt": "2026-12-22T11:37:49.000Z",
+          "dateOnly": false,
+          "url": "https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass",
+          "importance": 2
+        },
         {
           "id": "pk-independent-65cf672209adafc1",
           "countryId": "pk",
@@ -212799,19 +212803,6 @@
           "dateOnly": false,
           "url": "https://www.dawn.com/news/2050386/man-shown-dead-in-nadra-record-told-to-approach-verification-board-in-kp",
           "importance": 2
-        },
-        {
-          "id": "pk-independent-aefc6e05861aff57",
-          "countryId": "pk",
-          "sourceType": "independent",
-          "source": "Dawn",
-          "headline": "KP govt freezing over Rs790bn development schemes",
-          "summary": "",
-          "date": "Dec 11, 2026 · 4:14 AM",
-          "publishedAt": "2026-12-11T04:14:50.000Z",
-          "dateOnly": false,
-          "url": "https://www.dawn.com/news/2050392/kp-govt-freezing-over-rs790bn-development-schemes",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -216100,6 +216091,32 @@
       ],
       "independent": [
         {
+          "id": "cn-independent-6e72b832cf6b1702",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "Dumplings and ancient traditions mark the winter solstice in northern China - AP News",
+          "summary": "Dumplings and ancient traditions mark the winter solstice in northern China AP News",
+          "date": "Dec 22, 2026 · 11:18 AM",
+          "publishedAt": "2026-12-22T11:18:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9MUXpHWmtBQnBORFZwaVRWcXFsbzBDOGtKel96enlwdzdFQnNFUnMtcEp3TXRzM0FBdHV0NUViRnlFNk5SZ0VVc3VkVlIwTmc2RVRlcFhDZzVLNzRwalpOY3BFQlhWYjc1VVQwYU9NQ0JONGw1ZE91UEJEWkNZZDFkcGRmQmJtcG1maldLVVRTdTRuRVU5dWl1WUg4dmNydWFINA?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-c2e1032fc501220b",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Explainer: How a new US bill aims to limit chip access for China's AI giants - Reuters",
+          "summary": "Explainer: How a new US bill aims to limit chip access for China's AI giants Reuters",
+          "date": "Dec 22, 2026 · 11:07 AM",
+          "publishedAt": "2026-12-22T11:07:39.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+          "importance": 2
+        },
+        {
           "id": "cn-independent-6ce17953485d4b19",
           "countryId": "cn",
           "sourceType": "independent",
@@ -216123,6 +216140,19 @@
           "publishedAt": "2026-12-22T11:00:12.000Z",
           "dateOnly": false,
           "url": "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-2cbcd59eb1ddd3bc",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Reckitt cuts annual sales outlook again as China troubles deepen - Reuters",
+          "summary": "Reckitt cuts annual sales outlook again as China troubles deepen Reuters",
+          "date": "Dec 22, 2026 · 10:33 AM",
+          "publishedAt": "2026-12-22T10:33:59.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Q2T3JmUGV5Y1RtRnNUeGdhSVh3MGU3R2ZqZng3UVNfcUJJVE55NGRnTWJFX29TZ2NENi0xcUZxTnJUS3VmaG1MUldESi01VXdhMmRESUI3WGl4VEp2LVhSYndFa0hBazV3bDNaRktycUdMU0tjck1wUHA2REllMzI1Wng0dGQ5N1Brakc0ZWlVSEg4dGlTRFYtUQ?oc=5",
           "importance": 2
         },
         {
@@ -216321,19 +216351,6 @@
           "importance": 2
         },
         {
-          "id": "cn-independent-2cbcd59eb1ddd3bc",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Reckitt cuts annual sales outlook again as China troubles deepen - Reuters",
-          "summary": "Reckitt cuts annual sales outlook again as China troubles deepen Reuters",
-          "date": "Dec 22, 2026 · 8:15 AM",
-          "publishedAt": "2026-12-22T08:15:03.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Q2T3JmUGV5Y1RtRnNUeGdhSVh3MGU3R2ZqZng3UVNfcUJJVE55NGRnTWJFX29TZ2NENi0xcUZxTnJUS3VmaG1MUldESi01VXdhMmRESUI3WGl4VEp2LVhSYndFa0hBazV3bDNaRktycUdMU0tjck1wUHA2REllMzI1Wng0dGQ5N1Brakc0ZWlVSEg4dGlTRFYtUQ?oc=5",
-          "importance": 2
-        },
-        {
           "id": "cn-independent-db623890ef0d4853",
           "countryId": "cn",
           "sourceType": "independent",
@@ -216344,6 +216361,19 @@
           "publishedAt": "2026-12-22T08:00:12.000Z",
           "dateOnly": false,
           "url": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-73b205d67926c50f",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal - Reuters",
+          "summary": "QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal Reuters",
+          "date": "Dec 22, 2026 · 7:36 AM",
+          "publishedAt": "2026-12-22T07:36:14.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEluYnRMTWhtUmlKM290QjgycjltWEVad2M1bzN4UVVmYVBFM1J5cG5uV1FSSDJLS2IxeUZ3YzFXVmw4a0hsRUFscFRJa0d3MUNNQWVZWTZEVzdJNWF6d0N0WDc2ZnBFTGx6SWFVWm9jWm1hOHBhd0RCUmYtSnllczdqQ1ZWaVRZbmEycHE0QUdPdGs4SE1pQ080dTVkTjhMN0FpNjlUMkJMbjc3?oc=5",
           "importance": 2
         },
         {
@@ -216366,8 +216396,8 @@
           "source": "AP",
           "headline": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks - AP News",
           "summary": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks AP News",
-          "date": "Dec 22, 2026 · 7:15 AM",
-          "publishedAt": "2026-12-22T07:15:00.000Z",
+          "date": "Dec 22, 2026 · 7:21 AM",
+          "publishedAt": "2026-12-22T07:21:36.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
           "importance": 2
@@ -216565,19 +216595,6 @@
           "publishedAt": "2026-12-22T05:00:07.000Z",
           "dateOnly": false,
           "url": "https://www.scmp.com/news/china/diplomacy/article/3378913/money-pours-jacky-liangs-family-and-asian-american-safety-after-fatal-attack",
-          "importance": 2
-        },
-        {
-          "id": "cn-independent-c2e1032fc501220b",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
-          "summary": "How a new US bill aims to limit chip access for China's AI giants Reuters",
-          "date": "Dec 22, 2026 · 5:00 AM",
-          "publishedAt": "2026-12-22T05:00:03.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
           "importance": 2
         },
         {
@@ -222572,37 +222589,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZk9Lb2x3eVg0YjJ4UFJ6WDJVTTdTbGMzX04xeUVSOFB4dm5kaHJhTFcwVkNMZHJJbnFVQUNoN3RqNUpiQ25GcDZ5ZDNJR1B4LXpzMEdOOG5ZU3RKc0F0ZTE1MDVFbXJVc2lyblozN1JYZ2JRRWlFUWpVQlFHYXVZR0N6OVBvOVluYUxwOEdRb1FwRW44UXdJ?oc=5",
           "importance": 2
-        },
-        {
-          "id": "cn-independent-1cadc8a64e718025",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Canada spy chief says threats rising from Russia, Iran and China; does not list India - Reuters",
-          "summary": "Canada spy chief says threats rising from Russia, Iran and China; does not list India Reuters",
-          "date": "Dec 16, 2026 · 10:59 PM",
-          "publishedAt": "2026-12-16T22:59:15.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWxqVUhBaHpfdXpLOVlsU2FkbzRhb2FYSHMzRGMxOEI4eGNPSUxIT2JMVUw5dERtc3lEdFh1RzF4cEQ0WFEwRlhoSm5Rck45RmNUUHZQTGdHTDJzRjY0a2IzS1htcy11XzlZSnRFMEVmX1ZtQTJNQnJMbUhmOWFJZy0ybDJIRVpYWXJPcUtDUy12TWNZdHlsX3hkTUNKd3ZGR3VvZk90RWVidDNMOTItcWRaNmg4cENNN1cyOHNRdw?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "cn-independent-10a3be96205a40ee",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "After subway killing, federal prosecutors use anti-terror law to combat transit violence - AP News",
-          "summary": "After subway killing, federal prosecutors use anti-terror law to combat transit violence AP News",
-          "date": "Dec 16, 2026 · 10:55 PM",
-          "publishedAt": "2026-12-16T22:55:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenpVX3pNaU04RE5tWVNXckZMUnEyeUpfNFFiZXRlUjZwSExGSnRQTGJXQlc5OHpKUU1mNjNFQkdVS1Q5bFRUd0lkcW1MbUpodHBEcEFKa3FsaXBZQXBEM0NsdkhudjNQTzZ5T29hX25MZEtIR3JkVDg1RnhoeTg5MEdDMUViVDBnWGcybUZqR1YyM3lPWTVWRnp4eEc?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:20:26.681Z",
+      "officialLastOkAt": "2026-12-22T11:46:17.384Z",
       "officialLastError": null
     },
     "jp": {
@@ -225059,6 +225050,19 @@
       ],
       "independent": [
         {
+          "id": "jp-independent-55b9d457d5e313a7",
+          "countryId": "jp",
+          "sourceType": "independent",
+          "source": "The Japan Times",
+          "headline": "Trump’s ‘energy dominance’ doctrine clashes with reality",
+          "summary": "",
+          "date": "Dec 22, 2026 · 10:03 AM",
+          "publishedAt": "2026-12-22T10:03:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/22/world/trumps-energy-dominance-doctrine/",
+          "importance": 2
+        },
+        {
           "id": "jp-independent-09a4d7303831e9d0",
           "countryId": "jp",
           "sourceType": "independent",
@@ -225264,6 +225268,19 @@
           "publishedAt": "2026-12-22T06:07:00.000Z",
           "dateOnly": false,
           "url": "https://www.japantimes.co.jp/sports/2026/12/22/more-sports/patriots-chiefs-devito/",
+          "importance": 2
+        },
+        {
+          "id": "jp-independent-d25cef108120c1a5",
+          "countryId": "jp",
+          "sourceType": "independent",
+          "source": "The Japan Times",
+          "headline": "Iran turns to Caspian trade route as U.S. tries to expand blockade",
+          "summary": "",
+          "date": "Dec 22, 2026 · 6:04 AM",
+          "publishedAt": "2026-12-22T06:04:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/iran-caspian-trade-us-blockade/",
           "importance": 2
         },
         {
@@ -227851,6 +227868,19 @@
           "publishedAt": "2026-12-17T21:00:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1Bmd2U5eEVHWFRxRUNJV0NTZzVDVlpxUGRjTkgwVXo2dEktbmgyQU84Q0ZYNHlVd0IzWTdaSDNnbXExYlNBLTRLUnlZSE9hd196T19XU283TkNNUVlJY0tXb2wySExQTlpyM2xscWFEMUhkelQ1SU90d0FVdll5cVJNOE1vbV9jUGpVTWxlUzJMVWNpa1dnc1ZIMFZ2NlVlS0JGRzF3TVV1QzBfYXozVzg3bXllRUtz?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "jp-independent-159d7c5cc6b807d6",
+          "countryId": "jp",
+          "sourceType": "independent",
+          "source": "NHK",
+          "headline": "Japan panel calls for social media age verification | NHK WORLD-JAPAN News - NHKニュース",
+          "summary": "Japan panel calls for social media age verification | NHK WORLD-JAPAN News NHKニュース",
+          "date": "Dec 17, 2026 · 8:28 PM",
+          "publishedAt": "2026-12-17T20:28:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpMmxpQUVZbkFpbWpsS1JDWXFuM0hla3BMay13cnVSMFZ4TEluRlhMaEhxN0FJUzd4Y1pOc0hwUTRTZE5rR1hzWXFyN0tKX1lVc25qOWVfc0hTOExrYlVRSVpaaw?oc=5",
           "importance": 2
         },
         {
@@ -231492,76 +231522,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLTY3Y0t1VGRkWk5ZbTJIcFV1eUV6VXg2UWdkc1otbVgyRTVPd0QyNTVUNHlQMElJQ2JINFhYdVJtWUE3eDJRM3dfT2htdnF1QzhYa3BheWpDMTJuOE1RQzU2cTAwbXhpQklNaGhQVGpUcDcwOHZhSXhPMl9vUkVfRFRfNHJqVTFydGFlMDNHR29ESFBveE5TNjNwWmFRcWxxdllvWm1jQUtia2dGRjBsU3lCcWg4QTg?oc=5",
           "importance": 2
-        },
-        {
-          "id": "jp-independent-b502c3b87e38447f",
-          "countryId": "jp",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters",
-          "summary": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters",
-          "date": "Dec 12, 2026 · 6:06 PM",
-          "publishedAt": "2026-12-12T18:06:48.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "jp-independent-97c9538f96367889",
-          "countryId": "jp",
-          "sourceType": "independent",
-          "source": "The Japan Times",
-          "headline": "It was a small world for Japan’s stages in 2026",
-          "summary": "",
-          "date": "Dec 12, 2026 · 5:18 PM",
-          "publishedAt": "2026-12-12T17:18:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
-          "importance": 2
-        },
-        {
-          "id": "jp-independent-c91cc7abc8b9b1e0",
-          "countryId": "jp",
-          "sourceType": "independent",
-          "source": "NHK",
-          "headline": "Rare grouses in Japan molt into pure white winter plumage - NHKニュース",
-          "summary": "Rare grouses in Japan molt into pure white winter plumage NHKニュース",
-          "date": "Dec 12, 2026 · 2:38 PM",
-          "publishedAt": "2026-12-12T14:38:27.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UN1VzWmJ3MW5nVWVFZFZNTW9TUUR1ZFFiWVdUb08yXzFhMlh5TUV0X1BhN0N4RFBqcjNCSzlyRGxnaEpZbGpKNHJXYVpiSmZBWEhYaUx2cXoya1ZEUmplVDYtTQ?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "jp-independent-81e877c75b5457c7",
-          "countryId": "jp",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Shimada leads Japanese podium sweep at Grand Prix Final - Reuters",
-          "summary": "Shimada leads Japanese podium sweep at Grand Prix Final Reuters",
-          "date": "Dec 12, 2026 · 2:33 PM",
-          "publishedAt": "2026-12-12T14:33:34.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnRIM3hjSHV3Sk9qeWMzeXNRN01nclgxU1R0cG4wSENnaERPTmhTanBqZE1ielNhT254M3lGdU9xTzJDOHRleHh4RnNvRWZCWGNxNzg1eVRyYkQwbks1SDdVY2R0SV95dlYtS2FVcWYxUzBnaE1WUjkwNmVwV0pKbEJGOVQtbWpjUTJpZnAzRlRLWGZMNWREd00yOHdCVGp2T2c?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "jp-independent-f9e2b3666ea3026c",
-          "countryId": "jp",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly - AP News",
-          "summary": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly AP News",
-          "date": "Dec 12, 2026 · 1:30 PM",
-          "publishedAt": "2026-12-12T13:30:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1ZYdGJ6X2RaS29Dd2tIaUY5U21LSjg3Q05fZ3ZwZmJYWHVqeWtPT2Vhc2JNTnR6R3czdmdzMExkMVdZMWk3ZEJaclNTcVNMczQ5Qk5VcEhZS0pfdkFidlhlZE9LLXZaZ3VfMk5LWmRIbkhNU2R5SHN3NDQ1MTBtRzJncDZOcExEQjgxZmh5UHdHZkVYUUZ4eE9QUHo0N1lVazFVRFhJSUNVdUpaeXd3WHVOajk1cEV3NzBaeENWUTdfcWNUQ2pKSERuaHB6aHU2c19lTzdn?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:20:32.317Z",
+      "officialLastOkAt": "2026-12-22T11:46:23.367Z",
       "officialLastError": null
     },
     "kr": {
@@ -234540,6 +234505,45 @@
       ],
       "independent": [
         {
+          "id": "kr-independent-bbd6fa8da4e4b660",
+          "countryId": "kr",
+          "sourceType": "independent",
+          "source": "The Korea Herald",
+          "headline": "More university student councils oppose chief justice impeachment",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:43 AM",
+          "publishedAt": "2026-12-22T11:43:46.000Z",
+          "dateOnly": false,
+          "url": "https://www.koreaherald.com/article/10977708",
+          "importance": 2
+        },
+        {
+          "id": "kr-independent-d0658011ad34f29e",
+          "countryId": "kr",
+          "sourceType": "independent",
+          "source": "The Korea Herald",
+          "headline": "Hyundai Card vice chairman apologizes for data breach, vows security overhaul",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:34 AM",
+          "publishedAt": "2026-12-22T11:34:35.000Z",
+          "dateOnly": false,
+          "url": "https://www.koreaherald.com/article/10977707",
+          "importance": 2
+        },
+        {
+          "id": "kr-independent-c61f59bce4b99009",
+          "countryId": "kr",
+          "sourceType": "independent",
+          "source": "The Korea Herald",
+          "headline": "Netflix made &apos;Mission: Cross&apos; a hit. Now comes round two",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:25 AM",
+          "publishedAt": "2026-12-22T11:25:53.000Z",
+          "dateOnly": false,
+          "url": "https://www.koreaherald.com/article/10977704",
+          "importance": 2
+        },
+        {
           "id": "kr-independent-a9e2406774e8be93",
           "countryId": "kr",
           "sourceType": "independent",
@@ -235850,19 +235854,6 @@
           "publishedAt": "2026-12-22T00:52:42.000Z",
           "dateOnly": false,
           "url": "https://en.yna.co.kr/view/AEN20261222002600320",
-          "importance": 2
-        },
-        {
-          "id": "kr-independent-ff8aa3be8e7eedc8",
-          "countryId": "kr",
-          "sourceType": "independent",
-          "source": "The Korea Herald",
-          "headline": "More university student councils oppose chief justice impeachment",
-          "summary": "",
-          "date": "Dec 22, 2026 · 12:42 AM",
-          "publishedAt": "2026-12-22T00:42:22.000Z",
-          "dateOnly": false,
-          "url": "https://www.koreaherald.com/article/10976798",
           "importance": 2
         },
         {
@@ -240999,50 +240990,11 @@
           "dateOnly": false,
           "url": "https://en.yna.co.kr/view/AEN20261218000300315",
           "importance": 2
-        },
-        {
-          "id": "kr-independent-c13cf2ad25ff7f40",
-          "countryId": "kr",
-          "sourceType": "independent",
-          "source": "Yonhap",
-          "headline": "(LEAD) Lee says hopes Korean defense industry will strengthen Peru's security",
-          "summary": "",
-          "date": "Dec 17, 2026 · 5:50 PM",
-          "publishedAt": "2026-12-17T17:50:52.000Z",
-          "dateOnly": false,
-          "url": "https://en.yna.co.kr/view/AEN20261218000251315",
-          "importance": 2
-        },
-        {
-          "id": "kr-independent-eed67b550b1def8a",
-          "countryId": "kr",
-          "sourceType": "independent",
-          "source": "Yonhap",
-          "headline": "Lee, Fujimori hold 1st summit in Lima to discuss cooperation",
-          "summary": "",
-          "date": "Dec 17, 2026 · 4:42 PM",
-          "publishedAt": "2026-12-17T16:42:59.000Z",
-          "dateOnly": false,
-          "url": "https://en.yna.co.kr/view/AEN20261218000200315",
-          "importance": 2
-        },
-        {
-          "id": "kr-independent-afa5a3ce73cd1193",
-          "countryId": "kr",
-          "sourceType": "independent",
-          "source": "The Korea Herald",
-          "headline": "At year-end awards, foreign creators reflect on building a life in Korea",
-          "summary": "",
-          "date": "Dec 17, 2026 · 1:39 PM",
-          "publishedAt": "2026-12-17T13:39:11.000Z",
-          "dateOnly": false,
-          "url": "https://www.koreaherald.com/article/10973303",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:20:35.047Z",
+      "officialLastOkAt": "2026-12-22T11:46:33.347Z",
       "officialLastError": null
     },
     "tw": {
@@ -242896,6 +242848,19 @@
           "importance": 2
         },
         {
+          "id": "tw-independent-01497640929faf23",
+          "countryId": "tw",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - AP News",
+          "summary": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China AP News",
+          "date": "Dec 18, 2026 · 2:55 PM",
+          "publishedAt": "2026-12-18T14:55:19.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGRjakowcUViNng4eE5xY2xYZ1AwYm5mMVNaeDJzVkE2RS1YUndOY0FHem9ZVWN6bDM1WE9FU0YzbDhKN25xYTBRclo4dzlwNTUwb2FBeFhqeXl6bDl0X0lQMGJJeGRtdS1ialpldmlpSkN6NU5qSm9VN2JFWmI0RFpqRkE1MEZodTU2VjlHNHpTWVdE?oc=5",
+          "importance": 2
+        },
+        {
           "id": "tw-independent-63934e7d89b4aba2",
           "countryId": "tw",
           "sourceType": "independent",
@@ -242932,19 +242897,6 @@
           "publishedAt": "2026-12-18T09:33:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DUDMzcXJpVHdYQjRiaEgxVUFNeTZSTENWNWxwdEpOSUk2YnY2MGpqbjF4THZLQ0lsUUZkdXBfLVo1MnVOQ01IX1A1ZVo0bHpSYk9xeGdn?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "tw-independent-01497640929faf23",
-          "countryId": "tw",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - AP News",
-          "summary": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China AP News",
-          "date": "Dec 18, 2026 · 8:37 AM",
-          "publishedAt": "2026-12-18T08:37:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGRjakowcUViNng4eE5xY2xYZ1AwYm5mMVNaeDJzVkE2RS1YUndOY0FHem9ZVWN6bDM1WE9FU0YzbDhKN25xYTBRclo4dzlwNTUwb2FBeFhqeXl6bDl0X0lQMGJJeGRtdS1ialpldmlpSkN6NU5qSm9VN2JFWmI0RFpqRkE1MEZodTU2VjlHNHpTWVdE?oc=5",
           "importance": 2
         },
         {
@@ -248163,12 +248115,51 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:20:38.977Z",
+      "officialLastOkAt": "2026-12-22T11:46:38.119Z",
       "officialLastError": null
     },
     "id": {
       "official": [],
       "independent": [
+        {
+          "id": "id-independent-087efaba4242f91a",
+          "countryId": "id",
+          "sourceType": "independent",
+          "source": "Tempo",
+          "headline": "BMKG Reports M5.1 Earthquake Jolting Sunda Strait",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:42 AM",
+          "publishedAt": "2026-12-22T11:42:26.000Z",
+          "dateOnly": false,
+          "url": "https://en.tempo.co/read/2126181/bmkg-reports-m5-1-earthquake-jolting-sunda-strait",
+          "importance": 2
+        },
+        {
+          "id": "id-independent-7be0ce1d5fd8db34",
+          "countryId": "id",
+          "sourceType": "independent",
+          "source": "Tempo",
+          "headline": "Indonesia Wants Daihatsu to Make It a Production, Export Hub",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:41 AM",
+          "publishedAt": "2026-12-22T11:41:07.000Z",
+          "dateOnly": false,
+          "url": "https://en.tempo.co/read/2126180/indonesia-wants-daihatsu-to-make-it-a-production-export-hub",
+          "importance": 2
+        },
+        {
+          "id": "id-independent-cfa5c8f674dc22eb",
+          "countryId": "id",
+          "sourceType": "independent",
+          "source": "Tempo",
+          "headline": "Pertamina Streamlines 63 Subsidiaries, Shifts Focus to Core Businesses",
+          "summary": "",
+          "date": "Dec 22, 2026 · 11:28 AM",
+          "publishedAt": "2026-12-22T11:28:40.000Z",
+          "dateOnly": false,
+          "url": "https://en.tempo.co/read/2126179/pertamina-streamlines-63-subsidiaries-shifts-focus-to-core-businesses",
+          "importance": 2
+        },
         {
           "id": "id-independent-681eeb95cad6c67d",
           "countryId": "id",
@@ -254616,58 +254607,6 @@
           "dateOnly": false,
           "url": "https://en.tempo.co/read/2125658/instagram-facebook-whatsapp-services-restored-after-widespread-meta-outage",
           "importance": 2
-        },
-        {
-          "id": "id-independent-c7d6b15d42d1aa41",
-          "countryId": "id",
-          "sourceType": "independent",
-          "source": "Tempo",
-          "headline": "Papuan Protesters Remain Outside UN Office in Jakarta Late Monday Night",
-          "summary": "",
-          "date": "Dec 15, 2026 · 12:27 AM",
-          "publishedAt": "2026-12-15T00:27:57.000Z",
-          "dateOnly": false,
-          "url": "https://en.tempo.co/read/2125657/papuan-protesters-remain-outside-un-office-in-jakarta-late-monday-night",
-          "importance": 2
-        },
-        {
-          "id": "id-independent-9bda9f3d7e3c1cf4",
-          "countryId": "id",
-          "sourceType": "independent",
-          "source": "Tempo",
-          "headline": "At G20 Summit, Prabowo Calls for Trump-Led Breakthrough in Gaza",
-          "summary": "",
-          "date": "Dec 15, 2026 · 12:01 AM",
-          "publishedAt": "2026-12-15T00:01:38.000Z",
-          "dateOnly": false,
-          "url": "https://en.tempo.co/read/2125656/at-g20-summit-prabowo-calls-for-trump-led-breakthrough-in-gaza",
-          "importance": 2
-        },
-        {
-          "id": "id-independent-df8e64f1bc2d9f96",
-          "countryId": "id",
-          "sourceType": "independent",
-          "source": "Kompas",
-          "headline": "Prabowo Declares Indonesia a Major Target for Drug Trafficking - Kompas.com",
-          "summary": "Prabowo Declares Indonesia a Major Target for Drug Trafficking Kompas.com",
-          "date": "Dec 14, 2026 · 10:38 PM",
-          "publishedAt": "2026-12-14T22:38:29.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3VubWZHRTdpTXdmRXhNWnh0eU8zS1U2d3RaanRJeVVyOWhDanZSY1ZwRUsxWEF3NG8wNUxpNWFTbEU3dTZQRk1DLTg5R2tIaHloZ2VWVWdrMTFQU0hWekZJY2d0UlN4d0c5RTR4ODVyMXMza1VxYV9SWlg4WmF1UzQ2QkY4dzkzbVQyRHQ4OENNbkhDX0twQkRJbnQyd3l3R2dGTjFwdWdkSXhKMFNN?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "id-independent-a54dcc3a3af43448",
-          "countryId": "id",
-          "sourceType": "independent",
-          "source": "Tempo",
-          "headline": "Foreign Minister Lapid Says Israel Will Reset International Relations",
-          "summary": "",
-          "date": "Dec 14, 2026 · 4:44 PM",
-          "publishedAt": "2026-12-14T16:44:00.000Z",
-          "dateOnly": false,
-          "url": "https://en.tempo.co/read/2125652/foreign-minister-lapid-says-israel-will-reset-international-relations",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -257089,7 +257028,7 @@
           "countryId": "au",
           "sourceType": "independent",
           "source": "ABC News Australia",
-          "headline": "Adelaide United terminates contract of men head coach",
+          "headline": "Adelaide United sacks men's head coach",
           "summary": "",
           "date": "Dec 22, 2026 · 10:02 AM",
           "publishedAt": "2026-12-22T10:02:02.000Z",
@@ -257154,7 +257093,7 @@
           "countryId": "au",
           "sourceType": "independent",
           "source": "ABC News Australia",
-          "headline": "Coles scores landmark outback win against competition regulator",
+          "headline": "Coles has win over ACCC on plans for Australia's biggest outback city",
           "summary": "",
           "date": "Dec 22, 2026 · 9:04 AM",
           "publishedAt": "2026-12-22T09:04:09.000Z",
@@ -257531,7 +257470,7 @@
           "countryId": "au",
           "sourceType": "independent",
           "source": "ABC News Australia",
-          "headline": "Search underway for missing light plane west of Brisbane",
+          "headline": "Search for missing light plane west of Brisbane to resume in morning",
           "summary": "",
           "date": "Dec 22, 2026 · 5:57 AM",
           "publishedAt": "2026-12-22T05:57:08.000Z",
@@ -257596,7 +257535,7 @@
           "countryId": "au",
           "sourceType": "independent",
           "source": "ABC News Australia",
-          "headline": "Driver has brush with bushfire, cool change arrives in SA",
+          "headline": "Storms blow across SA as Riverland fires remains uncontrolled",
           "summary": "",
           "date": "Dec 22, 2026 · 5:04 AM",
           "publishedAt": "2026-12-22T05:04:43.000Z",
@@ -263574,12 +263513,25 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-22T11:20:51.458Z",
+      "officialLastOkAt": "2026-12-22T11:46:44.506Z",
       "officialLastError": null
     }
   },
   "worldwide": {
     "independent": [
+      {
+        "id": "ww-independent-782f1ce4f7e6141e",
+        "countryId": "ww",
+        "sourceType": "independent",
+        "source": "BBC",
+        "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data - BBC",
+        "summary": "HMRC denies 'covering up' hack stealing 8.5 million people's data BBC",
+        "date": "Dec 22, 2026 · 10:12 AM",
+        "publishedAt": "2026-12-22T10:12:07.000Z",
+        "dateOnly": false,
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqb0RvNkczWlhrQkl2amFlQ2p5OGJHT1YxRjhqUWFTZnRicDVBQVNYMGlNX29Tekt3RHQweEMtM2k2R3k1Vm44Mmx6S1lhQjdTcWx3ZE9Wc29lMFE?oc=5",
+        "importance": 2
+      },
       {
         "id": "ww-independent-622b30eda0bf9d11",
         "countryId": "ww",
@@ -263594,19 +263546,6 @@
         "importance": 2
       },
       {
-        "id": "ww-independent-782f1ce4f7e6141e",
-        "countryId": "ww",
-        "sourceType": "independent",
-        "source": "BBC",
-        "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data - BBC",
-        "summary": "HMRC denies 'covering up' hack stealing 8.5 million people's data BBC",
-        "date": "Dec 22, 2026 · 7:54 AM",
-        "publishedAt": "2026-12-22T07:54:31.000Z",
-        "dateOnly": false,
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqb0RvNkczWlhrQkl2amFlQ2p5OGJHT1YxRjhqUWFTZnRicDVBQVNYMGlNX29Tekt3RHQweEMtM2k2R3k1Vm44Mmx6S1lhQjdTcWx3ZE9Wc29lMFE?oc=5",
-        "importance": 2
-      },
-      {
         "id": "ww-independent-6abf9537f3b1be32",
         "countryId": "ww",
         "sourceType": "independent",
@@ -263617,6 +263556,19 @@
         "publishedAt": "2026-12-22T05:54:34.000Z",
         "dateOnly": false,
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CaVY3a2ZVTlkweWtGeUg3bXZkWjdIVUFmcnBLc1lzT04zTTc1c3dYWUhsY3JzOVpTVEJsTFVuVnU5WUZYRjV3ZjNlZDBEaGIw?oc=5",
+        "importance": 2
+      },
+      {
+        "id": "ww-independent-224925cbbe50dca2",
+        "countryId": "ww",
+        "sourceType": "independent",
+        "source": "BBC",
+        "headline": "Leadership at All Saints Academy in Dunstable has changed - BBC",
+        "summary": "Leadership at All Saints Academy in Dunstable has changed BBC",
+        "date": "Dec 22, 2026 · 5:37 AM",
+        "publishedAt": "2026-12-22T05:37:50.000Z",
+        "dateOnly": false,
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvTVFXNjlEQ0lhdU11a09qeTZCSFEtaklmNzJTM0laamI1aF8tWlNiYzgtOGN1WXdoRURJMDlNSC0xb1dJcGw4a2ZYSkZmRVpKdFpwYm9SRnJQeFE?oc=5",
         "importance": 2
       },
       {
@@ -265899,8 +265851,8 @@
         "countryId": "ww",
         "sourceType": "independent",
         "source": "AP",
-        "headline": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together - AP News",
-        "summary": "A’ja Wilson and Bam Adebayo announce they are expecting their first child together AP News",
+        "headline": "A'ja Wilson and Bam Adebayo announce they are expecting their first child together - AP News",
+        "summary": "A'ja Wilson and Bam Adebayo announce they are expecting their first child together AP News",
         "date": "Dec 19, 2026 · 7:23 PM",
         "publishedAt": "2026-12-19T19:23:00.000Z",
         "dateOnly": false,
@@ -270066,21 +270018,8 @@
         "dateOnly": false,
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNkh6SWFMMXRwUzR1aWl6NzJXQUhJY0FaaE1iZk0yREJMZ2dzbm5FckF5Vkt3YmVQOHlreUlvVkx0YWhxZ1l4LVotVUJqUHNtODFScmNoQjhHSEpjci1Rd3Z6ZDluZU1FcVBXYzBwemgyWXhCcUNmSUtKbktYLUhhTzFRWU9RMEhPOVE?oc=5",
         "importance": 2
-      },
-      {
-        "id": "ww-independent-dd455330b01f6a1e",
-        "countryId": "ww",
-        "sourceType": "independent",
-        "source": "AP",
-        "headline": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override - AP News",
-        "summary": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override AP News",
-        "date": "Dec 17, 2026 · 5:50 AM",
-        "publishedAt": "2026-12-17T05:50:00.000Z",
-        "dateOnly": false,
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5",
-        "importance": 2
       }
     ],
-    "fetchedAt": "2026-12-22T11:21:04.260Z"
+    "fetchedAt": "2026-12-22T11:46:48.712Z"
   }
 }
