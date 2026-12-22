@@ -59,7 +59,7 @@ bash daily/setup.sh && bash daily/setup.sh serve
   Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
   keeping the whole video <= 45 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
 - Look (Jango, Dec 21: "change the look of the videos to match that aesthetic. Lets try that for the week"): videos dated
-  Dec 22-28 use the "night" look (blue map, lit night skyline behind the text, Encode Sans titles), which matches the app's
+  Dec 22-28 use the "night" look (blue map, deep space with light streaks behind the map, Encode Sans titles), which matches the app's
   Night look (Jango, Dec 21, replacing the silver "softclub" look before it was used). `video/looks.json` picks it by
   the story's date, so do nothing; `stills` prints which look it used. From Dec 29 it goes back to "classic" unless Jango
   says to keep it (then extend the dates in looks.json). It changes colors, background and title type only. Never change

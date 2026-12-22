@@ -88,8 +88,8 @@ def _soft_bg():
     for r_ in (210, 300, 306, 420): d.ellipse((980 - r_, 1660 - r_, 980 + r_, 1660 + r_), outline=(214, 234, 250, 46), width=3)
     return img
 def _night_bg():
-    """The lit skyline from the app's Night look (made by us, no photo). Below the map it fades to a calm dark gradient
-    with only a faint trace of the skyline: Jango (Dec 21) found the skyline behind the words too busy."""
+    """Deep space and light streaks from the app's Night look (made by us, no photo). Below the map it fades to a calm dark gradient
+    with only a faint trace of the picture: Jango (Dec 21) found the skyline behind the words too busy."""
     import numpy as np
     img = Image.open(pathlib.Path(__file__).parent / "night_bg.jpg").convert("RGB").resize((W + _DRIFT, H), Image.BICUBIC)
     a = np.asarray(img).astype("float32"); top = MAP_Y + MAP_H - 40
