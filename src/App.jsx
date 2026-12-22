@@ -2255,6 +2255,9 @@ const CSS = `
 .hdr-primary,.hdr-primary:hover{background:transparent;color:var(--text);border-color:var(--strong)}
 .global-fab{background:var(--strong);color:var(--on-strong);border-color:var(--strong)}
 @media(max-width:800px){.brand{font-size:23px}.panel-head h1{font-size:28px}}
+:root[data-look="night"] .topbar{background:linear-gradient(90deg,#0f2f5c,#0a1c3c 45%,#0c2348)}
+:root[data-look="night"] .brand,:root[data-look="night"] .panel-head h1{text-shadow:0 0 18px rgba(143,231,255,.55)}
+:root[data-look="night"] .panel{background:linear-gradient(#10305c,#0a1c3c 260px)}
 `;
 
 

@@ -72,6 +72,25 @@ html, body, #root {
   --analyst-soft: #f1ebfd;
 }
 
+/* Night: a city at night. Indigo sky, icy cyan light. Only on the dark theme. */
+:root[data-look="night"] {
+  --bg: #081633;
+  --surface: #0a1c3c;
+  --surface-2: #11294f;
+  --line: #22466f;
+  --line-2: #3d77a6;
+  --text: #eef8ff;
+  --text-2: #c9e0f2;
+  --muted: #a0c1dc;
+  --accent: #8fe7ff;
+  --accent-soft: #14406a;
+  --on-accent: #04142c;
+  --strong: #c4f3ff;
+  --on-strong: #04142c;
+  --ok: #86f0cf;
+  --overlay: rgba(10, 28, 60, 0.96);
+}
+
 body {
   font-family: var(--font);
   background: var(--bg);

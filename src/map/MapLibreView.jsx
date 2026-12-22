@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { groupByPlace } from "../contextData.js";
-import { buildStyle, applyBase, isLightBase, applyLook, hideBaseCountryLabels, makeIcons, ICON_IDS, SLOT_OFFSETS, BASES, ANNOTATION_LAYERS, NASA_CREDIT, DEM_CREDIT } from "./wireroomStyle.js";
+import { buildStyle, applyBase, isLightBase, meridian, parallel, applyLook, hideBaseCountryLabels, makeIcons, ICON_IDS, SLOT_OFFSETS, BASES, ANNOTATION_LAYERS, NASA_CREDIT, DEM_CREDIT } from "./wireroomStyle.js";
 import { WORLD_BBOX, trackId } from "../trackingGeo.js";
 import { circleRing, distanceKm, formatDistance } from "../annotationSpace.js";
 
@@ -305,7 +305,7 @@ export default function MapLibreView({
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    applyLook(map, isLightBase(prefs.base) ? "light" : "dark");
+    applyLook(map, isLightBase(prefs.base) ? "light" : prefs.base === "night" ? "night" : "dark");
     applyBase(map, prefs.base, prefs.globe);
     map.setProjection({ type: prefs.globe ? "globe" : "mercator" });
     // Only the 3D button changes the tilt; switching looks or globe leaves the camera alone.
@@ -334,7 +334,9 @@ export default function MapLibreView({
   useEffect(() => {
     const src = ready && mapRef.current?.getSource("wr-countries");
     if (!src) return;
-    src.setData({ type: "FeatureCollection", features: countries.map((c) => point(c.lon, c.lat, { id: c.id, code: c.code, name: c.name, has: hasNews.has(c.id), active: c.id === selectedId })) });
+    src.setData({ type: "FeatureCollection", features: countries.map((c) => point(c.lon, c.lat, { id: c.id, code: c.code, name: c.name, has: hasNews.has(c.id), active: c.id === selectedId, coords: `${c.lat.toFixed(2)}, ${c.lon.toFixed(2)}` })) });
+    const open = countries.find((c) => c.id === selectedId);
+    mapRef.current.getSource("wr-cross")?.setData({ type: "FeatureCollection", features: open ? [meridian(open.lon), parallel(open.lat)] : [] });
     hideBaseCountryLabels(mapRef.current, countries.map((c) => c.id));
   }, [ready, countries, selectedId, hasNews]);
 

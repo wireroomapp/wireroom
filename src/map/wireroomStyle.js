@@ -26,6 +26,11 @@ const FONT = ["Noto Sans Regular"];
 const FONT_BOLD = ["Noto Sans Bold"];
 const FONT_ITALIC = ["Noto Sans Italic"];
 const EMPTY = { type: "FeatureCollection", features: [] };
+const range = (a, b, step) => Array.from({ length: Math.floor((b - a) / step) + 1 }, (_, i) => a + i * step);
+const lineOf = (coordinates) => ({ type: "Feature", geometry: { type: "LineString", coordinates }, properties: {} });
+export const meridian = (lon) => lineOf(range(-85, 85, 2.5).map((lat) => [lon, lat]));
+export const parallel = (lat) => lineOf(range(-180, 180, 2.5).map((lon) => [lon, lat]));
+const GRID = { type: "FeatureCollection", features: [...range(-180, 150, 30).map(meridian), ...range(-60, 60, 30).map(parallel)] };
 const NAME = ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name"]];
 
 export const SHIP_COLOR_EXPR = [
@@ -84,6 +89,8 @@ export function buildStyle() {
       "wr-planes": { type: "geojson", data: EMPTY },
       "wr-selected": { type: "geojson", data: EMPTY },
       "wr-ann": { type: "geojson", data: EMPTY }, // the user's markers, lines, shapes, circles, areas, notes
+      "wr-grid": { type: "geojson", data: GRID }, // Night: latitude/longitude lines
+      "wr-cross": { type: "geojson", data: EMPTY }, // Night: the lines through the open country's coordinates
       "wr-draft": { type: "geojson", data: EMPTY }, // the line/shape/circle/area being drawn right now
     },
     layers: [
@@ -177,6 +184,12 @@ export function buildStyle() {
         } },
       { id: "wr-selected", type: "circle", source: "wr-selected", paint: { "circle-radius": 13, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": "#ffffff", "circle-stroke-width": 1.8 } },
 
+      // Night: a faint grid, and dashed lines crossing at the open country, with its real coordinates.
+      { id: "wr-grid", type: "line", source: "wr-grid", layout: { visibility: "none" }, paint: { "line-color": "#bfefff", "line-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.16, 6, 0], "line-width": 0.8 } },
+      { id: "wr-cross", type: "line", source: "wr-cross", layout: { visibility: "none" }, paint: { "line-color": "#e6fbff", "line-opacity": 0.6, "line-width": 1, "line-dasharray": [5, 5] } },
+      { id: "wr-coords", type: "symbol", source: "wr-countries", filter: ["==", ["get", "active"], true],
+        layout: { "text-field": ["coalesce", ["get", "coords"], ""], "text-font": FONT, "text-size": 11, "text-anchor": "left", "text-offset": [4.2, 1.5], "text-allow-overlap": true, "text-ignore-placement": true },
+        paint: { "text-color": "#e6fbff", "text-halo-color": "#071019", "text-halo-width": 1.4 } },
       // Crosshair around the country whose brief is open
       { id: "wr-reticle", type: "symbol", source: "wr-countries", filter: ["==", ["get", "active"], true], layout: { "icon-image": "wr-reticle", "icon-allow-overlap": true, "icon-ignore-placement": true } },
       // Country dots (open the country brief)
@@ -249,6 +262,8 @@ export const ANNOTATION_LAYERS = ["wr-ann-marker", "wr-ann-pin-badge", "wr-ann-m
 // "Basic" is the only light look, so it also switches the whole page to the light theme (App.jsx).
 export const isLightBase = (id) => id === "basic";
 const LAND = "#12353a";
+// Night: blue land with the real city lights (NASA) glowing on it, turned white so they read as lit windows.
+const NIGHT_LAND = ["interpolate", ["linear"], ["zoom"], 5, "#56bdee", 7.5, "#1d5478"];
 // Satellite and city lights are only sharp to about zoom 7. Past that they fade into the drawn
 // Night map, so a city or street view stays crisp instead of turning into a blurry picture.
 const FADE = [6.5, 8];
@@ -260,13 +275,21 @@ export function applyBase(map, baseId, globe = false) {
   const vis = (id, on) => map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
   for (const id of IMAGERY_LAYERS) vis(id, id === base.imagery);
   for (const id of FADES) map.setPaintProperty(id, "raster-opacity", ["interpolate", ["linear"], ["zoom"], FADE[0], 1, FADE[1], 0]);
+  if (night) {
+    vis("nasa-night", true);
+    map.setPaintProperty("nasa-night", "raster-opacity", ["interpolate", ["linear"], ["zoom"], 5, 0.6, 7.5, 0]);
+  }
+  map.setPaintProperty("nasa-night", "raster-saturation", night ? -1 : 0);
+  for (const id of ["wr-grid", "wr-cross"]) vis(id, night);
+  // A thin lit edge of atmosphere around the Night globe.
+  map.setSky(night && globe ? { "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 0.9, 4, 0.7, 6, 0] } : { "atmosphere-blend": 0 });
   vis("water", !base.imagery || fades);
   // Night lets a little of the light trails behind the map show through when zoomed out.
   map.setPaintProperty("water", "fill-opacity", fades ? ["interpolate", ["linear"], ["zoom"], FADE[0], 0, FADE[1], 1]
-    : night && !globe ? ["interpolate", ["linear"], ["zoom"], 2, 0.72, 4.5, 1] : 1);
-  map.setPaintProperty("background", "background-opacity", night && !globe ? ["interpolate", ["linear"], ["zoom"], 2, 0.62, 4.5, 1] : 1);
+    : night && !globe ? ["interpolate", ["linear"], ["zoom"], 2, 0.62, 4.5, 1] : 1);
+  map.setPaintProperty("background", "background-opacity", night && !globe ? ["interpolate", ["linear"], ["zoom"], 2, 0.8, 4.5, 1] : 1);
   map.setPaintProperty("background", "background-color", fades ? ["interpolate", ["linear"], ["zoom"], FADE[0], "#04111a", FADE[1], LAND]
-    : base.imagery ? "#04111a" : isLightBase(base.id) ? "#e9eff1" : LAND);
+    : base.imagery ? "#04111a" : isLightBase(base.id) ? "#e9eff1" : NIGHT_LAND);
   map.setPaintProperty("borders-countries", "line-opacity", base.imagery ? 0.55 : 1);
   // NASA's relief image already has shading; the city lights look best without extra shadows.
   vis("hillshade", base.id !== "relief" && base.id !== "city");
@@ -299,6 +322,7 @@ const LIGHT_PAINT = {
   "label-countries": { "text-color": "#6b7380", "text-halo-color": "#e9eff1" },
   "wr-zones-label-empty": { "text-color": "#9a4a08", "text-halo-color": "#ffffff" },
   "wr-zones-label": { "text-color": "#5b6472", "text-halo-color": "#ffffff" },
+  "wr-coords": { "text-color": "#062c3d", "text-halo-color": "#ffffff" },
   "wr-reticle": { "icon-opacity": 0 }, // a pale crosshair would not show on the light map
   "wr-country-halo": { "circle-stroke-color": "#0b5a66" },
   "wr-country-dot": { "circle-color": ["case", ["get", "active"], "#0b5a66", "#0b4551"], "circle-stroke-color": "#ffffff" },
@@ -324,22 +348,46 @@ const LIGHT_PAINT = {
   "wr-draft-vertex": { "circle-color": "#14171c", "circle-stroke-color": "#ffffff" },
   "wr-draft-label": { "text-color": "#14171c", "text-halo-color": "#ffffff" },
 };
+// Night (Dec 2026): blue city-at-night colors for the drawn map.
+const NIGHT_PAINT = {
+  water: { "fill-color": "#0a2145" },
+  hillshade: { "hillshade-shadow-color": "#04102a", "hillshade-highlight-color": "#8fd3ec", "hillshade-accent-color": "#0d2c4e", "hillshade-exaggeration": 0.35 },
+  rivers: { "line-color": "#123a66" },
+  "roads-major": { "line-color": "#6cc3e2" },
+  "roads-mid": { "line-color": "#3f86ab" },
+  "roads-minor": { "line-color": "#2c668a" },
+  "borders-states": { "line-color": "#4b93b8" },
+  "borders-countries": { "line-color": "#a5ecfb" },
+  "label-seas": { "text-color": "#7fb4e0", "text-halo-color": "#071a38" },
+  "label-cities": { "text-color": "#e2f6ff", "text-halo-color": "#071a38" },
+  "label-towns": { "text-color": "#b4dcee", "text-halo-color": "#071a38" },
+  "label-countries": { "text-color": "#cdeefa", "text-halo-color": "#0a2748" },
+  "wr-country-dot": { "circle-color": "#ffffff", "circle-stroke-color": ["case", ["get", "active"], "#7fe3ff", "#0a2748"] },
+  "wr-country-halo": { "circle-stroke-color": "#9ceaff" },
+  "wr-country-code": { "text-color": "#ffffff", "text-halo-color": "#0a2748" },
+};
 const darkPaint = new WeakMap();
-export function applyLook(map, look) {
-  if (!darkPaint.has(map)) {
-    const saved = {};
-    for (const [layer, props] of Object.entries(LIGHT_PAINT)) {
-      if (!map.getLayer(layer)) continue;
-      saved[layer] = {};
-      for (const prop of Object.keys(props)) saved[layer][prop] = map.getPaintProperty(layer, prop);
-    }
-    darkPaint.set(map, saved);
-  }
-  const table = look === "light" ? LIGHT_PAINT : darkPaint.get(map);
+const setPaint = (map, table) => {
   for (const [layer, props] of Object.entries(table)) {
     if (!map.getLayer(layer)) continue;
     for (const [prop, value] of Object.entries(props)) map.setPaintProperty(layer, prop, value === undefined ? null : value);
   }
+};
+export function applyLook(map, look) {
+  if (!darkPaint.has(map)) {
+    const saved = {};
+    for (const table of [LIGHT_PAINT, NIGHT_PAINT]) {
+      for (const [layer, props] of Object.entries(table)) {
+        if (!map.getLayer(layer)) continue;
+        saved[layer] = saved[layer] || {};
+        for (const prop of Object.keys(props)) saved[layer][prop] = map.getPaintProperty(layer, prop);
+      }
+    }
+    darkPaint.set(map, saved);
+  }
+  setPaint(map, darkPaint.get(map)); // back to the dark base first, then this look's changes
+  if (look === "light") setPaint(map, LIGHT_PAINT);
+  if (look === "night") setPaint(map, NIGHT_PAINT);
 }
 
 // Small icons drawn in code (no image files to host). Drawn at 2x and shown at half size.
