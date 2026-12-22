@@ -61,6 +61,8 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   0-12% (about 230 px); the button rail (avatar, follow, like, comment, save, share) covers x 84%-100% from y 50% to
   91%; the username and caption start at y 87% (left 75% of the width) and the sound line sits at 96-98%. On tall
   phones the preview crops about 5% off each side.
+  Jango's own TikTok screenshot (Dec 21, a tall phone): the avatar starts higher, at about y 800 of 1920 and x 910+.
+  It covered the right end of the site tag, so the tag moved to the bottom-left and render.py's RAIL_TOP is now 790.
 - Instagram Reels (desktop can't show it: the desktop player puts caption and buttons BESIDE the video; only a mute
   button sits on it, bottom-right). Meta's published Reels margins: top 14% (about 270 px), bottom 35% (672 px),
   sides 6% (about 65 px), right rail about 120-130 px.
