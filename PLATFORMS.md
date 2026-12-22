@@ -149,6 +149,12 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   away, subscribers, traffic) and `/tab-interest_viewers/period-default` (average view duration, shares); get_page_text
   finds nothing there, so scroll and take screenshots. TikTok `/tiktokstudio/analytics/<video id>/viewers` (countries).
   Instagram `/p/<code>/`: the numbers beside the heart and the paper plane are likes and shares.
+- YouTube views run high (Jango, Dec 21). Since Mar 31, 2025, a Shorts view counts every time a Short starts or
+  replays, even for a second. His notes say all formats followed in Aug 2026. Raw views can rise without more watch
+  time or revenue. Judge each Short by its "Engaged views" (YouTube Studio > Analytics > Advanced mode; if you can't
+  find it there, say so), "Stayed to watch" vs. "Swiped away", average view duration and % viewed. Report Engaged
+  views next to raw views. Each Short is judged on its own, so a low one is not a channel penalty. If many viewers
+  leave during the end cards, say so in the review.
 - Followers: Dec 14: TikTok 8, Instagram 5, YouTube 3, X 4, Bluesky 61.
   Dec 20 (evening PT): TikTok 10, Instagram 6, YouTube 8, X 5, Bluesky 73.
 

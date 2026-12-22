@@ -74,6 +74,21 @@ bash daily/setup.sh && bash daily/setup.sh serve
   missed by about 1.3 km.", 5.2 s): 71% stayed, 0:32 watched on average. Crimean Bridge (6.4 s) and Romania ships
   (6.2 s), which led with a place or an object: 62% and 59% stayed, 0:18 and 0:19 watched. Viewers leave mostly in the
   first 10-15 seconds. The read-time check and every qualifier still come first: cut words, never "says" or "about".
+- How a Short spreads (Jango, Dec 21, from a video on Shorts growth that quotes YouTube's Shorts lead Todd Sherman):
+  - YouTube first shows each Short to a small test audience. If those viewers watch instead of swiping away, YouTube
+    shows it to more people; if they swipe, views taper off. Each Short is judged on its own. There is no account-wide
+    "view jail": a weak Short doesn't hold back the next one, and one Short that people watch can pass any plateau.
+  - Our last three Shorts all stopped at 1.3-1.4K views (Dec 17-19), so they stalled at the test-audience stage. The
+    first 1-2 seconds of the hook decide that.
+  - To get past viewers who already follow the topic (the ~10K step), write for someone who doesn't follow
+    geopolitics: plain words, the person or the loss first, then why it matters. Say who any group or leader is
+    before using their name in the hook.
+  - Endings cost completion: never end with "thanks for watching", "subscribe", "follow for more" or anything like
+    them. Stop soon after the last fact so the video loops.
+  - Originality: YouTube holds back and demonetizes mass-produced, repetitive AI videos and reposts. Every video must
+    be our own work for that story: its own research, sources, map, text and soundtrack. Never use another creator's
+    footage, clips or audio, never re-upload an old video, and never fill a previous day's wording in as a template.
+  - Accuracy and qualifiers still come before all of this.
 - Captions (`captions`), Discord take (`discord`), Wire Room post title/caption (`post`). Use `{LINK}` where the platform link goes. Hashtags: see PLATFORMS.md (limits are enforced by captions.py).
 - Build and look:
 ```
