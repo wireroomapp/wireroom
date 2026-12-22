@@ -209,6 +209,18 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 - Bluesky's counter counts links SHORTENED: our 300-character text (full link) showed 43 characters left. captions.py
   still counts the full link, which is safe; there's room to spare.
 
+## Page changes seen Dec 22 (posting helper)
+- Wire Room: no "Early access" dialog; Chrome was signed in as @jangofett.
+- Discord: a Nitro promo pop-over ("Say something before you say anything") was open on load: click its Close.
+- TikTok: no content-check or editing-tips pop-ups. `find` "Description" returned the location search box; use
+  `.public-DraftEditor-content` (scroll into view, click) for the description.
+- Instagram: no "shared as reels" notice. `find` returns a feed carousel's "Next", not the dialog header's Next; the header
+  Next was clicked by coordinate. "Original" crop worked as documented.
+- YouTube: the Copyright part of the Initial check said "Still checking..." for about 25 min (Community Guidelines: no
+  issues). Publishing anyway is allowed and the check continues; if Copyright is still checking after about 15 min,
+  publish and note it in the log so the Short's status gets looked at.
+- X: the dialog's Post button showed in `find` as plain "Post"; pick the one grouped with "Add post" (the home timeline's is disabled).
+
 ## Mailbox (only when Chrome is unreachable)
 - `git clone -b drawings https://github.com/wireroomapp/wireroom /home/claude/drawings` (or pull), copy `<D>/out/mailbox.json`
   to `<name>.json` (a-z, 0-9, dashes, e.g. `kingdom-tower-dec9`), commit, `git -c push.negotiate=true push origin HEAD:drawings`.

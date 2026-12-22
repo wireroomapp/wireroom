@@ -5,15 +5,18 @@
   "PICKED by Jango live on Dec 21 from an X post (screenshot) that said China 'will take all necessary measures to protect Cuba'. Validated Dec 21 against the ministry's transcript: the 'all measures necessary' sentence is about 'the legitimate and lawful rights and interests of Chinese enterprises', not Cuba. The post's 'abandon plans to take military action' is not the ministry's wording either ('should immediately stop threatening Cuba with force').",
   "Quotes: the ministry's English transcript (fmprc.gov.cn) is the source of record. UPI's translation differs ('must immediately end its threat to use force'); Newsweek has 'all necessary steps to safeguard the legitimate rights and interests of its companies'. We quote the transcript and credit it.",
   "Newsweek's HEADLINE says 'to protect Cuba'; its body says companies. The captions' 'some headlines' refers to that headline (pinned) and the X post Jango saw.",
-  "HAVANA marker: Havana (Wikipedia 23.133N 82.383W). SUMAI sells in Havana, Holguin and Camaguey (NBC 6); the note says the marker shows Havana. The embassy is also in Havana; exact sites not used.",
+  "HAVANA marker: Havana (Wikipedia infobox 23.137N 82.359W; moved there Dec 22 after QC check 1 found the old point cited wrongly). SUMAI sells in Havana, Holguin and Camaguey (NBC 6); the note says the marker shows Havana. The embassy is also in Havana; exact sites not used.",
   "GTMO marker: US Naval Base Guantanamo Bay, 19.9N 75.15W (Wikipedia 19 54 N 75 09 W; inside Natural Earth's 'US Naval Base Guantanamo Bay' polygon).",
   "BEIJING marker: Beijing (39.904N 116.407E), where the ministry's briefing was held. Off-screen in the phone view and the video.",
-  "US military: NBC News (via Newsweek and Common Dreams) reported exercises/training at Guantanamo; Newsweek relays the LA Times: two unnamed officials said no operation has been ordered. Nothing is presented as a US plan to attack.",
-  "Left out: Trump's 'something will probably happen with Cuba' (date of the remark not pinned down), exile-ultimatum reports, Rubio's Fox interview, the Clash Report copy (low tier)."
+  "US military: NBC News (via Newsweek; CBS Dec 16 credits NBC with first reporting it) reported exercises/training at Guantanamo; Newsweek relays the LA Times: two unnamed officials said no operation has been ordered. Nothing is presented as a US plan to attack.",
+  "Dec 22 re-check: the 'gtmo' pin was The Real News (Common Dreams copy), which couldn't be re-fetched; swapped for AP via WSVN (Dec 21): more personnel to Guantanamo for 'military exercises', and 'no decisions have been made on any kind of military action against Cuba'. ABC (Dec 21): several hundred Marines heading 'soon' for training. Not added to the text. No Dec 22 ministry briefing on Cuba found; no direct US reply to Beijing found (Rubio's Dec 21 'rejects China's efforts to coerce' post is about visa curbs on nine people in Panama, Trinidad and Tobago, Belize and Jamaica, not Cuba). No US military action against Cuba reported.",
+  "Left out: Trump's 'something will probably happen with Cuba' (date of the remark not pinned down), exile-ultimatum reports, Rubio's Fox interview, the Clash Report copy (low tier).",
+  "QC check 1 (Dec 22) FAIL, applied: US side now includes the LA Times 'planning ... has gathered pace' half (Newsweek) and is dated 'since Dec 15' (Newsweek: NBC and LA Times reported 'on Tuesday', i.e. Dec 15); captions/Discord add AP Dec 21 ('no decisions have been made on any kind of military action against Cuba') and CNN via WSVN Dec 22 (SOUTHCOM 'late Monday': training in the Caribbean; CNN: 'including near Cuba and ... Guantanamo Bay'). 'Some headlines' -> 'A Newsweek headline'. Closing chip dated Sat, Dec 19 (UPI: embassy statement Saturday). Cuba can't be added to post.countries: the app's list has no Cuba.",
+  "QC check 2 (Dec 22) PASS with 5 nits. Applied in the checker's wording: video step 4 'None has been ordered, they say.'; Discord 'presented that last line as a pledge'. Not applied: GTMO label change (current label still true per AP/ABC), reordering the embassy closing (every chip is dated), base-map label overlaps (app's own labels)."
  ],
  "post": {
   "title": "China's Cuba warning, word for word: 'all measures' are for its companies (Dec 21)",
-  "caption": "On Monday, Dec 21, China's foreign ministry said the US should 'immediately stop threatening Cuba with force' and stop its sanctions and blockade. Some headlines said China vowed 'all necessary measures' to protect Cuba. The transcript ties that line to 'the legitimate and lawful rights and interests of Chinese enterprises', after US sanctions on Dec 18 hit SUMAI, a Chinese-Cuban solar firm. China also says it backs Cuba's 'national sovereignty'. Two US officials say no Cuba operation has been ordered. Tap any marker for the sources.",
+  "caption": "On Monday, Dec 21, China's foreign ministry said the US should 'immediately stop threatening Cuba with force' and stop its sanctions and blockade. A Newsweek headline said China would take 'all necessary measures' to protect Cuba. The transcript ties that line to 'the legitimate and lawful rights and interests of Chinese enterprises', after US sanctions on Dec 18 hit SUMAI, a Chinese-Cuban solar firm. China also says it backs Cuba's 'national sovereignty'. Two US officials say Pentagon planning for a Cuba operation has sped up, but none has been ordered. Tap any marker for the sources.",
   "countries": [
    "China",
    "United States"
@@ -21,8 +24,8 @@
  },
  "places": {
   "HAVANA": [
-   -82.383,
-   23.133
+   -82.359,
+   23.137
   ],
   "GTMO": [
    -75.15,
@@ -71,10 +74,16 @@
     "date": "Dec 18, 2026"
    },
    "gtmo": {
-    "url": "https://therealnews.com/pentagon-guantanamo-bay-cuba",
-    "headline": "Pentagon to send troops to Guantánamo Bay for training exercises as threats against Cuba intensify",
-    "source": "Common Dreams, via The Real News Network",
-    "date": "Dec 16, 2026"
+    "url": "https://wsvn.com/news/us-world/trump-threatens-military-cuba-regime/",
+    "headline": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+    "source": "AP, via WSVN 7News",
+    "date": "Dec 21, 2026"
+   },
+   "southcom": {
+    "url": "https://wsvn.com/news/us-world/us-southern-command-cuba-training/",
+    "headline": "US military conducting training near Cuba, Southern Command says",
+    "source": "CNN, via WSVN 7News",
+    "date": "Dec 22, 2026"
    }
   },
   "markers": [
@@ -94,7 +103,8 @@
     "label": "Pentagon plans exercises",
     "pins": [
      "newsweek",
-     "gtmo"
+     "gtmo",
+     "southcom"
     ]
    },
    {
@@ -111,7 +121,7 @@
   "notes": [
    {
     "at": "OVERVIEW",
-    "text": "Overview (not a location): China's\n'all measures necessary' line is for 'the\nlegitimate and lawful rights and interests of\nChinese enterprises', after US sanctions hit\nSUMAI, a Chinese-Cuban solar firm. China also\nbacks Cuba's 'national sovereignty'. Two US\nofficials say no Cuba operation has been\nordered. SUMAI sells in Havana, Holguín and\nCamagüey; the marker shows Havana.",
+    "text": "Overview (not a location): China's\n'all measures necessary' line is for 'the\nlegitimate and lawful rights and interests of\nChinese enterprises', after US sanctions hit\nSUMAI, a Chinese-Cuban solar firm. China also\nbacks Cuba's 'national sovereignty'. Two US\nofficials say Pentagon planning for a Cuba\noperation has sped up, but none has been\nordered. SUMAI sells in Havana, Holguín and\nCamagüey; the marker shows Havana.",
     "pins": [
      "mfa",
      "nbc6",
@@ -144,7 +154,7 @@
      [
       "UNITED STATES",
       -84.5,
-      31.0,
+      30.0,
       30,
       "country"
      ],
@@ -219,7 +229,7 @@
      ],
      [
       "HAITI",
-      -72.4,
+      -72.9,
       19.1,
       24,
       "country"
@@ -272,7 +282,7 @@
   },
   "timeline": {
    "title": "CHINA, CUBA AND THE US",
-   "sub": "Dec 18-21 · statements and sanctions",
+   "sub": "Dec 15-21 · statements and sanctions",
    "base": "carib",
    "view": [
     -78.0,
@@ -319,11 +329,11 @@
      ]
     },
     {
-     "chip": "THE US SIDE",
+     "chip": "SINCE DEC 15 · THE US SIDE",
      "color": "blue",
-     "duration": 6.6,
-     "text": "The Pentagon is preparing exercises at Guantánamo, NBC reports. Two US officials say no operation has been ordered.",
-     "source": "NBC · LA Times, via Newsweek",
+     "duration": 8.6,
+     "text": "US officials say troops will train at Guantánamo and Pentagon planning for a Cuba operation has sped up. None has been ordered, they say.",
+     "source": "NBC · LA Times, via Newsweek · AP",
      "show": [
       {
        "place": "GTMO",
@@ -338,7 +348,7 @@
   },
   "closing": {
    "duration": 6.0,
-   "chip": "CHINA'S EMBASSY",
+   "chip": "SAT, DEC 19 · CHINA'S EMBASSY",
    "color": "orange",
    "base": "carib",
    "view": [
@@ -347,7 +357,7 @@
     13.0
    ],
    "text": "The panels keep Cuban homes and services powered, China's embassy says.",
-   "note": "Ambassador Hua Xin: 'Sunlight cannot be blocked!'",
+   "note": "Ambassador Hua Xin on X: 'Sunlight cannot be blocked!'",
    "source": "UPI",
    "show": [
     {
@@ -367,18 +377,18 @@
   }
  },
  "captions": {
-  "hook": "China warns the US over Cuba: here are its exact words. Some headlines say China vowed \"all necessary measures\" to protect Cuba. China's own transcript ties those measures to Chinese companies.",
+  "hook": "China warns the US over Cuba: here are its exact words. A Newsweek headline says China will take \"all necessary measures\" to protect Cuba. China's own transcript ties those measures to Chinese companies.",
   "timeline": [
-   "Fri, Dec 18: the US sanctions five people and 11 entities tied to Cuba. One is SUMAI, a 2025 joint venture with a Chinese company that sells solar panels in Havana, Holguín and Camagüey (NBC 6). The US says Cuba uses Chinese solar panels to get around energy sanctions (UPI)",
+   "Fri, Dec 18: the US sanctions five people and 11 entities tied to Cuba. One is SUMAI, a joint venture set up in 2025 with a Chinese company; SUMAI sells solar panels in Havana, Holguín and Camagüey (NBC 6). The US says Cuba uses Chinese solar panels to get around energy sanctions (UPI)",
    "Sat, Dec 19: China's embassy in Havana rejects the US claims, saying the panels keep public services running and power homes (UPI)",
    "Mon, Dec 21: China's foreign ministry says the US should \"immediately stop threatening Cuba with force\" and stop its sanctions and blockade (ministry transcript, UPI)",
    "The key line, in the ministry's words: \"We will take all measures necessary to protect the legitimate and lawful rights and interests of Chinese enterprises.\" China also says it will keep backing Cuba's \"national sovereignty\" (ministry transcript)",
-   "The US side: the Pentagon is preparing exercises at Guantánamo Bay (NBC News). Two US officials told the LA Times no operation has been ordered (Newsweek)"
+   "The US side: US officials told NBC News on Tue, Dec 15, that the military is preparing exercises at Guantánamo Bay. Two told the LA Times that Pentagon planning for a Cuba operation has sped up, but no operation has been ordered (Newsweek). On Mon, Dec 21, AP reported a US official saying no decisions have been made on any kind of military action against Cuba. Late that day, US Southern Command told CNN it is running training in the Caribbean, which CNN says includes areas near Cuba and Guantánamo (CNN)"
   ],
-  "closing": "China's ambassador to Cuba, Hua Xin: \"Sunlight cannot be blocked!\" (UPI)",
+  "closing": "China's ambassador to Cuba, Hua Xin, sharing the embassy's statement on X: \"Sunlight cannot be blocked!\" (UPI)",
   "youtube_title": "Did China vow to protect Cuba? What it actually said (Dec 21)",
-  "x": "China told the US on Monday to \"immediately stop threatening Cuba with force.\"\n\nIts \"all measures necessary\" line is for \"Chinese enterprises,\" after US sanctions hit a Chinese-Cuban solar firm.\n\nExact words, sourced:\n{LINK}",
-  "bluesky": "China told the US on Monday to \"immediately stop threatening Cuba with force.\"\n\nIts \"all measures necessary\" line is for \"Chinese enterprises,\" after US sanctions hit a Chinese-Cuban solar firm.\n\nExact words, sourced:\n{LINK}",
+  "x": "China told the US on Mon, Dec 21, to \"immediately stop threatening Cuba with force.\"\n\nIts \"all measures necessary\" line is for \"Chinese enterprises,\" after US sanctions hit a Chinese-Cuban solar firm.\n\nExact words, sourced:\n{LINK}",
+  "bluesky": "China told the US on Dec 21 to \"immediately stop threatening Cuba with force.\"\n\nIts \"all measures necessary\" line is for \"Chinese enterprises,\" after US sanctions hit a Chinese-Cuban solar firm.\n\nExact words, sourced:\n{LINK}",
   "hashtags": {
    "tiktok": [
     "#Cuba",
@@ -409,6 +419,6 @@
  },
  "discord": {
   "title": "China's Cuba warning, word for word: who 'all measures' are for",
-  "body": "**What happened**\n- Fri, Dec 18: the US sanctioned five people and 11 entities tied to Cuba. One is SUMAI, a 2025 joint venture with a Chinese company that sells solar panels in Havana, Holguín and Camagüey (NBC 6). The US says Cuba uses Chinese panels to get around energy sanctions (UPI).\n- Sat, Dec 19: China's embassy in Havana rejected the claims, saying the panels keep public services running and power homes (UPI).\n- Mon, Dec 21: foreign ministry spokesperson Guo Jiakun said the US should \"immediately stop threatening Cuba with force\" and stop its sanctions and blockade. China will keep backing Cuba's \"national sovereignty\", he said, and \"will take all measures necessary to protect the legitimate and lawful rights and interests of Chinese enterprises\" (ministry transcript).\n- Some headlines turned that last line into a vow to protect Cuba. The transcript ties it to Chinese companies.\n- The US side: the Pentagon is preparing exercises at Guantánamo Bay (NBC News). Two US officials told the LA Times no operation has been ordered (Newsweek).\n\n**My take** (opinion)\n\"All necessary measures to protect Cuba\" travels a lot farther than \"to protect Chinese companies.\" The real line is still a warning: Beijing is telling Washington that sanctioning Chinese business in Cuba has a cost. It didn't say what that cost is.\n\n**What I'm watching**\n- Whether China names specific countermeasures\n- Whether Washington answers Beijing\n- Whether the Guantánamo exercises go ahead\n\n**Sources**\nChina's foreign ministry, UPI, Newsweek, NBC 6, Latin Times (each one linked on the map)\n\nMap with every source: {LINK}"
+  "body": "**What happened**\n- Fri, Dec 18: the US sanctioned five people and 11 entities tied to Cuba. One is SUMAI, a joint venture set up in 2025 with a Chinese company; SUMAI sells solar panels in Havana, Holguín and Camagüey (NBC 6). The US says Cuba uses Chinese panels to get around energy sanctions (UPI).\n- Sat, Dec 19: China's embassy in Havana rejected the claims, saying the panels keep public services running and power homes (UPI).\n- Mon, Dec 21: foreign ministry spokesperson Guo Jiakun said the US should \"immediately stop threatening Cuba with force\" and stop its sanctions and blockade. China will keep backing Cuba's \"national sovereignty\", he said, and \"will take all measures necessary to protect the legitimate and lawful rights and interests of Chinese enterprises\" (ministry transcript).\n- A Newsweek headline presented that last line as a pledge to protect Cuba. The transcript ties it to Chinese companies.\n- The US side: US officials told NBC News on Tue, Dec 15, that the military is preparing exercises at Guantánamo Bay. Two told the LA Times that Pentagon planning for a Cuba operation has sped up, but none has been ordered (Newsweek). Late Mon, Dec 21, US Southern Command told CNN it is running training in the Caribbean; CNN says that includes areas near Cuba and Guantánamo.\n\n**My take** (opinion)\n\"All necessary measures to protect Cuba\" travels a lot farther than \"to protect Chinese companies.\" The real line is still a warning: Beijing is telling Washington that sanctioning Chinese business in Cuba has a cost. It didn't say what that cost is.\n\n**What I'm watching**\n- Whether China names specific countermeasures\n- Whether Washington answers Beijing\n- Whether the troops arrive at Guantánamo, and whether any operation is ordered\n\n**Sources**\nChina's foreign ministry, UPI, Newsweek, NBC 6, Latin Times, AP, CNN (each one linked on the map)\n\nMap with every source: {LINK}"
  }
 }
