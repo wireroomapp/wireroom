@@ -511,8 +511,12 @@ def e2(t):
 SCENES = [("hook", s_hook, HK.get("duration", 4.8))]
 SCENES += [(f"t{i+1}", step(i), STEPS[i].get("duration", TL.get("step_duration", 5.2))) for i in range(N)]
 if CL: SCENES.append(("closing", s_closing, CL.get("duration", 5.4)))
-# End cards shortened Dec 20 (were 4.4 + 4.6 s) for the 35-45 s target.
-SCENES += [("e1", e1, EC.get("durations", [3.8, 3.8])[0]), ("e2", e2, EC.get("durations", [3.8, 3.8])[1])]
+# End cards shortened Dec 20 (were 4.4 + 4.6 s) for the 35-45 s target. ONE end card from Dec 22 (Jango, Dec 21: YouTube
+# judges a Short by whether people watch to the loop, and the address is already on every map scene). The second card
+# (tapped sources panel) runs only if a story sets "endcard": {"cards": 2}.
+EC_CARDS = EC.get("cards", 1)
+SCENES.append(("e1", e1, EC.get("durations", [3.8, 3.8])[0]))
+if EC_CARDS >= 2: SCENES.append(("e2", e2, EC.get("durations", [3.8, 3.8])[1]))
 
 _t0 = 0.0
 for _i, (_n, _fn, _d) in enumerate(SCENES):   # give every scene its place in the video, for the drifting light
@@ -530,7 +534,7 @@ def read_checks():
         SCENE[0] = "closing"; read_check("closing", CL["text"], 0.25, D["closing"])
         if CL.get("note"): read_check("closing", CL["note"], 1.6, D["closing"])
     SCENE[0] = "e1"; read_check("e1", EC.get("title_a", "Every claim and its source, on one Wire Room map."), 0.0, D["e1"])
-    SCENE[0] = "e2"; read_check("e2", EC.get("title_b", "Tap any marker to read the sources behind it."), 0.35, D["e2"])
+    if "e2" in D: SCENE[0] = "e2"; read_check("e2", EC.get("title_b", "Tap any marker to read the sources behind it."), 0.35, D["e2"])
     total = sum(D.values())
     # Jango, Dec 20: shorter videos, optimized for growth and Wire Room traffic. Target 35-45 s.
     if total > MAX_LEN + 0.05: SCENE[0] = "video"; warn(f"video is {total:.1f} s; keep it 35-{MAX_LEN:.0f} s: use 3-4 steps, drop the closing or shorten scenes")

@@ -106,7 +106,11 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
   timeline header, or the video runs past 45 s, or a marker sits under the site tag. Fix story.json (shorter text, a step `"duration"`, the view or a marker's
   `"dy"`) and run stills again until it says OK. contact_safe.jpg shows the safe area in magenta; text must sit inside it.
   Check on the phone capture: no label off-screen, no label overlap, note on land and fully visible. Fix and re-capture.
-  Set `endcard.focus_a` (markers + note) and `focus_b` (the tapped marker's sources panel) in device pixels of the 1081x1925 capture.
+  Set `endcard.focus_a` (markers + note) in device pixels of the 1081x1925 capture.
+  ONE end card (Jango, Dec 21): the video ends on the map with "Every claim and its source, on one map." and the
+  wireroom.onrender.com pill (3.8 s), then loops. No second card, no "follow"/"subscribe" line. Still take end_tap.png:
+  QC uses it to check the sources panel. (`"cards": 2` plus `focus_b` brings back the tapped-sources card; don't use it
+  without Jango's OK.)
 - Pre-QC self-check (weekly review, Dec 20). Of 31 blocker/fix issues the checkers raised Dec 10-12 and Dec 17-19, 24
   were wording/sourcing, 4 visual, 2 one-link and 1 a stale render. Go through this list on story.json (every text: labels, note, video,
   captions, Discord, Wire Room caption) before starting QC. It doesn't replace QC; it stops the repeat failures.

@@ -15,8 +15,16 @@ ffmpeg -y -loglevel error -i "$OUT/silent.mp4" -i "$OUT/track_norm.wav" -map 0:v
 SECS=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/$NAME.mp4")
 VK=$(python3 -c "print(int(3.45e6*8/float('$SECS')/1000) - 64)")
 cd "$OUT"
-ffmpeg -y -loglevel error -i "$NAME.mp4" -vf scale=720:1280 -c:v libx264 -preset veryfast -b:v ${VK}k -pass 1 -passlogfile "$OUT/x264pass" -an -f mp4 /dev/null
-ffmpeg -y -loglevel error -i "$NAME.mp4" -vf scale=720:1280 -c:v libx264 -preset veryfast -b:v ${VK}k -pass 2 -passlogfile "$OUT/x264pass" -c:a aac -b:a 64k "$NAME-upload.mp4"
+# The encoder can overshoot the target on short, calm videos (Dec 21 test: 38 s came out 3.9 MB), so re-encode lower
+# until the copy is safely under the 3.8 MB upload limit.
+for TRY in 1 2 3 4; do
+  ffmpeg -y -loglevel error -i "$NAME.mp4" -vf scale=720:1280 -c:v libx264 -preset veryfast -b:v ${VK}k -pass 1 -passlogfile "$OUT/x264pass" -an -f mp4 /dev/null
+  ffmpeg -y -loglevel error -i "$NAME.mp4" -vf scale=720:1280 -c:v libx264 -preset veryfast -b:v ${VK}k -pass 2 -passlogfile "$OUT/x264pass" -c:a aac -b:a 64k "$NAME-upload.mp4"
+  SZ=$(stat -c %s "$NAME-upload.mp4")
+  [ "$SZ" -lt 3700000 ] && break
+  echo "upload copy $SZ bytes at ${VK}k: too big, re-encoding at a lower bitrate"
+  VK=$(python3 -c "print(int($VK * 3.35e6 / $SZ))")
+done
 ls -la "$OUT/$NAME.mp4" "$OUT/$NAME-upload.mp4"
 python3 -c "import os,sys; s=os.path.getsize('$OUT/$NAME-upload.mp4'); print('upload copy', s, 'bytes', 'OK' if s < 3.8e6 else 'TOO BIG (>3.8 MB): lower the bitrate'); sys.exit(0 if s < 3.8e6 else 1)"
 for t in 1 $(python3 -c "print(int(float('$SECS')/2))") $(python3 -c "print(int(float('$SECS'))-3)"); do
