@@ -116,6 +116,10 @@ export function buildStyle() {
 
       // Borders
       { id: "borders-states", type: "line", source: "openmaptiles", "source-layer": "boundary", minzoom: 3, filter: ["all", ["==", ["get", "admin_level"], 4], ["!=", ["get", "maritime"], 1]], paint: { "line-color": "#2b5c5f", "line-dasharray": [2, 2], "line-width": 0.6 } },
+      // Night only, kept very faint on purpose (Jango: 10%, 20% at most): a silver edge on coasts, a neon glow along borders.
+      // The coast line stays thin: water shapes are cut at tile edges, so a wide glow would draw a grid on the sea.
+      { id: "wr-coast", type: "line", source: "openmaptiles", "source-layer": "water", layout: { visibility: "none" }, filter: ["==", ["get", "class"], "ocean"], paint: { "line-color": "#e4f1ff", "line-width": 1.3, "line-blur": 0.6, "line-opacity": ["interpolate", ["linear"], ["zoom"], 1, 0.16, 6, 0.3, 10, 0.12] } },
+      { id: "wr-border-glow", type: "line", source: "openmaptiles", "source-layer": "boundary", layout: { visibility: "none" }, filter: ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1], ["!=", ["get", "disputed"], 1]], paint: { "line-color": "#4fd8ff", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 4, 6, 9], "line-blur": ["interpolate", ["linear"], ["zoom"], 1, 3, 6, 7], "line-opacity": 0.24 } },
       { id: "borders-countries", type: "line", source: "openmaptiles", "source-layer": "boundary", filter: ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1], ["!=", ["get", "disputed"], 1]], paint: { "line-color": "#6aa39c", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 6, 1.4] } },
       { id: "borders-disputed", type: "line", source: "openmaptiles", "source-layer": "boundary", filter: ["all", ["==", ["get", "admin_level"], 2], ["==", ["get", "disputed"], 1]], paint: { "line-color": "#c9974b", "line-opacity": 0.7, "line-dasharray": [3, 2], "line-width": 1 } },
 
@@ -281,7 +285,7 @@ export function applyBase(map, baseId, globe = false) {
     map.setPaintProperty("nasa-night", "raster-opacity", ["interpolate", ["linear"], ["zoom"], 5, 0.42, 7.5, 0]);
   }
   map.setPaintProperty("nasa-night", "raster-saturation", night ? -1 : 0);
-  for (const id of ["wr-grid", "wr-cross"]) vis(id, night);
+  for (const id of ["wr-grid", "wr-cross", "wr-coast", "wr-border-glow"]) vis(id, night);
   // A thin lit edge of atmosphere around the Night globe.
   map.setSky(night && globe ? { "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 0.9, 4, 0.7, 6, 0] } : { "atmosphere-blend": 0 });
   vis("water", !base.imagery || fades);

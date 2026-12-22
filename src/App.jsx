@@ -2257,6 +2257,13 @@ const CSS = `
 @media(max-width:800px){.brand{font-size:23px}.panel-head h1{font-size:28px}}
 :root[data-look="night"] .topbar{background:linear-gradient(90deg,#0f2f5c,#0a1c3c 45%,#0c2348)}
 :root[data-look="night"] .brand,:root[data-look="night"] .panel-head h1{text-shadow:0 0 18px rgba(143,231,255,.55)}
+/* Night: a hint of silver along top edges and a faint neon halo. Keep it around 10%. */
+:root[data-look="night"] :is(.tool-btn,.tool-group,.live-box,.day-bar,.ml-controls button:not(.on),.maplibregl-ctrl-group,.hdr-btn,.toolbar input,.toolbar select,.mode){box-shadow:inset 0 1px 0 rgba(228,241,255,.16),0 0 12px rgba(79,216,255,.13)}
+:root[data-look="night"] .tool-group .tool-btn{box-shadow:none}
+:root[data-look="night"] .ml-controls button{border-color:var(--line-2)}
+:root[data-look="night"] .global-fab{box-shadow:0 0 16px rgba(120,226,255,.24)}
+:root[data-look="night"] .topbar{box-shadow:inset 0 -1px 0 rgba(200,232,255,.14)}
+:root[data-look="night"] .map-note{color:var(--text-2);text-shadow:0 0 4px #081633,0 0 4px #081633}
 :root[data-look="night"] .panel{background:linear-gradient(#10305c,#0a1c3c 260px)}
 `;
 
