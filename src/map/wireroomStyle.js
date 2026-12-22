@@ -263,7 +263,8 @@ export const ANNOTATION_LAYERS = ["wr-ann-marker", "wr-ann-pin-badge", "wr-ann-m
 export const isLightBase = (id) => id === "basic";
 const LAND = "#12353a";
 // Night: blue land with the real city lights (NASA) glowing on it, turned white so they read as lit windows.
-const NIGHT_LAND = ["interpolate", ["linear"], ["zoom"], 5, "#56bdee", 7.5, "#1d5478"];
+// Kept mid-blue so the map still looks right when the lights picture fails to load.
+const NIGHT_LAND = ["interpolate", ["linear"], ["zoom"], 5, "#3f95c0", 7.5, "#1d5478"];
 // Satellite and city lights are only sharp to about zoom 7. Past that they fade into the drawn
 // Night map, so a city or street view stays crisp instead of turning into a blurry picture.
 const FADE = [6.5, 8];
@@ -277,7 +278,7 @@ export function applyBase(map, baseId, globe = false) {
   for (const id of FADES) map.setPaintProperty(id, "raster-opacity", ["interpolate", ["linear"], ["zoom"], FADE[0], 1, FADE[1], 0]);
   if (night) {
     vis("nasa-night", true);
-    map.setPaintProperty("nasa-night", "raster-opacity", ["interpolate", ["linear"], ["zoom"], 5, 0.6, 7.5, 0]);
+    map.setPaintProperty("nasa-night", "raster-opacity", ["interpolate", ["linear"], ["zoom"], 5, 0.42, 7.5, 0]);
   }
   map.setPaintProperty("nasa-night", "raster-saturation", night ? -1 : 0);
   for (const id of ["wr-grid", "wr-cross"]) vis(id, night);
