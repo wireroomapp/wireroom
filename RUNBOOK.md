@@ -181,8 +181,8 @@ Only after posting is finished. At most 2 a week, one per run, and only on a rea
    page; don't guess from a title.
 3. If so, add to the step 8 report: the creator, their video or post (link), where to send it, and a message under 60 words,
    ready to copy. It names what they covered, says Wire Room mapped the same story with every source on it, offers it free
-   to use with credit, and asks for honest feedback. Link: `https://wireroom.onrender.com/p/<post id>?ref=creator`, plus
-   "press Show on the map" (the map isn't drawn until they do; drop this once the live site changes).
+   to use with credit, and asks for honest feedback. Link: `https://wireroom.onrender.com/p/<post id>?ref=creator`. The map is
+   already drawn when they open it (live since Dec 21), so no "press Show on the map" instruction is needed.
    - Say "mapped the same story", never "made from your video": it wasn't. Say it's an early, free tool.
    - If the status is `unknown`, tell Jango to check his old messages first, since he may have written them in November.
    - End with: "Reply 'sent' here once you send it."
@@ -216,7 +216,7 @@ Add these to log/weekly-<date>.md and to the short message:
 5. Launch readiness. A one-day launch (demo video, posts on every account, Jango's own network) only pays off once visitors
    have a reason to stay. Check each and report "done", "not done" or "can't tell", never from memory:
    - Google News searches are off on the live site (`main`, lib/feeds.mjs: any news.google.com query still running = not done)
-   - a shared /p/ link opens with the map already drawn
+   - a shared /p/ link opens with the map already drawn (built Dec 21, PR #23: open one to confirm it still works)
    - the YouTube channel has a clickable link to Wire Room
    - the backend no longer sleeps (paid Render plan; ask Jango)
    - a ~45 s demo exists of Jango turning a breaking story into a sourced map
