@@ -42,6 +42,61 @@ S = json.load(open(STORY_DIR / "story.json")); V = S["video"]
 P = {k: tuple(v) for k, v in S["places"].items()}
 def place(p): return P[p] if isinstance(p, str) else tuple(p)
 
+# ---------------------------------------------------------------- look (Jango, Dec 21)
+# "classic" = the original dark news map. "softclub" = Gen X Soft Club / Y2K future: silver land, deep blue water,
+# soft drifting light, fine grid. Only colors, background and display type change: layout, read time, safe area,
+# marker colors and every word stay the same, so the fact-check and readability rules apply as before.
+def _look():
+    forced = os.environ.get("WR_LOOK") or V.get("look")
+    if forced: return forced
+    try: rules = json.load(open(pathlib.Path(__file__).parent / "looks.json"))["looks"]
+    except (OSError, KeyError, ValueError): return "classic"
+    return next((l["name"] for l in rules if l["from"] <= S.get("date", "") <= l["to"]), "classic")
+LOOK = _look(); SOFT = LOOK == "softclub"
+NOW = [0.0]         # seconds into the whole video, for the drifting light
+LAND_LABEL, SEA_LABEL = (95, 114, 140), (84, 124, 170)
+PANEL = (8, 12, 20) # fill behind marker labels
+if SOFT:
+    BG = (13, 32, 64); WATER = (30, 72, 128); LAND = (150, 176, 204); BORDER = (236, 245, 252); ADM1 = (178, 200, 222)
+    URBAN = (172, 194, 218); ROAD = (200, 216, 232); WHITE = (246, 251, 255); MUTED = (184, 208, 232); BLUE = (140, 214, 255)
+    COLORS.update(white=WHITE, blue=(70, 190, 255)); LAND_LABEL, SEA_LABEL = (36, 62, 100), (168, 208, 242); PANEL = (10, 26, 54)
+_DISPLAY = str(pathlib.Path(__file__).parent / "fonts" / "Michroma-Regular.ttf")
+def FD(name, size):
+    """Display type: Michroma for the brand and titles in the softclub look, the usual Inter otherwise."""
+    if SOFT and os.path.exists(_DISPLAY): return ImageFont.truetype(_DISPLAY, round(size * 0.80))
+    return F(name, size)
+
+_DRIFT = 260
+def _soft_bg():
+    import numpy as np
+    w, h = (W + _DRIFT) // 4, H // 4; y, x = np.mgrid[0:h, 0:w].astype("float32"); y /= h; x /= w
+    top, mid, low = (np.array(c, "float32") for c in ((18, 44, 84), (30, 74, 126), (10, 26, 54)))
+    k = np.clip(y / 0.5, 0, 1)[..., None]; j = np.clip((y - 0.5) / 0.5, 0, 1)[..., None]
+    a = (top * (1 - k) + mid * k) * (1 - j) + low * j
+    for cx, cy, rx, ry, col, amt in ((0.80, 0.10, 0.42, 0.13, (190, 222, 246), 0.50), (0.18, 0.74, 0.55, 0.12, (96, 168, 226), 0.36),
+                                     (0.78, 0.90, 0.40, 0.13, (150, 200, 240), 0.38)):
+        g = np.exp(-(((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2))[..., None] * amt; a = a * (1 - g) + np.array(col, "float32") * g
+    img = Image.fromarray(a.clip(0, 255).astype("uint8")).resize((W + _DRIFT, H), Image.BICUBIC)
+    d = ImageDraw.Draw(img, "RGBA")
+    for gx in range(0, W + _DRIFT, 90): d.line((gx, 0, gx, H), fill=(210, 232, 250, 13))
+    for gy in range(0, H, 90): d.line((0, gy, W + _DRIFT, gy), fill=(210, 232, 250, 13))
+    for r_ in (210, 300, 306, 420): d.ellipse((980 - r_, 1660 - r_, 980 + r_, 1660 + r_), outline=(214, 234, 250, 46), width=3)
+    return img
+_bg = []
+def background():
+    """A fresh frame background. The softclub light drifts slowly across the whole video."""
+    if not SOFT: return Image.new("RGB", (W, H), BG)
+    if not _bg: _bg.append(_soft_bg())
+    x = round(_DRIFT * (0.5 - 0.5 * math.cos(math.pi * min(1.0, NOW[0] / 45))))
+    return _bg[0].crop((x, 0, x + W, H))
+_feather = []
+def feather():
+    if not _feather:
+        m = Image.new("L", (W, MAP_H), 255); d = ImageDraw.Draw(m)
+        for i in range(60): d.line((0, i, W, i), fill=int(255 * i / 60)); d.line((0, MAP_H - 1 - i, W, MAP_H - 1 - i), fill=int(255 * i / 60))
+        _feather.append(m)
+    return _feather[0]
+
 def merc(lat): return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
 
 _geo = {}
@@ -58,7 +113,7 @@ class Base:
         self.my0 = merc(lat1)
         self.w = int((lon1 - lon0) * self.scale)
         self.h = int((self.my0 - merc(lat0)) * self.scale * 180 / math.pi)
-        fn = OUT / f"base_{name}.png"
+        fn = OUT / (f"base_{name}.png" if not SOFT else f"base_{name}_{LOOK}.png")
         if fn.exists(): self.img = Image.open(fn).convert("RGB")
         else: self.img = self.build(cfg); self.img.save(fn)
 
@@ -161,9 +216,9 @@ def labels(panel, base_name, box, alpha=1.0):
     for name, lon, lat, size, kind in LABELS[base_name]:
         x, y = to_panel(base, lon, lat, box)
         if kind == "country":
-            f = F("Inter-SemiBold.otf", size); s = " ".join(name); col = (95, 114, 140, int(255 * alpha))
+            f = F("Inter-SemiBold.otf", size); s = " ".join(name); col = LAND_LABEL + (int(255 * alpha),)
         else:
-            f = F("Inter-Italic.otf", size); s = name; col = (84, 124, 170, int(255 * alpha))
+            f = F("Inter-Italic.otf", size); s = name; col = SEA_LABEL + (int(255 * alpha),)
         for i, ln in enumerate(s.split("\n")):
             tw = d.textlength(ln, font=f); ly = y + i * size * 1.2
             if _hits_site(x - tw / 2, ly, x + tw / 2, ly + size): continue   # base-map label under the site tag: skip it
@@ -180,7 +235,7 @@ _sw = ImageDraw.Draw(Image.new("RGB", (10, 10))).textlength(SITE, font=_sf)
 SITE_BOX = (SAFE_RIGHT_UPPER - _sw - 36, MAP_Y + MAP_H - 98, SAFE_RIGHT_UPPER, MAP_Y + MAP_H - 50)   # frame coords
 def site_tag(frame):
     d = ImageDraw.Draw(frame, "RGBA"); x0, y0, x1, y1 = SITE_BOX
-    d.rounded_rectangle(SITE_BOX, radius=24, fill=(8, 12, 20, 215), outline=BLUE + (255,), width=2)
+    d.rounded_rectangle(SITE_BOX, radius=24, fill=PANEL + (215,), outline=BLUE + (255,), width=2)
     d.text((x0 + 18, y0 + 8), SITE, font=_sf, fill=BLUE + (255,))
     return frame
 def _hits_site(x0, y0, x1, y1):   # panel coords -> overlaps the site tag?
@@ -209,7 +264,7 @@ def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", puls
         if check_top is not None and (by < check_top or by + bh > MAP_H - 24 or y < check_top or y > MAP_H - 30):
             where = "under the timeline header" if (by < check_top or y < check_top) else "cut by the map's bottom edge"
             warn(f"marker label \"{label.replace(chr(10), ' ')}\" is {where}: change the view or the marker's \"dy\"")
-        d.rounded_rectangle((bx, by, bx + tw + 32, by + bh), radius=12, fill=(8, 12, 20, int(225 * a)), outline=color + (int(255 * a),), width=3)
+        d.rounded_rectangle((bx, by, bx + tw + 32, by + bh), radius=12, fill=PANEL + (int(225 * a),), outline=color + (int(255 * a),), width=3)
         for i, l in enumerate(lines): d.text((bx + 16, by + 10 + i * 46), l, font=f, fill=WHITE + (int(255 * a),))
 
 def ring(panel, base, box, center, km, color, t, t_on, label=None, dur=0.8, label_at=270, width=5):
@@ -226,7 +281,7 @@ def ring(panel, base, box, center, km, color, t, t_on, label=None, dur=0.8, labe
         lat = lat0 + km / 110.6 * math.cos(b); lon = lon0 + km / (111.32 * math.cos(math.radians(lat0))) * math.sin(b)
         x, y = to_panel(base, lon, lat, box)
         f = F("Inter-ExtraBold.otf", 34); tw = d.textlength(label, font=f); la = fade(t, t_on + dur * 0.9, 0.3)
-        d.rounded_rectangle((x - tw / 2 - 14, y - 26, x + tw / 2 + 14, y + 26), radius=26, fill=(8, 12, 20, int(230 * la)), outline=color + (int(255 * la),), width=3)
+        d.rounded_rectangle((x - tw / 2 - 14, y - 26, x + tw / 2 + 14, y + 26), radius=26, fill=PANEL + (int(230 * la),), outline=color + (int(255 * la),), width=3)
         d.text((x - tw / 2, y - 21), label, font=f, fill=color + (int(255 * la),))
 
 def dashed(panel, base, box, p0, p1, t, t_on, dur=1.2, label=None, color=RED):
@@ -248,14 +303,15 @@ def brand(frame):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=WHITE, width=4)
     d.ellipse((cx - r * 0.45, cy - r, cx + r * 0.45, cy + r), outline=WHITE, width=3)
     d.line((cx - r, cy, cx + r, cy), fill=WHITE, width=3)
-    d.text((124, 170), "Wire Room", font=F("Inter-Bold.otf", 38), fill=WHITE)
+    d.text((124, 170), "Wire Room", font=FD("Inter-Bold.otf", 38), fill=WHITE)
     f = F("Inter-SemiBold.otf", 28); s = V["date"]; x1 = W - 150
-    d.rounded_rectangle((x1 - d.textlength(s, font=f) - 32, 168, x1, 214), radius=23, outline=BORDER, width=3)
+    d.rounded_rectangle((x1 - d.textlength(s, font=f) - 32, 168, x1, 214), radius=23, fill=PANEL if SOFT else None, outline=BORDER, width=3)
     d.text((x1 - d.textlength(s, font=f) - 16, 174), s, font=f, fill=MUTED)
 
 def compose(map_img, dim=0.0):
-    frame = Image.new("RGB", (W, H), BG)
-    if dim > 0: map_img = Image.blend(map_img, Image.new("RGB", map_img.size, BG), dim)
+    frame = background()
+    if dim > 0: map_img = Image.blend(map_img, Image.new("RGB", map_img.size, BG), dim * (0.6 if SOFT else 1))
+    if SOFT: frame.paste(map_img, (0, MAP_Y), feather()); return frame
     frame.paste(map_img, (0, MAP_Y))
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
     for i in range(60):
@@ -344,10 +400,10 @@ TL = V["timeline"]; STEPS = TL["steps"]; N = len(STEPS)
 def header(fr, i):
     title, sub = TL["title"], TL.get("sub", "")
     hdr = Image.new("RGBA", (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(hdr)
-    hd.rectangle((0, MAP_Y, W, MAP_Y + HEADER_H), fill=BG + (150,))
+    hd.rectangle((0, MAP_Y, W, MAP_Y + HEADER_H), fill=BG + (244 if SOFT else 150,))
     maxw = 2 * (SAFE_RIGHT_UPPER - W / 2)   # centered, so it stays inside the side margins
     for size in (54, 48, 42, 36):
-        hf = F("Inter-ExtraBold.otf", size)
+        hf = FD("Inter-ExtraBold.otf", size)
         if hd.textlength(title, font=hf) <= maxw: break
     else: warn(f"timeline title is too wide for the safe area: shorten \"{title}\"")
     hd.text(((W - hd.textlength(title, font=hf)) / 2, SAFE_TOP + 2), title, font=hf, fill=WHITE)
@@ -424,10 +480,10 @@ FULL = (540, 960, 1920)
 _mask = Image.new("L", (WW, WH), 0); ImageDraw.Draw(_mask).rounded_rectangle((0, 0, WW - 1, WH - 1), radius=34, fill=255)
 
 def end_frame(win_img, title, t, title_at=0.0):
-    fr = Image.new("RGB", (W, H), BG); brand(fr)
+    fr = background(); brand(fr)
     fr.paste(win_img, (WIN[0], WIN[1]), _mask)
     d = ImageDraw.Draw(fr, "RGBA")
-    d.rounded_rectangle((WIN[0] - 2, WIN[1] - 2, WIN[2] + 2, WIN[3] + 2), radius=36, outline=(70, 88, 112), width=3)
+    d.rounded_rectangle((WIN[0] - 2, WIN[1] - 2, WIN[2] + 2, WIN[3] + 2), radius=36, outline=(214, 230, 244) if SOFT else (70, 88, 112), width=5 if SOFT else 3)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
     a = fade(t, title_at, 0.35)
     for size in (52, 48, 44):   # two lines at most, centered inside the side margins
@@ -457,6 +513,11 @@ SCENES += [(f"t{i+1}", step(i), STEPS[i].get("duration", TL.get("step_duration",
 if CL: SCENES.append(("closing", s_closing, CL.get("duration", 5.4)))
 # End cards shortened Dec 20 (were 4.4 + 4.6 s) for the 35-45 s target.
 SCENES += [("e1", e1, EC.get("durations", [3.8, 3.8])[0]), ("e2", e2, EC.get("durations", [3.8, 3.8])[1])]
+
+_t0 = 0.0
+for _i, (_n, _fn, _d) in enumerate(SCENES):   # give every scene its place in the video, for the drifting light
+    def _wrap(t, fn=_fn, t0=_t0): NOW[0] = t0 + t; return fn(t)
+    SCENES[_i] = (_n, _wrap, _d); _t0 += _d
 
 def read_checks():
     D = {n: d for n, _, d in SCENES}
@@ -516,7 +577,7 @@ if __name__ == "__main__":
                 im = Image.open(OUT / f"still_{n}.jpg")
                 sheet.paste((safe_overlay(im) if over else im).resize((270, 480)), ((i % cols) * 280, (i // cols) * 490))
             sheet.save(OUT / fname, quality=85)
-        print("contact sheet:", OUT / "contact.jpg", "| with the platform-safe area drawn on:", OUT / "contact_safe.jpg")
+        print("look:", LOOK); print("contact sheet:", OUT / "contact.jpg", "| with the platform-safe area drawn on:", OUT / "contact_safe.jpg")
         if not only:
             # Every scene's text is laid out even if its still was taken before the text faded in.
             for name, fn, dur in SCENES: SCENE[0] = name; fn(dur - 0.01)
@@ -535,7 +596,7 @@ if __name__ == "__main__":
         with open(OUT / "list.txt", "w") as fl:
             for name, _, _ in SCENES: fl.write(f"file '{name}.mp4'\n")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(OUT / "list.txt"), "-c", "copy", str(OUT / "silent.mp4")], check=True)
-        print("wrote", OUT / "silent.mp4", "durations", ",".join(str(d) for _, _, d in SCENES))
+        print("wrote", OUT / "silent.mp4", "look", LOOK, "durations", ",".join(str(d) for _, _, d in SCENES))
         read_checks()
         for scene, msgs in WARN.items():
             for m_ in sorted(msgs): print(f"WARNING {scene}: {m_}")
