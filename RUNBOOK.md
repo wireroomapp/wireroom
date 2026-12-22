@@ -67,8 +67,8 @@ bash daily/setup.sh && bash daily/setup.sh serve
 - Weekly review, Dec 27: compare night-look videos with the classic ones (Dec 17-21) on % who stayed to watch, average watch
   time, and Wire Room visits outside the posting hour. Say plainly that length also changed on Dec 20 and topics differ, so
   the look can't be credited or blamed alone. Ask Jango: keep, adjust or go back?
-- Wire Room traffic (Dec 20): every map scene now shows a small "wireroom.onrender.com" tag at the bottom-right of the
-  map, because links can't be tapped in TikTok captions or Shorts descriptions and few viewers reach the end card.
+- Wire Room traffic (Dec 20): every map scene now shows a small "wireroom.onrender.com" tag at the bottom-left of the
+  map (bottom-right until Dec 21, when TikTok's avatar covered it), because links can't be tapped in TikTok captions or Shorts descriptions and few viewers reach the end card.
   Keep markers and labels clear of it (`stills` fails if one sits under it; base-map names there are skipped).
   captions.py now puts the link line right under the first line on TikTok, Instagram and YouTube. Never write "tap the
   link" or "click below" there (PLATFORMS.md "Where people can actually tap our link").

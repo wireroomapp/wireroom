@@ -18,7 +18,8 @@ W, H, FPS = 1080, 1920, 30
 # the top ~15%, the bottom ~35% and, from ~45% down, a button rail on the right. All text stays inside it:
 #   y SAFE_TOP..SAFE_BOTTOM; x SAFE_LEFT..SAFE_RIGHT_UPPER above RAIL_TOP, SAFE_LEFT..SAFE_RIGHT_LOWER below it.
 SAFE_TOP, SAFE_BOTTOM, SAFE_LEFT = 288, 1248, 65
-SAFE_RIGHT_UPPER, SAFE_RIGHT_LOWER, RAIL_TOP = 1015, 885, 864
+# RAIL_TOP was 864 (45%). Jango's TikTok screenshot (Dec 21, a tall phone) shows the avatar from about y 800, x 910.
+SAFE_RIGHT_UPPER, SAFE_RIGHT_LOWER, RAIL_TOP = 1015, 885, 790
 MAP_Y, MAP_H = 270, 620
 TEXT_X, TEXT_Y = 72, 902
 MAXW = SAFE_RIGHT_LOWER - TEXT_X - 8
@@ -87,8 +88,15 @@ def _soft_bg():
     for r_ in (210, 300, 306, 420): d.ellipse((980 - r_, 1660 - r_, 980 + r_, 1660 + r_), outline=(214, 234, 250, 46), width=3)
     return img
 def _night_bg():
-    """The lit skyline from the app's Night look (made by us, no photo), darker where the text sits."""
-    return Image.open(pathlib.Path(__file__).parent / "night_bg.jpg").convert("RGB").resize((W + _DRIFT, H), Image.BICUBIC)
+    """The lit skyline from the app's Night look (made by us, no photo). Below the map it fades to a calm dark gradient
+    with only a faint trace of the skyline: Jango (Dec 21) found the skyline behind the words too busy."""
+    import numpy as np
+    img = Image.open(pathlib.Path(__file__).parent / "night_bg.jpg").convert("RGB").resize((W + _DRIFT, H), Image.BICUBIC)
+    a = np.asarray(img).astype("float32"); top = MAP_Y + MAP_H - 40
+    y = np.arange(H, dtype="float32")[:, None, None]; f = np.clip((y - top) / (H - top), 0, 1)
+    k = np.clip((y - top) / 120.0, 0, 1) * 0.93
+    calm = np.array((10, 28, 62), "float32") * (1 - f) + np.array((5, 14, 34), "float32") * f
+    return Image.fromarray((a * (1 - k) + calm * k).clip(0, 255).astype("uint8"))
 _bg = []
 def background():
     """A fresh frame background. The softclub light drifts slowly across the whole video."""
@@ -235,11 +243,11 @@ MAX_LEN = 45.0      # longest allowed video, s (was 58 until Dec 20)
 HEADER_H = 162      # the timeline header covers the top of the map panel
 # Site address shown on every map scene (Jango, Dec 20: optimize for Wire Room traffic). Most viewers leave before
 # the end card, and links in TikTok captions and Shorts descriptions can't be tapped, so the address has to be ON the
-# video, early. Bottom-right of the map panel, above the button rail (RAIL_TOP), inside the safe area.
+# video, early. Bottom-LEFT of the map panel since Dec 21 (at bottom-right, TikTok's avatar covered it on a tall phone).
 SITE = "wireroom.onrender.com"
 _sf = F("Inter-Bold.otf", 30)
 _sw = ImageDraw.Draw(Image.new("RGB", (10, 10))).textlength(SITE, font=_sf)
-SITE_BOX = (SAFE_RIGHT_UPPER - _sw - 36, MAP_Y + MAP_H - 98, SAFE_RIGHT_UPPER, MAP_Y + MAP_H - 50)   # frame coords
+SITE_BOX = (SAFE_LEFT, MAP_Y + MAP_H - 98, SAFE_LEFT + _sw + 36, MAP_Y + MAP_H - 50)   # frame coords
 def site_tag(frame):
     d = ImageDraw.Draw(frame, "RGBA"); x0, y0, x1, y1 = SITE_BOX
     d.rounded_rectangle(SITE_BOX, radius=24, fill=PANEL + (215,), outline=BLUE + (255,), width=2)
@@ -254,7 +262,7 @@ def marker(panel, base, box, lon, lat, color, label, t_on, t, side="right", puls
     if a <= 0: return
     d = ImageDraw.Draw(panel, "RGBA"); x, y = to_panel(base, lon, lat, box)
     if (label or pulse) and _hits_site(x - 17, y - 17, x + 17, y + 17):
-        warn("a marker sits under the wireroom.onrender.com tag (bottom-right of the map): change the view")
+        warn("a marker sits under the wireroom.onrender.com tag (bottom-left of the map): change the view")
     if pulse:
         ph = ((t - t_on) % 1.4) / 1.4; r = 18 + 46 * ph
         d.ellipse((x - r, y - r, x + r, y + r), outline=color + (int(200 * (1 - ph) * a),), width=5)
