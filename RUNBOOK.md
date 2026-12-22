@@ -27,6 +27,11 @@ bash daily/setup.sh && bash daily/setup.sh serve
   it predates the Dec 11 read-time and safe-area checks, so copy its structure, not its text lengths).
 
 ## 1. Pick the story (15-25 min)
+0. Jango's pick (Dec 21): if `stories/<today>-*/PICKED.md` exists, Jango chose that story. Skip the news search and
+   scoring, but still check Wire Room Community so it isn't a duplicate. Read PICKED.md and do its re-checks. Update
+   story.json only by attributing anything new or deleting what changed. Then rebuild with step 2's commands (out/
+   isn't in git), run QC and post as usual. Every rule still applies: no post without a QC PASS. If the story no longer
+   holds up, do a normal pick and tell Jango why. Log "Jango's pick" in place of the scores.
 1. Read what's been posted recently so you don't repeat it:
    - `ls daily/log/` and read the last 7 logs.
    - Recent Wire Room posts: WebFetch
