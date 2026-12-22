@@ -44,7 +44,7 @@ with sync_playwright() as p:
                           args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "--enable-webgl"])
     ctx = b.new_context(viewport={"width": args.w, "height": args.h}, device_scale_factor=args.dsf, is_mobile=args.w < 700, has_touch=args.w < 700,
                         user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1" if args.w < 700 else None)
-    ctx.add_init_script("try{localStorage.setItem('wireroom-welcomed-v3','1');localStorage.setItem('wireroom-welcomed-v4','1');localStorage.setItem('wireroom-theme','dark');localStorage.setItem('wireroom-annotations-v2'," + json.dumps(json.dumps(ann)) + ");}catch(e){}")
+    ctx.add_init_script("try{localStorage.setItem('wireroom-welcomed-v3','1');localStorage.setItem('wireroom-welcomed-v4','1');localStorage.setItem('wireroom-theme','dark');localStorage.setItem('wireroom-map-view-v2',JSON.stringify({base:'night',globe:false,terrain:false}));localStorage.setItem('wireroom-annotations-v2'," + json.dumps(json.dumps(ann)) + ");}catch(e){}")
     page = ctx.new_page()
     logs = []
     page.on("console", lambda m: logs.append(f"{m.type}: {m.text}"))

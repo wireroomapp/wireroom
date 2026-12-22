@@ -54,11 +54,12 @@ bash daily/setup.sh && bash daily/setup.sh serve
   Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
   keeping the whole video <= 45 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
 - Look (Jango, Dec 21: "change the look of the videos to match that aesthetic. Lets try that for the week"): videos dated
-  Dec 22-28 use the "softclub" look (silver land, deep blue water, soft light, Michroma titles). `video/looks.json` picks it by
+  Dec 22-28 use the "night" look (blue map, lit night skyline behind the text, Encode Sans titles), which matches the app's
+  Night look (Jango, Dec 21, replacing the silver "softclub" look before it was used). `video/looks.json` picks it by
   the story's date, so do nothing; `stills` prints which look it used. From Dec 29 it goes back to "classic" unless Jango
   says to keep it (then extend the dates in looks.json). It changes colors, background and title type only. Never change
   words, marker meanings (red = harm) or sourcing for style, and don't use playful effects on stories where people were hurt.
-- Weekly review, Dec 27: compare softclub videos with the classic ones (Dec 17-21) on % who stayed to watch, average watch
+- Weekly review, Dec 27: compare night-look videos with the classic ones (Dec 17-21) on % who stayed to watch, average watch
   time, and Wire Room visits outside the posting hour. Say plainly that length also changed on Dec 20 and topics differ, so
   the look can't be credited or blamed alone. Ask Jango: keep, adjust or go back?
 - Wire Room traffic (Dec 20): every map scene now shows a small "wireroom.onrender.com" tag at the bottom-right of the

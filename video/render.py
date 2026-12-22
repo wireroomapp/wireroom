@@ -52,7 +52,7 @@ def _look():
     try: rules = json.load(open(pathlib.Path(__file__).parent / "looks.json"))["looks"]
     except (OSError, KeyError, ValueError): return "classic"
     return next((l["name"] for l in rules if l["from"] <= S.get("date", "") <= l["to"]), "classic")
-LOOK = _look(); SOFT = LOOK == "softclub"
+LOOK = _look(); SOFT = LOOK in ("softclub", "night"); NIGHT = LOOK == "night"
 NOW = [0.0]         # seconds into the whole video, for the drifting light
 LAND_LABEL, SEA_LABEL = (95, 114, 140), (84, 124, 170)
 PANEL = (8, 12, 20) # fill behind marker labels
@@ -60,10 +60,14 @@ if SOFT:
     BG = (13, 32, 64); WATER = (30, 72, 128); LAND = (150, 176, 204); BORDER = (236, 245, 252); ADM1 = (178, 200, 222)
     URBAN = (172, 194, 218); ROAD = (200, 216, 232); WHITE = (246, 251, 255); MUTED = (184, 208, 232); BLUE = (140, 214, 255)
     COLORS.update(white=WHITE, blue=(70, 190, 255)); LAND_LABEL, SEA_LABEL = (36, 62, 100), (168, 208, 242); PANEL = (10, 26, 54)
-_DISPLAY = str(pathlib.Path(__file__).parent / "fonts" / "Michroma-Regular.ttf")
+if NIGHT:   # matches the app's Night look: blue city at night, icy cyan lines
+    BG = (8, 22, 51); WATER = (10, 33, 69); LAND = (42, 100, 136); BORDER = (165, 236, 251); ADM1 = (75, 147, 184)
+    URBAN = (120, 200, 228); ROAD = (92, 170, 204); WHITE = (244, 251, 255); MUTED = (182, 212, 234); BLUE = (143, 231, 255)
+    COLORS.update(white=WHITE, blue=(90, 200, 255)); LAND_LABEL, SEA_LABEL = (214, 241, 251), (127, 180, 224); PANEL = (7, 20, 46)
+_DISPLAY = str(pathlib.Path(__file__).parent / "fonts" / ("EncodeSansExpanded-Medium.ttf" if NIGHT else "Michroma-Regular.ttf"))
 def FD(name, size):
     """Display type: Michroma for the brand and titles in the softclub look, the usual Inter otherwise."""
-    if SOFT and os.path.exists(_DISPLAY): return ImageFont.truetype(_DISPLAY, round(size * 0.80))
+    if SOFT and os.path.exists(_DISPLAY): return ImageFont.truetype(_DISPLAY, round(size * (0.86 if NIGHT else 0.80)))
     return F(name, size)
 
 _DRIFT = 260
@@ -82,11 +86,14 @@ def _soft_bg():
     for gy in range(0, H, 90): d.line((0, gy, W + _DRIFT, gy), fill=(210, 232, 250, 13))
     for r_ in (210, 300, 306, 420): d.ellipse((980 - r_, 1660 - r_, 980 + r_, 1660 + r_), outline=(214, 234, 250, 46), width=3)
     return img
+def _night_bg():
+    """The lit skyline from the app's Night look (made by us, no photo), darker where the text sits."""
+    return Image.open(pathlib.Path(__file__).parent / "night_bg.jpg").convert("RGB").resize((W + _DRIFT, H), Image.BICUBIC)
 _bg = []
 def background():
     """A fresh frame background. The softclub light drifts slowly across the whole video."""
     if not SOFT: return Image.new("RGB", (W, H), BG)
-    if not _bg: _bg.append(_soft_bg())
+    if not _bg: _bg.append(_night_bg() if NIGHT else _soft_bg())
     x = round(_DRIFT * (0.5 - 0.5 * math.cos(math.pi * min(1.0, NOW[0] / 45))))
     return _bg[0].crop((x, 0, x + W, H))
 _feather = []
