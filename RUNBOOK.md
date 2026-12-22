@@ -89,6 +89,17 @@ bash daily/setup.sh && bash daily/setup.sh serve
     be our own work for that story: its own research, sources, map, text and soundtrack. Never use another creator's
     footage, clips or audio, never re-upload an old video, and never fill a previous day's wording in as a template.
   - Accuracy and qualifiers still come before all of this.
+- Who has to see it (Jango, Dec 21: apply the launch-post lessons). Before writing captions, name one specific audience in
+  the log ("Filipino workers' families and Gulf news watchers", not "everyone"). Then write for who is on each app:
+  - TikTok, Instagram, YouTube: people new to the story. Plain words, the person or the loss first (hook rules above).
+  - X, Bluesky, Discord: OSINT and conflict watchers. Lead with what is confirmed, what is only claimed, and who says so,
+    then what the map lets them check. Same facts and same qualifiers everywhere; only the angle changes.
+  - Show the tool, not an ad: when it fits, say what the map does ("each marker opens its sources"). Only features the
+    live app has. No hype, no invented users or numbers.
+  - Views don't count as success by themselves. Reach that brings no visits is worth little (Dec 17-19: about 4,900
+    YouTube and TikTok views, 4 visits at most).
+  - Never buy views, engagement or creator posts, never ask anyone to post copy-paste text, and never post as if Wire
+    Room were a neutral third party. X requires a label on paid posts and on posts by people with a stake in the brand.
 - Captions (`captions`), Discord take (`discord`), Wire Room post title/caption (`post`). Use `{LINK}` where the platform link goes. Hashtags: see PLATFORMS.md (limits are enforced by captions.py).
 - Build and look:
 ```
@@ -162,6 +173,22 @@ Send ONE short message (SendUserMessage) with: the story and why it was picked, 
 (Wire Room /p/ link, Discord thread, TikTok, Instagram, YouTube, X, Bluesky), the soundtrack theme, and anything held or skipped.
 Attach the full video with SendUserFile.
 
+## 8b. One creator message for Jango to send (Jango, Dec 21; optional, never delays posting)
+Only after posting is finished. At most 2 a week, one per run, and only on a real match. No match = say nothing.
+1. Read `outreach/CREATORS.md` and the last 7 logs. Skip `sent`, `replied`, `no thanks`, `don't contact`, and anyone
+   `suggested` in the last 30 days.
+2. With at most 3 web calls, check whether one of them published something on TODAY'S story in the last 3 days. Open the
+   page; don't guess from a title.
+3. If so, add to the step 8 report: the creator, their video or post (link), where to send it, and a message under 60 words,
+   ready to copy. It names what they covered, says Wire Room mapped the same story with every source on it, offers it free
+   to use with credit, and asks for honest feedback. Link: `https://wireroom.onrender.com/p/<post id>?ref=creator`, plus
+   "press Show on the map" (the map isn't drawn until they do; drop this once the live site changes).
+   - Say "mapped the same story", never "made from your video": it wasn't. Say it's an early, free tool.
+   - If the status is `unknown`, tell Jango to check his old messages first, since he may have written them in November.
+   - End with: "Reply 'sent' here once you send it."
+4. Set the status to `suggested <date>`. If Jango replies "sent", set `sent <date>`, commit and push.
+NEVER send it, and never follow, like or comment. Jango sends it.
+
 ## 9. Log (always, even on failure)
 Write `daily/log/<YYYY-MM-DD>.md` (first line under the title: `Run: started HH:MM UTC, finished HH:MM UTC, N min`, with the
 start time from step 0's line; then candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
@@ -175,6 +202,28 @@ write + cache read + output), each of those four numbers, the number of requests
 whether the posting helper finished the job, and whether the total appears to include the helper and fact-check agents.
 Baseline: Dec 19 was about 27 million tokens with posting done in the main run (counted from that session's own log, so
 the method may differ). If the skill isn't available or gives no numbers, write "not available"; never estimate.
+
+## Weekly review: extra checks (Jango, Dec 21; the weekly reviewer does these too)
+Add these to log/weekly-<date>.md and to the short message:
+1. Lead with people, not views: visits outside the posting hour, new Community accounts, and Community posts by anyone
+   other than @jangofett. Views come after. GoatCounter doesn't show whether the same person came back, so don't claim
+   returning users. Working target (a rough goal, not an industry figure): 25 people using Wire Room every week.
+2. Views to visits: for each post, visits outside the posting hour per 1,000 views, by platform. Name the platform that
+   brings people, even if its views are small. Say when the numbers are too small to compare.
+3. Audience: did the audience named in each daily log match who watched (TikTok countries and searches, YouTube traffic)?
+4. Creator messages: how many suggested, sent, replied, and visits tagged `creator`. If 2 or more are waiting to be sent, say
+   so once. Fix statuses in outreach/CREATORS.md only from what Jango said. Propose new creators; don't contact them.
+5. Launch readiness. A one-day launch (demo video, posts on every account, Jango's own network) only pays off once visitors
+   have a reason to stay. Check each and report "done", "not done" or "can't tell", never from memory:
+   - Google News searches are off on the live site (`main`, lib/feeds.mjs: any news.google.com query still running = not done)
+   - a shared /p/ link opens with the map already drawn
+   - the YouTube channel has a clickable link to Wire Room
+   - the backend no longer sleeps (paid Render plan; ask Jango)
+   - a ~45 s demo exists of Jango turning a breaking story into a sourced map
+   - at least 3 creators have been messaged
+   Recommend a launch date only when all are done, and avoid a day dominated by one huge story. Jango decides.
+6. Best candidate: name the week's one post whose map best shows what the tool does, for the demo and the pitch deck.
+Don't recommend paid views or a launch agency unless Jango asks: the money isn't there and views aren't users.
 
 ## If something fails
 - QC fails three times (see step 3), or a fact can't be pinned down: post nothing. Send Jango the QC report, the video and the captions, and ask him.
@@ -190,6 +239,6 @@ the method may differ). If the skill isn't available or gives no numbers, write 
 
 ## Standing rules (Jango)
 - Every claim must match the cited article's text. No speculation presented as fact; opinion only in Discord's "My take", labeled.
-- One link per platform: `https://wireroom.onrender.com/p/<post id>?ref=<platform>` (tiktok, instagram, youtube, x, bluesky, discord). Never share `?drawing=` links.
+- One link per platform: `https://wireroom.onrender.com/p/<post id>?ref=<platform>` (tiktok, instagram, youtube, x, bluesky, discord; `creator` only in a step 8b message Jango sends). Never share `?drawing=` links.
 - Never merge to `main` or touch Render. Only push to the `daily-kit` and `drawings` branches.
 - Allowed public actions in this task: the QC-passed daily post on Wire Room, Discord #daily-takes, TikTok, Instagram, YouTube, X and Bluesky. Nothing else (no DMs, follows, replies to others, likes, profile or account changes).
