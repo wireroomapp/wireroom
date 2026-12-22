@@ -223,10 +223,15 @@ export default function WireRoomV2() {
   const [theme, setTheme] = useState(() => (typeof document !== "undefined" && document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"));
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
-    try { localStorage.setItem("wireroom-theme", theme); } catch { /* private mode: still switches, just not remembered */ }
+    try { localStorage.setItem("wireroom-theme-v2", theme); } catch { /* private mode: still switches, just not remembered */ }
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "light" ? "#ffffff" : "#0e1116");
+    if (meta) meta.setAttribute("content", theme === "light" ? "#e4eaed" : "#050f16");
   }, [theme]);
+  // The map look drives the page theme: "Basic" is the light one, everything else is dark.
+  const onBaseChange = useCallback((base) => {
+    document.documentElement.setAttribute("data-look", base);
+    setTheme(base === "basic" ? "light" : "dark");
+  }, []);
   // The drawing tools fold away behind one Draw button. Open on wide screens, folded on phones, then remembered.
   const [toolsOpen, setToolsOpen] = useState(() => {
     try { const v = localStorage.getItem("wireroom-tools-open"); if (v === "1" || v === "0") return v === "1"; } catch { /* ignore */ }
@@ -1175,7 +1180,7 @@ export default function WireRoomV2() {
           <details className="welcome-more">
             <summary>More: what's new and current limits</summary>
             <ul>
-              <li>Use the date bar to see the map on any past day.{ML && <> Switch to <b>Satellite</b>, <b>Relief</b>, <b>Night</b>, <b>Globe</b> or <b>3D</b>.</>}</li>
+              <li>Use the date bar to see the map on any past day.{ML && <> Switch between <b>Satellite</b>, <b>Night</b>, <b>Basic</b> (light), <b>City lights</b> and <b>Relief</b>, as a <b>Globe</b> or flat, or in <b>3D</b>.</>}</li>
               <li>Sign in with Google to post maps and analysis, follow analysts and send messages. Reading needs no account. User posts are labelled <b>Analyst</b>, not verified by Wire Room.</li>
               <li>Draw circles with an exact radius in miles or km, and freeform areas.</li>
               <li>An AI review hides off-topic news (sports, celebrity). Official statements are never hidden.</li>
@@ -1205,11 +1210,11 @@ export default function WireRoomV2() {
           <svg className="hdr-sources-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z M15 4v4h4 M8 12h8 M8 16h8" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
           <span className="hdr-sources-text">Sources</span>
         </button>
-        <button className="hdr-btn hdr-icon" onClick={() => setTheme(theme === "light" ? "dark" : "light")} aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"} title={theme === "light" ? "Dark theme" : "Light theme"}>
+{!ML && (<button className="hdr-btn hdr-icon" onClick={() => setTheme(theme === "light" ? "dark" : "light")} aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"} title={theme === "light" ? "Dark theme" : "Light theme"}>
           {theme === "light"
             ? <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
             : <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="currentColor" strokeWidth="2" /></svg>}
-        </button>
+        </button>)}
         <button className="hdr-btn hdr-icon" onClick={() => setShowWelcome(true)} aria-label="About Wire Room">?</button>
         {FEEDBACK_URL && <a className="hdr-btn hdr-primary" href={FEEDBACK_URL} target="_blank" rel="noreferrer">Feedback</a>}
       </div>
@@ -1258,7 +1263,7 @@ export default function WireRoomV2() {
             onPinPlace={mlPinPlace}
             controlRef={mlRef}
             focus={mapFocus}
-            theme={theme}
+            onBaseChange={onBaseChange}
           />
         ) : (
         <svg
@@ -1821,7 +1826,7 @@ export default function WireRoomV2() {
                   </div>
                 )}
                 {showList && (
-                  <div onPointerDown={e => e.stopPropagation()} style={{ ...box, maxHeight: "42vh", overflowY: "auto" }}>
+                  <div onPointerDown={e => e.stopPropagation()} style={{ ...box, background: "var(--surface)", boxShadow: "var(--shadow)", maxHeight: "42vh", overflowY: "auto" }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontWeight: 800 }}>
                       <span>Sources ({selPins.length}){sel.label ? ` · ${sel.label.length > 40 ? sel.label.slice(0, 38) + "…" : sel.label}` : ""}</span>
                       <button type="button" aria-label="Close" onClick={() => { setSelectedAnnotationId(null); setSourceForm(null); }} style={toolButtonStyle(false)}>&times;</button>
@@ -1844,7 +1849,7 @@ export default function WireRoomV2() {
                             ))}
                           </div>
                         )}
-                        {((p.tr && p.tr.headline) ? p.tr.summary : p.summary) && <div style={{ color: "var(--text-2)", fontSize: 11, overflow: "hidden", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical" }}>{(p.tr && p.tr.headline) ? p.tr.summary : p.summary}</div>}
+                        {((p.tr && p.tr.headline) ? p.tr.summary : p.summary) && ((p.tr && p.tr.headline) ? p.tr.summary : p.summary).trim() !== ((p.tr && p.tr.headline) || p.headline || "").trim() && <div style={{ color: "var(--text-2)", fontSize: 11, overflow: "hidden", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical" }}>{(p.tr && p.tr.headline) ? p.tr.summary : p.summary}</div>}
                         <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
                           {p.url && p.url !== "#" && <a href={p.url} target="_blank" rel="noreferrer" style={{ color: "var(--accent)", fontSize: 10, textDecoration: "none" }}>Open original</a>}
                           {!sharedMap && <button type="button" onClick={() => unpinReport(sel.id, p.id)} style={{ ...toolButtonStyle(false), fontSize: 10, padding: "3px 7px" }}>Unpin</button>}
@@ -2231,6 +2236,25 @@ const CSS = `
 .toolbar{height:auto;min-height:56px;padding:8px 10px;gap:6px}
 .tool-group .tool-btn{height:40px}
 }
+
+/* ---- Night-drive redesign (Dec 2026): thin wide type, square corners, hairlines ---- */
+.brand{font:200 27px var(--display);letter-spacing:-.02em;text-transform:lowercase}
+.brand svg{display:none}
+.panel-head h1,.welcome-card h2{font:200 32px/1.1 var(--display);letter-spacing:-.02em;text-transform:lowercase}
+.eyebrow,.card-meta,.tag,.map-note,.source-status{font-family:var(--condensed)}
+.card-meta{font-size:13px}.tag{font-size:13px}
+.app button:not(.swatch),.app a.hdr-btn,.app input:not([type=radio]):not([type=checkbox]),.app select,.app textarea,.app .card,.app .tag,.app .status-tag,.app .mode,.app .panel-mode,.app .pagination,.app .tool-group,.app .tool-colors,.app .live-box,.app .track-card,.app .day-bar,.app .welcome-card,.app .link-toast,.app .ai-tag,.app .fab-badge{border-radius:0 !important}
+.card{background:transparent;border:0;border-top:1px solid var(--line);padding:15px 2px}
+.card h3{font-weight:500;font-size:16.5px;line-height:1.32}
+.tag.official{background:var(--strong);color:var(--on-strong)}
+.tag.independent{background:transparent;box-shadow:inset 0 0 0 1px var(--news)}
+.mode,.panel-mode{padding:0;background:transparent;border:1px solid var(--line-2)}
+.mode button.active,.panel-mode button.active,.app .ml-controls button.on{background:var(--strong);color:var(--on-strong);border-color:var(--strong);box-shadow:none}
+.mode button,.panel-mode button{color:var(--text)}
+.hdr-btn,.toolbar input,.toolbar select,.tool-btn,.tool-group,.app .live-box,.app .day-bar,.global-fab{border-color:var(--line-2)}
+.hdr-primary,.hdr-primary:hover{background:transparent;color:var(--text);border-color:var(--strong)}
+.global-fab{background:var(--strong);color:var(--on-strong);border-color:var(--strong)}
+@media(max-width:800px){.brand{font-size:23px}.panel-head h1{font-size:28px}}
 `;
 
 

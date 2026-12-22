@@ -14,10 +14,11 @@ export const DEM_CREDIT = 'Elevation: <a href="https://github.com/tilezen/joerd/
 
 // Base looks the user can pick. "imagery" = which NASA raster layer is shown under the map lines.
 export const BASES = [
-  { id: "map", label: "Map", imagery: null },
-  { id: "satellite", label: "Satellite", imagery: "nasa-bluemarble" },
+  { id: "satellite", label: "Satellite", imagery: "nasa-bluemarble" }, // the default (first in the list)
+  { id: "night", label: "Night", imagery: null }, // the drawn dark map, light trails behind it
+  { id: "basic", label: "Basic", imagery: null }, // the drawn light map
+  { id: "city", label: "City lights", imagery: "nasa-night" },
   { id: "relief", label: "Relief", imagery: "nasa-relief" },
-  { id: "night", label: "Night", imagery: "nasa-night" },
 ];
 const IMAGERY_LAYERS = ["nasa-bluemarble", "nasa-relief", "nasa-night"];
 
@@ -87,35 +88,35 @@ export function buildStyle() {
     },
     layers: [
       // Land is the background; water is drawn on top of it.
-      { id: "background", type: "background", paint: { "background-color": "#142230" } },
+      { id: "background", type: "background", paint: { "background-color": "#12353a" } },
 
       // NASA imagery (only one visible at a time; hidden layers don't download anything)
       { id: "nasa-bluemarble", type: "raster", source: "nasa-bluemarble", layout: { visibility: "none" }, paint: { "raster-brightness-max": 0.8, "raster-saturation": -0.15 } },
       { id: "nasa-relief", type: "raster", source: "nasa-relief", layout: { visibility: "none" }, paint: { "raster-brightness-max": 0.55, "raster-contrast": 0.1 } },
       { id: "nasa-night", type: "raster", source: "nasa-night", layout: { visibility: "none" }, paint: {} },
 
-      { id: "water", type: "fill", source: "openmaptiles", "source-layer": "water", filter: ["!=", ["get", "brunnel"], "tunnel"], paint: { "fill-color": "#0b1725" } },
+      { id: "water", type: "fill", source: "openmaptiles", "source-layer": "water", filter: ["!=", ["get", "brunnel"], "tunnel"], paint: { "fill-color": "#06151d" } },
 
       // Terrain shading from elevation data (on the plain map, so mountains show everywhere)
-      { id: "hillshade", type: "hillshade", source: "dem", paint: { "hillshade-shadow-color": "#040910", "hillshade-highlight-color": "#3a5068", "hillshade-accent-color": "#0c1724", "hillshade-exaggeration": 0.45 } },
+      { id: "hillshade", type: "hillshade", source: "dem", paint: { "hillshade-shadow-color": "#020a0e", "hillshade-highlight-color": "#3f7a78", "hillshade-accent-color": "#0a2226", "hillshade-exaggeration": 0.45 } },
 
-      { id: "rivers", type: "line", source: "openmaptiles", "source-layer": "waterway", minzoom: 6, filter: ["==", ["get", "class"], "river"], paint: { "line-color": "#16314a", "line-width": ["interpolate", ["linear"], ["zoom"], 6, 0.5, 12, 2] } },
+      { id: "rivers", type: "line", source: "openmaptiles", "source-layer": "waterway", minzoom: 6, filter: ["==", ["get", "class"], "river"], paint: { "line-color": "#1d4a52", "line-width": ["interpolate", ["linear"], ["zoom"], 6, 0.5, 12, 2] } },
 
       // Roads appear as you zoom in
-      { id: "roads-major", type: "line", source: "openmaptiles", "source-layer": "transportation", minzoom: 5, filter: ["match", ["get", "class"], ["motorway", "trunk", "primary"], true, false], paint: { "line-color": "#2f4560", "line-opacity": 0.8, "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.4, 10, 1.6, 14, 4] } },
-      { id: "roads-mid", type: "line", source: "openmaptiles", "source-layer": "transportation", minzoom: 8, filter: ["match", ["get", "class"], ["secondary", "tertiary"], true, false], paint: { "line-color": "#27394d", "line-opacity": 0.8, "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.3, 14, 2.5] } },
-      { id: "roads-minor", type: "line", source: "openmaptiles", "source-layer": "transportation", minzoom: 11, filter: ["match", ["get", "class"], ["minor", "service"], true, false], paint: { "line-color": "#223246", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 0.3, 15, 1.5] } },
+      { id: "roads-major", type: "line", source: "openmaptiles", "source-layer": "transportation", minzoom: 5, filter: ["match", ["get", "class"], ["motorway", "trunk", "primary"], true, false], paint: { "line-color": "#2f6266", "line-opacity": 0.8, "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.4, 10, 1.6, 14, 4] } },
+      { id: "roads-mid", type: "line", source: "openmaptiles", "source-layer": "transportation", minzoom: 8, filter: ["match", ["get", "class"], ["secondary", "tertiary"], true, false], paint: { "line-color": "#275256", "line-opacity": 0.8, "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.3, 14, 2.5] } },
+      { id: "roads-minor", type: "line", source: "openmaptiles", "source-layer": "transportation", minzoom: 11, filter: ["match", ["get", "class"], ["minor", "service"], true, false], paint: { "line-color": "#1f4448", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 0.3, 15, 1.5] } },
 
       // Borders
-      { id: "borders-states", type: "line", source: "openmaptiles", "source-layer": "boundary", minzoom: 3, filter: ["all", ["==", ["get", "admin_level"], 4], ["!=", ["get", "maritime"], 1]], paint: { "line-color": "#2a3c50", "line-dasharray": [2, 2], "line-width": 0.6 } },
-      { id: "borders-countries", type: "line", source: "openmaptiles", "source-layer": "boundary", filter: ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1], ["!=", ["get", "disputed"], 1]], paint: { "line-color": "#4d6683", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 6, 1.4] } },
+      { id: "borders-states", type: "line", source: "openmaptiles", "source-layer": "boundary", minzoom: 3, filter: ["all", ["==", ["get", "admin_level"], 4], ["!=", ["get", "maritime"], 1]], paint: { "line-color": "#2b5c5f", "line-dasharray": [2, 2], "line-width": 0.6 } },
+      { id: "borders-countries", type: "line", source: "openmaptiles", "source-layer": "boundary", filter: ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1], ["!=", ["get", "disputed"], 1]], paint: { "line-color": "#6aa39c", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 6, 1.4] } },
       { id: "borders-disputed", type: "line", source: "openmaptiles", "source-layer": "boundary", filter: ["all", ["==", ["get", "admin_level"], 2], ["==", ["get", "disputed"], 1]], paint: { "line-color": "#c9974b", "line-opacity": 0.7, "line-dasharray": [3, 2], "line-width": 1 } },
 
       // Labels
-      { id: "label-seas", type: "symbol", source: "openmaptiles", "source-layer": "water_name", minzoom: 2, layout: { "text-field": NAME, "text-font": FONT_ITALIC, "text-size": 10, "text-letter-spacing": 0.15, "text-max-width": 6 }, paint: { "text-color": "#46617d", "text-halo-color": "#071019", "text-halo-width": 1 } },
-      { id: "label-cities", type: "symbol", source: "openmaptiles", "source-layer": "place", minzoom: 4, filter: ["match", ["get", "class"], ["city"], true, false], layout: { "text-field": NAME, "text-font": FONT, "text-size": ["interpolate", ["linear"], ["zoom"], 4, 9, 10, 13] }, paint: { "text-color": "#9aa8b9", "text-halo-color": "#071019", "text-halo-width": 1.2 } },
-      { id: "label-towns", type: "symbol", source: "openmaptiles", "source-layer": "place", minzoom: 8, filter: ["match", ["get", "class"], ["town"], true, false], layout: { "text-field": NAME, "text-font": FONT, "text-size": 10 }, paint: { "text-color": "#7d8b9c", "text-halo-color": "#071019", "text-halo-width": 1 } },
-      { id: "label-countries", type: "symbol", source: "openmaptiles", "source-layer": "place", maxzoom: 7, filter: ["==", ["get", "class"], "country"], layout: { "text-field": ["upcase", NAME], "text-font": FONT_BOLD, "text-size": ["interpolate", ["linear"], ["zoom"], 1, 8, 6, 12], "text-letter-spacing": 0.12, "text-max-width": 7 }, paint: { "text-color": "#56697f", "text-halo-color": "#071019", "text-halo-width": 1 } },
+      { id: "label-seas", type: "symbol", source: "openmaptiles", "source-layer": "water_name", minzoom: 2, layout: { "text-field": NAME, "text-font": FONT_ITALIC, "text-size": 10, "text-letter-spacing": 0.15, "text-max-width": 6 }, paint: { "text-color": "#6d9aa0", "text-halo-color": "#071019", "text-halo-width": 1 } },
+      { id: "label-cities", type: "symbol", source: "openmaptiles", "source-layer": "place", minzoom: 4, filter: ["match", ["get", "class"], ["city"], true, false], layout: { "text-field": NAME, "text-font": FONT, "text-size": ["interpolate", ["linear"], ["zoom"], 4, 9, 10, 13] }, paint: { "text-color": "#b4cfcf", "text-halo-color": "#071019", "text-halo-width": 1.2 } },
+      { id: "label-towns", type: "symbol", source: "openmaptiles", "source-layer": "place", minzoom: 8, filter: ["match", ["get", "class"], ["town"], true, false], layout: { "text-field": NAME, "text-font": FONT, "text-size": 10 }, paint: { "text-color": "#8fadae", "text-halo-color": "#071019", "text-halo-width": 1 } },
+      { id: "label-countries", type: "symbol", source: "openmaptiles", "source-layer": "place", maxzoom: 7, filter: ["==", ["get", "class"], "country"], layout: { "text-field": ["upcase", NAME], "text-font": FONT_BOLD, "text-size": ["interpolate", ["linear"], ["zoom"], 1, 8, 6, 12], "text-letter-spacing": 0.12, "text-max-width": 7 }, paint: { "text-color": "#93b5b3", "text-halo-color": "#071019", "text-halo-width": 1 } },
 
       // ---- Wire Room layers ----
       { id: "wr-zones-fill", type: "fill", source: "wr-zones", filter: ["==", ["get", "count"], 0], paint: { "fill-color": "#c9974b", "fill-opacity": 0.07 } },
@@ -176,15 +177,17 @@ export function buildStyle() {
         } },
       { id: "wr-selected", type: "circle", source: "wr-selected", paint: { "circle-radius": 13, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": "#ffffff", "circle-stroke-width": 1.8 } },
 
+      // Crosshair around the country whose brief is open
+      { id: "wr-reticle", type: "symbol", source: "wr-countries", filter: ["==", ["get", "active"], true], layout: { "icon-image": "wr-reticle", "icon-allow-overlap": true, "icon-ignore-placement": true } },
       // Country dots (open the country brief)
-      { id: "wr-country-halo", type: "circle", source: "wr-countries", filter: ["==", ["get", "has"], true], paint: { "circle-radius": 9, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": "#7eb2ff", "circle-stroke-width": 1, "circle-stroke-opacity": 0.5 } },
+      { id: "wr-country-halo", type: "circle", source: "wr-countries", filter: ["==", ["get", "has"], true], paint: { "circle-radius": 9, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": "#c9f7ec", "circle-stroke-width": 1, "circle-stroke-opacity": 0.5 } },
       { id: "wr-country-dot", type: "circle", source: "wr-countries",
-        paint: { "circle-radius": ["case", ["get", "active"], 6.5, ["get", "has"], 4.5, 3.5], "circle-color": ["case", ["get", "active"], "#e8eaed", "#7eb2ff"], "circle-stroke-color": ["case", ["get", "active"], "#7eb2ff", "#071019"], "circle-stroke-width": ["case", ["get", "active"], 2, 1] } },
+        paint: { "circle-radius": ["case", ["get", "active"], 6.5, ["get", "has"], 4.5, 3.5], "circle-color": ["case", ["get", "active"], "#e8eaed", "#c9f7ec"], "circle-stroke-color": ["case", ["get", "active"], "#c9f7ec", "#071019"], "circle-stroke-width": ["case", ["get", "active"], 2, 1] } },
       { id: "wr-country-code", type: "symbol", source: "wr-countries",
         // One title per country: the short code at world view, the full name once there's room.
         // The base map's own name for these countries is hidden (see hideBaseCountryLabels).
         layout: { "text-field": ["step", ["zoom"], ["get", "code"], 3.5, ["get", "name"]], "text-font": FONT_BOLD, "text-size": ["step", ["zoom"], 9, 3.5, 11], "text-max-width": 8, "text-offset": [0, 1.25], "text-anchor": "top", "text-allow-overlap": true, "text-ignore-placement": true },
-        paint: { "text-color": "#8a98aa", "text-halo-color": "#071019", "text-halo-width": 1.2 } },
+        paint: { "text-color": "#e2f5f1", "text-halo-color": "#071019", "text-halo-width": 1.2 } },
 
       // ---- The user's analysis (markers, lines, shapes, circles, areas, notes). ----
       // Circles and freeform areas: a tinted zone in the color the analyst picked (e.g. red for a blast radius).
@@ -241,13 +244,32 @@ export function buildStyle() {
 // would otherwise swallow taps on the country dots and trackers inside it (tap its edge or name).
 export const ANNOTATION_LAYERS = ["wr-ann-marker", "wr-ann-pin-badge", "wr-ann-marker-label", "wr-ann-text", "wr-ann-line", "wr-ann-line-label", "wr-ann-shape-line", "wr-ann-shape-fill", "wr-ann-shape-label", "wr-ann-area-line", "wr-ann-area-label", "wr-ann-pins-badge"];
 
-export function applyBase(map, baseId, look = "dark") {
+// Three dark/light vector-only looks and three pictures:
+//   satellite (the default), city and relief are NASA pictures; night and basic are drawn maps.
+// "Basic" is the only light look, so it also switches the whole page to the light theme (App.jsx).
+export const isLightBase = (id) => id === "basic";
+const LAND = "#12353a";
+// Satellite and city lights are only sharp to about zoom 7. Past that they fade into the drawn
+// Night map, so a city or street view stays crisp instead of turning into a blurry picture.
+const FADE = [6.5, 8];
+const FADES = ["nasa-bluemarble", "nasa-night"];
+
+export function applyBase(map, baseId, globe = false) {
   const base = BASES.find((b) => b.id === baseId) || BASES[0];
-  for (const id of IMAGERY_LAYERS) map.setLayoutProperty(id, "visibility", id === base.imagery ? "visible" : "none");
-  map.setLayoutProperty("water", "visibility", base.imagery ? "none" : "visible");
-  map.setPaintProperty("background", "background-color", base.imagery ? "#071019" : look === "light" ? "#efece4" : "#142230");
-  // NASA's relief image already has shading; the night image looks best without extra shadows.
-  map.setLayoutProperty("hillshade", "visibility", base.id === "map" || base.id === "satellite" ? "visible" : "none");
+  const night = base.id === "night", fades = FADES.includes(base.imagery);
+  const vis = (id, on) => map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
+  for (const id of IMAGERY_LAYERS) vis(id, id === base.imagery);
+  for (const id of FADES) map.setPaintProperty(id, "raster-opacity", ["interpolate", ["linear"], ["zoom"], FADE[0], 1, FADE[1], 0]);
+  vis("water", !base.imagery || fades);
+  // Night lets a little of the light trails behind the map show through when zoomed out.
+  map.setPaintProperty("water", "fill-opacity", fades ? ["interpolate", ["linear"], ["zoom"], FADE[0], 0, FADE[1], 1]
+    : night && !globe ? ["interpolate", ["linear"], ["zoom"], 2, 0.72, 4.5, 1] : 1);
+  map.setPaintProperty("background", "background-opacity", night && !globe ? ["interpolate", ["linear"], ["zoom"], 2, 0.62, 4.5, 1] : 1);
+  map.setPaintProperty("background", "background-color", fades ? ["interpolate", ["linear"], ["zoom"], FADE[0], "#04111a", FADE[1], LAND]
+    : base.imagery ? "#04111a" : isLightBase(base.id) ? "#e9eff1" : LAND);
+  map.setPaintProperty("borders-countries", "line-opacity", base.imagery ? 0.55 : 1);
+  // NASA's relief image already has shading; the city lights look best without extra shadows.
+  vis("hillshade", base.id !== "relief" && base.id !== "city");
 }
 
 // The base map labels every country by name; Wire Room's dots label their own countries, so the
@@ -263,22 +285,23 @@ export function hideBaseCountryLabels(map, ids) {
 // relief, night) are dark pictures, so they always keep the dark overlay colors.
 const GREY_MARKER = ["==", ["get", "color"], "#d7dde8"];
 const LIGHT_PAINT = {
-  water: { "fill-color": "#cddbe6" },
+  water: { "fill-color": "#b4c2ca" },
   hillshade: { "hillshade-shadow-color": "#8a96a3", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#cfd5dc", "hillshade-exaggeration": 0.3 },
-  rivers: { "line-color": "#a9c2d6" },
-  "roads-major": { "line-color": "#d6cfbf" },
-  "roads-mid": { "line-color": "#e0dacd" },
-  "roads-minor": { "line-color": "#e8e3d9" },
-  "borders-states": { "line-color": "#b9bfc8" },
-  "borders-countries": { "line-color": "#8d97a5" },
-  "label-seas": { "text-color": "#5c7a95", "text-halo-color": "#cddbe6" },
+  rivers: { "line-color": "#9fb2bc" },
+  "roads-major": { "line-color": "#c3ced3" },
+  "roads-mid": { "line-color": "#ced8dc" },
+  "roads-minor": { "line-color": "#d8e0e3" },
+  "borders-states": { "line-color": "#aebcc3" },
+  "borders-countries": { "line-color": "#7b9099" },
+  "label-seas": { "text-color": "#3f5f6d", "text-halo-color": "#b4c2ca" },
   "label-cities": { "text-color": "#3a414c", "text-halo-color": "#ffffff" },
   "label-towns": { "text-color": "#5b6472", "text-halo-color": "#ffffff" },
-  "label-countries": { "text-color": "#6b7380", "text-halo-color": "#efece4" },
+  "label-countries": { "text-color": "#6b7380", "text-halo-color": "#e9eff1" },
   "wr-zones-label-empty": { "text-color": "#9a4a08", "text-halo-color": "#ffffff" },
   "wr-zones-label": { "text-color": "#5b6472", "text-halo-color": "#ffffff" },
-  "wr-country-halo": { "circle-stroke-color": "#1f5fbf" },
-  "wr-country-dot": { "circle-color": ["case", ["get", "active"], "#1f5fbf", "#1f3a5f"], "circle-stroke-color": "#ffffff" },
+  "wr-reticle": { "icon-opacity": 0 }, // a pale crosshair would not show on the light map
+  "wr-country-halo": { "circle-stroke-color": "#0b5a66" },
+  "wr-country-dot": { "circle-color": ["case", ["get", "active"], "#0b5a66", "#0b4551"], "circle-stroke-color": "#ffffff" },
   "wr-country-code": { "text-color": "#3a414c", "text-halo-color": "#ffffff" },
   "wr-wars": { "text-color": ["case", ["get", "sel"], "#14171c", "#b42318"], "text-halo-color": "#ffffff" },
   "wr-selected": { "circle-stroke-color": "#14171c" },
@@ -292,12 +315,12 @@ const LIGHT_PAINT = {
     "circle-stroke-color": ["case", ["get", "sel"], "#14171c", ["case", GREY_MARKER, "#3a414c", ["get", "color"]]],
   },
   "wr-ann-marker-label": { "text-color": "#14171c", "text-halo-color": "#ffffff" },
-  "wr-ann-text": { "text-color": ["case", ["get", "sel"], "#1f5fbf", "#14171c"], "text-halo-color": "#ffffff" },
+  "wr-ann-text": { "text-color": ["case", ["get", "sel"], "#0b5a66", "#14171c"], "text-halo-color": "#ffffff" },
   "wr-ann-line-label": { "text-color": "#14171c", "text-halo-color": "#ffffff" },
   "wr-ann-shape-label": { "text-color": "#14171c", "text-halo-color": "#ffffff" },
   "wr-ann-area-fill": { "fill-color": ["case", GREY_MARKER, "#3a414c", ["get", "color"]] },
   "wr-ann-area-line": { "line-color": ["case", ["get", "sel"], "#000000", ["case", GREY_MARKER, "#3a414c", ["get", "color"]]] },
-  "wr-ann-area-label": { "text-color": ["case", ["get", "sel"], "#1f5fbf", "#14171c"], "text-halo-color": "#ffffff" },
+  "wr-ann-area-label": { "text-color": ["case", ["get", "sel"], "#0b5a66", "#14171c"], "text-halo-color": "#ffffff" },
   "wr-draft-vertex": { "circle-color": "#14171c", "circle-stroke-color": "#ffffff" },
   "wr-draft-label": { "text-color": "#14171c", "text-halo-color": "#ffffff" },
 };
@@ -376,10 +399,19 @@ export function makeIcons() {
     if (solid) { poly(c, pts); c.fillStyle = CYBER_PINK; c.fill(); c.strokeStyle = DARK; c.lineWidth = 2.2; c.stroke(); }
     else { poly(c, pts); c.strokeStyle = DARK; c.lineWidth = 6.5; c.stroke(); poly(c, pts); c.fillStyle = "rgba(7,16,25,.85)"; c.fill(); c.strokeStyle = CYBER_PINK; c.lineWidth = 3; c.stroke(); }
   });
+  // Crosshair for the open country: dashed square, thin ring, ticks.
+  const reticle = draw(240, (c) => {
+    c.strokeStyle = "rgba(201,247,236,.85)"; c.lineWidth = 2;
+    c.beginPath(); c.arc(0, 0, 84, 0, Math.PI * 2); c.stroke();
+    c.setLineDash([9, 8]); c.strokeRect(-84, -84, 168, 168); c.setLineDash([]);
+    c.beginPath();
+    for (const [x1, y1, x2, y2] of [[0, -116, 0, -84], [0, 84, 0, 116], [-116, 0, -84, 0], [84, 0, 116, 0]]) { c.moveTo(x1, y1); c.lineTo(x2, y2); }
+    c.stroke();
+  });
   return {
-    plane, ship, war, strike,
+    reticle, plane, ship, war, strike,
     "terror-attack": triangle(true), "terror-threat": triangle(false),
     "cyber-attack": hexagon(true), "cyber-warning": hexagon(false),
   };
 }
-export const ICON_IDS = { plane: "wr-plane", ship: "wr-ship", war: "wr-war", strike: "wr-strike", "terror-attack": "wr-terror-attack", "terror-threat": "wr-terror-threat", "cyber-attack": "wr-cyber-attack", "cyber-warning": "wr-cyber-warning" };
+export const ICON_IDS = { reticle: "wr-reticle", plane: "wr-plane", ship: "wr-ship", war: "wr-war", strike: "wr-strike", "terror-attack": "wr-terror-attack", "terror-threat": "wr-terror-threat", "cyber-attack": "wr-cyber-attack", "cyber-warning": "wr-cyber-warning" };

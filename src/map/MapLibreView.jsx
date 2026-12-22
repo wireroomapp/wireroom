@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { groupByPlace } from "../contextData.js";
-import { buildStyle, applyBase, applyLook, hideBaseCountryLabels, makeIcons, ICON_IDS, SLOT_OFFSETS, BASES, ANNOTATION_LAYERS, NASA_CREDIT, DEM_CREDIT } from "./wireroomStyle.js";
+import { buildStyle, applyBase, isLightBase, applyLook, hideBaseCountryLabels, makeIcons, ICON_IDS, SLOT_OFFSETS, BASES, ANNOTATION_LAYERS, NASA_CREDIT, DEM_CREDIT } from "./wireroomStyle.js";
 import { WORLD_BBOX, trackId } from "../trackingGeo.js";
 import { circleRing, distanceKm, formatDistance } from "../annotationSpace.js";
 
@@ -11,18 +11,29 @@ import { circleRing, distanceKm, formatDistance } from "../annotationSpace.js";
 // Wire Room's own layers (country dots, ships, planes, coverage outlines) are drawn by
 // MapLibre too, so they stay attached to the right place at every zoom, size and projection.
 
-const PREFS_KEY = "wireroom-map-view-v1";
+// v2 (Dec 2026 redesign): a new key, so everyone starts on the new default once.
+const PREFS_KEY = "wireroom-map-view-v2";
+const DEFAULT_PREFS = { base: "satellite", globe: true, terrain: false };
 const TILT_ZOOM = 4; // below this zoom the camera stays level (whole-globe view)
 const ZONE_SHOW = new Set(["ok", "warming", "stale"]);
 const EMPTY = { type: "FeatureCollection", features: [] };
 
 function loadPrefs() {
-  try { return { base: "map", globe: false, terrain: false, ...JSON.parse(localStorage.getItem(PREFS_KEY) || "{}") }; }
-  catch { return { base: "map", globe: false, terrain: false }; }
+  try {
+    const p = { ...DEFAULT_PREFS, ...JSON.parse(localStorage.getItem(PREFS_KEY) || "{}") };
+    return BASES.some((b) => b.id === p.base) ? p : { ...p, base: DEFAULT_PREFS.base };
+  } catch { return { ...DEFAULT_PREFS }; }
 }
 function savePrefs(p) {
   try { localStorage.setItem(PREFS_KEY, JSON.stringify(p)); } catch { /* private mode: fine */ }
 }
+
+// Opening zoom: as a globe, the whole Earth filling the map area without being cut off.
+const openingZoom = (el, globe) => {
+  if (!globe || !el || !el.clientHeight) return 1.4;
+  const wanted = Math.min(el.clientHeight * 0.88, el.clientWidth * 1.12); // globe diameter in px
+  return Math.max(1, Math.min(3, 1.4 + Math.log2(wanted / 398))); // 398 px across at zoom 1.4
+};
 
 // Visible area as "south,west,north,east", snapped outward to 5 degrees so small moves reuse requests.
 function viewBbox(map) {
@@ -59,7 +70,7 @@ export default function MapLibreView({
   onPolyFinish, // tap on the first corner closes the area
   distanceUnit = "mi", // "mi" | "km": how a circle's radius reads while drawing
   focus = null, // { lon, lat, key, bounds? }: fly here once (a shared link's country; a posted map's area)
-  theme = "dark", // "light" gives the plain MAP a light atlas look
+  onBaseChange, // told which look is on ("satellite", "night", "basic"...), so the page can match it
   // Trackers: reported incidents (strikes, terrorism, cyber) and wars (see TrackerCards.jsx)
   incidents = null, wars = null, selectedWar = null, selectedTrackerKey = null, onTrackerClick,
 }) {
@@ -99,7 +110,7 @@ export default function MapLibreView({
       container: containerRef.current,
       style: buildStyle(),
       center: [30, 25],
-      zoom: 1.4,
+      zoom: openingZoom(containerRef.current, prefsRef.current.globe),
       minZoom: 0.6,
       maxZoom: 14,
       attributionControl: false,
@@ -294,9 +305,8 @@ export default function MapLibreView({
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    const look = theme === "light" && prefs.base === "map" ? "light" : "dark";
-    applyBase(map, prefs.base, look);
-    applyLook(map, look);
+    applyLook(map, isLightBase(prefs.base) ? "light" : "dark");
+    applyBase(map, prefs.base, prefs.globe);
     map.setProjection({ type: prefs.globe ? "globe" : "mercator" });
     // Only the 3D button changes the tilt; switching looks or globe leaves the camera alone.
     const terrainChanged = prevTerrain.current !== prefs.terrain;
@@ -317,7 +327,8 @@ export default function MapLibreView({
       }
     }
     savePrefs(prefs);
-  }, [ready, prefs, theme]);
+  }, [ready, prefs]);
+  useEffect(() => { onBaseChange?.(prefs.base); }, [prefs.base, onBaseChange]);
 
   // Country dots.
   useEffect(() => {
@@ -460,7 +471,7 @@ export default function MapLibreView({
         const strip = (h) => h.replace(/<[^>]+>/g, "");
         const out = ["Map data © OpenStreetMap contributors (OpenFreeMap)"];
         if (p.base !== "map") out.push(strip(NASA_CREDIT));
-        if (p.base === "map" || p.base === "satellite" || p.terrain) out.push(strip(DEM_CREDIT).replace(" via AWS Open Data", ""));
+        if (p.base === "night" || p.base === "basic" || p.base === "satellite" || p.terrain) out.push(strip(DEM_CREDIT).replace(" via AWS Open Data", ""));
         return out;
       },
     };
@@ -501,7 +512,9 @@ export default function MapLibreView({
 
 const ML_CSS = `
 .ml-wrap{position:absolute;inset:0}
-.ml-map{position:absolute;inset:0;background:var(--bg)}
+.ml-map{position:absolute;inset:0}
+.ml-wrap{background:var(--map-bg)}
+:root[data-look="night"] .ml-wrap{background:var(--bg) url("/trails.webp") center/cover no-repeat}
 .ml-controls{position:absolute;top:10px;right:10px;z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
 .ml-row{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .ml-controls button{background:var(--overlay);border:1px solid var(--line-2);color:var(--text-2);font:12px var(--font);letter-spacing:0;padding:6px 8px;cursor:pointer}
