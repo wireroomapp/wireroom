@@ -167,6 +167,11 @@ function NewsCard({ item, onPin }) {
   </article>;
 }
 
+// A shared post link (?post=, which is where /p/<id> leads) draws that post's map on arrival.
+const OPENED_FROM_POST = communityConfigured && Boolean(INITIAL_URL_VIEW.post);
+// Coming back from Google sign-in reloads the same address; keep the post open instead of sliding it away.
+const BACK_FROM_SIGN_IN = (() => { try { const q = new URLSearchParams(window.location.search); return q.has("code") || q.has("error"); } catch { return false; } })();
+
 export default function WireRoomV2() {
   const [selected, setSelected] = useState(INITIAL_COUNTRY);
   const [view, setView] = useState(INITIAL_COUNTRY ? "country" : INITIAL_URL_VIEW.global ? "global" : INITIAL_URL_VIEW.community && communityConfigured ? "community" : "closed"); // "closed" | "country" | "global" | "war" | "community"
@@ -216,7 +221,8 @@ export default function WireRoomV2() {
   const [pinning, setPinning] = useState(null); // a report waiting to be pinned to a marker
   const pinTapRef = useRef(null);
   const [storageWarn, setStorageWarn] = useState(false);
-  const [showWelcome, setShowWelcome] = useState(() => { try { return !localStorage.getItem("wireroom-welcomed-v4"); } catch { return true; } });
+  // Someone arriving on a shared post sees the post and its map first; the welcome card waits until they close the map.
+  const [showWelcome, setShowWelcome] = useState(() => { if (OPENED_FROM_POST) return false; try { return !localStorage.getItem("wireroom-welcomed-v4"); } catch { return true; } });
   const dismissWelcome = () => { try { localStorage.setItem("wireroom-welcomed-v4", "1"); } catch { /* private mode: just close */ } setShowWelcome(false); };
   const [annotationDraft, setAnnotationDraft] = useState(null);
   // Light or dark look. index.html sets the starting value before the page paints.
@@ -615,6 +621,7 @@ export default function WireRoomV2() {
   }
   function closeSharedMap() {
     forgetDrawingLink();
+    if (OPENED_FROM_POST) { try { if (!localStorage.getItem("wireroom-welcomed-v4")) setShowWelcome(true); } catch { /* private mode: skip it */ } }
     setSharedMap(null);
     setSelectedAnnotationId(null);
     setPanelPeek(false);
@@ -1955,7 +1962,7 @@ export default function WireRoomV2() {
         {communityMounted && (
           <div className="cm-host" hidden={view !== "community"}>
             <Suspense fallback={<div className="loading">Loading…</div>}>
-              <CommunityPanel initialPostId={communityStart} section={communitySection} onSection={(s) => { setCommunitySection(s); setLastFeed(s); }} onUnread={setUnread}
+              <CommunityPanel initialPostId={communityStart} drawInitialMap={OPENED_FROM_POST && !BACK_FROM_SIGN_IN} section={communitySection} onSection={(s) => { setCommunitySection(s); setLastFeed(s); }} onUnread={setUnread}
                 onClose={closePanel} onPostChange={setCommunityPost} getDrawing={getDrawing}
                 onShowMap={showSharedMap} onCopyMap={copySharedMap} shownMapId={sharedMap ? sharedMap.id : null} countries={COMMUNITY_COUNTRIES} />
             </Suspense>

@@ -263,12 +263,18 @@ function Comments({ api, post, me, admin, signedIn, onAuthor, onNeedAccount, onR
   );
 }
 
-function PostView({ api, id, me, admin, signedIn, names, onOpen, onAuthor, onEdit, onDeleted, onShowMap, onCopyMap, shownMapId, onNeedAccount, onReport, notify, getDrawing }) {
+function PostView({ api, id, me, admin, signedIn, names, onOpen, onAuthor, onEdit, onDeleted, onShowMap, onCopyMap, shownMapId, onNeedAccount, onReport, notify, getDrawing, onFirstLoad }) {
   const [state, setState] = useState({ id: null, post: null, error: "" });
   const [tick, setTick] = useState(0);
+  const firstLoad = useRef(onFirstLoad);
+  useEffect(() => { firstLoad.current = onFirstLoad; });
   useEffect(() => {
     let alive = true;
-    api.getPost(id).then((p) => { if (alive) setState({ id, post: p, error: p ? "" : "This post isn't available. It may have been deleted or hidden." }); },
+    api.getPost(id).then((p) => {
+      if (!alive) return;
+      setState({ id, post: p, error: p ? "" : "This post isn't available. It may have been deleted or hidden." });
+      if (p && firstLoad.current) firstLoad.current(p);
+    },
       (e) => { if (alive) setState({ id, post: null, error: e.message }); });
     return () => { alive = false; };
   }, [api, id, tick]);
@@ -602,7 +608,7 @@ function Thread({ api, other, onAuthor, onReport, notify, getDrawing, onShowMap,
 
 // Screens: feed | post | profile | compose | setup | edit-profile | report | reports | rules
 // Messages section: inbox | thread (and profile, report from there)
-export default function CommunityPanel({ initialPostId = null, section = "community", onSection, onUnread, onClose, onPostChange, getDrawing, onShowMap, onCopyMap, shownMapId, countries }) {
+export default function CommunityPanel({ initialPostId = null, drawInitialMap = false, section = "community", onSection, onUnread, onClose, onPostChange, getDrawing, onShowMap, onCopyMap, shownMapId, countries }) {
   const [api, setApi] = useState(null);
   const [apiError, setApiError] = useState("");
   const [user, setUser] = useState(undefined); // undefined = still checking
@@ -710,6 +716,14 @@ export default function CommunityPanel({ initialPostId = null, section = "commun
       if (p) onShowMap(p);
     } catch (e) { notify(e.message); }
   };
+  // Opened from a shared link: draw that post's map straight away, once. Opening the post again
+  // from the feed waits for "Show on the map", as before.
+  const toDraw = useRef(drawInitialMap ? initialPostId : null);
+  const drawLinkedMap = (p) => {
+    if (toDraw.current !== p.id) return;
+    toDraw.current = null;
+    if (p.kind === "map" && p.annotations && p.annotations.length) onShowMap(p);
+  };
   const copyMap = (p) => { onCopyMap(p); notify("Added to your map. Tap Draw to edit it; post it as a Map to share your version."); };
   const reloadMe = async () => { setMe(await api.myProfile()); };
 
@@ -726,7 +740,7 @@ export default function CommunityPanel({ initialPostId = null, section = "commun
     content = <Composer api={api} editing={screen.editing || null} getDrawing={getDrawing} countries={countries} onRules={() => go({ name: "rules" })} onCancel={back}
       onDone={(id) => { notify(screen.editing ? "Saved." : "Posted."); setFeedKey((k) => k + 1); setStack((s) => [...s.slice(0, -1).filter((x) => !(x.name === "post" && x.id === id)), { name: "post", id }]); }} />;
   } else if (screen.name === "post") {
-    content = <PostView key={screen.id} {...common} id={screen.id} signedIn={Boolean(user)} onCopyMap={copyMap} onNeedAccount={needAccount} onReport={report}
+    content = <PostView key={screen.id} {...common} id={screen.id} signedIn={Boolean(user)} onCopyMap={copyMap} onNeedAccount={needAccount} onReport={report} onFirstLoad={drawLinkedMap}
       onEdit={(p) => go({ name: "compose", editing: p })} onDeleted={() => { notify("Deleted."); home(); }} />;
   } else if (screen.name === "profile") {
     content = <ProfileView key={screen.username} {...common} username={screen.username} onNeedAccount={needAccount} onReport={report} onEditProfile={() => go({ name: "edit-profile" })} onMessage={openThread} />;
