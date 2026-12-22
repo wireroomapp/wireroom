@@ -208,7 +208,8 @@ Add these to log/weekly-<date>.md and to the short message:
 1. Lead with people, not views: visits outside the posting hour, new Community accounts, and Community posts by anyone
    other than @jangofett. Views come after. For people who came back, read the GoatCounter
    events `visit/returning` and `visit/first` (each counted at most once a day per browser; src/analytics.js on main). They
-   count browsers, not named people, and may include Jango's own devices if those aren't excluded: say so. Working target (a rough goal, not an industry figure): 25 people using Wire Room every week.
+   count browsers, not named people, and Jango says he turned counting off
+   on his own devices (Dec 21, 2026). The setting is per browser, so links he opens inside apps like TikTok may still count. Working target (a rough goal, not an industry figure): 25 people using Wire Room every week.
 2. Views to visits: for each post, visits outside the posting hour per 1,000 views, by platform. Name the platform that
    brings people, even if its views are small. Say when the numbers are too small to compare.
 3. Audience: did the audience named in each daily log match who watched (TikTok countries and searches, YouTube traffic)?
