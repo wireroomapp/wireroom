@@ -140,6 +140,26 @@ function sameText(a, b) {
   return x.slice(0, n) === y.slice(0, n);
 }
 
+// How far to zoom in when a country is picked: big countries less, small ones more.
+const COUNTRY_ZOOM = { ru: 2.4, ca: 2.6, us: 3, cn: 3, br: 3, au: 3, ar: 3.2, in: 3.4, mx: 3.8, ir: 4, sa: 4, id: 3.4, za: 4, ng: 4.6, eg: 4.6, pk: 4.4, tr: 4.6, ua: 4.8, fr: 5, es: 5, de: 5.2, pl: 5.2, it: 5, jp: 4.6, gb: 5, kr: 6, tw: 6.4, il: 6.6, ae: 6.4 };
+
+// Non-English text with no machine translation yet (the monthly allowance can run out):
+// say so plainly and offer a one-tap translation instead of leaving foreign text unexplained.
+function looksForeign(text = "") {
+  const t = String(text).replace(/\s+[-–|]\s+[^-–|]{1,60}$/, "");
+  const letters = t.match(/\p{L}/gu) || [];
+  if (letters.length < 3) return false;
+  if (letters.filter(ch => !/[a-zA-Z\u00C0-\u024F]/.test(ch)).length / letters.length > 0.3) return true;
+  const words = t.toLowerCase().match(/[\p{L}'-]+/gu) || [];
+  const en = words.filter(w => ["the","and","of","for","with","from","that","says","said","after","over","minister","president","government","to","in","on","a"].includes(w)).length;
+  const fx = words.filter(w => ["de","la","el","los","las","del","y","en","por","para","con","que","se","su","al","una","da","dos","em","com","na","le","les","des","du","et","pour","sur","il","di","della","per","und","der","die","mit","von","zu","den","für","auf","w","z","się","oraz","dla","ze"].includes(w)).length;
+  const accents = (t.match(/[àâãäçèéêëìíîïñòóôõöùúûüßąćęłńśźżčřšž]/gi) || []).length;
+  return (fx >= 2 && fx > en) || (accents >= 3 && en === 0);
+}
+const translateLink = (item) => item.url && item.url !== "#"
+  ? `https://translate.google.com/translate?sl=auto&tl=en&u=${encodeURIComponent(item.url)}`
+  : `https://translate.google.com/?sl=auto&tl=en&op=translate&text=${encodeURIComponent(item.headline || "")}`;
+
 function NewsCard({ item, onPin }) {
   // Reports not in English carry a machine translation (item.tr, added by the hourly job).
   // English is shown first; the original is one tap away.
@@ -150,6 +170,12 @@ function NewsCard({ item, onPin }) {
     <div className="card-meta"><SourceTag type={item.sourceType}/><span>{item.source}</span><span>{item.date}</span>
       {item.countryLabel && <span className="card-gov">{item.countryLabel}</span>}
       {item.hiddenByAi && <span className="card-offtopic">{String(item.hiddenByAi).startsWith("about ") ? `Not about this country (AI review): ${String(item.hiddenByAi)}` : `OFF-TOPIC (AI REVIEW): ${String(item.hiddenByAi).toUpperCase()}`}</span>}</div>
+    {!tr && looksForeign(item.headline) && (
+      <div className="tr-note untranslated">
+        <span>Not translated yet</span>
+        <a href={translateLink(item)} target="_blank" rel="noreferrer">Translate to English ↗</a>
+      </div>
+    )}
     {tr && (
       <div className="tr-note">
         <span>{english ? `Machine-translated from ${languageName(tr.from)}` : `Original · ${languageName(tr.from)}`}</span>
@@ -424,7 +450,10 @@ export default function WireRoomV2() {
   }
 
   async function loadCountry(country, modeOverride) {
-    if (!selected || selected.id !== country.id || view !== "country") { resetIntelFilters(); track(`open/country/${country.id}`); }
+    if (!selected || selected.id !== country.id || view !== "country") {
+      resetIntelFilters(); track(`open/country/${country.id}`);
+      setMapFocus({ lon: country.lon, lat: country.lat, key: `country-${country.id}-${Date.now()}`, zoom: COUNTRY_ZOOM[country.id] || 4.2, panel: true });
+    }
     setPage(1);
     setSelected(country);
     setView("country");
@@ -2126,7 +2155,7 @@ const CSS = `
 .card.off-topic{opacity:.62}
 .card-offtopic{color:#9b7bff;letter-spacing:0}
 .offtopic-note{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:11px var(--font);color:var(--text-2);letter-spacing:0;margin-top:6px;flex-basis:100%}
-.offtopic-note button{background:none;border:1px solid #3d3566;color:#b7a4ff;font:11px var(--font);padding:3px 7px;cursor:pointer;letter-spacing:0}.source-note{margin:3px 0 0;font:11px/1.4 var(--font);color:var(--muted)}.loading,.empty{font:13px var(--font);color:var(--muted);padding:24px 4px;line-height:1.7}.card{border:1px solid var(--line);background:var(--bg);padding:13px;margin-bottom:10px}.annotation-tools{max-width:calc(100% - 350px)}@media(max-width:800px){.annotation-tools{max-width:calc(100% - 20px)}}.card-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font:11px var(--font);margin-bottom:8px}.tr-note{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:-2px 0 6px;font:11px var(--font);letter-spacing:0;color:var(--ok)}.tr-note button{background:none;border:1px solid var(--line-2);color:var(--muted);font:11px var(--font);letter-spacing:0;padding:2px 6px;cursor:pointer}.tr-note button:hover{border-color:var(--accent);color:var(--text)}.tag{padding:2px 5px;border:1px solid}.tag.official{color:var(--ok);border-color:var(--ok-line)}.tag.independent{color:var(--muted);border-color:var(--line-2)}.tag.track{color:var(--accent);border-color:var(--line-2)}.card h3{font-size:14px;line-height:1.35;margin:0 0 7px}.card p{font-size:12px;line-height:1.5;color:var(--text-2);margin:0 0 8px}.card a{font:12px var(--font);color:var(--accent);text-decoration:none}.pagination{border:1px solid var(--line);background:var(--bg);padding:10px;margin-bottom:10px;font:11px var(--font);color:var(--muted)}.pagination-info{display:block;margin-bottom:8px}.pagination-buttons{display:flex;gap:6px}.pagination-buttons button{flex:1;background:var(--surface);border:1px solid var(--line-2);color:var(--text-2);padding:7px 8px;font:11px var(--font);cursor:pointer}.pagination-buttons button:hover:not(:disabled){color:var(--accent);border-color:var(--accent)}.pagination-buttons button:disabled{opacity:.35;cursor:default}@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}@media(max-width:800px){.layout{height:calc(100dvh - 118px);min-height:0;position:relative;overflow:hidden}.panel{display:flex;position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);transform:translateX(100%);transition:transform .25s;z-index:4}.panel.open{transform:translateX(0)}.subtitle{display:none}.toolbar{height:auto;min-height:54px;overflow:hidden;flex-wrap:wrap;padding:8px 10px;gap:6px}.toolbar input{width:min(150px,calc(100vw - 20px))}.toolbar select{max-width:110px}.mode{margin-left:auto;flex-shrink:0}.mode button{padding:8px 7px}.toolbar .mode{display:none}.panel-mode{display:flex;gap:6px;margin:-4px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}.panel-mode button{flex:1;padding:8px 5px}.map-wrap{height:100%;min-height:0}.status{margin-left:auto;gap:6px}.status-tag{display:none}.hdr-btn{padding:6px 7px;letter-spacing:0}}
+.offtopic-note button{background:none;border:1px solid #3d3566;color:#b7a4ff;font:11px var(--font);padding:3px 7px;cursor:pointer;letter-spacing:0}.source-note{margin:3px 0 0;font:11px/1.4 var(--font);color:var(--muted)}.loading,.empty{font:13px var(--font);color:var(--muted);padding:24px 4px;line-height:1.7}.card{border:1px solid var(--line);background:var(--bg);padding:13px;margin-bottom:10px}.annotation-tools{max-width:calc(100% - 350px)}@media(max-width:800px){.annotation-tools{max-width:calc(100% - 20px)}}.card-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font:11px var(--font);margin-bottom:8px}.tr-note{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:-2px 0 6px;font:11px var(--font);letter-spacing:0;color:var(--ok)}.tr-note button{background:none;border:1px solid var(--line-2);color:var(--muted);font:11px var(--font);letter-spacing:0;padding:2px 6px;cursor:pointer}.tr-note button:hover{border-color:var(--accent);color:var(--text)}.tr-note.untranslated{color:var(--muted)}.tr-note.untranslated a{font:11px var(--font);color:var(--accent)}.tag{padding:2px 5px;border:1px solid}.tag.official{color:var(--ok);border-color:var(--ok-line)}.tag.independent{color:var(--muted);border-color:var(--line-2)}.tag.track{color:var(--accent);border-color:var(--line-2)}.card h3{font-size:14px;line-height:1.35;margin:0 0 7px}.card p{font-size:12px;line-height:1.5;color:var(--text-2);margin:0 0 8px}.card a{font:12px var(--font);color:var(--accent);text-decoration:none}.pagination{border:1px solid var(--line);background:var(--bg);padding:10px;margin-bottom:10px;font:11px var(--font);color:var(--muted)}.pagination-info{display:block;margin-bottom:8px}.pagination-buttons{display:flex;gap:6px}.pagination-buttons button{flex:1;background:var(--surface);border:1px solid var(--line-2);color:var(--text-2);padding:7px 8px;font:11px var(--font);cursor:pointer}.pagination-buttons button:hover:not(:disabled){color:var(--accent);border-color:var(--accent)}.pagination-buttons button:disabled{opacity:.35;cursor:default}@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}@media(max-width:800px){.layout{height:calc(100dvh - 118px);min-height:0;position:relative;overflow:hidden}.panel{display:flex;position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);transform:translateX(100%);transition:transform .25s;z-index:4}.panel.open{transform:translateX(0)}.subtitle{display:none}.toolbar{height:auto;min-height:54px;overflow:hidden;flex-wrap:wrap;padding:8px 10px;gap:6px}.toolbar input{width:min(150px,calc(100vw - 20px))}.toolbar select{max-width:110px}.mode{margin-left:auto;flex-shrink:0}.mode button{padding:8px 7px}.toolbar .mode{display:none}.panel-mode{display:flex;gap:6px;margin:-4px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}.panel-mode button{flex:1;padding:8px 5px}.map-wrap{height:100%;min-height:0}.status{margin-left:auto;gap:6px}.status-tag{display:none}.hdr-btn{padding:6px 7px;letter-spacing:0}}
 
 /* ---- Redesign (Nov 2026): quieter chrome, light and dark themes, sentence case ---- */
 .app{font-family:var(--font);background:var(--bg);color:var(--text)}

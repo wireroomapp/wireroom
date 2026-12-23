@@ -63,6 +63,10 @@ jobs:
           TRANSLATE_PROVIDER: ${{ vars.TRANSLATE_PROVIDER }}
           TRANSLATE_REGION: ${{ vars.TRANSLATE_REGION }}
           TRANSLATE_MONTHLY_LIMIT: ${{ vars.TRANSLATE_MONTHLY_LIMIT }}
+          # Optional backup, used once the main allowance is spent (Microsoft by default).
+          TRANSLATE_API_KEY_2: ${{ secrets.TRANSLATE_API_KEY_2 }}
+          TRANSLATE_PROVIDER_2: ${{ vars.TRANSLATE_PROVIDER_2 }}
+          TRANSLATE_REGION_2: ${{ vars.TRANSLATE_REGION_2 }}
         run: node scripts/translate-reports.mjs
 
       # Ships: listen to AISStream for ~5 minutes and save data/ships.json.
