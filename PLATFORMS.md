@@ -221,6 +221,15 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   publish and note it in the log so the Short's status gets looked at.
 - X: the dialog's Post button showed in `find` as plain "Post"; pick the one grouped with "Add post" (the home timeline's is disabled).
 
+## Page changes seen Dec 23 (posting helper)
+- Wire Room: the "+ Add a country" list has no Iraq; the Iraq post went up with Iran and United States only.
+- Discord: a "What's New" changelog pop-up and the last thread's side panel were open on load; close both before New Post.
+- YouTube: Escape inside the upload dialog closes it and saves a draft (reopen via Content > Shorts > "Edit draft"; text kept).
+  After the synthetic paste the description shows one extra trailing line break; leave it (Backspace ate a real character).
+- X: the first Post click (by ref) only closed the hashtag suggestion list, which isn't a role=listbox. Before clicking Post,
+  always click the first line of the text, even if no suggestion list is visible; then check the profile before any 2nd click.
+- Instagram: the left menu now has a "Create new" group with a "Post" link.
+
 ## Mailbox (only when Chrome is unreachable)
 - `git clone -b drawings https://github.com/wireroomapp/wireroom /home/claude/drawings` (or pull), copy `<D>/out/mailbox.json`
   to `<name>.json` (a-z, 0-9, dashes, e.g. `kingdom-tower-dec9`), commit, `git -c push.negotiate=true push origin HEAD:drawings`.

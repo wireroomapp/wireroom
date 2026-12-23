@@ -1,0 +1,453 @@
+{
+ "slug": "iraq-drone-strike",
+ "date": "2026-12-23",
+ "notes": [
+  "BATHA marker: the town of Al-Batha (Al Bathah), Dhi Qar province, 31.126N 45.871E (bamwor.com, from GeoNames). Reports place the strike 'in the Batha district of Dhi Qar' (AFP) / 'Al-Batha' (Shafaq, Al Jazeera Dec 21), on the highway linking Basra and Baghdad (AP), with no exact spot, so the marker shows the town and the note says so. Natural Earth's roads layer puts a major highway at 45.896E 31.109N, about 3 km from the town.",
+  "BASRA marker: Basra city (30.508N 47.81E), where Iran's consulate general is; it is the consulate's statement, not a strike site. BAGHDAD: 33.315N 44.366E (city). TEHRAN: 35.689N 51.389E (city). KARBALA (video only, start of the car's route per Lt Gen Saad Maan in The National): 32.616N 44.024E.",
+  "Day: the strike was on Monday, Dec 21 (AFP via Times of Israel: 'Monday evening'; Reuters; AP). The Iranian foreign ministry statement's day isn't given, and Gharibabadi spoke in an interview reported Dec 23 (Kurdistan24), so the video doesn't date the reactions.",
+  "Toll: Iraq's security media body found four charred bodies (Reuters, The National); the driver survived (The National; AFP via Times of Israel says he was hurt). Iran's consulate in Basra: three Iranian citizens killed (Reuters, AFP, Shafaq). Iran's foreign ministry: three Iranians and an Iraqi (AP). Iraqi officials, anonymously, to AP: a Kataib Hezbollah commander and three Iranian advisers linked to the Revolutionary Guard. The National: the Iranians' military affiliations have not been independently established. Not used: an IRGC claim reported only by Arab Times that all four were Iranian pilgrims.",
+  "Who did it: Iraq's PM says a drone hit the vehicle (Reuters); the Dhi Qar spokesman told AFP it was a drone. A US official told Axios the US carried out the strike (Times of Israel; Reuters reports the Axios story and says it could not verify it). CENTCOM declined to comment (AP). No official US claim.",
+  "Quotes: 'terrorist attack by American criminals' and 'will use all its capabilities and tools to defend its nationals' are Iran's foreign ministry as quoted by AP. Gharibabadi's vow to respond is Kurdistan24's paraphrase (no quote marks). 'flagrant violation' of international law: Zaidi, Reuters. Dropped after QC 1: Rezaei's 'painful revenge' post, because AP's Dec 22 update says it wasn't clear whether he meant this strike or the Dec 20 car explosion near Tehran.",
+  "Left out: the IRGC's Tuesday claim of a strike on a Patriot system in Kuwait (Tehran didn't link it to this strike, The National); Kataib Hezbollah's claim that the drone came from Kuwait (unverified); a separate Sunday, Dec 20 car explosion near Tehran (AP). The Tehran map marker was removed after QC 1 (off-screen in the phone view); Iran's response is in the overview note, and the video still shows Tehran."
+ ],
+ "post": {
+  "title": "Iraq drone strike: 3 Iranians among 4 dead; a US official says the US did it (Dec 21)",
+  "caption": "A drone hit a car on Monday, Dec 21, Iraq's prime minister says. It was on the Baghdad-Basra highway in Dhi Qar province (AP). Four people were killed. Iran says three were Iranians. Iraqi officials told AP the dead were a Kataib Hezbollah militia commander and three Iranian advisers linked to the Revolutionary Guard. A US official told Axios the US carried out the strike; US Central Command declined to comment. Iran calls it a \"terrorist attack by American criminals\" and vows to respond. Iraq's PM calls it a \"flagrant violation\" of international law and has ordered an investigation. Tap any marker for the sources.",
+  "countries": [
+   "Iraq",
+   "Iran",
+   "United States"
+  ]
+ },
+ "places": {
+  "BATHA": [
+   45.871,
+   31.126
+  ],
+  "BASRA": [
+   47.81,
+   30.508
+  ],
+  "BAGHDAD": [
+   44.366,
+   33.315
+  ],
+  "TEHRAN": [
+   51.389,
+   35.689
+  ],
+  "KARBALA": [
+   44.024,
+   32.616
+  ],
+  "OVERVIEW": [
+   44.4,
+   34.5
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters22": {
+    "url": "https://www.thestar.com.my/news/world/2026/12/22/iraq-pm-says-drone-hit-vehicle-after-report-of-us-strike-targeting-iranians",
+    "headline": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+    "source": "Reuters, via The Star",
+    "date": "Dec 22, 2026"
+   },
+   "reuters21": {
+    "url": "https://cyprus-mail.com/2026/12/21/us-struck-iranian-targets-in-iraq",
+    "headline": "US struck Iranian targets in Iraq",
+    "source": "Reuters, via Cyprus Mail",
+    "date": "Dec 21, 2026"
+   },
+   "ap": {
+    "url": "https://arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316",
+    "headline": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+    "source": "AP, via Arab News",
+    "date": "Dec 21, 2026 (updated Dec 22)"
+   },
+   "afp": {
+    "url": "https://al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
+    "headline": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike",
+    "source": "AFP, via Al-Monitor",
+    "date": "Dec 21, 2026"
+   },
+   "toi": {
+    "url": "https://www.timesofisrael.com/commander-in-pro-iran-kataeb-hezbollah-said-among-4-killed-in-iraq-car-attack/",
+    "headline": "Commander in pro-Iran Kataeb Hezbollah said among 4 killed in Iraq car attack",
+    "source": "The Times of Israel (AFP and agencies)",
+    "date": "Dec 21, 2026"
+   },
+   "national": {
+    "url": "https://thenationalnews.com/news/mena/2026/12/21/at-least-two-killed-in-car-explosion-on-iraqi-motorway",
+    "headline": "Suspected US strike in Iraq kills three Iranians and Kataib Hezbollah commander",
+    "source": "The National",
+    "date": "Dec 21, 2026 (updated Dec 22)"
+   },
+   "shafaq": {
+    "url": "https://shafaq.com/en/Security/Iran-Three-nationals-killed-in-southern-Iraq-vehicle-strike",
+    "headline": "Iran: Three nationals killed in southern Iraq vehicle strike",
+    "source": "Shafaq News",
+    "date": "Dec 21, 2026"
+   },
+   "k24": {
+    "url": "https://kurdistan24.net/en/story/962204/iran-vows-response-to-us-strike-in-iraq-urges-baghdad-to-take-case-to-un-security-council",
+    "headline": "Iran Vows Response to US Strike in Iraq, Urges Baghdad to Take Case to UN Security Council",
+    "source": "Kurdistan24",
+    "date": "Dec 23, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "BATHA",
+    "color": "red",
+    "label": "Car hit near Al-Batha: 4 dead",
+    "pins": [
+     "reuters22",
+     "ap",
+     "afp",
+     "national"
+    ]
+   },
+   {
+    "place": "BASRA",
+    "color": "orange",
+    "label": "Consulate: 3 Iranians dead",
+    "pins": [
+     "shafaq",
+     "afp",
+     "reuters22",
+     "national"
+    ]
+   },
+   {
+    "place": "BAGHDAD",
+    "color": "blue",
+    "label": "Iraq's PM orders an inquiry",
+    "pins": [
+     "reuters22",
+     "ap",
+     "afp"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): A US official told Axios the US carried out Monday's strike; US Central Command declined to comment. Iran blames \"American criminals\" and vows to respond. The Al-Batha marker shows the town, not the exact spot.",
+    "pins": [
+     "toi",
+     "reuters21",
+     "ap",
+     "k24"
+    ]
+   }
+  ],
+  "view": [
+   47.45,
+   31.62,
+   5.2
+  ],
+  "tap": "BATHA"
+ },
+ "video": {
+  "date": "DEC 23, 2026",
+  "theme": "auto",
+  "bases": {
+   "region": {
+    "bounds": [
+     34,
+     58,
+     25,
+     40
+    ],
+    "scale": 110,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "IRAQ",
+      42.5,
+      33.6,
+      34,
+      "country"
+     ],
+     [
+      "IRAN",
+      50.5,
+      33.0,
+      34,
+      "country"
+     ],
+     [
+      "SAUDI ARABIA",
+      44.0,
+      28.0,
+      30,
+      "country"
+     ],
+     [
+      "SYRIA",
+      39.5,
+      35.0,
+      28,
+      "country"
+     ],
+     [
+      "Persian\nGulf",
+      50.6,
+      27.6,
+      26,
+      "sea"
+     ]
+    ]
+   },
+   "south": {
+    "bounds": [
+     40,
+     52,
+     28.5,
+     35.5
+    ],
+    "scale": 300,
+    "roads": 3,
+    "urban": true,
+    "labels": [
+     [
+      "IRAQ",
+      43.2,
+      31.0,
+      34,
+      "country"
+     ],
+     [
+      "IRAN",
+      48.9,
+      32.3,
+      34,
+      "country"
+     ],
+     [
+      "KUWAIT",
+      47.6,
+      29.4,
+      26,
+      "country"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "region",
+    [
+     46.5,
+     32.6,
+     17.0
+    ]
+   ],
+   "to": [
+    "south",
+    [
+     46.0,
+     31.75,
+     6.6
+    ]
+   ],
+   "show": [
+    {
+     "place": "BATHA",
+     "color": "red",
+     "label": "Dhi Qar, Iraq",
+     "at": 0.2
+    }
+   ],
+   "title": "Drone hits a car in Iraq: 3 Iranians among 4 dead",
+   "sub": "A US official says the US did it. Iran vows to respond."
+  },
+  "timeline": {
+   "title": "DRONE STRIKE IN IRAQ",
+   "sub": "Dec 21-22 · southern Iraq",
+   "base": "south",
+   "view": [
+    45.9,
+    31.92,
+    8.4
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "MON, DEC 21 · DHI QAR",
+     "color": "red",
+     "duration": 5.8,
+     "text": "A car heading from Karbala to Basra catches fire. Four bodies are found; the driver survives.",
+     "source": "The National",
+     "show": [
+      {
+       "place": "KARBALA",
+       "color": "white",
+       "label": "Karbala",
+       "pulse": false,
+       "hollow": true
+      },
+      {
+       "place": "BASRA",
+       "color": "white",
+       "label": "Basra",
+       "side": "left",
+       "pulse": false,
+       "hollow": true
+      },
+      {
+       "place": "BATHA",
+       "color": "red",
+       "label": "4 dead",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "chip": "WHO DID IT",
+     "color": "blue",
+     "duration": 6.4,
+     "text": "A drone, Iraq says. A US strike, a US official tells Axios. US Central Command declines to comment.",
+     "source": "Reuters · Times of Israel · AP",
+     "show": [
+      {
+       "place": "BATHA",
+       "color": "red",
+       "label": "Drone strike, Iraq says"
+      }
+     ]
+    },
+    {
+     "chip": "WHO DIED",
+     "color": "orange",
+     "duration": 6.4,
+     "text": "An Iran-backed militia commander and three Iranian advisers linked to the Revolutionary Guard, Iraqi officials tell AP.",
+     "source": "AP · Reuters",
+     "show": [
+      {
+       "place": "BATHA",
+       "color": "red",
+       "label": "4 dead"
+      },
+      {
+       "place": "BASRA",
+       "color": "orange",
+       "label": "Iran's consulate:\n3 Iranians killed",
+       "side": "right",
+       "at": 1.2
+      }
+     ],
+     "view": [
+      47.0,
+      31.5,
+      8.4
+     ]
+    },
+    {
+     "chip": "THE RESPONSE",
+     "color": "blue",
+     "duration": 6.2,
+     "base": "region",
+     "view": [
+      46.6,
+      34.6,
+      15.0
+     ],
+     "text": "Iran blames “American criminals” and vows a response. Iraq's PM calls it a “flagrant violation” of international law.",
+     "source": "AP · Kurdistan24 · Reuters",
+     "show": [
+      {
+       "place": "TEHRAN",
+       "color": "blue",
+       "label": "Iran vows a response",
+       "side": "left"
+      },
+      {
+       "place": "BAGHDAD",
+       "color": "blue",
+       "label": "Iraq's PM",
+       "side": "left",
+       "at": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.8,
+   "chip": "FIRST IN MONTHS",
+   "color": "white",
+   "base": "south",
+   "view": [
+    45.9,
+    31.92,
+    8.4
+   ],
+   "text": "It's the first strike on Iran-backed militias or Iranian personnel in Iraq in months, AP says.",
+   "source": "AP",
+   "show": [
+    {
+     "place": "BATHA",
+     "color": "red",
+     "label": "Dhi Qar strike"
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    541,
+    960,
+    1100
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "Iraq drone strike: four people were killed in a car in Dhi Qar province on Monday, Dec 21, and Iran says three of them were Iranian. A US official told Axios the US carried out the strike.",
+  "timeline": [
+   "Mon, Dec 21: a car heading from Karbala to Basra catches fire in Dhi Qar, southern Iraq. Four charred bodies are found and the driver survives, Iraqi security officials say (The National, Reuters)",
+   "Who did it: a drone hit the car, Iraq's prime minister says (Reuters). A US official told Axios the US carried out the strike (The Times of Israel); Reuters could not immediately verify it. US Central Command declined to comment, and the US has not claimed it (AP)",
+   "Who died: Iraqi officials told AP the dead were a Kataib Hezbollah militia commander and three Iranian advisers linked to the Revolutionary Guard. Iran's foreign ministry says three Iranians and an Iraqi were killed (AP)",
+   "Iran's foreign ministry calls it a \"terrorist attack by American criminals\" and says Iran \"will use all its capabilities and tools to defend its nationals\" (AP). Deputy Foreign Minister Kazem Gharibabadi says Tehran will respond at a suitable time (Kurdistan24)",
+   "Iraq's prime minister, Ali al-Zaidi, calls it a \"flagrant violation\" of international law and has ordered an investigation (Reuters)"
+  ],
+  "closing": "AP says it is the first strike on Iran-backed militias or Iranian personnel in Iraq in months.",
+  "youtube_title": "Iraq drone strike: 3 Iranians among 4 dead, and a US official says the US did it",
+  "x": "Drone strike on a car in Dhi Qar, southern Iraq, Mon Dec 21: 4 dead.\n\nIraq: a drone hit it.\nIran: 3 of the dead were Iranian; it blames the US.\nA US official told Axios the US did it. CENTCOM declined to comment.\n\nEach marker opens its sources:\n{LINK}",
+  "bluesky": "Drone strike on a car in Dhi Qar, southern Iraq, Mon Dec 21: 4 dead.\n\nIraq: a drone hit it. Iran: 3 of the dead were Iranian; it blames the US. A US official told Axios the US did it. CENTCOM declined to comment.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Iraq",
+    "#Iran",
+    "#MiddleEast",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Iraq",
+    "#Iran",
+    "#MiddleEast",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Iraq",
+    "#Iran",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Iraq"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Dhi Qar drone strike, Dec 21: 3 Iranians among 4 dead; a US official says the US did it",
+  "body": "**What happened**\n- Mon, Dec 21: a car heading from Karbala to Basra caught fire in Dhi Qar, southern Iraq. Four charred bodies were found; the driver survived, Iraqi security officials said (The National, Reuters).\n- A drone hit the car, Iraq's prime minister said (Reuters). A US official told Axios the US carried out the strike (The Times of Israel); Reuters could not immediately verify it. US Central Command declined to comment; the US has not claimed it (AP).\n- Who died: Iraqi officials told AP the dead were a Kataib Hezbollah commander and three Iranian advisers linked to the Revolutionary Guard. Iran's foreign ministry says three Iranians and an Iraqi (AP). The Iranians' precise military affiliations haven't been independently established (The National).\n- Iran's foreign ministry calls it a \"terrorist attack by American criminals\" and says Iran \"will use all its capabilities and tools to defend its nationals\" (AP). Deputy Foreign Minister Kazem Gharibabadi says Tehran will respond at a suitable time (Kurdistan24).\n- PM Ali al-Zaidi calls it a \"flagrant violation\" of international law and ordered an investigation (Reuters). Last week he set a deadline for Kataib Hezbollah's fighters to withdraw from their Jurf al-Sakhar stronghold (Reuters).\n- AP calls it the first strike on Iran-backed militias or Iranian personnel in Iraq in months.\n\n**My take** (opinion)\nAn unclaimed strike leaves Baghdad answering to Tehran for its sovereignty while it tries to talk a militia out of its guns. Whatever the car carried, Iraq's government pays the cost.\n\n**What I'm watching**\n- Whether the US confirms the strike on the record\n- What Iran's promised response turns out to be\n- Whether Iraq's push to disarm Kataib Hezbollah holds\n\n**Sources**\nReuters, AP, AFP, The National, The Times of Israel, Al Jazeera, Shafaq News, Kurdistan24 (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
