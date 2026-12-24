@@ -1,0 +1,407 @@
+{
+ "slug": "christmas-truce",
+ "date": "2026-12-24",
+ "notes": [
+  "Coordinates: Natural Earth populated places (capture/ne_10m_populated_places_simple.geojson): Kyiv 30.5147E 50.4353N; Zaporizhzhia 35.1749E 47.8592N; Kramatorsk 37.5344E 48.7194N; Rostov-on-Don 39.7107E 47.2366N. The FRONT marker sits on Kramatorsk only to show Donetsk region, where Ukraine's General Staff says most violations happened (LB.ua, Censor.net); the note says so. Russia's 346 claim is not tied to a place on the map or in the video (no outlet gives locations). OVERVIEW note sits on land in Belarus.",
+  "Timing: the barrage ran from Tuesday evening, Dec 22 (Reuters via Arab News: Kyiv and Zaporizhzhia hit 'on Tuesday evening') through Wednesday, Dec 23 (Kyiv Independent: 'overnight and during the day on Dec. 23'; Air Force window Dec 22 6 pm to Dec 23 2 pm). Truce start: 11:01 pm Kyiv time, Wed Dec 23 = 2101 GMT (AP via ClickOnDetroit; Kyiv Post 'Kyiv time'; Anadolu '2101 GMT Wednesday'). End: 11:01 pm on Christmas Day (AP); LB.ua: 23:01 on 25 December, Kyiv time.",
+  "Toll: AP (Dec 24) and Kyiv Post (Dec 24) give 17 killed; AP's Dec 23 story said 16; UPI cites the Kyiv Independent at 15; Al Jazeera and The Independent give 'at least 20'. Text uses 'at least 17, officials say' and says some counts are higher (ABC News, Dec 24, reports at least 23 per Ukrainian officials; not used as a figure). Per-city tolls differ (Kyiv 5-7, Zaporizhzhia 6-9), so map labels give no per-city numbers. Mother and two daughters in Zaporizhzhia: AP Dec 23 ('a mother and her daughters, ages 11 and 13', per QC 2), so the map label says '2 girls'.",
+  "Weapons: Zelensky's figures as reported by AP (36 ballistic, 40 cruise and air-launched missiles, more than 240 attack drones) and Kyiv Post ('76 missiles and over 240 drones'). Russia's defence ministry called it a 'massive strike' on energy, transport and port infrastructure and said it hit two missile and drone factories (AP Dec 23). Both sides deny targeting civilians (Reuters via Arab News).",
+  "Violation claims, Thu Dec 24: Russia's defence ministry: 346 Ukrainian violations (Al Jazeera citing Interfax; LBC citing TASS; Anadolu and SBS). Anadolu and HNGN note the same statement also gives 364; the text uses 346, the figure most outlets report. AP: the claim 'could not be independently verified'. Ukraine's General Staff (Telegram, about 12:45 UTC Dec 24): 'more than 100' / 'over 100' violations so far, more than half artillery, mostly in Donetsk region, and no missile strikes, aerial bombs or large-scale drone attacks (LB.ua, Censor.net; LBC: Ukraine's military reported more than 100). Zelensky on X: 'dead and wounded', violations 'in frontline communities' (LBC). The Air Force line was dropped after QC 1: AP's update says a few Russian drones were detected over Zaporizhzhia region after the truce took effect. Verification caveat: AP says 'The claims could not be independently verified'; the text now applies it to both counts.",
+  "Rostov: AP says local officials reported a Ukrainian drone strike killed one person, unclear whether before or after the truce began; Reuters (via Ritzau/The Copenhagen Post) says Governor Yuri Slyusar reported two killed and six injured and that it is unclear when it happened. Text says 'at least one person' (true under both counts). Rostov is not a map marker (no room in the phone view) and not in the video; it is in the note, captions and Discord.",
+  "Pin note: the AP ClickOnDetroit page's current headline (search result) is 'Russia and Ukraine accuse each other of violating Christmas ceasefire'; WebFetch's stored copy (10:23 UTC) still shows the earlier headline 'A US-brokered Christmas truce begins between Russia and Ukraine'. Same URL, same story.",
+  "Left out: Ukraine's ground-assault claim near Orikhiv and the Kramatorsk blackout (timing unclear); the ICRC office and Canadian diplomatic building hits (kept to Discord only for the ICRC); Trump's 'through Saturday, Dec 26' line, which conflicts with the 48-hour end time."
+ ],
+ "post": {
+  "title": "Ukraine's Christmas truce: at least 17 killed hours before it began; now both sides allege violations",
+  "caption": "A 48-hour, US-brokered truce began at 11:01 pm Kyiv time on Wednesday, Dec 23 (AP). In the hours before it, a Russian missile and drone barrage killed at least 17 people, officials say; some counts are higher. On Thursday, Russia's defence ministry said Ukraine broke the truce 346 times. Ukraine's General Staff says Russia broke it more than 100 times, mostly with artillery, with no missile strikes. Neither count could be independently verified. Tap any marker for the sources.",
+  "countries": [
+   "Ukraine",
+   "Russia"
+  ]
+ },
+ "places": {
+  "KYIV": [
+   30.5147,
+   50.4353
+  ],
+  "ZAP": [
+   35.1749,
+   47.8592
+  ],
+  "FRONT": [
+   37.5344,
+   48.7194
+  ],
+  "ROSTOV": [
+   39.7107,
+   47.2366
+  ],
+  "OVERVIEW": [
+   30.55,
+   53.18
+  ]
+ },
+ "map": {
+  "pins": {
+   "ap23": {
+    "url": "https://www.ksl.com/article/51654088/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-16-in-ukraine",
+    "headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine",
+    "source": "AP, via KSL",
+    "date": "Dec 23, 2026"
+   },
+   "ap24": {
+    "url": "https://www.clickondetroit.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+    "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "source": "AP, via ClickOnDetroit",
+    "date": "Dec 24, 2026"
+   },
+   "kyivpost": {
+    "url": "https://www.kyivpost.com/post/93832",
+    "headline": "Russia Sends 52 Drones at Ukraine Before Christmas Ceasefire Takes Hold",
+    "source": "Kyiv Post",
+    "date": "Dec 24, 2026"
+   },
+   "ki": {
+    "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+    "headline": "'Utterly senseless evil' — Russia pounds Kyiv in waves of attacks, killing 7, injuring 30 ahead of Christmas truce",
+    "source": "The Kyiv Independent",
+    "date": "Dec 22, 2026 (updated Dec 23)"
+   },
+   "reuters22": {
+    "url": "https://arabnews.com/world/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes-3017470",
+    "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+    "source": "Reuters, via Arab News",
+    "date": "Dec 23, 2026"
+   },
+   "aljaz": {
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
+    "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+    "source": "Al Jazeera",
+    "date": "Dec 24, 2026"
+   },
+   "lbua": {
+    "url": "https://en.lb.ua/news/2026/12/24/56018_ukraines_general_staff_russia.html",
+    "headline": "Ukraine's General Staff: Russia Has Violated Ceasefire More Than 100 Times",
+    "source": "LB.ua",
+    "date": "Dec 24, 2026"
+   },
+   "censor": {
+    "url": "https://censor.net/en/news/4040402/over-100-violations-of-holiday-ceasefire-have-been-recorded-since-start-of-day-general-staff",
+    "headline": "Over 100 violations of \"holiday ceasefire\" have been recorded since start of day, - General Staff",
+    "source": "Censor.net",
+    "date": "Dec 24, 2026"
+   },
+   "lbc": {
+    "url": "https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/",
+    "headline": "Russia and Ukraine accuse each other of violating two-day Christmas ceasefire",
+    "source": "LBC",
+    "date": "Dec 24, 2026"
+   },
+   "ritzau": {
+    "url": "https://cphpost.dk/2026-12-24/global/russia-reports-attacks-after-christmas-truce-begins/",
+    "headline": "Russia reports attacks after Christmas truce begins",
+    "source": "Ritzau (citing Reuters), via The Copenhagen Post",
+    "date": "Dec 24, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "KYIV",
+    "color": "red",
+    "label": "Kyiv: bridge, homes hit",
+    "pins": [
+     "ki",
+     "ap23",
+     "reuters22"
+    ]
+   },
+   {
+    "place": "ZAP",
+    "color": "red",
+    "label": "Zaporizhzhia: mother, 2 girls killed",
+    "pins": [
+     "ap23",
+     "reuters22"
+    ]
+   },
+   {
+    "place": "FRONT",
+    "color": "orange",
+    "label": "Front: breach claims",
+    "pins": [
+     "lbua",
+     "censor",
+     "lbc"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): A 48-hour, US-brokered truce began at 11:01 pm Kyiv time on Wed, Dec 23, after a Russian barrage that officials say killed at least 17. Russia's defence ministry says Ukraine broke it 346 times; Ukraine's General Staff says Russia broke it over 100 times. Both counts come from the militaries. Rostov officials say a Ukrainian drone killed at least one person; timing unclear. The orange marker shows Donetsk region, where Ukraine says most violations were.",
+    "pins": [
+     "ap24",
+     "kyivpost",
+     "aljaz",
+     "lbua",
+     "ritzau"
+    ]
+   }
+  ],
+  "view": [
+   36.75,
+   49.62,
+   4.3
+  ],
+  "tap": "FRONT"
+ },
+ "video": {
+  "date": "DEC 24, 2026",
+  "theme": "tension",
+  "bases": {
+   "europe": {
+    "bounds": [
+     8.0,
+     50.0,
+     38.0,
+     62.0
+    ],
+    "scale": 110,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UKRAINE",
+      31.5,
+      49.0,
+      34,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      36.0,
+      55.5,
+      36,
+      "country"
+     ],
+     [
+      "POLAND",
+      19.3,
+      52.0,
+      30,
+      "country"
+     ],
+     [
+      "Black Sea",
+      34.0,
+      43.3,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "ukraine": {
+    "bounds": [
+     20.0,
+     47.0,
+     43.0,
+     57.0
+    ],
+    "scale": 230,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "UKRAINE",
+      31.2,
+      47.3,
+      34,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      38.6,
+      51.2,
+      32,
+      "country"
+     ],
+     [
+      "Black Sea",
+      32.0,
+      45.2,
+      30,
+      "sea"
+     ],
+     [
+      "Sea of Azov",
+      36.8,
+      46.25,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "europe",
+    [
+     26.0,
+     50.5,
+     30.0
+    ]
+   ],
+   "to": [
+    "ukraine",
+    [
+     35.6,
+     49.6,
+     18.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "KYIV",
+     "color": "red",
+     "label": "Kyiv",
+     "label_on": "ukraine",
+     "at": 0.2
+    },
+    {
+     "place": "ZAP",
+     "color": "red",
+     "label": "Zaporizhzhia",
+     "label_on": "ukraine",
+     "at": 0.6
+    }
+   ],
+   "title": "At least 17 killed in Ukraine hours before a truce",
+   "sub": "Officials blame a Russian barrage. Now each side alleges violations."
+  },
+  "timeline": {
+   "title": "UKRAINE'S CHRISTMAS TRUCE",
+   "sub": "Dec 22-24 · Ukraine and Russia",
+   "base": "ukraine",
+   "view": [
+    35.6,
+    49.6,
+    18.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "DEC 22-23 · THE BARRAGE",
+     "color": "red",
+     "duration": 6.6,
+     "text": "Zelensky says Russia fired 76 missiles and 240+ drones. Russia says it hit energy, transport and arms sites.",
+     "source": "AP · Kyiv Post",
+     "show": [
+      {
+       "place": "KYIV",
+       "color": "red",
+       "label": "Kyiv: bridge, homes hit"
+      },
+      {
+       "place": "ZAP",
+       "color": "red",
+       "label": "Zaporizhzhia: mother,\n2 daughters killed",
+       "at": 1.2,
+       "side": "left",
+       "dy": -40
+      }
+     ]
+    },
+    {
+     "chip": "WED, DEC 23 · 11:01 PM KYIV TIME",
+     "color": "blue",
+     "duration": 5.4,
+     "text": "A 48-hour, US-brokered truce begins. Each side vows to respond to any breach.",
+     "source": "AP · Kyiv Post",
+     "show": []
+    },
+    {
+     "chip": "THU, DEC 24 · RUSSIA SAYS",
+     "color": "orange",
+     "duration": 4.8,
+     "text": "Russia's defence ministry says Ukraine broke the truce 346 times.",
+     "source": "Al Jazeera · LBC",
+     "show": []
+    },
+    {
+     "chip": "THU, DEC 24 · UKRAINE SAYS",
+     "color": "orange",
+     "duration": 6.6,
+     "text": "Ukraine's General Staff says Russia broke it 100+ times, mostly with artillery. Neither count could be independently verified.",
+     "source": "LB.ua · Censor.net · LBC · AP",
+     "show": [
+      {
+       "place": "FRONT",
+       "color": "orange",
+       "label": "Ukraine: most in\nDonetsk region",
+       "side": "left"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 7.2,
+   "chip": "WHAT'S NEXT",
+   "color": "white",
+   "text": "It's due to end 11:01 pm Kyiv time on Christmas Day. Two more pauses are planned: New Year and Orthodox Christmas.",
+   "source": "AP · LB.ua",
+   "show": []
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    920,
+    1090
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "Ukraine Christmas ceasefire: a Russian barrage killed at least 17 people in the hours before the 48-hour truce began, officials say. Now Russia and Ukraine each accuse the other of breaking it.",
+  "timeline": [
+   "Dec 22-23: Zelensky says Russia fired 76 missiles, 36 of them ballistic, and more than 240 drones (AP, Kyiv Post). Officials put the toll at 17 (AP, Kyiv Post); some counts are higher (Al Jazeera: at least 20). In Zaporizhzhia, a mother and her two daughters were among the dead, and in Kyiv the Podilskyi Bridge was hit and closed (AP, Kyiv Independent). Russia's defence ministry called it a \"massive strike\" on energy, transport and port infrastructure (AP). Both sides deny targeting civilians (Reuters)",
+   "Wed, Dec 23, 11:01 pm Kyiv time: the 48-hour, US-brokered truce begins. Russia warned of an \"appropriate response\" to any breach; Zelensky said Ukraine would respond in kind (AP)",
+   "Thu, Dec 24: Russia's defence ministry says Ukraine broke the truce 346 times (Al Jazeera, citing Interfax). In Russia, Rostov officials say a Ukrainian drone strike killed at least one person; it is unclear whether it came before or after the truce began (AP, Ritzau)",
+   "Ukraine's General Staff says Russia broke it more than 100 times, mostly with artillery and mostly in Donetsk region, with no missile strikes, aerial bombs or large-scale drone attacks (LB.ua, Censor.net). Zelensky says there are \"dead and wounded\" and that virtually all violations are in frontline communities and along the line of contact (LBC). Neither side's count could be independently verified (AP)"
+  ],
+  "closing": "The truce is due to end at 11:01 pm Kyiv time on Christmas Day. Two more 48-hour pauses are planned, for New Year and Orthodox Christmas (AP).",
+  "youtube_title": "Ukraine's Christmas truce: at least 17 killed before it began; now both sides allege violations",
+  "x": "Ukraine's 48-hour Christmas truce began 11:01 pm Kyiv time Wed, after a Russian barrage officials say killed at least 17.\n\nRussia's MoD: Ukraine broke it 346 times.\nUkraine's General Staff: Russia broke it 100+ times.\nBoth are the militaries' own counts.\n\n{LINK}",
+  "bluesky": "Ukraine's 48-hour Christmas truce began Wed night, after a barrage officials say killed at least 17.\n\nRussia's MoD: Ukraine broke it 346 times. Ukraine's General Staff: Russia broke it 100+ times.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Ukraine",
+    "#Kyiv",
+    "#Zaporizhzhia",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Ukraine",
+    "#ceasefire",
+    "#Kyiv",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Ukraine",
+    "#ceasefire",
+    "#geopolitics"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Ukraine's Christmas truce: at least 17 killed hours before it began; both sides allege violations",
+  "body": "**What happened**\n- Dec 22-23: Zelensky says Russia fired 76 missiles, 36 of them ballistic, and more than 240 drones (AP, Kyiv Post). Officials put the toll at 17 (AP, Kyiv Post); some counts are higher (Al Jazeera: at least 20). In Zaporizhzhia a mother and her two daughters were among the dead, and Kyiv's Podilskyi Bridge was hit and closed (AP, Kyiv Independent). Russia's defence ministry called it a \"massive strike\" on energy, transport and port infrastructure (AP); both sides deny targeting civilians (Reuters).\n- Wed, Dec 23, 11:01 pm Kyiv time: the 48-hour, US-brokered truce began, due to end at 11:01 pm on Christmas Day (AP). Russia warned of an \"appropriate response\" to any breach; Zelensky said Ukraine would respond in kind (AP).\n- Thu, Dec 24: Russia's defence ministry says Ukraine broke the truce 346 times (Al Jazeera, citing Interfax).\n- Ukraine's General Staff says Russia broke it more than 100 times, mostly with artillery and mostly in Donetsk region, with no missile strikes (LB.ua, Censor.net). Zelensky says there are \"dead and wounded\" and that virtually all violations are in frontline communities and along the line of contact (LBC). Neither side's count could be independently verified (AP).\n- Rostov officials say a Ukrainian drone killed at least one person; timing unclear (AP, Ritzau).\n\n**My take** (opinion)\nA truce where the big weapons go quiet but the front keeps firing is still worth something: so far, no missiles over Kyiv on Christmas Eve. The real test is whether either side uses the counts to justify the next barrage.\n\n**What I'm watching**\n- Whether long-range strikes resume when the pause ends late on Christmas Day\n- What the US monitoring group run from European Command reports (AP)\n\n**Sources**\nAP, Reuters, Kyiv Post, The Kyiv Independent, Al Jazeera, LB.ua, Censor.net, LBC, Ritzau (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}

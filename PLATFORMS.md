@@ -230,6 +230,14 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   always click the first line of the text, even if no suggestion list is visible; then check the profile before any 2nd click.
 - Instagram: the left menu now has a "Create new" group with a "Post" link.
 
+## Page changes seen Dec 24 (posting helper)
+- Instagram: a "Turn on Notifications" pop-up covered the feed on load and blocked the first click on Create new > Post: click
+  "Not Now", then Post again. Header Next buttons still clicked by coordinate (crop step about (783,108), edit step about (953,109)
+  at 1280x585).
+- TikTok: `find` with the file name as the query found the Description editor (it is pre-filled with the file name).
+- Bluesky: the text box is `.tiptap[contenteditable]` with no aria-label; focusing it with JavaScript and the synthetic paste worked.
+- Chrome: the blank "New Tab" in the Claude tab group changed id midway; leave it open (it may be Jango's).
+
 ## Mailbox (only when Chrome is unreachable)
 - `git clone -b drawings https://github.com/wireroomapp/wireroom /home/claude/drawings` (or pull), copy `<D>/out/mailbox.json`
   to `<name>.json` (a-z, 0-9, dashes, e.g. `kingdom-tower-dec9`), commit, `git -c push.negotiate=true push origin HEAD:drawings`.
