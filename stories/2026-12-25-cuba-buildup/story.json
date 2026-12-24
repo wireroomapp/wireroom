@@ -1,0 +1,422 @@
+{
+ "slug": "cuba-buildup",
+ "date": "2026-12-25",
+ "notes": [
+  "GTMO marker: Guantanamo Bay (-75.15, 19.9), same point that passed QC on Dec 22. HAVANA: -82.359, 23.137 (Wikipedia infobox point, QC'd Dec 22). OVERVIEW: on land in Sarasota County, Florida (-82.3, 27.2), with line breaks as on Dec 22 so the note doesn't run off the phone screen.",
+  "Dates: Tue, Dec 15 = NBC's first report of the Guantanamo troop plan and Trump's G20 remarks in Miami (both 'Tuesday' in Al Jazeera's Dec 16 story). Thu, Dec 17 = CNN's planning report (URL dated 2026/12/17, page itself undated). Mon, Dec 21 = ABC's Marines report and AP's 'no decisions' official. SOUTHCOM's confirmation: CNN says a spokesperson told it 'late Monday' (Dec 21), the Miami Herald and Al Jazeera say Tuesday (Dec 22), so the text says Dec 21-22.",
+  "Diaz-Canel's speech: AP says Friday, the Miami Herald and Al Jazeera say Saturday, so no day is given anywhere.",
+  "Quotes: 'a routine part of maintaining military readiness' (Pentagon/Defense Department official; Al Jazeera Dec 16, AP Dec 21). 'over the next two years' and 'failed nation' (Trump, Al Jazeera Dec 16). 'maritime and amphibious training events' (SOUTHCOM statement; Miami Herald, Fox). 'a responsible dialogue', 'hell on earth for any invader', 'business as usual', 'You can go from signaling to operational very quickly', 'certainly not enough to do an invasion' (Miami Herald). 'It's going to be a process, not a singular event' (Rubio on Fox, AP). 'soon' (ABC). 'no decisions have been made on any kind of military action against Cuba' is AP's paraphrase of a US official, so never in quote marks.",
+  "Fairness: the analyst's line is always given with his 'not business as usual' warning; CNN's planning report is always next to the official 'no decision' and 'not imminent' lines.",
+  "Left out: the Dec 15 charter jet from Fort Campbell (Miami Herald only; who was aboard unknown), the USS Hershel 'Woody' Williams in the video and map (Miami Herald only; destination unlisted; in Discord's watch list, attributed), exile offers (NYT via Al Jazeera; denied privately per the Herald), the Mayport marker (one source)."
+ ],
+ "post": {
+  "title": "US military drills near Cuba: what's confirmed, and what's only reported (Dec 15-22)",
+  "caption": "US Southern Command confirms \"maritime and amphibious training events\" in the Caribbean, including near Guantánamo Bay (Dec 21-22). US officials say military action against Cuba is not imminent, and a US official told AP no decision has been made on any military action. Reported but not confirmed: several hundred Marines heading to Guantánamo (ABC), and high-level planning for a possible US operation in Cuba, with goals and timing unclear (CNN, Dec 17). Cuba's president offers \"a responsible dialogue\" but vows \"hell on earth for any invader.\" Tap any marker for the sources.",
+  "countries": [
+   "United States"
+  ]
+ },
+ "places": {
+  "GTMO": [
+   -75.15,
+   19.9
+  ],
+  "HAVANA": [
+   -82.359,
+   23.137
+  ],
+  "OVERVIEW": [
+   -82.3,
+   27.2
+  ]
+ },
+ "map": {
+  "pins": {
+   "southcom": {
+    "url": "https://wsvn.com/news/us-world/us-southern-command-cuba-training/",
+    "headline": "US military conducting training near Cuba, Southern Command says",
+    "source": "CNN, via WSVN 7News",
+    "date": "Dec 22, 2026"
+   },
+   "herald": {
+    "url": "https://www.newstribune.com/news/2026/dec/23/us-military-holds-drills-near-guantanamo-pushback/",
+    "headline": "US military holds drills near Guantánamo; pushback against Cuba action grows",
+    "source": "Miami Herald, via News Tribune",
+    "date": "Dec 23, 2026"
+   },
+   "fox": {
+    "url": "https://www.yahoo.com/news/politics/articles/us-marines-launch-guantanamo-bay-013012337.html",
+    "headline": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
+    "source": "Fox News, via Yahoo News",
+    "date": "Dec 23, 2026"
+   },
+   "gtmo_ap": {
+    "url": "https://wsvn.com/news/us-world/trump-threatens-military-cuba-regime/",
+    "headline": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+    "source": "AP, via WSVN 7News",
+    "date": "Dec 21, 2026"
+   },
+   "abc": {
+    "url": "https://abc7.com/story/marines-sent-guantanamo-bay-training-exercises-amid-us-pressure-campaign-cuba/20185839/",
+    "headline": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba",
+    "source": "ABC News, via ABC7",
+    "date": "Dec 21, 2026 (updated Dec 22)"
+   },
+   "cnn17": {
+    "url": "https://keyt.com/politics/cnn-us-politics/2026/12/17/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/",
+    "headline": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+    "source": "CNN, via KEYT",
+    "date": "Dec 17, 2026"
+   },
+   "aj16": {
+    "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+    "headline": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+    "source": "Al Jazeera",
+    "date": "Dec 16, 2026"
+   },
+   "aj23": {
+    "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
+    "headline": "Is Trump planning to invade Cuba? What we know",
+    "source": "Al Jazeera",
+    "date": "Dec 23, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "GTMO",
+    "color": "orange",
+    "label": "Guantánamo: drills confirmed",
+    "pins": [
+     "southcom",
+     "herald",
+     "fox",
+     "gtmo_ap"
+    ]
+   },
+   {
+    "place": "HAVANA",
+    "color": "blue",
+    "label": "Cuba offers talks, warns US",
+    "pins": [
+     "herald",
+     "gtmo_ap",
+     "aj23"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Officials told\nCNN on Dec 17 that high-level planning for a\npossible US operation in Cuba is under way;\ngoals and timing are unclear. A US official\ntold AP on Dec 21 that no decision has been\nmade on any military action. About 3,000 US\npersonnel are based at Guantánamo.",
+    "pins": [
+     "cnn17",
+     "gtmo_ap",
+     "aj16",
+     "abc"
+    ]
+   }
+  ],
+  "view": [
+   -75.0,
+   21.9,
+   4.1
+  ],
+  "tap": "GTMO"
+ },
+ "video": {
+  "date": "DEC 25, 2026",
+  "theme": "auto",
+  "bases": {
+   "wide": {
+    "bounds": [
+     -100,
+     -60,
+     8,
+     36
+    ],
+    "scale": 60,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UNITED STATES",
+      -84.5,
+      30.0,
+      30,
+      "country"
+     ],
+     [
+      "MEXICO",
+      -99.0,
+      21.5,
+      28,
+      "country"
+     ],
+     [
+      "CUBA",
+      -78.5,
+      21.4,
+      30,
+      "country"
+     ],
+     [
+      "Gulf of Mexico",
+      -90.0,
+      25.2,
+      28,
+      "sea"
+     ],
+     [
+      "Caribbean Sea",
+      -76.0,
+      15.5,
+      28,
+      "sea"
+     ]
+    ]
+   },
+   "carib": {
+    "bounds": [
+     -88,
+     -68,
+     15,
+     29
+    ],
+    "scale": 160,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "CUBA",
+      -79.0,
+      21.55,
+      30,
+      "country"
+     ],
+     [
+      "FLORIDA",
+      -81.4,
+      27.0,
+      26,
+      "country"
+     ],
+     [
+      "BAHAMAS",
+      -76.2,
+      24.4,
+      24,
+      "country"
+     ],
+     [
+      "JAMAICA",
+      -77.3,
+      18.0,
+      24,
+      "country"
+     ],
+     [
+      "HAITI",
+      -72.9,
+      19.1,
+      24,
+      "country"
+     ],
+     [
+      "Gulf of Mexico",
+      -86.0,
+      25.0,
+      28,
+      "sea"
+     ],
+     [
+      "Caribbean Sea",
+      -80.0,
+      18.2,
+      28,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "wide",
+    [
+     -79.0,
+     22.5,
+     34.0
+    ]
+   ],
+   "to": [
+    "carib",
+    [
+     -78.0,
+     22.0,
+     13.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "GTMO",
+     "color": "orange",
+     "label": "Guantánamo Bay",
+     "side": "left",
+     "at": -1,
+     "dy": -70
+    }
+   ],
+   "title": "The US is holding military drills near Cuba",
+   "sub": "Is an invasion coming? Here's what's confirmed and what isn't."
+  },
+  "timeline": {
+   "title": "US FORCES NEAR CUBA",
+   "sub": "Dec 15-22 · what's confirmed, what's reported",
+   "base": "carib",
+   "view": [
+    -78.0,
+    22.0,
+    13.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "TUE, DEC 15 · THE PLAN",
+     "color": "orange",
+     "duration": 6.4,
+     "text": "Reports: the Pentagon plans to send hundreds of troops to Guantánamo to train. It calls such moves “routine.”",
+     "source": "Al Jazeera",
+     "show": [
+      {
+       "place": "GTMO",
+       "color": "orange",
+       "label": "Guantánamo Bay",
+       "side": "left",
+       "dy": -70
+      }
+     ]
+    },
+    {
+     "chip": "THU, DEC 17 · PLANNING",
+     "color": "blue",
+     "duration": 6.8,
+     "text": "Officials tell CNN high-level planning for a possible US operation in Cuba is under way. Goals and timing: unclear.",
+     "source": "CNN",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "blue",
+       "label": "Cuba"
+      }
+     ]
+    },
+    {
+     "chip": "CUBA RESPONDS",
+     "color": "blue",
+     "duration": 5.4,
+     "text": "Cuba's president offers talks but vows “hell on earth for any invader.”",
+     "source": "Miami Herald · AP",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "blue",
+       "label": "Havana"
+      }
+     ]
+    },
+    {
+     "chip": "DEC 21-22 · GUANTÁNAMO",
+     "color": "orange",
+     "duration": 5.6,
+     "text": "Southern Command confirms “maritime and amphibious training events.” Officials: military action isn't imminent.",
+     "source": "Miami Herald · CNN",
+     "show": [
+      {
+       "place": "GTMO",
+       "color": "orange",
+       "label": "Drills confirmed",
+       "side": "left",
+       "dy": -70
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 6.8,
+   "chip": "AN ANALYST'S VIEW",
+   "color": "white",
+   "base": "carib",
+   "view": [
+    -78.0,
+    22.0,
+    13.0
+   ],
+   "text": "Not “business as usual,” says a former Marine, but forces there are “certainly not enough to do an invasion.”",
+   "source": "Miami Herald",
+   "show": [
+    {
+     "place": "GTMO",
+     "color": "orange",
+     "label": "Guantánamo Bay",
+     "side": "left",
+     "dy": -70
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    541,
+    900,
+    960
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "US military drills near Cuba: US Southern Command confirms training near Guantánamo Bay (Dec 21-22), but US officials say military action against Cuba is not imminent. Here's what's confirmed and what's only reported.",
+  "timeline": [
+   "Tue, Dec 15: US outlets report the Pentagon plans to send hundreds of troops to Guantánamo Bay for training. A Defense Department official calls such moves \"a routine part of maintaining military readiness\" (Al Jazeera)",
+   "Same day, in Miami, Trump calls Cuba a \"failed nation\" and says something will happen with Cuba \"over the next two years\" (Al Jazeera)",
+   "Thu, Dec 17: three current and one former US officials tell CNN high-level military planning for a possible US operation in Cuba is under way. Its goals and timing are unclear (CNN)",
+   "Cuba's president, Miguel Díaz-Canel, offers \"a responsible dialogue\" but vows to make Cuba \"hell on earth for any invader\" (Miami Herald, AP). Secretary of State Marco Rubio: \"It's going to be a process, not a singular event\" (AP)",
+   "Mon, Dec 21: ABC News reports several hundred Marines will head to Guantánamo for training \"soon\" (ABC News). A US official tells AP no decisions have been made on any kind of military action against Cuba (AP)",
+   "Dec 21-22: US Southern Command confirms \"maritime and amphibious training events\" in the Caribbean, including near Guantánamo. US officials say military action is not imminent (Miami Herald, CNN)"
+  ],
+  "closing": "About 3,000 US military personnel are based at Guantánamo (AP, Miami Herald). Brian Fonseca, a former Marine at Florida International University, says the drills are not \"business as usual\" and \"You can go from signaling to operational very quickly,\" but US forces in the region are \"certainly not enough to do an invasion\" (Miami Herald).",
+  "youtube_title": "US military drills near Cuba: what's confirmed, and is an invasion coming?",
+  "x": "US forces near Cuba, Dec 15-22.\n\nConfirmed: amphibious drills near Guantánamo (Southern Command).\nReported: hundreds of Marines heading there (ABC); planning for a possible operation (CNN).\nOfficials: no decision, not imminent.\n\n{LINK}",
+  "bluesky": "US forces near Cuba, Dec 15-22.\n\nConfirmed: drills near Guantánamo (Southern Command).\nReported: Marines heading there (ABC); planning for a possible operation (CNN).\nOfficials: no decision, not imminent.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Cuba",
+    "#Guantanamo",
+    "#USMilitary",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Cuba",
+    "#Guantanamo",
+    "#USMilitary",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Cuba",
+    "#Guantanamo",
+    "#geopolitics"
+   ],
+   "x": [
+    "#Cuba"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "US forces near Cuba, Dec 15-22: what's confirmed, what's reported, what's decided",
+  "body": "**What happened**\n- Tue, Dec 15: US outlets reported the Pentagon plans to send hundreds of troops to Guantánamo Bay for training; a Defense Department official called such moves \"a routine part of maintaining military readiness\" (Al Jazeera). Trump, in Miami, called Cuba a \"failed nation\" and said something will happen with Cuba \"over the next two years\" (Al Jazeera).\n- Thu, Dec 17: three current and one former US officials told CNN high-level planning for a possible US operation in Cuba is under way; goals and timing unclear (CNN).\n- Díaz-Canel offered \"a responsible dialogue\" but vowed \"hell on earth for any invader\" (Miami Herald, AP). Rubio: \"It's going to be a process, not a singular event\" (AP).\n- Mon, Dec 21: ABC reported several hundred Marines will head to Guantánamo \"soon\". A US official told AP no decisions have been made on any kind of military action against Cuba.\n- Dec 21-22: Southern Command confirmed \"maritime and amphibious training events\" near Guantánamo; US officials say military action is not imminent (Miami Herald, CNN).\n- About 3,000 US personnel are at Guantánamo. Analyst Brian Fonseca: not \"business as usual\", but forces are \"certainly not enough to do an invasion\" (Miami Herald).\n\n**My take** (opinion)\nDrills, leaks and warnings are doing the work of pressure without anyone committing to anything. That ambiguity is the point, and it's also how miscalculations start.\n\n**What I'm watching**\n- Whether the drills end on schedule or grow\n- Where the USS Hershel \"Woody\" Williams goes: it left Mayport, Florida on Dec 21 with no listed destination (Miami Herald)\n- Whether Congress moves to require a vote before any military action\n\n**Sources**\nAP, CNN, ABC News, Miami Herald, Fox News, Al Jazeera (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
