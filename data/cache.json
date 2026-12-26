@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:24:49.624Z",
+  "generatedAt": "2026-12-26T16:33:03.507Z",
   "countries": {
     "us": {
       "official": [
@@ -10972,7 +10972,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:22:36.120Z",
+      "officialLastOkAt": "2026-12-26T16:30:26.370Z",
       "officialLastError": null
     },
     "ca": {
@@ -20199,7 +20199,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:22:40.496Z",
+      "officialLastOkAt": "2026-12-26T16:30:36.529Z",
       "officialLastError": null
     },
     "mx": {
@@ -28027,6 +28027,19 @@
       ],
       "independent": [
         {
+          "id": "mx-independent-0d2a09b6e3ea80e5",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "Finlandia no descarta ningún escenario tras incursión de misil ruso; comportamiento de Rusia es \"agresivo\", dice ministro de Defensa",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:20 PM",
+          "publishedAt": "2026-12-26T16:20:55.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/mundo/finlandia-no-descarta-ningun-escenario-tras-incursion-de-misil-ruso-comportamiento-de-rusia-es-agresivo-dice-ministro-de-defensa/",
+          "importance": 2
+        },
+        {
           "id": "mx-independent-d91736bba8504ff2",
           "countryId": "mx",
           "sourceType": "independent",
@@ -34512,24 +34525,11 @@
           "dateOnly": false,
           "url": "https://www.eluniversal.com.mx/metropoli/la-foto-con-santa-es-tan-infaltable-como-la-cena/",
           "importance": 2
-        },
-        {
-          "id": "mx-independent-d9f665d8d62e61de",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "Narcoalcaldes, poder paralelo; suman 40 presidentes y expresidentes municipales detenidos en Enjambre",
-          "summary": "",
-          "date": "Dec 23, 2026 · 8:00 AM",
-          "publishedAt": "2026-12-23T08:00:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/nacion/narcoalcaldes-poder-paralelo-suman-40-presidentes-y-expresidentes-municipales-detenidos-en-enjambre/",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:22:46.053Z",
+      "officialLastOkAt": "2026-12-26T16:30:41.562Z",
       "officialLastError": null
     },
     "br": {
@@ -41402,6 +41402,71 @@
       ],
       "independent": [
         {
+          "id": "br-independent-5fad6634847ef548",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "VÍDEOS: RJ1 de sábado, 26 de dezembro de 2026",
+          "summary": "",
+          "date": "Dec 26, 2026 · 1:24 PM",
+          "publishedAt": "2026-12-26T16:24:24.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-sabado-26-de-dezembro-de-2026.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-757b8614f87a43e1",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Jovem de 22 anos é morto a tiros durante confraternização no Segundo Distrito de Rio Branco",
+          "summary": "",
+          "date": "Dec 26, 2026 · 1:24 PM",
+          "publishedAt": "2026-12-26T16:24:20.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/ac/acre/noticia/2026/12/26/jovem-de-22-anos-e-morto-a-tiros-durante-confraternizacao-no-segundo-distrito-de-rio-branco.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-299f6d4495ddbb34",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Quase 3 mil frangos morrem em aviários após falta de energia durante calor intenso no Paraná",
+          "summary": "",
+          "date": "Dec 26, 2026 · 1:23 PM",
+          "publishedAt": "2026-12-26T16:23:45.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/26/quase-3-mil-frangos-morrem-em-aviarios.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-6aead370ff70d7be",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Rio tem previsão de 41ºC e chuva neste domingo em onda de calor que deve durar até o Ano Novo",
+          "summary": "",
+          "date": "Dec 26, 2026 · 1:22 PM",
+          "publishedAt": "2026-12-26T16:22:56.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/rio-previsao-do-tempo.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-fa05243b6fd62de3",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Mariápolis monitora área perto de rio após encontrar colônia de morcegos que transmitem a raiva",
+          "summary": "",
+          "date": "Dec 26, 2026 · 1:21 PM",
+          "publishedAt": "2026-12-26T16:21:56.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/26/mariapolis-monitora-area-perto-de-rio-apos-encontrar-colonia-de-morcegos-que-transmitem-a-raiva.ghtml",
+          "importance": 2
+        },
+        {
           "id": "br-independent-46719fd34afe0839",
           "countryId": "br",
           "sourceType": "independent",
@@ -41529,71 +41594,6 @@
           "publishedAt": "2026-12-26T16:05:13.000Z",
           "dateOnly": false,
           "url": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-8f24b9d5252f5195",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Operação da Polícia Militar tem reforço aéreo e apreende granadas em Volta Redonda",
-          "summary": "",
-          "date": "Dec 26, 2026 · 1:03 PM",
-          "publishedAt": "2026-12-26T16:03:21.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/26/operacao-da-policia-militar-tem-reforco-aereo-e-apreende-granadas-em-volta-redonda.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-ee9737ec506805a4",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Onda de calor acende alerta para a saúde em Itaperuna",
-          "summary": "",
-          "date": "Dec 26, 2026 · 1:02 PM",
-          "publishedAt": "2026-12-26T16:02:49.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/26/onda-de-calor-acende-alerta-para-a-saude-em-itaperuna-upa-registra-144-casos-em-dezembro.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-50697930669d3bd2",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Wellina Gondim, psicóloga que morreu aos 45 anos, teve carreira de mais de 20 anos; 'ausência será sentida pela categoria'",
-          "summary": "",
-          "date": "Dec 26, 2026 · 1:02 PM",
-          "publishedAt": "2026-12-26T16:02:42.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/26/psicologa-morreu-trajetoria.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-6018a6e7286b38a7",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
-          "summary": "",
-          "date": "Dec 26, 2026 · 1:02 PM",
-          "publishedAt": "2026-12-26T16:02:26.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-5c62aec08ebaea4d",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Governador da Bahia anuncia nomes para secretariado do novo mandato; veja",
-          "summary": "",
-          "date": "Dec 26, 2026 · 1:01 PM",
-          "publishedAt": "2026-12-26T16:01:43.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/governador-da-bahia-anuncia-nomes-para-secretariado.ghtml",
           "importance": 2
         },
         {
@@ -47904,7 +47904,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:22:51.213Z",
+      "officialLastOkAt": "2026-12-26T16:30:46.555Z",
       "officialLastError": null
     },
     "ar": {
@@ -49641,6 +49641,71 @@
       ],
       "independent": [
         {
+          "id": "ar-independent-ad44ded823439686",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "“Deberían estar en un museo”: encontraron abandonados autos clásicos y carrozas fúnebres valuados en miles de dólares",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:21 PM",
+          "publishedAt": "2026-12-26T16:21:48.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/autos/deberian-estar-en-un-museo-encontraron-abandonados-autos-clasicos-y-carrozas-funebres-valuados-en-nid19122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-1a1dd49d5ab3c1af",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Cambió el cartucho de una Game Boy y ahora la usa para subir y bajar un Mercedes Benz",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:21 PM",
+          "publishedAt": "2026-12-26T16:21:44.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/autos/cambio-el-cartucho-de-una-game-boy-y-ahora-la-usa-para-subir-y-bajar-un-mercedes-benz-nid19122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-6b98f9dc353c42fe",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Audi presentó un nuevo auto híbrido por debajo de los US$40.000 y sumó un deportivo",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:21 PM",
+          "publishedAt": "2026-12-26T16:21:40.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/autos/audi-presento-un-nuevo-auto-hibrido-por-debajo-de-los-us40000-y-sumo-un-deportivo-nid19122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-82e617a82acffeb9",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Atropellaron y mataron a una joven de 23 años, se fugaron y volcaron en la Panamericana",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:20 PM",
+          "publishedAt": "2026-12-26T16:20:31.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/sociedad/atropellaron-y-mataron-a-una-joven-de-23-anos-se-fugaron-y-volcaron-en-la-panamericana-nid26122026/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-ea3071c2c78c951f",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:20 PM",
+          "publishedAt": "2026-12-26T16:20:28.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
+          "importance": 2
+        },
+        {
           "id": "ar-independent-206500a6b4293a38",
           "countryId": "ar",
           "sourceType": "independent",
@@ -49810,32 +49875,6 @@
           "importance": 2
         },
         {
-          "id": "ar-independent-b0ff4ba6ecb45387",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años",
-          "summary": "",
-          "date": "Dec 26, 2026 · 3:23 PM",
-          "publishedAt": "2026-12-26T15:23:18.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-941a8bd6767f87b6",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "El desgarrador adiós de Scott Eastwood a su padre: la foto de su infancia con Clint que conmovió a sus fans",
-          "summary": "",
-          "date": "Dec 26, 2026 · 3:16 PM",
-          "publishedAt": "2026-12-26T15:16:30.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/espectaculos/el-desgarrador-adios-de-scott-eastwood-a-su-padre-la-foto-de-su-infancia-con-clint-que-conmovio-a-su-nid26122026/",
-          "importance": 2
-        },
-        {
           "id": "ar-independent-c6e01d18c1c6c293",
           "countryId": "ar",
           "sourceType": "independent",
@@ -49846,32 +49885,6 @@
           "publishedAt": "2026-12-26T15:12:19.000Z",
           "dateOnly": false,
           "url": "https://www.clarin.com/policiales/lanus-abuela-entrego-policia-nietos-mellizos-anos-reconocerlos-robo-camioneta_0_0Kwg2YNm9A.html",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-9295de0c1a53d3ef",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones",
-          "summary": "",
-          "date": "Dec 26, 2026 · 3:06 PM",
-          "publishedAt": "2026-12-26T15:06:26.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/economia/rigi-en-2026-se-aprobaron-32-proyectos-por-una-inversion-total-de-us131467-millones-nid26122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-ea3071c2c78c951f",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
-          "summary": "",
-          "date": "Dec 26, 2026 · 3:02 PM",
-          "publishedAt": "2026-12-26T15:02:51.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
           "importance": 2
         },
         {
@@ -50145,19 +50158,6 @@
           "publishedAt": "2026-12-26T13:27:28.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/espectaculos/ambar-de-benedictis-la-bisnieta-de-mirtha-legrand-de-formarse-en-paris-a-trabajar-en-el-backstage-de-nid26122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-82e617a82acffeb9",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Atropellaron y mataron a una joven de 23 años, se fugaron y volcaron en la Panamericana",
-          "summary": "",
-          "date": "Dec 26, 2026 · 1:23 PM",
-          "publishedAt": "2026-12-26T13:23:38.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/sociedad/atropellaron-y-mataron-a-una-joven-de-23-anos-se-fugaron-y-volcaron-en-la-panamericana-nid26122026/",
           "importance": 2
         },
         {
@@ -56143,7 +56143,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:22:54.877Z",
+      "officialLastOkAt": "2026-12-26T16:30:50.395Z",
       "officialLastError": null
     },
     "gb": {
@@ -65069,7 +65069,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:22:57.321Z",
+      "officialLastOkAt": "2026-12-26T16:30:52.789Z",
       "officialLastError": null
     },
     "fr": {
@@ -74071,7 +74071,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:01.947Z",
+      "officialLastOkAt": "2026-12-26T16:30:57.363Z",
       "officialLastError": null
     },
     "de": {
@@ -81301,7 +81301,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:05.112Z",
+      "officialLastOkAt": "2026-12-26T16:31:00.217Z",
       "officialLastError": null
     },
     "it": {
@@ -90871,7 +90871,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:09.991Z",
+      "officialLastOkAt": "2026-12-26T16:31:12.142Z",
       "officialLastError": null
     },
     "es": {
@@ -100224,7 +100224,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:14.746Z",
+      "officialLastOkAt": "2026-12-26T16:31:26.201Z",
       "officialLastError": null
     },
     "pl": {
@@ -103962,6 +103962,71 @@
         }
       ],
       "independent": [
+        {
+          "id": "pl-independent-ca96aa39277d26d1",
+          "countryId": "pl",
+          "sourceType": "independent",
+          "source": "TVN24",
+          "headline": "USA. Utknęli w lodowatym jeziorze. Sąsiedzi udzielili im pomocy",
+          "summary": "",
+          "date": "Dec 26, 2026 · 3:38 PM",
+          "publishedAt": "2026-12-26T15:38:40.000Z",
+          "dateOnly": false,
+          "url": "https://tvn24.pl/tvnmeteo/swiat/utkneli-w-lodowatym-jeziorze-sasiedzi-udzielili-im-pomocy-st9406149",
+          "importance": 2
+        },
+        {
+          "id": "pl-independent-f1f3aadf6bd80a9a",
+          "countryId": "pl",
+          "sourceType": "independent",
+          "source": "TVN24",
+          "headline": "Ukraiński żołnierz ratował rannego kolegę. W środku misji wziął ślub",
+          "summary": "",
+          "date": "Dec 26, 2026 · 3:34 PM",
+          "publishedAt": "2026-12-26T15:34:47.000Z",
+          "dateOnly": false,
+          "url": "https://tvn24.pl/swiat/wojna-w-ukrainie-zolnierz-ratowal-rannego-kolege-w-srodku-misji-wzial-slub-st9406357",
+          "importance": 2
+        },
+        {
+          "id": "pl-independent-a24ee24fb29080ea",
+          "countryId": "pl",
+          "sourceType": "independent",
+          "source": "TVN24",
+          "headline": "Włączyła się czujka czadu. Sześć osób, w tym troje dzieci, trafiło do szpitali",
+          "summary": "",
+          "date": "Dec 26, 2026 · 3:22 PM",
+          "publishedAt": "2026-12-26T15:22:38.000Z",
+          "dateOnly": false,
+          "url": "https://tvn24.pl/katowice/myslowice-wlaczyla-sie-czujka-czadu-szesc-osob-w-tym-troje-dzieci-trafilo-do-szpitali-st9406378",
+          "importance": 2
+        },
+        {
+          "id": "pl-independent-ea16a0db35f3b270",
+          "countryId": "pl",
+          "sourceType": "independent",
+          "source": "TVN24",
+          "headline": "Kuriozalny gol samobójczy. Jak świąteczny prezent dla drużyny Casha",
+          "summary": "",
+          "date": "Dec 26, 2026 · 3:19 PM",
+          "publishedAt": "2026-12-26T15:19:34.000Z",
+          "dateOnly": false,
+          "url": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/aston-villa-wygrala-u-siebie-z-leeds-united-w-17.-kolejce-premier-league_sto23367673/story.shtml",
+          "importance": 2
+        },
+        {
+          "id": "pl-independent-847d05823de6452e",
+          "countryId": "pl",
+          "sourceType": "independent",
+          "source": "TVN24",
+          "headline": "Ogień objął trzy domy w zabudowie szeregowej",
+          "summary": "",
+          "date": "Dec 26, 2026 · 3:04 PM",
+          "publishedAt": "2026-12-26T15:04:20.000Z",
+          "dateOnly": false,
+          "url": "https://tvn24.pl/tvnwarszawa/okolice/skierdy-legionowo-pozar-w-szeregowcu-ogien-objal-trzy-domy-st9406365",
+          "importance": 2
+        },
         {
           "id": "pl-independent-47966ffd13c70d46",
           "countryId": "pl",
@@ -110395,71 +110460,6 @@
           "publishedAt": "2026-12-21T06:38:34.000Z",
           "dateOnly": false,
           "url": "https://tvn24.pl/trojmiasto/sprzedawali-narkotyki-w-darknecie-siedem-osob-zatrzymanych-st9398247",
-          "importance": 2
-        },
-        {
-          "id": "pl-independent-624ef99ff43b476a",
-          "countryId": "pl",
-          "sourceType": "independent",
-          "source": "TVN24",
-          "headline": "Marzyli o złocie, dostali bolesną lekcję. Kochanowski nie owijał w bawełnę",
-          "summary": "",
-          "date": "Dec 21, 2026 · 6:33 AM",
-          "publishedAt": "2026-12-21T06:33:13.000Z",
-          "dateOnly": false,
-          "url": "https://eurosport.tvn24.pl/siatkowka/polscy-siatkarze-po-finale-klubowych-ms-marzyli-o-zlocie-zostali-ze-srebrem.-bieniek-i-kochanowski-oceniaja-porazke-z-perugia_sto23366616/story.shtml",
-          "importance": 2
-        },
-        {
-          "id": "pl-independent-ed64d73856f0d0c0",
-          "countryId": "pl",
-          "sourceType": "independent",
-          "source": "TVN24",
-          "headline": "\"To poważna sprawa\". Trump mówi o \"sfałszowanych\" wyborach, ale nie pokazuje dowodów",
-          "summary": "",
-          "date": "Dec 21, 2026 · 6:29 AM",
-          "publishedAt": "2026-12-21T06:29:40.000Z",
-          "dateOnly": false,
-          "url": "https://tvn24.pl/swiat/usa-donald-trump-podwaza-wyniki-wyborow-polowkowych-nie-pokazuje-dowodow-st9398217",
-          "importance": 2
-        },
-        {
-          "id": "pl-independent-baa11f694c9ca69c",
-          "countryId": "pl",
-          "sourceType": "independent",
-          "source": "TVN24",
-          "headline": "Siedem złotych medali w jednym roku. Polski siatkarz przeszedł do historii",
-          "summary": "",
-          "date": "Dec 21, 2026 · 6:18 AM",
-          "publishedAt": "2026-12-21T06:18:15.000Z",
-          "dateOnly": false,
-          "url": "https://eurosport.tvn24.pl/siatkowka/kamil-semeniuk-z-siedmioma-zlotymi-medalami-w-2026-roku.-niezwykle-osiagniecie-polskiego-siatkarza-perugii-i-reprezentacji_sto23366612/story.shtml",
-          "importance": 2
-        },
-        {
-          "id": "pl-independent-47b48ac0ee996b23",
-          "countryId": "pl",
-          "sourceType": "independent",
-          "source": "TVN24",
-          "headline": "Nowe opłaty w parku narodowym. Od stycznia zmiany na parkingach",
-          "summary": "",
-          "date": "Dec 21, 2026 · 5:56 AM",
-          "publishedAt": "2026-12-21T05:56:20.000Z",
-          "dateOnly": false,
-          "url": "https://tvn24.pl/tvnwarszawa/okolice/kampinoski-park-narodowy-wprowadza-zmiany-kolejne-parkingi-beda-platne-st9397946",
-          "importance": 2
-        },
-        {
-          "id": "pl-independent-d09a8c8b583f43b3",
-          "countryId": "pl",
-          "sourceType": "independent",
-          "source": "TVN24",
-          "headline": "Fatalne zderzenie na treningu. Piłkarz w stanie krytycznym",
-          "summary": "",
-          "date": "Dec 21, 2026 · 5:55 AM",
-          "publishedAt": "2026-12-21T05:55:08.000Z",
-          "dateOnly": false,
-          "url": "https://eurosport.tvn24.pl/pilka-nozna/arthur-sales-w-stanie-krytycznym-po-fatalnym-zderzeniu-na-treningu-druzyny-mamelodi-sundowns_sto23366588/story.shtml",
           "importance": 2
         }
       ],
@@ -123670,7 +123670,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:24.826Z",
+      "officialLastOkAt": "2026-12-26T16:31:34.734Z",
       "officialLastError": null
     },
     "ru": {
@@ -136745,7 +136745,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:30.912Z",
+      "officialLastOkAt": "2026-12-26T16:31:40.974Z",
       "officialLastError": null
     },
     "tr": {
@@ -147799,11 +147799,24 @@
       ],
       "independent": [
         {
+          "id": "il-independent-06ed91a898415e4a",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "Haaretz",
+          "headline": "Israel may ask civilians to surrender guns acquired under Ben-Gvir's expanded permit policy",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:19 PM",
+          "publishedAt": "2026-12-26T16:19:53.000Z",
+          "dateOnly": false,
+          "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/israel-may-seek-return-of-guns-acquired-under-ben-gvirs-expanded-permit-policy/000001a2-b290-dcd0-adbf-be95ab4a0000",
+          "importance": 2
+        },
+        {
           "id": "il-independent-ea4bb938b5b838c6",
           "countryId": "il",
           "sourceType": "independent",
           "source": "Haaretz",
-          "headline": "Thousands expected at anti-government rallies across Israel as police ramp up security",
+          "headline": "Pro-Netanyahu rallies: Police double forces as Tel Aviv braces for unrest",
           "summary": "",
           "date": "Dec 26, 2026 · 4:01 PM",
           "publishedAt": "2026-12-26T16:01:54.000Z",
@@ -147981,6 +147994,19 @@
           "importance": 2
         },
         {
+          "id": "il-independent-d384a6049e0d10a7",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Times of Israel",
+          "headline": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows - The Times of Israel",
+          "summary": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows The Times of Israel",
+          "date": "Dec 26, 2026 · 11:05 AM",
+          "publishedAt": "2026-12-26T11:05:03.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ?oc=5",
+          "importance": 2
+        },
+        {
           "id": "il-independent-e05603b24958830d",
           "countryId": "il",
           "sourceType": "independent",
@@ -147994,16 +148020,29 @@
           "importance": 2
         },
         {
-          "id": "il-independent-d384a6049e0d10a7",
+          "id": "il-independent-01742c4ed0e8c7fb",
           "countryId": "il",
           "sourceType": "independent",
           "source": "The Times of Israel",
-          "headline": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows - The Times of Israel",
-          "summary": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows The Times of Israel",
-          "date": "Dec 26, 2026 · 10:25 AM",
-          "publishedAt": "2026-12-26T10:25:38.000Z",
+          "headline": "‘Elf’ and ‘The Righteous Roadtrip’: ‘Tis the season for an Xmas double feature - The Times of Israel",
+          "summary": "‘Elf’ and ‘The Righteous Roadtrip’: ‘Tis the season for an Xmas double feature The Times of Israel",
+          "date": "Dec 26, 2026 · 10:24 AM",
+          "publishedAt": "2026-12-26T10:24:02.000Z",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2JpdmxYRGNLRlBkZ2RrVXNfYTNEdDF0bU9kZVZvTU5neDJDa1JLc05ZaEpURi1XMF9SSGFrUHVJT3lFSjM1allXZVlFY19QN21aVHMzU09rRHlrMVV3VDZCdDF3TEFJbEV4cEdKc2Z6dEduRXprZFhlMEhtZjFTV0FJMlRHd09pRktsdnNqUHQ2YTFkUFYzYUN6YmF3U1N0ajZoUjl30gGrAUFVX3lxTFBwSkNjMHZKSFRNR3NCZ2piVHdFMnU5MG9qLXNhbDhMNEMtSVc3a3A2djFESkJQR0lMZ2IxU1cwLXVMNnVKTUI5N1JwNy1jZDM5TXMxN0x2MHRfa3ZUa3FJRDJNSnExX0FhQXVTZVNZNEdJN3p6cFQzU1h0d0ZQZGhWY1RVbWpvdVhFcS1MRzF6d2kwWDFzZ08wa0VqM1dmd3hUenlNdkZuQUVwZw?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "il-independent-806b37d80d71184b",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Times of Israel",
+          "headline": "Marine Le Pen hopes to be French president. Can she mask her far-right party’s dark past? - The Times of Israel",
+          "summary": "Marine Le Pen hopes to be French president. Can she mask her far-right party’s dark past? The Times of Israel",
+          "date": "Dec 26, 2026 · 10:03 AM",
+          "publishedAt": "2026-12-26T10:03:47.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDFsZ21DRkVhajVBM0ZId1EtOFF1TjdMc1lJVGk1ZHMwMnlSV3ZMRG14LWZuT29PUFpKejY5OE5tM0E3RWIyb0hUQjl0TWxWZkNQTElBckVibjdaTHBHMTJzNklmeVBLQllIcERVNG9BM1RYUWgxdjBMUHlzX25TOXRVYTEzb0M5WnVGaE9OZWEzTE9SazA4WXd3YWZCVDlLakFRUnNCQ2hsRjJZOE9OMGRabGQydkw4?oc=5",
           "importance": 2
         },
         {
@@ -154284,24 +154323,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUFyS1FaUFZPMDQ5Uk5BVVVwZFhkOUhhUDZNdXNBZHZubm52Z2xfd2ZYdnBFS1BRc3ZqZ1gtbXY1b1JHbHlGeVRFMkFCSUZxUzVRZXBvZ1Y3MkVOSFlGWFQ2TDc4dWNQeVZ6cm44b2lyRldtSk5oWDR2Y0diZFl3c3liWEp1TllTdktqQm9rdlhFRGdaSF9qYkVDT25fbkdkdTdoNy10Ny1fb1d2aGFDb9IBtgFBVV95cUxPck14TzlXSFRYd3BZY2thNUt5VWtDV1ZSX2tBSDgxY3ZnZ3RSMndoZGcxTjUxblhrOTR4TWowR2Uyc0hvMGJKcmZUSWlfNGNhVTk4S190RFY4MjVNVXBQbDNEX0VONDNKWGIyZnNuaVNDQk1waTFZQWxmUWlnN2QyLU1fWGVybXhGdzNrVlA5eWlvZDViZVFUVW9TMVNmSXBZMlRuZElMd1JUMTNLWFh1MFprQWFOUQ?oc=5",
           "importance": 2
-        },
-        {
-          "id": "il-independent-1a5adfdf868efea4",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "Haaretz",
-          "headline": "Iraq is reining in Iran's militias. What can Israel learn?",
-          "summary": "",
-          "date": "Dec 21, 2026 · 3:04 AM",
-          "publishedAt": "2026-12-21T03:04:50.000Z",
-          "dateOnly": false,
-          "url": "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/.premium/what-israel-can-learn-from-iraqs-moves-against-pro-iranian-militias/000001a2-9525-d92c-a9e3-dfa779620000",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:23:41.688Z",
+      "officialLastOkAt": "2026-12-26T16:31:51.590Z",
       "officialLastError": null
     },
     "ir": {
@@ -154340,10 +154366,36 @@
           "source": "Al Jazeera",
           "headline": "Breaking News, World News and Video from Al Jazeera - Al Jazeera",
           "summary": "Breaking News, World News and Video from Al Jazeera Al Jazeera",
-          "date": "Dec 26, 2026 · 3:22 PM",
-          "publishedAt": "2026-12-26T15:22:02.000Z",
+          "date": "Dec 26, 2026 · 4:18 PM",
+          "publishedAt": "2026-12-26T16:18:04.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBPd3h6VGM0TDlnQTJRaHcwMHkxaG5HcFFUY08yOEpFQ3FjZHB3b3h1bGlwSnRkT3k5SXZORXhjYw?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-34f0f01b2e6fc454",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "20 women killed in second Nigeria stampede during Christmas food distribution - AP News",
+          "summary": "20 women killed in second Nigeria stampede during Christmas food distribution AP News",
+          "date": "Dec 26, 2026 · 3:51 PM",
+          "publishedAt": "2026-12-26T15:51:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-98ca32e280eb7740",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+          "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
+          "date": "Dec 26, 2026 · 3:40 PM",
+          "publishedAt": "2026-12-26T15:40:59.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
           "importance": 2
         },
         {
@@ -160777,6 +160829,19 @@
     "sa": {
       "official": [],
       "independent": [
+        {
+          "id": "sa-independent-7eb9295517f0be38",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Body recovered off Cape Town beach after Saudi student goes missing",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:28 PM",
+          "publishedAt": "2026-12-26T16:28:44.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/saudi-arabia/body-recovered-off-cape-town-beach-after-saudi-student-goes-missing-3017858",
+          "importance": 2
+        },
         {
           "id": "sa-independent-5117ba6d68b473b9",
           "countryId": "sa",
@@ -167250,19 +167315,6 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWnB5ZXozdTQtR0RPV21obUxhMmxYenZLS3kzZTJWRmlvZFpQRzlEMnZsVTNwQm9JeUwwaHFfOTFVZXBkYWdIRm52VXpTWDB5Zy0yemo3Q1JHVW5hZjR0UDl0aUF0aDZRRG0yNFpqd3lxRWVRemR1enZycUNEMnp5cnBIemUtbGdEeG4xa0NHM1JzdmV2dmlBUURJMndydnN3UVJZNDRET3FwQmM3N2wtZTlpMjk0alNkZUxVRjE0eTB2NnFpY0h3VlFwM2swNE0?oc=5",
           "importance": 2
-        },
-        {
-          "id": "sa-independent-74c6eb736477daea",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Saudi Cabinet hails selection to chair G20 in 2030",
-          "summary": "",
-          "date": "Dec 22, 2026 · 10:22 AM",
-          "publishedAt": "2026-12-22T10:22:35.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/saudi-arabia/saudi-cabinet-hails-selection-to-chair-g20-in-2030-3017386",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -167273,6 +167325,19 @@
     "ae": {
       "official": [],
       "independent": [
+        {
+          "id": "ae-independent-c860cff7735f2eec",
+          "countryId": "ae",
+          "sourceType": "independent",
+          "source": "Khaleej Times",
+          "headline": "DR Congo Ebola death toll surpasses 7,000, government data shows",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:11 PM",
+          "publishedAt": "2026-12-26T16:11:40.000Z",
+          "dateOnly": false,
+          "url": "https://www.khaleejtimes.com/world/africa/dr-congo-ebola-death-toll-surpasses-7000",
+          "importance": 2
+        },
         {
           "id": "ae-independent-52ae1ef83b8c5383",
           "countryId": "ae",
@@ -173759,19 +173824,6 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5",
           "importance": 2
-        },
-        {
-          "id": "ae-independent-127ef50150077095",
-          "countryId": "ae",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Reactions to the death of Hollywood great Clint Eastwood - Reuters",
-          "summary": "Reactions to the death of Hollywood great Clint Eastwood Reuters",
-          "date": "Dec 23, 2026 · 8:14 AM",
-          "publishedAt": "2026-12-23T08:14:41.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -180135,6 +180187,19 @@
     "za": {
       "official": [],
       "independent": [
+        {
+          "id": "za-independent-dc0d466e2865103a",
+          "countryId": "za",
+          "sourceType": "independent",
+          "source": "The Citizen",
+          "headline": "Second Test: Poor start puts Proteas behind the eight ball against England on day one",
+          "summary": "",
+          "date": "Dec 26, 2026 · 4:26 PM",
+          "publishedAt": "2026-12-26T16:26:55.000Z",
+          "dateOnly": false,
+          "url": "https://www.citizen.co.za/sport/cricket/poor-start-proteas-behind-england/",
+          "importance": 2
+        },
         {
           "id": "za-independent-b931c87d01f0c4b4",
           "countryId": "za",
@@ -186607,19 +186672,6 @@
           "publishedAt": "2026-12-18T05:30:00.000Z",
           "dateOnly": false,
           "url": "https://www.dailymaverick.co.za/article/2026-12-18-south-africas-barrel-racing-arena/",
-          "importance": 2
-        },
-        {
-          "id": "za-independent-71826ab70dea57d7",
-          "countryId": "za",
-          "sourceType": "independent",
-          "source": "The Citizen",
-          "headline": "Gqeberha attorney arrested over alleged R3.9m theft from clients’ trust funds",
-          "summary": "",
-          "date": "Dec 18, 2026 · 5:29 AM",
-          "publishedAt": "2026-12-18T05:29:34.000Z",
-          "dateOnly": false,
-          "url": "https://www.citizen.co.za/news/south-africa/courts/gqeberha-attorney-arrested-alleged-theft-from-clients-trust-funds/",
           "importance": 2
         }
       ],
@@ -199772,19 +199824,6 @@
           "importance": 2
         },
         {
-          "id": "in-independent-cba0f4251f6bfefc",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "Hindustan Times",
-          "headline": "Rajasthan govt's digital services returning to normal: Officials on websites shutdown amid cyber threat",
-          "summary": "",
-          "date": "Dec 26, 2026 · 9:33 PM",
-          "publishedAt": "2026-12-26T16:03:11.000Z",
-          "dateOnly": false,
-          "url": "https://www.hindustantimes.com/india-news/rajasthan-govts-digital-services-returning-to-normal-officials-on-websites-shutdown-amid-cyber-threat-101798300810620.html",
-          "importance": 2
-        },
-        {
           "id": "in-independent-9ab4b99804005c65",
           "countryId": "in",
           "sourceType": "independent",
@@ -206140,11 +206179,24 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUlQZDdsUFZKMUUtZW9LeHhRaTUzZmlhZVJObU01ZVoxMjJCYk9kMEVFREEwQVd4OFJJd0x2Ui1DcEVpcWVFTVhCd1hpNWY5OTNjZ3AwR21vU1dWS0dVeVl4eHdSZVZLb2JKby1zemgtT0lHdml2YXRvLXNab1NpaUYyYmpMLVdiMDdiWW9ob1NmLXozYktjaDRYTDFoYjBraTlUSDY5OUs?oc=5",
           "importance": 2
+        },
+        {
+          "id": "in-independent-0febca993555830e",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "The Hindu",
+          "headline": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+          "summary": "",
+          "date": "Dec 24, 2026 · 11:15 PM",
+          "publishedAt": "2026-12-24T17:45:37.000Z",
+          "dateOnly": false,
+          "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
+          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:24:11.946Z",
+      "officialLastOkAt": "2026-12-26T16:32:29.013Z",
       "officialLastError": null
     },
     "pk": {
@@ -222452,7 +222504,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:24:24.434Z",
+      "officialLastOkAt": "2026-12-26T16:32:40.108Z",
       "officialLastError": null
     },
     "jp": {
@@ -228009,8 +228061,8 @@
           "source": "NHK",
           "headline": "Japan to recommend Hikone Castle as World Heritage site | NHK WORLD-JAPAN News - NHKニュース",
           "summary": "Japan to recommend Hikone Castle as World Heritage site | NHK WORLD-JAPAN News NHKニュース",
-          "date": "Dec 21, 2026 · 9:16 PM",
-          "publishedAt": "2026-12-21T21:16:46.000Z",
+          "date": "Dec 21, 2026 · 5:15 PM",
+          "publishedAt": "2026-12-21T17:15:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2bzdZbDFHMEYyZVg2YXplR0pRakhCLUJGOXpVc1Y3MnozOXkzQnRzNTBXWHMzeGJWN18zSWNJWEp2N1RyQXY1MWJRMGZaNl9vdnUydU1ndmMwZXZ0TW1RQy1sRQ?oc=5",
           "importance": 2
@@ -231489,7 +231541,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:24:30.378Z",
+      "officialLastOkAt": "2026-12-26T16:32:45.790Z",
       "officialLastError": null
     },
     "kr": {
@@ -241022,7 +241074,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:24:34.077Z",
+      "officialLastOkAt": "2026-12-26T16:32:48.617Z",
       "officialLastError": null
     },
     "tw": {
@@ -248169,7 +248221,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:24:38.594Z",
+      "officialLastOkAt": "2026-12-26T16:32:52.889Z",
       "officialLastError": null
     },
     "id": {
@@ -263606,7 +263658,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2026-12-26T16:24:45.742Z",
+      "officialLastOkAt": "2026-12-26T16:32:59.128Z",
       "officialLastError": null
     }
   },
@@ -270113,6 +270165,6 @@
         "importance": 2
       }
     ],
-    "fetchedAt": "2026-12-26T16:24:49.624Z"
+    "fetchedAt": "2026-12-26T16:33:03.507Z"
   }
 }
