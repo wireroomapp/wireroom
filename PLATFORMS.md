@@ -238,6 +238,13 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 - Bluesky: the text box is `.tiptap[contenteditable]` with no aria-label; focusing it with JavaScript and the synthetic paste worked.
 - Chrome: the blank "New Tab" in the Claude tab group changed id midway; leave it open (it may be Jango's).
 
+## Page changes seen Dec 26 (posting helper)
+- Wire Room: the "+ Add a country" list has no Finland; the Finland post went up tagged Russia only.
+- Exact text without retyping (worked on all seven sites): append a temporary `input[type=file]` to the page, file_upload the
+  caption .txt (or inject.js) from the scratchpad, read it with `files[0].text()`, then paste or set it. For inject.js, check the
+  hash before setting localStorage, and write the backup key the way the script does.
+- TikTok: `find` "file input" still works; the Description editor is the combobox named after the video file.
+
 ## Mailbox (only when Chrome is unreachable)
 - `git clone -b drawings https://github.com/wireroomapp/wireroom /home/claude/drawings` (or pull), copy `<D>/out/mailbox.json`
   to `<name>.json` (a-z, 0-9, dashes, e.g. `kingdom-tower-dec9`), commit, `git -c push.negotiate=true push origin HEAD:drawings`.

@@ -1,0 +1,409 @@
+{
+ "slug": "finland-missile",
+ "date": "2026-12-26",
+ "notes": [
+  "Coordinates: Pihtipudas 63.367N 25.575E (Wikipedia). AP (via ABC News), Yle News (Dec 23) and AFP (CTV photo caption) put the shootdown in the Havukkamaki area, about 20 km northeast of Pihtipudas, central Finland; no outlet gives exact coordinates, so the SHOT marker is placed 20 km northeast of Pihtipudas (63.494N 25.859E) and the note says markers are approximate. Yle Svenska (Dec 26) says it was shot down over Pyhajarvi in North Ostrobothnia, the next municipality to the north; The Telegraph says near Haapajarvi and Pyhajarvi. ENTRY: Parikkala town centre 61.55N 29.50E (Wikipedia: about 10 km from the Russian border); Yle Svenska: crossed the border near Parikkala at 11:18. PORVOO: Porvoo 60.400N 25.666E (Natural Earth); the plane was over the Gulf of Finland 'off the coast of Porvoo' (AP), so the marker sits offshore at 60.15N 25.70E (south of the inner archipelago, approximate). OVERVIEW note sits on land in northern Finland (Kainuu/North Ostrobothnia).",
+  "Times (Finnish time, UTC+2): Yle News (Dec 23): radar showed the object crossing the eastern border at 11:18; the Air Force commander ordered fire at 11:43; interception confirmed at 11:55. Yle News (Dec 25): downed about ten minutes after the 11:43 order. Al Jazeera (Dec 24): opened fire at 11:55. Yle Svenska (Dec 26): shot down at 11:43. AP: 'shortly before noon'. Al Jazeera (Dec 25): about 35 minutes after entering from Russia. Text uses 11:18 for the crossing (Yle) and 'shortly before noon' for the shootdown (AP).",
+  "Identification: on Dec 23 the military could not say whether it was a drone or a missile (Yle: 'understood to be a drone or missile'; Al Jazeera Dec 24). On Fri Dec 25 President Stubb said it was 'highly likely' a Russian cruise missile carrying explosives, a Kh-101 (AP, Reuters, Yle, Al Jazeera). The investigation is not finished, so every text keeps 'highly likely' / 'likely' and attributes it to Stubb.",
+  "Russia: TASS (Dec 24): Peskov 'I would refrain from making comments until an investigation is carried out', 'it could have flown from anywhere', and on Ukrainian drones 'It is hard to say where they end up.' EFE via swissinfo (Dec 24): the Kremlin doesn't comment but hints at a Ukrainian origin. Al Jazeera (Dec 25): Peskov said Russia would await an investigation before commenting. Reuters (Dec 26 copy): no immediate comment from Moscow on Friday on either incident. Yle Svenska (Dec 26): Russia has not commented publicly; Russian border authorities sent a first reply that the Border Guard chief said did not sufficiently explain the incident.",
+  "Ambassador: Foreign Minister Elina Valtonen said on X that Finland summoned Russia's ambassador to demand an explanation (Al Jazeera, Dec 25); The Telegraph: summoned on Friday.",
+  "Plane: AP (Dec 26): Defence Minister Hakkanen said late Friday a Russian military aircraft may have violated Finnish airspace over the Gulf of Finland, off Porvoo, on the evening of Fri Dec 25. Yle (Dec 26, Finnish): the Border Guard says it was a Russian military An-124 transport plane and the suspected violation lasted about two minutes; preliminary investigation opened. Times differ (about 9 pm per The Defense Post citing the Coast Guard; about 9:30 pm per Yle Svenska), so text says 'Friday evening'.",
+  "Depot: on Friday Air Force commander Timo Herranen said the missile had been headed directly toward the area of the Haapajarvi ammunition depot (Euronews); Yle's live page and Yle Svenska also say it flew straight toward the depot. Distances differ (Reuters about 30 km; Euronews more than 40 km from Haapajarvi), so no distance is given. Yle (Finnish) places the shootdown in the Havukkamaki area of Pyhajarvi (North Ostrobothnia), about 20 km northeast of Pihtipudas (AP); captions say 'in the Pyhajarvi area'.",
+  "Left out: the Telegraph's '125 miles inside Finnish airspace' and 'headed toward a munition depot' wording (single source); Yle's government sources saying the missile was linked to Russia's attack on Ukraine and that border authorities will meet early next week (anonymous; Discord mentions the meeting only, credited to Yle); the Defense Post's 'bound for Kaliningrad' (secondhand)."
+ ],
+ "post": {
+  "title": "Finland shot down an object from Russia. Its president says it was 'highly likely' a Russian cruise missile",
+  "caption": "On Wed, Dec 23, Finnish fighter jets shot down an object over central Finland (AP) about 35 minutes after it entered from Russia; nobody was hurt (Al Jazeera). On Thu, Kremlin spokesman Dmitry Peskov said he would not comment before an investigation (TASS). On Fri, President Stubb said it was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, and that so far there is \"no reason to believe\" it was deliberate (AP). Finland summoned Russia's ambassador. That evening, a Russian military plane was suspected of entering Finnish airspace off Porvoo (AP, Yle). Tap any marker for the sources.",
+  "countries": [
+   "Finland",
+   "Russia"
+  ]
+ },
+ "places": {
+  "SHOT": [
+   25.859,
+   63.494
+  ],
+  "ENTRY": [
+   29.5,
+   61.55
+  ],
+  "PORVOO": [
+   25.7,
+   60.15
+  ],
+  "OVERVIEW": [
+   24.6,
+   64.5
+  ]
+ },
+ "map": {
+  "pins": {
+   "ap25": {
+    "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+    "headline": "Finnish president says downed object was likely a Russian cruise missile",
+    "source": "AP, via ABC News",
+    "date": "Dec 25, 2026"
+   },
+   "yle23": {
+    "url": "https://yle.fi/a/74-20263893",
+    "headline": "Finland shoots down probable drone suspected of violating Finnish airspace",
+    "source": "Yle News",
+    "date": "Dec 23, 2026"
+   },
+   "yle25": {
+    "url": "https://yle.fi/a/74-20264001",
+    "headline": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile",
+    "source": "Yle News",
+    "date": "Dec 25, 2026"
+   },
+   "ylesv": {
+    "url": "https://yle.fi/a/7-10111027",
+    "headline": "Rysk kryssningsrobot och misstänkt luftrumskränkning: Det här vet vi nu",
+    "source": "Yle Svenska",
+    "date": "Dec 26, 2026"
+   },
+   "yle26": {
+    "url": "https://yle.fi/a/74-20264043",
+    "headline": "Rajavartiolaitos: Epäillyn alueloukkauksen kesto oli noin kaksi minuuttia",
+    "source": "Yle (Finnish)",
+    "date": "Dec 26, 2026"
+   },
+   "aj24": {
+    "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+    "headline": "Finland shoots down flying object, probes suspected airspace violation",
+    "source": "Al Jazeera",
+    "date": "Dec 24, 2026"
+   },
+   "aj25": {
+    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+    "headline": "Finland says it likely shot down an armed Russian cruise missile",
+    "source": "Al Jazeera",
+    "date": "Dec 25, 2026"
+   },
+   "reuters": {
+    "url": "https://www.hawaiitribune-herald.com/2026/12/26/nation-world-news/finland-says-object-it-shot-down-was-highly-likely-russian-cruise-missile-reports-new-airspace-violation/",
+    "headline": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+    "source": "Reuters, via Hawaii Tribune-Herald",
+    "date": "Dec 26, 2026"
+   },
+   "ap26": {
+    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+    "headline": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+    "source": "AP, via ABC News",
+    "date": "Dec 26, 2026"
+   },
+   "tass": {
+    "url": "https://tass.com/politics/2240531",
+    "headline": "Hard to say where Ukrainian drones might land, Kremlin spokesman says",
+    "source": "TASS (Russian state news agency)",
+    "date": "Dec 24, 2026"
+   },
+   "efe": {
+    "url": "https://www.swissinfo.ch/spa/el-kremlin-no-comenta-derribo-de-un-dron-sobre-finlandia-pero-insin%c3%baa-su-origen-ucraniano/92592881",
+    "headline": "El Kremlin no comenta derribo de un dron sobre Finlandia pero insinúa su origen ucraniano",
+    "source": "EFE, via swissinfo.ch",
+    "date": "Dec 24, 2026"
+   },
+   "euronews": {
+    "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+    "headline": "Finland reports new suspected Russian plane violation after protest over downed missile",
+    "source": "Euronews",
+    "date": "Dec 26, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "SHOT",
+    "color": "red",
+    "label": "Shot down near Pihtipudas",
+    "pins": [
+     "ap25",
+     "yle23",
+     "aj24",
+     "euronews"
+    ]
+   },
+   {
+    "place": "ENTRY",
+    "color": "orange",
+    "label": "Crossed in near Parikkala",
+    "pins": [
+     "ylesv",
+     "yle23"
+    ]
+   },
+   {
+    "place": "PORVOO",
+    "color": "orange",
+    "label": "Russian plane suspected here",
+    "pins": [
+     "ap26",
+     "yle26",
+     "reuters"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Finnish jets shot down an object on Dec 23, about 35 minutes after it crossed from Russia; nobody was hurt. On Dec 25, President Stubb called it \"highly likely\" a Russian Kh-101 cruise missile. The Kremlin awaits an investigation. Markers are approximate.",
+    "pins": [
+     "aj25",
+     "yle25",
+     "tass",
+     "efe"
+    ]
+   }
+  ],
+  "view": [
+   29.22,
+   62.15,
+   4.7
+  ],
+  "tap": "SHOT"
+ },
+ "video": {
+  "date": "DEC 26, 2026",
+  "theme": "auto",
+  "bases": {
+   "north": {
+    "bounds": [
+     0.0,
+     50.0,
+     50.0,
+     72.0
+    ],
+    "scale": 60,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "FINLAND",
+      26.0,
+      64.6,
+      34,
+      "country"
+     ],
+     [
+      "SWEDEN",
+      15.5,
+      63.0,
+      30,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      34.0,
+      59.6,
+      34,
+      "country"
+     ],
+     [
+      "Baltic Sea",
+      19.5,
+      57.6,
+      28,
+      "sea"
+     ]
+    ]
+   },
+   "finland": {
+    "bounds": [
+     14.0,
+     42.0,
+     57.0,
+     68.0
+    ],
+    "scale": 200,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "FINLAND",
+      23.6,
+      62.4,
+      32,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      34.5,
+      62.4,
+      32,
+      "country"
+     ],
+     [
+      "ESTONIA",
+      25.8,
+      58.85,
+      26,
+      "country"
+     ],
+     [
+      "Gulf of Finland",
+      27.4,
+      59.75,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "north",
+    [
+     22.0,
+     61.0,
+     36.0
+    ]
+   ],
+   "to": [
+    "finland",
+    [
+     30.0,
+     62.76,
+     19.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "SHOT",
+     "color": "red",
+     "label": "Shot down",
+     "label_on": "finland",
+     "at": 0.3
+    }
+   ],
+   "title": "NATO member Finland says it downed a likely Russian missile",
+   "sub": "Its president says it carried explosives. Nobody was hurt."
+  },
+  "timeline": {
+   "title": "THE SUSPECTED MISSILE OVER FINLAND",
+   "sub": "Dec 23-25 · Finland and Russia",
+   "base": "finland",
+   "view": [
+    30.0,
+    62.76,
+    19.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "WED, DEC 23 · 11:18 AM FINNISH TIME",
+     "color": "orange",
+     "duration": 5.2,
+     "text": "An object flies in from Russia near Parikkala. Finnish fighter jets follow it.",
+     "source": "Yle · Reuters",
+     "show": [
+      {
+       "place": "ENTRY",
+       "color": "orange",
+       "label": "Crossed in near Parikkala"
+      }
+     ]
+    },
+    {
+     "chip": "WED, DEC 23 · SHORTLY BEFORE NOON",
+     "color": "red",
+     "duration": 6.6,
+     "text": "Jets shoot it down over a forest near Pihtipudas. Nobody is hurt. Drone or missile? Not yet known.",
+     "source": "AP · Yle · Al Jazeera",
+     "show": [
+      {
+       "place": "SHOT",
+       "color": "red",
+       "label": "Shot down near Pihtipudas"
+      }
+     ]
+    },
+    {
+     "chip": "THU, DEC 24 · THE KREMLIN",
+     "color": "orange",
+     "duration": 6.4,
+     "text": "Spokesman Dmitry Peskov won't comment before an investigation. It \"could have flown from anywhere,\" he says.",
+     "source": "TASS · EFE",
+     "show": []
+    },
+    {
+     "chip": "FRI, DEC 25 · FINLAND'S PRESIDENT",
+     "color": "red",
+     "duration": 6.6,
+     "text": "Stubb: \"highly likely\" a Russian Kh-101 cruise missile with explosives. So far, \"no reason to believe\" it was deliberate.",
+     "source": "AP · Reuters · Yle",
+     "show": []
+    }
+   ]
+  },
+  "closing": {
+   "duration": 8.0,
+   "chip": "FRI, DEC 25",
+   "color": "orange",
+   "text": "Finland summons Russia's ambassador. That evening, a Russian military plane is suspected of entering its airspace off Porvoo for about 2 minutes.",
+   "source": "Al Jazeera · AP · Yle",
+   "show": [
+    {
+     "place": "PORVOO",
+     "color": "orange",
+     "label": "Russian plane suspected here"
+    }
+   ],
+   "view": [
+    27.5,
+    60.8,
+    12.0
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    1010,
+    1150
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "Finland missile shootdown: Finnish jets downed an object that flew in from Russia on Wed, Dec 23. On Fri, President Alexander Stubb said it was \"highly likely\" a Russian cruise missile carrying explosives.",
+  "timeline": [
+   "Wed, Dec 23, 11:18 am Finnish time: the object crosses into Finland near Parikkala, and Finnish fighter jets follow it (Yle). Reuters says it entered from Russia.",
+   "Shortly before noon, the jets shoot it down over a forest about 20 km northeast of Pihtipudas, in the Pyhäjärvi area (AP, Yle, Al Jazeera). Nobody was hurt (Al Jazeera). The air force commander said it was believed to be the first time Finland had fired on a hostile target within its borders since World War II (AP). That day the military could not yet say whether it was a drone or a missile (Yle, Al Jazeera). On Friday, Air Force commander Timo Herranen said it had been headed directly toward the area of an ammunition depot in Haapajärvi (Euronews, Yle).",
+   "Thu, Dec 24: Kremlin spokesman Dmitry Peskov says he would refrain from comment \"until an investigation is carried out\" and that \"it could have flown from anywhere\" (TASS). EFE reports he hinted it could be Ukrainian.",
+   "Fri, Dec 25: President Alexander Stubb says it was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives. He says there is \"no reason to believe\" it was a \"deliberate directed act against Finland,\" at least so far (AP). Finland summoned Russia's ambassador to demand an explanation (Al Jazeera)."
+  ],
+  "closing": "Fri evening: Finland's defence minister says a Russian military plane may have violated Finnish airspace over the Gulf of Finland, off Porvoo (AP). The Border Guard says it was an An-124 transport plane and the suspected violation lasted about two minutes (Yle). There was no immediate comment from Moscow on either incident (Reuters).",
+  "youtube_title": "Finland shot down an object from Russia. Its president: 'highly likely' a Russian cruise missile",
+  "x": "Finland's president: the object its jets shot down Dec 23 was \"highly likely\" a Russian Kh-101 cruise missile with explosives.\n\nKremlin: no comment before an investigation.\nDec 25: a Russian An-124 suspected of a ~2-min breach off Porvoo (Border Guard).\n\n{LINK}",
+  "bluesky": "Finland's president: the object its jets downed Dec 23 was \"highly likely\" a Russian Kh-101 cruise missile with explosives.\n\nKremlin: no comment before an investigation. Dec 25: a Russian plane suspected of a breach.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Finland",
+    "#Suomi",
+    "#geopolitics",
+    "#news"
+   ],
+   "instagram": [
+    "#Finland",
+    "#Russia",
+    "#NATO",
+    "#geopolitics",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Finland",
+    "#NATO",
+    "#geopolitics"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Finland shot down an object from Russia; its president says 'highly likely' a Russian cruise missile",
+  "body": "**What happened**\n- Wed, Dec 23, 11:18 am Finnish time: an object crossed into Finland near Parikkala (Yle). Finnish jets shot it down shortly before noon over a forest about 20 km northeast of Pihtipudas, in the Pyhäjärvi area, about 35 minutes after it entered from Russia; nobody was hurt (AP, Yle, Al Jazeera). The air force commander said it was believed to be Finland's first fire on a hostile target within its borders since World War II (AP). That day the military could not yet say whether it was a drone or a missile (Yle). On Friday the Air Force commander said it had been headed directly toward the area of an ammunition depot in Haapajärvi (Euronews, Yle).\n- Thu, Dec 24: Kremlin spokesman Dmitry Peskov said he would refrain from comment \"until an investigation is carried out\" and that \"it could have flown from anywhere\" (TASS); EFE reports he hinted at a Ukrainian origin.\n- Fri, Dec 25: President Alexander Stubb said it was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, with \"no reason to believe\" it was a \"deliberate directed act against Finland,\" at least so far (AP). Finland summoned Russia's ambassador (Al Jazeera).\n- Fri evening: a Russian military plane was suspected of violating Finnish airspace off Porvoo (AP). The Border Guard says it was an An-124 transport plane, for about two minutes (Yle). No immediate comment from Moscow on either incident (Reuters).\n\n**My take** (opinion)\nWorth noticing: two days after the shootdown, Finland's president said \"highly likely\", not \"confirmed\". What matters now is whether the investigation can say why the suspected missile was over Finland at all.\n\n**What I'm watching**\n- What the investigation finds about where the suspected missile came from\n- Whether Moscow gives Finland the explanation it asked for\n\n**Sources**\nAP, Reuters, Yle, Al Jazeera, Euronews, TASS, EFE (all linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
