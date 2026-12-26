@@ -164,8 +164,11 @@ Order stays: Wire Room, Discord, TikTok, Instagram, YouTube Shorts, X, Bluesky.
 1. Only after QC returned PASS, and after any last nit fixes and rebuilds, lock the approved files:
    `cd $D && sha256sum story.json out/inject.js out/*-upload.mp4 > out/qc_passed.sha256`
    Never write this file without a PASS. Change nothing in the story folder afterwards.
-2. Spawn ONE general-purpose agent (Agent tool, `run_in_background: false`, so this run waits for it) with the prompt
-   in `POSTER.md`, paths filled in. Don't paste in research, logs or sources. Don't post anything while it runs.
+2. Spawn ONE general-purpose agent (Agent tool, `model: "sonnet"`, `run_in_background: false`, so this run waits for it)
+   with the prompt in `POSTER.md`, paths filled in. Don't paste in research, logs or sources. Don't post anything while it runs.
+   Sonnet is for this step only, to save usage (Jango, Dec 25). Never set `model` on the fact-check agents in step 3: they
+   stay on this run's own model. If the tool refuses "sonnet", leave `model` out. Name the helper's model in the log's
+   Usage section.
 3. When it returns, read `$D/out/post_status.md` and use its links for steps 8 and 9.
    - "NO CHROME TOOLS", or it stopped partway for a reason other than a rule, a failed file check or Chrome being
      unreachable: finish ONLY the platforms not marked "posted" or "skipped" from this run, the old way, following
