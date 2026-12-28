@@ -283,3 +283,11 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 - Send Jango `https://wireroom.onrender.com/?drawing=<name>` with these steps: open it, tap Clear if his map has anything,
   Copy to my map, Community -> New post -> Map, paste the title and caption, Publish, Copy link. That `?drawing=` link is
   for Jango only; never post it publicly.
+
+## Page changes seen Dec 28 (posting helper)
+- Instagram: no notification pop-up; the sidebar "Post" link opened the upload dialog; header Next at about (783,109) and (953,109).
+- YouTube: the Community Guidelines check estimated about 5 minutes; posting X in a second tab while it ran worked.
+- inject.js: with the temporary file-input trick, hash-check the file, parse its `const ann = ` line and write both storage keys
+  without retyping it.
+- Breaking news: AP, ABC and Axios changed headlines several times in one day. Right before QC, read a pin's live H1 in Chrome
+  (read only) when WebFetch only has an old copy.
