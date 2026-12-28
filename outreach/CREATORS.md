@@ -8,14 +8,14 @@ message), `sent <date>` (Jango said so, or it's in the Sent folder of wireroomma
 
 Who keeps this current (Jango, Dec 21: tracking is the agents' job, not his): the Monday "Wire Room weekly leads" task checks
 the Wire Room Gmail for what was sent, replied to or bounced and updates this table. Nobody can see his DMs, so a DM counts as
-sent only when Jango says so. Checked Dec 21: Sent has emails to two of these creators and no email to the other `unknown` ones.
+sent only when Jango says so. Checked Dec 21 and Dec 28: Sent has emails to two of these creators and no email to the other `unknown` ones. No replies or bounces as of Dec 28.
 
 | Creator | Covers | Status |
 |---|---|---|
 | Anders Puck Nielsen | Ukraine, naval, strategy | unknown |
-| Good Times Bad Times | geopolitics explainers | sent 2026-11-16 (email, no reply; a [placeholder] was left in it, so one corrected follow-up is fine) |
+| Good Times Bad Times | geopolitics explainers | sent 2026-11-16 (email, no reply); corrected follow-up drafted 2026-12-28, not sent yet. No more follow-ups after it |
 | Binkov's Battlegrounds | military comparisons | unknown |
-| Denys Davydov | Ukraine daily | sent 2026-11-15 (email, no reply; subject had [brackets], so one corrected follow-up is fine) |
+| Denys Davydov | Ukraine daily | sent 2026-11-15 (email, no reply); corrected follow-up drafted 2026-12-28, not sent yet. No more follow-ups after it |
 | The Enforcer | conflict news, livestreams | unknown |
 | Jake Broe | Ukraine, nuclear | unknown |
 | Perun | defense economics, strategy | unknown |
