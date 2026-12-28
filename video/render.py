@@ -199,6 +199,12 @@ def view_lonlat(view):
 
 def map_panel(base, view):
     box = view_box(base, *view)
+    # Weekly review, Dec 27: on Dec 23 a view reached past its base map's edge and the video showed a black bar
+    # (a QC fix). Catch it here, so `stills` fails before QC instead.
+    iw, ih = base.img.size; x0, y0, x1, y1 = box
+    if x0 < -2 or y0 < -2 or x1 > iw + 2 or y1 > ih + 2:
+        warn("map view reaches past the edge of its base map, so a black bar shows: widen that base's \"bounds\" "
+             "[lon_min, lon_max, lat_min, lat_max] or move/zoom the view, then delete out/base_*.png")
     return base.img.transform((W, MAP_H), Image.EXTENT, box, Image.BICUBIC), box
 
 def to_panel(base, lon, lat, box):

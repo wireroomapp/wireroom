@@ -42,11 +42,16 @@ General
   (#OSINT) when the post is about verification. If the people hurt or most affected are from a country other than the one
   on the map, name that nationality in the first line and use its tag (early signal, one post: Golan's #Nepal video had
   19.9% of its TikTok viewers in Nepal, and its top search was "nepali peacekeepers in syria").
+  More early signals (weekly review, Dec 27): Jazan's #Philippines: 5.4% of its TikTok viewers in the Philippines, 7% of
+  its YouTube viewers, and its top TikTok search was "jazan attack filipino" (24.7%). Finland's #Finland #Suomi (the
+  country's own name in Finnish): 6.8% of its TikTok viewers in Finland. When the people most affected call their country
+  something else in their own language, that name can be one of the 2-3 story tags.
   Never unrelated trending tags (YouTube can remove videos with misleading hashtags).
 
 ## Where people can actually tap our link (weekly review, Dec 20)
 - YouTube Shorts: NOT in the description or comments (YouTube Help: URLs there are non-clickable). Tappable places are the
   channel's profile links and "related video". On Dec 20 the channel had no profile link, only the address as plain text.
+  Dec 27: the channel header now has a clickable wireroom.onrender.com link (tagged ref=youtube).
 - TikTok: the caption link is plain text, and so is the address in our bio (the clickable website field needs more
   followers or a registered business account).
 - X, Bluesky, Discord: tappable, but those posts reach few people (X: 0 link clicks on Dec 17-19).
@@ -130,6 +135,11 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   use the place tags (#Crimea, #BlackSea, #Romania...) plus #geopolitics and #news, and leave out #Russia and #NATO.
   The caption text and every qualifier stay exactly as approved. Log the tags used, and the next day's TikTok views.
   The weekly review judges the test. Always report a TikTok under 10 views after 24 h.
+  RESULT (weekly review, Dec 27): test 1 (Ukraine truce, Dec 24) 2 views; test 2 (Finland, Dec 26) 1,185. Cuba (Dec 22,
+  #Cuba #China #factcheck) and Iraq (Dec 23, #Iraq #Iran #MiddleEast) had no Russia or NATO tag and got 0 views each. So
+  tags don't explain the near-zero videos. The test is over: use the normal tag rules above. Nothing visible separates
+  the 0-view videos (all "Everyone", no notice in TikTok Studio). What the two with views share: people were searching for
+  the event (Search: 62.6% of Jazan's views, 73.7% of Finland's), and Finland's came almost all in its first 3 hours.
 
 ## Weekly stats: where to read them (read only; checked Dec 14)
 - TikTok: tiktokstudio/content (views, likes, comments per post); tiktokstudio/analytics (7-day views, likes,
@@ -148,8 +158,8 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   the same hour we posted, and the YouTube-tagged ones match visits from Australia, mostly desktop PCs. That looks like
   automatic link checks (plus our own browser). Report visits OUTSIDE the posting hour as the number that matters.
 - More per-post numbers: YouTube Studio `/video/<id>/analytics/tab-overview/period-default` (stayed to watch vs. swiped
-  away, subscribers, traffic) and `/tab-interest_viewers/period-default` (average view duration, shares); get_page_text
-  finds nothing there, so scroll and take screenshots. TikTok `/tiktokstudio/analytics/<video id>/viewers` (countries).
+  away, subscribers, traffic) and `/tab-interest_viewers/period-default` (average view duration, shares); these now
+  redirect to "Video insights" pages where get_page_text works (see "Faster reads" below). TikTok `/tiktokstudio/analytics/<video id>/viewers` (countries).
   Instagram `/p/<code>/`: the numbers beside the heart and the paper plane are likes and shares.
 - YouTube views run high (Jango, Dec 21). Since Mar 31, 2025, a Shorts view counts every time a Short starts or
   replays, even for a second. His notes say all formats followed in Aug 2026. Raw views can rise without more watch
@@ -159,6 +169,27 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   leave during the end cards, say so in the review.
 - Followers: Dec 14: TikTok 8, Instagram 5, YouTube 3, X 4, Bluesky 61.
   Dec 20 (evening PT): TikTok 10, Instagram 6, YouTube 8, X 5, Bluesky 73.
+  Dec 27 (evening PT): TikTok 13, Instagram 10, YouTube 8, X 4, Bluesky 74.
+- Faster reads (weekly review, Dec 27; all read only):
+  - YouTube Studio's per-Short page is now "Video insights": `studio.youtube.com/video/<id>/analytics/hub_overview` (views,
+    unique viewers, subscribers, stayed to watch vs. swiped away, traffic, top countries) and `.../hub_engagement` (Engaged
+    views, average view duration, % viewed, likes, shares). get_page_text works on both, so no screenshots are needed.
+    Comments per Short: the `ytcp-video-row` cells on /videos/short.
+  - TikTok Studio: `/tiktokstudio/content` rows (views, likes, comments) via each `a[href*="/video/"]`'s row; the header of
+    `/tiktokstudio/analytics/<id>` shows views, likes, comments, shares, saves in that order (icons only).
+  - Instagram: on /wireroomig/reels/ each `a[href*="/reel/"]`'s text is its play count.
+  - X: the analytics URL opens a modal; read `document.querySelector('[role=dialog]').innerText` (get_page_text reads the
+    timeline behind it). Its first three numbers are likes, reposts, replies.
+  - Bluesky: the like and reply counts are in the buttons' aria-labels; the repost button shows a number only when above 0.
+  - GoatCounter: each chart's `data-stats` attribute holds the hourly counts as JSON (Pacific time, the same clock as
+    TikTok Studio's post times), so posting-hour vs. later visits can be read without hovering. `filter=visit/` shows the
+    visit/first and visit/returning events. Likely automated, not people: posting-hour visits tagged YouTube that come
+    from one country on Windows desktops (Australia Dec 17-21, India Dec 22-26), and Linux desktops in the US with no
+    referrer at 9 pm-midnight PT (Dec 22, 23, 24, 27).
+  - New Wire Room accounts and Community posts by others: Wire Room's public read API is blocked from the workspace but
+    opens in Chrome: `https://beaafqeisqrxqhiuelit.supabase.co/rest/v1/posts?select=id,title,created_at,profiles(username)&created_at=gte.<date>&order=created_at.desc&apikey=<the key in RUNBOOK step 1>`
+    (also `profiles?select=username,created_at` and `comments?select=created_at,profiles(username)`). Read with
+    javascript_tool on `document.body.innerText`.
 
 ## Instagram (worked Dec 11, account wireroomig)
 - https://www.instagram.com/ -> the sidebar "New post / Create" link opens "Create new post" directly. `find` the

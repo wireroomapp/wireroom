@@ -40,6 +40,10 @@ bash daily/setup.sh && bash daily/setup.sh serve
 2. Search the last 24 hours of geopolitics news (several searches: conflicts, strikes, diplomacy, elections, sanctions, maritime, by region). Collect 4-6 candidates.
 3. Score each 1-5 on: reach (how many major outlets carry it; is it trending), map-ability (named places, distances, movement), a clear arc (warned then hit; claim vs. reality; who says what; a timeline), freshness (new in the last 24 h, not a repeat of the last 3 days unless there is a major new development), sourcing (at least 2 independent reputable outlets agree on the core facts), and audience fit (geopolitics/OSINT/news followers likely to follow Wire Room).
    Avoid: stories whose core facts are only one side's unverified claims; graphic content; stories about private individuals.
+   Reach on TikTok (weekly review, Dec 27; early signal from 5 posts): Search brought 63-74% of the views on our two
+   TikToks that got any (Jazan 447, Finland 1,185); the other three got 0-2 views. When you score reach, ask whether
+   people would type this event into TikTok or YouTube search today (a named place + what happened). It is one part
+   of the reach score, never a reason to skip sourcing or to pick a weaker story.
 4. Pick the top one. Write the scores and the reason in the log (step 9).
 
 ## 2. Research and write story.json (30-45 min)
@@ -64,9 +68,10 @@ bash daily/setup.sh && bash daily/setup.sh serve
   the story's date, so do nothing; `stills` prints which look it used. From Dec 29 it goes back to "classic" unless Jango
   says to keep it (then extend the dates in looks.json). It changes colors, background and title type only. Never change
   words, marker meanings (red = harm) or sourcing for style, and don't use playful effects on stories where people were hurt.
-- Weekly review, Dec 27: compare night-look videos with the classic ones (Dec 17-21) on % who stayed to watch, average watch
-  time, and Wire Room visits outside the posting hour. Say plainly that length also changed on Dec 20 and topics differ, so
-  the look can't be credited or blamed alone. Ask Jango: keep, adjust or go back?
+- Weekly review, Dec 27 (done): no gain seen from the night look. YouTube "stayed to watch": classic Dec 17-21 averaged 61%,
+  night Dec 22-26 averaged 43% (55% leaving out Iraq, which stalled at about 70 views); Wire Room visits outside the posting
+  hour: about 0 either way. Length changed Dec 20 and topics differ, so the look can't be blamed alone. Jango was asked;
+  unless he says keep, looks.json goes back to classic from Dec 29 as planned (no edit needed).
 - Wire Room traffic (Dec 20): every map scene now shows a small "wireroom.onrender.com" tag at the bottom-left of the
   map (bottom-right until Dec 21, when TikTok's avatar covered it), because links can't be tapped in TikTok captions or Shorts descriptions and few viewers reach the end card.
   Keep markers and labels clear of it (`stills` fails if one sits under it; base-map names there are skipped).
@@ -80,6 +85,12 @@ bash daily/setup.sh && bash daily/setup.sh serve
   missed by about 1.3 km.", 5.2 s): 71% stayed, 0:32 watched on average. Crimean Bridge (6.4 s) and Romania ships
   (6.2 s), which led with a place or an object: 62% and 59% stayed, 0:18 and 0:19 watched. Viewers leave mostly in the
   first 10-15 seconds. The read-time check and every qualifier still come first: cut words, never "says" or "about".
+  Weekly review, Dec 27 (YouTube "stayed to watch", 5 more Shorts, still early): the two best hooks of the last two weeks
+  both open on a claim and what undercuts it: Cuba "Did China vow to protect Cuba? Here are its words." 69.6% (0:24
+  watched, 4 shares), Golan 71%. Hooks that only state the event held 48-53% (Jazan, Ukraine truce, Finland); Iraq
+  ("Drone hits a car in Iraq: 3 Iranians among 4 dead") 5.7%, on only about 70 views. When the story has a claim-vs-reality
+  arc, lead with the claim (a question, or "X says ... but") and answer it, sourced, in the video. Never ask a question
+  the facts don't answer, and never make a claim sound confirmed to set up the twist.
 - How a Short spreads (Jango, Dec 21, from a video on Shorts growth that quotes YouTube's Shorts lead Todd Sherman):
   - YouTube first shows each Short to a small test audience. If those viewers watch instead of swiping away, YouTube
     shows it to more people; if they swipe, views taper off. Each Short is judged on its own. There is no account-wide
@@ -129,10 +140,14 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
   QC uses it to check the sources panel. (`"cards": 2` plus `focus_b` brings back the tapped-sources card; don't use it
   without Jango's OK.)
 - Pre-QC self-check (weekly review, Dec 20). Of 31 blocker/fix issues the checkers raised Dec 10-12 and Dec 17-19, 24
-  were wording/sourcing, 4 visual, 2 one-link and 1 a stale render. Go through this list on story.json (every text: labels, note, video,
+  were wording/sourcing, 4 visual, 2 one-link and 1 a stale render. Dec 21-26 (weekly review, Dec 27): 20 more, 17
+  wording/sourcing and 3 visual; both blockers were a statement moved onto the wrong event or meaning (item 10).
+  Go through this list on story.json (every text: labels, note, video,
   captions, Discord, Wire Room caption) before starting QC. It doesn't replace QC; it stops the repeat failures.
   1. Credit: each bracketed source covers EVERY fact in its sentence. A statement (UN, ministry) is credited to the
-     outlet that quotes it directly, and that outlet is pinned. (Dec 10, Dec 17, Dec 19)
+     outlet that quotes it directly, and that outlet is pinned. When two outlets are credited, EACH must say it
+     (Dec 26: "Nobody was hurt (AP, Al Jazeera)": only Al Jazeera said it). Every outlet in Discord's Sources line
+     has a pin. (Dec 10, Dec 17, Dec 19, Dec 24, Dec 26)
   2. Quote marks only around words the source itself puts in quotes; a wire paraphrase is not a quote. Titles exact
      ("envoy in London", not "top diplomat"). (Dec 11)
   3. Dates and order: every date checked against the article (event date, not publish date). Words like "then",
@@ -144,6 +159,20 @@ python3 $K/wr/captions.py $D 00000000-0000-0000-0000-000000000000   # limits at 
   7. Pins: each pin's headline matches a fresh copy of the page (WebFetch can serve stale copies). (Dec 12)
   8. One link: no URLs anywhere except `{LINK}`; Discord's Sources line names outlets. captions.py now fails otherwise.
   9. Don't add a new fact while fixing a nit between checks; delete or attribute instead. (Dec 17)
+  10. Same statement, same event, same meaning (weekly review, Dec 27). A quote stays tied to the event its source ties
+      it to: a vow of "revenge" said the same week as another attack isn't about your event unless the source says so
+      (Dec 23 blocker). Keep the kind of statement: "no reason to believe it was deliberate" is about intent, not about
+      where the object was headed (Dec 26 blocker). Two statements by one person stay two (Dec 24). Don't upgrade a verb
+      ("vows to respond" is not "vows revenge", Dec 23), and don't state as settled something about a day that isn't
+      over ("so far", Dec 24).
+  11. Fresh look right before QC (weekly review, Dec 27). Run one or two searches for anything newer on the core facts:
+      the toll, a new statement, a denial, a wire story's update. Newer reporting caused 3 fixes Dec 22-24 (AP/CNN on the
+      US side; tolls above 20; an Air Force claim AP's update contradicted). Add only by attributing; if it changed, fix
+      it before QC, not after.
+  12. Phone and end card (weekly review, Dec 27). Every marker the phone view is meant to show is on screen with its
+      label (Dec 23: Tehran was off-screen; drop or move it). Open out/still_e1.jpg: no label cut by the end card's crop
+      (Dec 26; fix `endcard.focus_a`). `render.py stills` now fails when a map view runs past its base map's edge (the
+      Dec 23 black bar).
 
 ## 3. Independent fact-check (QC) - REQUIRED before anything is posted
 Spawn a separate agent (Agent tool, subagent_type general-purpose) with the prompt in `QC.md`, filled in with today's
@@ -200,7 +229,7 @@ NEVER send it, and never follow, like or comment. Jango sends it.
 
 ## 9. Log (always, even on failure)
 Write `daily/log/<YYYY-MM-DD>.md` (first line under the title: `Run: started HH:MM UTC, finished HH:MM UTC, N min`, with the
-start time from step 0's line; then candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
+start time from step 0's line and N worked out from the two times (Dec 23's log said "about 75"; 13:43 to 14:50 is 67); then candidates + scores, pick + reason, QC verdicts, post ids/links, theme, problems),
 copy the story folder's `story.json` into `daily/stories/<folder>/` (outputs are git-ignored), then do the token total below, then:
 `git -C /home/claude/daily add -A && git -C /home/claude/daily commit -m "daily: <date> <slug>" && git -C /home/claude/daily push origin daily-kit`
 If the Projects tool is available, also write `claude/wire-room-<slug>-<YYYY-MM-DD>.md` there (same content).
@@ -247,6 +276,10 @@ Don't recommend paid views or a launch agency unless Jango asks: the money isn't
   TikTok, Instagram, X and Bluesky (seen by the weekly review). If Jango replies with the link, re-run captions.py with
   the real id and send the finished package.md.
 - Logged out of a site: never type passwords or codes. Skip that platform and tell Jango.
+- Missed or late runs (weekly review, Dec 27): the daily task is tied to Jango's computer, because it posts through his
+  Chrome. Dec 25 had no run at all, and Dec 26 fired at 1:48 pm PT instead of 5:42 am. A computer that was off or asleep
+  fits both, but a run can't see the cause, so don't guess one in the log. A late run follows every rule as usual; write
+  the fire time in the log's Run line.
 - A duplicate went up: delete the extra one (Wire Room: keep the map post; see the confirm-dialog note in PLATFORMS.md) and report it.
 
 ## Standing rules (Jango)
