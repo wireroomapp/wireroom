@@ -94,7 +94,8 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 3. javascript_tool: paste the full contents of `<D>/out/inject.js` (backs up Jango's drawing and loads today's). Reload.
 4. Feeds (bottom right) -> Community tab -> New post -> Map. The form says "Your map: N markers, 1 note, M sources" (check it).
    Title = story.post.title; Caption = story.post.caption; Countries: form_input the "+ Add a country" select (only listed countries).
-   The country select only offers ~28 countries (no Lithuania on Dec 11); add only the listed ones. Typing into Title
+   The country select only offers the listed countries (no Lithuania on Dec 11); add only the listed ones. Iraq, Finland
+   and Cuba were added on Dec 27 (Jango's OK; tag only, no map panel), so those posts can carry their own country. Typing into Title
    and Caption with computer `type` works; confirm both with javascript_tool (input/textarea `.value`) against story.json.
    inject.js integrity: compare a SHA-256 of `localStorage['wireroom-annotations-v2']` in the page to the file's (return
    true/false, since hex/base64 results get blocked).

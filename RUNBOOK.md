@@ -63,15 +63,15 @@ bash daily/setup.sh && bash daily/setup.sh serve
   Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
   keeping the whole video <= 45 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
 - Look (Jango, Dec 21: "change the look of the videos to match that aesthetic. Lets try that for the week"): videos dated
-  Dec 22-28 use the "night" look (blue map, deep space with light streaks behind the map, Encode Sans titles), which matches the app's
+  from Dec 22 use the "night" look (blue map, deep space with light streaks behind the map, Encode Sans titles), which matches the app's
   Night look (Jango, Dec 21, replacing the silver "softclub" look before it was used). `video/looks.json` picks it by
-  the story's date, so do nothing; `stills` prints which look it used. From Dec 29 it goes back to "classic" unless Jango
-  says to keep it (then extend the dates in looks.json). It changes colors, background and title type only. Never change
+  the story's date, so do nothing; `stills` prints which look it used. Jango, Dec 27: KEEP the night look, with no end
+  date, until he says otherwise. It changes colors, background and title type only. Never change
   words, marker meanings (red = harm) or sourcing for style, and don't use playful effects on stories where people were hurt.
 - Weekly review, Dec 27 (done): no gain seen from the night look. YouTube "stayed to watch": classic Dec 17-21 averaged 61%,
   night Dec 22-26 averaged 43% (55% leaving out Iraq, which stalled at about 70 views); Wire Room visits outside the posting
-  hour: about 0 either way. Length changed Dec 20 and topics differ, so the look can't be blamed alone. Jango was asked;
-  unless he says keep, looks.json goes back to classic from Dec 29 as planned (no edit needed).
+  hour: about 0 either way. Length changed Dec 20 and topics differ, so the look can't be blamed alone. Jango chose to
+  keep it (Dec 27). Don't propose switching back unless the numbers change.
 - Wire Room traffic (Dec 20): every map scene now shows a small "wireroom.onrender.com" tag at the bottom-left of the
   map (bottom-right until Dec 21, when TikTok's avatar covered it), because links can't be tapped in TikTok captions or Shorts descriptions and few viewers reach the end card.
   Keep markers and labels clear of it (`stills` fails if one sits under it; base-map names there are skipped).
@@ -256,11 +256,13 @@ Add these to log/weekly-<date>.md and to the short message:
    so once. Fix statuses in outreach/CREATORS.md only from what Jango said. Propose new creators; don't contact them.
 5. Launch readiness. A one-day launch (demo video, posts on every account, Jango's own network) only pays off once visitors
    have a reason to stay. Check each and report "done", "not done" or "can't tell", never from memory:
-   - Google News searches are off on the live site (`main`, lib/feeds.mjs: any news.google.com query still running = not done)
+   - Google News searches are off on the live site (`main`, lib/feeds.mjs: any news.google.com query still running = not done).
+     Jango, Dec 27: KEEP them for now, because Wire Room is still officially in beta. Report the status; don't propose
+     switching them off.
    - a shared /p/ link opens with the map already drawn (built Dec 21, PR #23: open one to confirm it still works)
    - the YouTube channel has a clickable link to Wire Room
-   - the backend no longer sleeps (paid Render plan; ask Jango)
-   - a ~45 s demo exists of Jango turning a breaking story into a sourced map
+   - the backend no longer sleeps (paid Render plan; ask Jango). Jango, Dec 27: still the free plan, so not done.
+   - a ~45 s demo exists of Jango turning a breaking story into a sourced map. Jango, Dec 27: none exists yet.
    - at least 3 creators have been messaged
    Recommend a launch date only when all are done, and avoid a day dominated by one huge story. Jango decides.
 6. Best candidate: name the week's one post whose map best shows what the tool does, for the demo and the pitch deck.
