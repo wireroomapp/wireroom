@@ -1,0 +1,377 @@
+{
+ "slug": "havana-strike",
+ "date": "2026-12-28",
+ "notes": [
+  "Replaces Jango's pick for today (stories/2026-12-28-cuba-buildup, US drills near Cuba, Dec 15-22): PICKED.md re-check 1 says a US military action against Cuba since Dec 23 overtakes that version. The US struck Havana early Mon, Dec 28.",
+  "STRIKE: -82.3409, 23.1425 = Casablanca ward, Regla municipality, Havana (Wikipedia infobox/GeoHack 23.142500N 82.340889W). Cuba's Revolutionary Government statement (via TASS) names a facility of the military enterprise system in the Casablanca neighborhood of Regla. The US names 'a naval shipyard in Havana' / 'the Port of Havana'; no outlet gives the exact facility, so the marker shows the neighborhood. OVERVIEW: on land in Sarasota County, Florida (-82.3, 27.2), as on Dec 22.",
+  "Time of the strike: Cuba's government says about 3:10 a.m. local (TASS); CBS (via The Independent) says the strikes began at 2 a.m. local. So the text says only 'early Monday' / 'overnight'.",
+  "Target words: the Pentagon (AP): 'precision strikes on a naval shipyard in Havana'. Trump: 'Military Facility and Naval Shipyard in the Port of Havana'. Cuba: 'a facility of the military enterprise system'. The hook says 'a military site', which both sides' words cover.",
+  "US claims, always attributed: attack drones built there (Trump, AP); 32 precision-guided bombs and a warning to Cuba's government beforehand (Trump to Fox, NYT, WSJ, via ABC News); Hegseth's 'covertly procuring, assembling, storing and testing these attack drones' (ABC News; Fox has the same words). AP: 'unclear whether Cuba has such a program'.",
+  "Cuba: Diaz-Canel on X (Axios, via X's translation): 'This has been a limited but completely unjustified attack'; pretext 'utterly slanderous and false'; Cuba has neither acquired nor developed offensive weapons to attack US territory. One person injured: Diaz-Canel (AP) and the government statement (TASS).",
+  "AP reporters: no plumes of smoke or visible damage behind the shipyard gates; ambulances and fire crews drove into the facility. Always given with 'behind the gates'.",
+  "Left out: CBS's 'four warehouses' and 'no further strikes planned' (seen only second-hand via The Independent and ABC Australia); Trump's photos of drones (ABC Australia could not verify them); casualty claims beyond one injured; the Dec 21-22 drills near Guantanamo, AFP's tanker-plane count (Dec 26) and the warship seen off Cuba (Dec 24-27), to keep the map on the strike.",
+  "Dec 28 hold: QC check 3 (blocker) found AP's early 'no plumes of smoke or visible damage behind the gates' contradicted by later AFP/Reuters/AP photos of smoke and a damaged building. The line was deleted from captions and Discord after check 3; that deletion has not been fact-checked."
+ ],
+ "post": {
+  "title": "US strike on Havana, Dec 28: what was hit, and what each side says",
+  "caption": "The Pentagon says US F-35 jets carried out \"precision strikes on a naval shipyard in Havana\" early on Dec 28 (AP, ABC News). Trump says Cuba was building attack drones there and that the US warned Cuba first. Cuba's president calls it \"a limited but completely unjustified attack\" and says one person was injured. AP says it's unclear whether Cuba has a drone program. Tap any marker for the sources.",
+  "countries": [
+   "Cuba",
+   "United States"
+  ]
+ },
+ "places": {
+  "STRIKE": [
+   -82.3409,
+   23.1425
+  ],
+  "OVERVIEW": [
+   -82.3,
+   27.2
+  ]
+ },
+ "map": {
+  "pins": {
+   "ap": {
+    "url": "https://www.wcvb.com/article/us-strikes-cuba/74801059",
+    "headline": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
+    "source": "AP, via WCVB",
+    "date": "Dec 28, 2026"
+   },
+   "abc28": {
+    "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+    "headline": "US launches 'precision strike against Cuba,' Trump says",
+    "source": "ABC News",
+    "date": "Dec 28, 2026"
+   },
+   "axios": {
+    "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
+    "headline": "Cuba condemns U.S. strikes as \"completely unjustified\"",
+    "source": "Axios",
+    "date": "Dec 28, 2026"
+   },
+   "tass": {
+    "url": "https://tass.com/world/2242223",
+    "headline": "US strike hits densely populated area in Havana — Cuban authorities",
+    "source": "TASS (quoting Cuba's government)",
+    "date": "Dec 28, 2026"
+   },
+   "wlrn": {
+    "url": "https://www.wlrn.org/light/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks",
+    "headline": "President Trump says he will review Cuba military action within weeks, NBC News reports",
+    "source": "WLRN",
+    "date": "Dec 24, 2026"
+   },
+   "afp": {
+    "url": "https://arabnews.com/world/trump-says-weighing-whether-cuba-military-action-necessary-nbc-3017729",
+    "headline": "Trump says weighing whether Cuba military action necessary: NBC",
+    "source": "AFP, via Arab News",
+    "date": "Dec 25, 2026"
+   },
+   "aj": {
+    "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+    "headline": "World reacts to US military attack on Cuba",
+    "source": "Al Jazeera",
+    "date": "Dec 28, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "STRIKE",
+    "color": "red",
+    "label": "US strike: Havana shipyard",
+    "pins": [
+     "ap",
+     "abc28",
+     "tass",
+     "axios"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location):\nOn Dec 24, Trump said he'd decide\nwithin weeks on military action\nagainst Cuba. Early on Dec 28, US\nF-35s struck a naval shipyard in\nHavana, the Pentagon says. Trump\nsays Cuba was building attack\ndrones there; AP says it's unclear\nwhether Cuba has such a program.\nCuba says one person was injured.\nRussia, China, Iran, Brazil and\nFrance were among governments\nthat criticized it.",
+    "pins": [
+     "wlrn",
+     "afp",
+     "ap",
+     "abc28",
+     "aj"
+    ]
+   }
+  ],
+  "view": [
+   -81.0,
+   24.8,
+   5.0
+  ],
+  "tap": "STRIKE"
+ },
+ "video": {
+  "date": "DEC 28, 2026",
+  "theme": "auto",
+  "bases": {
+   "wide": {
+    "bounds": [
+     -100,
+     -60,
+     8,
+     36
+    ],
+    "scale": 60,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UNITED STATES",
+      -84.5,
+      30.0,
+      30,
+      "country"
+     ],
+     [
+      "MEXICO",
+      -90.5,
+      18.5,
+      28,
+      "country"
+     ],
+     [
+      "CUBA",
+      -78.5,
+      21.4,
+      30,
+      "country"
+     ],
+     [
+      "Gulf of Mexico",
+      -90.0,
+      25.2,
+      28,
+      "sea"
+     ],
+     [
+      "Caribbean Sea",
+      -76.0,
+      17.0,
+      28,
+      "sea"
+     ]
+    ]
+   },
+   "havana": {
+    "bounds": [
+     -86.0,
+     -78.5,
+     20.6,
+     26.6
+    ],
+    "scale": 330,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "CUBA",
+      -80.6,
+      22.45,
+      30,
+      "country"
+     ],
+     [
+      "FLORIDA",
+      -81.0,
+      25.9,
+      26,
+      "country"
+     ],
+     [
+      "Gulf of Mexico",
+      -84.0,
+      24.6,
+      26,
+      "sea"
+     ],
+     [
+      "Straits of Florida",
+      -80.9,
+      23.75,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.2,
+   "from": [
+    "wide",
+    [
+     -80.0,
+     24.0,
+     34.0
+    ]
+   ],
+   "to": [
+    "havana",
+    [
+     -82.0,
+     23.4,
+     5.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "STRIKE",
+     "color": "red",
+     "label": "Havana",
+     "at": -1
+    }
+   ],
+   "title": "US jets strike a military site in Havana, Cuba",
+   "sub": "Trump says Cuba was building attack drones there. Cuba calls that false."
+  },
+  "timeline": {
+   "title": "US STRIKE ON HAVANA",
+   "sub": "Early Mon, Dec 28 · what each side says",
+   "base": "havana",
+   "view": [
+    -82.0,
+    23.4,
+    5.0
+   ],
+   "step_duration": 5.6,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "EARLY MON, DEC 28",
+     "color": "red",
+     "duration": 5.6,
+     "text": "The Pentagon says US F-35 jets made “precision strikes on a naval shipyard in Havana.”",
+     "source": "AP · ABC News",
+     "show": [
+      {
+       "place": "STRIKE",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    },
+    {
+     "chip": "THE US CLAIM",
+     "color": "orange",
+     "duration": 5.6,
+     "text": "Trump says Cuba was building attack drones there, and that the US warned Cuba first.",
+     "source": "AP · ABC News",
+     "show": [
+      {
+       "place": "STRIKE",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    },
+    {
+     "chip": "CUBA RESPONDS",
+     "color": "blue",
+     "duration": 5.6,
+     "text": "Cuba's president: “a limited but completely unjustified attack.” He says one person was injured.",
+     "source": "Axios · AP",
+     "show": [
+      {
+       "place": "STRIKE",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    },
+    {
+     "chip": "THE DRONE CLAIM",
+     "color": "white",
+     "duration": 6.8,
+     "text": "AP says it's unclear whether Cuba has a drone program. Cuba calls the US pretext “utterly slanderous and false.”",
+     "source": "AP · Axios",
+     "show": [
+      {
+       "place": "STRIKE",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 6.0,
+   "chip": "WHAT NEXT",
+   "color": "white",
+   "base": "havana",
+   "view": [
+    -82.0,
+    23.4,
+    5.0
+   ],
+   "text": "Trump warns Cuba of “a much more powerful and severe attack” if it makes “any offensive moves.”",
+   "source": "AP",
+   "show": [
+    {
+     "place": "STRIKE",
+     "color": "red",
+     "label": "Havana shipyard"
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    925,
+    950
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "US strike on Havana, Cuba: the Pentagon says US F-35 jets hit a naval shipyard early on Monday, Dec 28. Trump says Cuba was building attack drones there. Cuba's president calls the attack unjustified and says one person was injured.",
+  "timeline": [
+   "Thu, Dec 24: Trump told NBC News his administration would decide within weeks whether military action against Cuba is needed: \"over the next couple of weeks we'll figure it out\" (WLRN, AFP)",
+   "Early Mon, Dec 28: the Pentagon says US F-35 jets carried out \"precision strikes on a naval shipyard in Havana\" (AP, ABC News). Cuba's government says a facility of its military enterprise system in the Casablanca neighborhood of Havana's Regla municipality was hit (TASS)",
+   "Trump says Cuba had been building attack drones there (AP). He says the US warned Cuba's government before the strikes and that 32 precision-guided bombs were dropped (ABC News). Defense Secretary Pete Hegseth: \"We know Cuba has been covertly procuring, assembling, storing and testing these attack drones\" (ABC News)",
+   "Cuba's president, Miguel Díaz-Canel, calls it \"a limited but completely unjustified attack\" (X's English translation of his post, via Axios) and the US pretext \"utterly slanderous and false\", and says Cuba has neither acquired nor developed offensive weapons to attack US territory (Axios). He says one person was injured and infrastructure was damaged (AP)",
+   "AP says it's unclear whether Cuba has such a drone program. AP reporters saw ambulances and fire crews enter the shipyard (AP). Cuba's government says firefighters put out a small blaze (TASS)"
+  ],
+  "closing": "Trump warns: \"If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them\" (AP). Russia, China, Iran, Brazil and France were among the governments that criticized the strike (Al Jazeera), and US lawmakers are split (ABC News).",
+  "youtube_title": "US strike on Havana, Cuba: what was hit, and what each side says",
+  "x": "US strike on Havana, Dec 28.\n\nBoth sides: a US strike hit a military-run site.\nUS claim: Cuba was building attack drones there (Trump).\nCuba: \"a limited but completely unjustified attack\"; 1 injured.\nAP: unclear whether Cuba has a drone program.\n\n{LINK}",
+  "bluesky": "Havana, Dec 28.\n\nBoth sides: a US strike hit a military-run site.\nTrump: Cuba was building attack drones there.\nCuba: \"a limited but completely unjustified attack\"; 1 hurt.\nAP: unclear if Cuba has a drone program.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Cuba",
+    "#Havana",
+    "#USMilitary",
+    "#news",
+    "#geopolitics"
+   ],
+   "instagram": [
+    "#Cuba",
+    "#Havana",
+    "#USMilitary",
+    "#worldnews",
+    "#geopolitics"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Cuba",
+    "#Havana",
+    "#news"
+   ],
+   "x": [
+    "#Cuba"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "US strike on Havana, Dec 28: what's confirmed, what's claimed, what's unclear",
+  "body": "**What happened**\n- Thu, Dec 24: Trump told NBC News he'd decide within weeks on military action against Cuba: \"over the next couple of weeks we'll figure it out\" (WLRN, AFP).\n- Early Mon, Dec 28: the Pentagon says US F-35 jets carried out \"precision strikes on a naval shipyard in Havana\" (AP, ABC News). Cuba's government says a facility of its military enterprise system in Casablanca (Regla, Havana) was hit (TASS).\n- US claims: Trump says Cuba had been building attack drones there (AP), and that the US warned Cuba's government beforehand and dropped 32 precision-guided bombs (ABC News). AP says it's unclear whether Cuba has such a program.\n- Cuba: Díaz-Canel calls it \"a limited but completely unjustified attack\" (X translation, via Axios) and the US pretext \"utterly slanderous and false\", and says Cuba has neither acquired nor developed offensive weapons to attack US territory (Axios). He says one person was injured and infrastructure was damaged (AP).\n- AP reporters saw ambulances and fire crews enter the shipyard (AP). Cuba says firefighters put out a small blaze (TASS).\n- Trump warns of \"a much more powerful and severe attack\" if Cuba makes \"any offensive moves\" (AP). Russia, China, Iran, Brazil and France were among governments that criticized it (Al Jazeera); US lawmakers are split (ABC News).\n\n**My take** (opinion)\nA strike Trump says Cuba was warned about in advance, and a Cuban answer about avoiding escalation, look like both sides keeping this limited. The weak point is the drone claim: until verifiable evidence is shown, the strike's rationale rests on Washington's word.\n\n**What I'm watching**\n- Whether verifiable evidence about the drones emerges\n- Any Cuban response beyond words, or more US strikes\n- Whether Congress demands a vote\n\n**Sources**\nAP, ABC News, Axios, TASS, WLRN, AFP, Al Jazeera (all on the map)\n\nMap: {LINK}"
+ }
+}
