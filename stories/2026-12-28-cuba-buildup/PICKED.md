@@ -24,5 +24,5 @@ folder's story.json is the same file with "date" 2026-12-28 and the video date D
 ## Build notes (from the Dec 24 build)
 - Phone view `--view=-75.0,21.9,4.1` (keep the `=`). Tap: `--tap=-75.15,19.9`. Note uses `\n` line breaks.
 - Guantánamo video labels use "dy": -70 so they clear the wireroom.onrender.com tag.
-- Countries: United States only (Cuba isn't in Wire Room's list).
+- Countries: United States and Cuba (Cuba was added to Wire Room's list on Dec 27, live the same evening; story.json updated).
 - out/ files are not in git: rebuild with RUNBOOK step 2's commands, then run the fact-check as usual.
