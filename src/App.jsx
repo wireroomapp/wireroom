@@ -109,7 +109,18 @@ const INITIAL_COUNTRY = COUNTRIES.find(c => c.id === INITIAL_URL_VIEW.country) |
 const INITIAL_DRAWING = (() => { try { return drawingNameFromSearch(window.location.search); } catch { return null; } })();
 // Signed in to Community before? Then load it at start, so the Messages badge shows straight away.
 const HAS_COMMUNITY_SESSION = (() => { try { return Object.keys(localStorage).some(k => /^sb-.+-auth-token$/.test(k)); } catch { return false; } })();
-const COMMUNITY_COUNTRIES = COUNTRIES.map(c => ({ id: c.id, name: c.name })).sort((a, b) => a.name.localeCompare(b.name));
+// Countries a Community post can be tagged with although they have no country panel on the map yet. A tag is only a
+// label on the post (and a feed filter), so it needs no official sources. Jango, Dec 27, 2026: the Iraq, Finland and
+// Cuba posts couldn't carry their own country.
+const COMMUNITY_TAG_ONLY = [
+  { id: "iq", name: "Iraq" },
+  { id: "fi", name: "Finland" },
+  { id: "cu", name: "Cuba" },
+];
+const COMMUNITY_COUNTRIES = [
+  ...COUNTRIES.map(c => ({ id: c.id, name: c.name })),
+  ...COMMUNITY_TAG_ONLY.filter(t => !COUNTRY_BY_ID[t.id]),
+].sort((a, b) => a.name.localeCompare(b.name));
 
 const DEMO_NEWS = [
   { id:"demo-1", countryId:"us", sourceType:"official", source:"White House", headline:"Latest presidential statements and announcements", summary:"Demo content for the V2 interface. The production backend will replace this with a verified official source result.", date:"Demo", url:"#", importance:3 },
