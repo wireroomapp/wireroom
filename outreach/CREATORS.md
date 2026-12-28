@@ -13,7 +13,7 @@ sent only when Jango says so. Checked Dec 21 and Dec 28: Sent has emails to two 
 | Creator | Covers | Status |
 |---|---|---|
 | Anders Puck Nielsen | Ukraine, naval, strategy | unknown |
-| Good Times Bad Times | geopolitics explainers | sent 2026-11-16 (email, no reply); corrected follow-up drafted 2026-12-28, not sent yet. No more follow-ups after it |
+| Good Times Bad Times | geopolitics explainers | sent 2026-11-16 (email, no reply); corrected follow-up sent 2026-12-28. No more follow-ups |
 | Binkov's Battlegrounds | military comparisons | unknown |
 | Denys Davydov | Ukraine daily | sent 2026-11-15 (email, no reply); corrected follow-up drafted 2026-12-28, not sent yet. No more follow-ups after it |
 | The Enforcer | conflict news, livestreams | unknown |
