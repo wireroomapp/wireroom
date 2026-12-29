@@ -291,3 +291,9 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   without retyping it.
 - Breaking news: AP, ABC and Axios changed headlines several times in one day. Right before QC, read a pin's live H1 in Chrome
   (read only) when WebFetch only has an old copy.
+
+## Page changes seen Dec 29 (posting helper)
+- X: an "Updates to our Terms of Service" pop-up (only button "Got it") covered the composer on the first try. It was NOT
+  clicked (agreeing to terms is Jango's call; Escape didn't close it). It was gone on a later reload of x.com/compose/post and
+  the post went up. If it stays, skip X and tell Jango.
+- YouTube: the initial checks estimated about 10 minutes and finished with no issues; posting Bluesky in a second tab meanwhile worked.

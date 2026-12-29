@@ -1,0 +1,408 @@
+{
+ "slug": "trump-taiwan-chips",
+ "date": "2026-12-29",
+ "notes": [
+  "TAIPEI: 121.5119, 25.0400 = Presidential Office Building, 122 Sec. 1 Chongqing S. Rd, Zhongzheng District, Taipei (Wikipedia via Wikiwand, 25°2′24″N 121°30′43″E). Lai received US Rep. Young Kim there on Tue, Dec 29 (Focus Taiwan). Taiwan's foreign ministry statement is also from Taipei; the marker shows the city's government district.",
+  "BEIJING: 116.407, 39.904 = Beijing city center (as on Dec 22). China's foreign ministry is at No. 2 Chaoyangmen Nandajie, Chaoyang District, Beijing (Wikipedia infobox, no coordinates given), so the marker shows the city.",
+  "OVERVIEW: on land in central China (Shaanxi/Henan area), not a location; the facts in it are Trump's words and US policy.",
+  "Trump's post: Sun, Dec 27 (US time; AP Dec 27 6:02 pm EST, Reuters 'Sunday'). Reuters names Truth Social; AP says 'social media post'. Focus Taiwan Dec 29 says 'Monday (Dec. 29)' for the post, which conflicts with AP/Reuters; we use Sunday, Dec 27.",
+  "Axios (Dec 27): 'a message sent on President Trump's behalf' to Republican members of Congress over the holidays; Axios writes '\"Taiwan, which makes virtually all Chips, Worldwide, is China,\" Trump says.' We write 'a message sent on his behalf', per Axios, never 'Trump texted'.",
+  "Taiwan's ministry wording differs by translation: Reuters 'made in Taiwan means made in Taiwan' and 'erroneous remarks'; Focus Taiwan/Taipei Times ''Made in Taiwan' means precisely that'; AP (Tue, spokesperson Hsiao Kuang-wei) 'wrongful remarks'. We quote only 'Taiwan is Taiwan' (Reuters, Focus Taiwan, Taipei Times) and 'erroneous remarks' (Reuters, Focus Taiwan, Al Jazeera).",
+  "China: Mao Ning, Dec 28 briefing transcript (fmprc.gov.cn): asked by Reuters whether China welcomed Trump's description of Taiwan as part of China: 'There is only one China in the world and Taiwan is part of China.' Asked by AFP about the reported warning of conflict: 'The Taiwan question is China's internal affair.' On the chip bill: 'China will respond with resolute countermeasures' if the US does not halt it.",
+  "Dec 18 remark: AP (Dec 21): Friday, to reporters, on chip export restrictions: 'They're made in Taiwan, to be exact. They're made in China.' Taipei Times: 'On Dec. 18'. Punctuation differs between AP, AFP/Focus Taiwan and Taipei Times; we use AP's.",
+  "US policy line: AP (Dec 21 and Dec 29): Washington acknowledges Beijing's position that Taiwan is part of China but does not explicitly endorse it. Not in quote marks (AP's own words, not a quote).",
+  "Left out: the Axios message's 'Now that attack is inevitable!' line, Premier Cho's remarks, the Dec Trump-Xi dinner dispute (State Department called China's account 'inaccurate', AP Dec 18) except as background, the 90% advanced-chip share (Al Jazeera).",
+  "Fresh look before QC (13:00 UTC Dec 29 searches): Al Jazeera Dec 29 explainer: no new White House/State Department statement after the post; the bill is set to take effect Jan 1 (not used). Its summary dated the Sunday post 'Dec 28'; Sunday was Dec 27 and AP reported the post on Dec 27, 6:02 pm EST.",
+  "State Department line (captions, Discord): AP via Korea Times (Dec 18 US time): on Friday it called China's account of Trump's dinner remarks 'inaccurate' and said US Taiwan policy 'remained unchanged'. Tied to the dinner account, as AP ties it; not presented as a response to the Dec 27 post.",
+  "QC check 1 (FAIL): 'remained unchanged' unquoted (AP paraphrase); State Department date 'That week' (AP says Friday, CNA says Thu Dec 17 Washington); Axios message step moved before the Dec 27 post (sent 'over the holidays'), no 'later'; ap18 date Dec 19 (Korea Times KST); note and step now say 'saying he would let' (nit). Not applied: base-map 'Taipei' label under our label in end_tap (app's own label).",
+  "QC check 2: PASS with 6 nits. Applied: Discord 'chip law' -> 'chip bill'; timeline sub 'Late Dec'; JAPAN base label moved to 133.5E. Not applied: Yellow Sea base label under the note, app base labels (Taipei, KR, TW), ap18 also on the note."
+ ],
+ "post": {
+  "title": "Did Trump call Taiwan part of China? His words, and Taipei's and Beijing's replies",
+  "caption": "Trump posted on Sun, Dec 27 that \"almost all Chips are made in China (Taiwan!)\", while saying he would let a chip export bill become law without his signature. Axios reports a message sent on his behalf to Republican lawmakers said Taiwan \"is China.\" Taiwan's foreign ministry: \"Taiwan is Taiwan.\" China's foreign ministry: \"Taiwan is part of China.\" Official US policy acknowledges Beijing's position but does not explicitly endorse it (AP). Tap any marker for the sources.",
+  "countries": [
+   "Taiwan",
+   "China",
+   "United States"
+  ]
+ },
+ "places": {
+  "TAIPEI": [
+   121.5119,
+   25.04
+  ],
+  "BEIJING": [
+   116.407,
+   39.904
+  ],
+  "OVERVIEW": [
+   112.1,
+   32.64
+  ]
+ },
+ "map": {
+  "pins": {
+   "reuters28": {
+    "url": "https://www.deccanherald.com/world/us/trump-calls-taiwan-part-of-china-in-social-media-post-4269621",
+    "headline": "Trump calls Taiwan part of China in social media post",
+    "source": "Reuters, via Deccan Herald",
+    "date": "Dec 28, 2026"
+   },
+   "ft28": {
+    "url": "https://focustaiwan.tw/politics/202612280007",
+    "headline": "Taiwan pushes back against Trump's reported claim that it is part of China",
+    "source": "Focus Taiwan (CNA)",
+    "date": "Dec 28, 2026"
+   },
+   "ft29": {
+    "url": "https://focustaiwan.tw/politics/202612290005",
+    "headline": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China",
+    "source": "Focus Taiwan (CNA)",
+    "date": "Dec 29, 2026"
+   },
+   "tt29": {
+    "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870251",
+    "headline": "MOFA rejects Trump claim Taiwan is China",
+    "source": "Taipei Times",
+    "date": "Dec 29, 2026"
+   },
+   "mfa28": {
+    "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087572.html",
+    "headline": "Foreign Ministry Spokesperson Mao Ning's Regular Press Conference on December 28, 2026",
+    "source": "Ministry of Foreign Affairs of China",
+    "sourceType": "official",
+    "date": "Dec 28, 2026"
+   },
+   "aj28": {
+    "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+    "headline": "Taiwan rejects 'erroneous remarks' after Trump calls it part of China",
+    "source": "Al Jazeera",
+    "date": "Dec 28, 2026"
+   },
+   "ap27": {
+    "url": "https://www.wbtv.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+    "headline": "Trump says he won't sign chips export control bill but it can become law without him",
+    "source": "AP, via WBTV",
+    "date": "Dec 27, 2026"
+   },
+   "axios27": {
+    "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+    "headline": "Exclusive: Trump warns chip bill could lead to World War III",
+    "source": "Axios",
+    "date": "Dec 27, 2026"
+   },
+   "ap29": {
+    "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994",
+    "headline": "Taiwan pushes back against Trump's repeated suggestions the island is part of China",
+    "source": "AP, via ABC News",
+    "date": "Dec 29, 2026"
+   },
+   "ap21": {
+    "url": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy",
+    "headline": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
+    "source": "AP, via PBS News",
+    "date": "Dec 21, 2026"
+   },
+   "ap18": {
+    "url": "https://www.koreatimes.co.kr/world/20261219/us-state-dept-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+    "headline": "US State Dept disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+    "source": "AP, via The Korea Times",
+    "date": "Dec 19, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "TAIPEI",
+    "color": "blue",
+    "label": "Taiwan: 'Taiwan is Taiwan'",
+    "pins": [
+     "ft28",
+     "ft29",
+     "reuters28",
+     "tt29"
+    ]
+   },
+   {
+    "place": "BEIJING",
+    "color": "orange",
+    "label": "Beijing: 'one China'",
+    "pins": [
+     "mfa28",
+     "aj28",
+     "ap18"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location):\nOn Sun, Dec 27, Trump\nposted \"almost all Chips\nare made in China\n(Taiwan!)\" while saying he\nwould let a chip export bill\nbecome law unsigned. Axios\nreports a message sent on\nhis behalf said Taiwan \"is\nChina.\" US policy\nacknowledges Beijing's\nposition that Taiwan is\npart of China but does not\nexplicitly endorse it (AP).",
+    "pins": [
+     "ap27",
+     "axios27",
+     "ap29",
+     "ap21"
+    ]
+   }
+  ],
+  "view": [
+   122.4,
+   29.29,
+   3.5
+  ],
+  "tap": "TAIPEI"
+ },
+ "video": {
+  "date": "DEC 29, 2026",
+  "theme": "auto",
+  "bases": {
+   "wide": {
+    "bounds": [
+     70,
+     170,
+     -12,
+     60
+    ],
+    "scale": 30,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "CHINA",
+      104.0,
+      35.0,
+      30,
+      "country"
+     ],
+     [
+      "Pacific Ocean",
+      145.0,
+      22.0,
+      28,
+      "sea"
+     ]
+    ]
+   },
+   "asia": {
+    "bounds": [
+     94,
+     146,
+     12,
+     50
+    ],
+    "scale": 80,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "CHINA",
+      110.5,
+      35.5,
+      30,
+      "country"
+     ],
+     [
+      "TAIWAN",
+      120.9,
+      23.4,
+      24,
+      "country"
+     ],
+     [
+      "East China Sea",
+      125.8,
+      29.2,
+      26,
+      "sea"
+     ],
+     [
+      "JAPAN",
+      133.5,
+      35.0,
+      26,
+      "country"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.4,
+   "from": [
+    "wide",
+    [
+     118.0,
+     30.0,
+     70.0
+    ]
+   ],
+   "to": [
+    "asia",
+    [
+     118.5,
+     32.4,
+     36.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "TAIPEI",
+     "color": "blue",
+     "label": "Taiwan",
+     "at": -1
+    }
+   ],
+   "title": "Did Trump call Taiwan part of China? Here are his words.",
+   "sub": "Taiwan's reply: “Taiwan is Taiwan.”"
+  },
+  "timeline": {
+   "title": "TRUMP, TAIWAN AND CHINA",
+   "sub": "Late Dec · in their own words",
+   "base": "asia",
+   "view": [
+    121.3,
+    27.2,
+    24.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "OVER THE HOLIDAYS · AXIOS",
+     "color": "orange",
+     "duration": 6.8,
+     "text": "A message sent on Trump's behalf to Republican lawmakers said: “Taiwan, which makes virtually all Chips, Worldwide, is China.”",
+     "source": "Axios",
+     "show": [
+      {
+       "place": "TAIPEI",
+       "color": "blue",
+       "label": "Taipei"
+      }
+     ]
+    },
+    {
+     "chip": "SUN, DEC 27 · TRUMP'S POST",
+     "color": "orange",
+     "duration": 7.8,
+     "text": "Saying he'd let a chip export bill become law without his signature, Trump posted: “almost all Chips are made in China (Taiwan!)”",
+     "source": "AP",
+     "show": [
+      {
+       "place": "TAIPEI",
+       "color": "blue",
+       "label": "Taipei"
+      }
+     ]
+    },
+    {
+     "chip": "MON, DEC 28 · TAIWAN",
+     "color": "blue",
+     "duration": 5.4,
+     "text": "Taiwan's foreign ministry called them “erroneous remarks” and said: “Taiwan is Taiwan.”",
+     "source": "Focus Taiwan, Reuters",
+     "show": [
+      {
+       "place": "TAIPEI",
+       "color": "blue",
+       "label": "Taipei"
+      }
+     ]
+    },
+    {
+     "chip": "MON, DEC 28 · CHINA",
+     "color": "orange",
+     "duration": 5.4,
+     "text": "Asked about Trump's words, China's foreign ministry said: “Taiwan is part of China.”",
+     "source": "China's foreign ministry",
+     "show": [
+      {
+       "place": "BEIJING",
+       "color": "orange",
+       "label": "Beijing"
+      }
+     ],
+     "view": [
+      117.8,
+      39.6,
+      24.0
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 6.6,
+   "chip": "US POLICY",
+   "color": "white",
+   "base": "asia",
+   "view": [
+    118.5,
+    33.0,
+    48.0
+   ],
+   "text": "Official US policy acknowledges Beijing's position that Taiwan is part of China, but doesn't explicitly endorse it.",
+   "source": "AP",
+   "show": [
+    {
+     "place": "TAIPEI",
+     "color": "blue",
+     "label": "Taipei"
+    },
+    {
+     "place": "BEIJING",
+     "color": "orange",
+     "label": "Beijing"
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    940,
+    950
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "Did Trump call Taiwan part of China? Here are his words, and what Taiwan and China said back.",
+  "timeline": [
+   "Axios reported on Sun, Dec 27 that a message sent on Trump's behalf to Republican members of Congress over the holidays said: \"Taiwan, which makes virtually all Chips, Worldwide, is China.\" Axios says the message warned the bill could lead to \"World War III\" (Axios)",
+   "Sun, Dec 27: Trump said he would let a chip export bill, the Export Controls Modernization Act of 2026, become law without his signature (AP). In a Truth Social post he wrote: \"Remember, almost all Chips are made in China (Taiwan!)\" (Reuters)",
+   "Mon, Dec 28: Taiwan's foreign ministry called them \"erroneous remarks\" and said \"Taiwan is Taiwan\" (Focus Taiwan, Reuters)",
+   "Mon, Dec 28: asked by Reuters whether China welcomed Trump's description of Taiwan, China's foreign ministry spokesperson Mao Ning said: \"There is only one China in the world and Taiwan is part of China.\" On the chip bill, she said China \"will respond with resolute countermeasures\" if the US does not halt it (China's foreign ministry transcript)",
+   "Tue, Dec 29: Taiwan's President Lai Ching-te, receiving US Rep. Young Kim in Taipei, said \"Taiwan is Taiwan\" (Focus Taiwan, AP)"
+  ],
+  "closing": "Earlier, on Fri, Dec 18, Trump told reporters about chips: \"They're made in Taiwan, to be exact. They're made in China\" (AP). That week, the State Department called China's account of Trump's Taiwan remarks at a dinner with Xi Jinping \"inaccurate\" and said US Taiwan policy remained unchanged (AP). Official US policy acknowledges Beijing's position that Taiwan is part of China but does not explicitly endorse it (AP).",
+  "youtube_title": "Did Trump call Taiwan part of China? His words, and Taiwan's and China's replies",
+  "x": "Trump, Dec 27: \"almost all Chips are made in China (Taiwan!)\"\nAxios: message sent on his behalf says Taiwan \"is China\"\nTaiwan: \"Taiwan is Taiwan\"\nChina: \"Taiwan is part of China\"\nUS policy acknowledges Beijing's view, doesn't explicitly endorse it (AP)\n\n{LINK}",
+  "bluesky": "Trump, Dec 27: \"almost all Chips are made in China (Taiwan!)\"\nAxios: a message sent on his behalf said Taiwan \"is China\"\nTaiwan: \"Taiwan is Taiwan\"\nChina: \"Taiwan is part of China\"\n\nEvery source on the map: {LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Taiwan",
+    "#台灣",
+    "#China",
+    "#Trump",
+    "#news"
+   ],
+   "instagram": [
+    "#Taiwan",
+    "#台灣",
+    "#China",
+    "#Trump",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Taiwan",
+    "#China",
+    "#Trump"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Did Trump call Taiwan part of China? His words, Taiwan's and China's replies, and US policy",
+  "body": "**What happened**\n- Fri, Dec 18: Trump told reporters about chips: \"They're made in Taiwan, to be exact. They're made in China\" (AP). That week, the State Department called China's account of Trump's Taiwan remarks at a dinner with Xi Jinping \"inaccurate\" and said US Taiwan policy remained unchanged (AP).\n- Axios reported on Sun, Dec 27 that a message sent on Trump's behalf to Republican members of Congress over the holidays said: \"Taiwan, which makes virtually all Chips, Worldwide, is China.\"\n- Sun, Dec 27: Trump said he would let a chip export bill become law without his signature (AP). In a Truth Social post he wrote: \"Remember, almost all Chips are made in China (Taiwan!)\" (Reuters).\n- Mon, Dec 28: Taiwan's foreign ministry called them \"erroneous remarks\" and said \"Taiwan is Taiwan\" (Focus Taiwan, Reuters).\n- Mon, Dec 28: asked whether China welcomed Trump's description, spokesperson Mao Ning said: \"There is only one China in the world and Taiwan is part of China.\" On the chip bill, she said China \"will respond with resolute countermeasures\" if the US does not halt it (ministry transcript).\n- Tue, Dec 29: President Lai Ching-te told visiting US Rep. Young Kim \"Taiwan is Taiwan\" (Focus Taiwan, AP).\n- Official US policy acknowledges Beijing's position that Taiwan is part of China but does not explicitly endorse it (AP).\n\n**My take** (opinion)\nUS Taiwan policy rests on careful wording: acknowledge Beijing's position, don't endorse it. A president's \"(Taiwan!)\" doesn't change policy on paper, but when Taipei and Beijing both answer within a day, the wording is doing real work.\n\n**What I'm watching**\n- Whether the White House or State Department restates US Taiwan policy after the post\n- What \"countermeasures\" China takes, if any, over the chip bill\n\n**Sources**\nAP, Reuters, Axios, Focus Taiwan, Taipei Times, Al Jazeera, China's foreign ministry (all on the map)\n\nMap: {LINK}"
+ }
+}
