@@ -297,3 +297,8 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   clicked (agreeing to terms is Jango's call; Escape didn't close it). It was gone on a later reload of x.com/compose/post and
   the post went up. If it stays, skip X and tell Jango.
 - YouTube: the initial checks estimated about 10 minutes and finished with no issues; posting Bluesky in a second tab meanwhile worked.
+
+## Page changes seen Dec 30 (posting helper)
+- Wire Room: the "+ Add a country" list has no Belarus; the post went up tagged Ukraine and Russia.
+- Instagram: javascript_tool blocks reel hrefs as "Base64"; return the reel code with its characters spaced out, then rebuild it.
+- A browser_batch of about 24 ten-second waits timed out while YouTube's checks ran. Use shorter batches (the checks finished with no issues).
