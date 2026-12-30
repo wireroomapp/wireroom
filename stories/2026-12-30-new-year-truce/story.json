@@ -1,0 +1,453 @@
+{
+ "slug": "new-year-truce",
+ "date": "2026-12-30",
+ "notes": [
+  "Coordinates: Natural Earth populated places (capture/ne_10m_populated_places_simple.geojson): Kyiv 30.5147E 50.4353N; Kryvyy Rih 33.3450E 47.9283N. Nova Huta: the Novi Yarylovychi / Novaya Guta border crossing is at 52.0744N 30.9694E (Wikipedia, 'Novi Yarylovychi (border checkpoint)'); Belarus's border guard lists Novye Yarilovichy as the checkpoint opposite Novaya Guta (gpk.gov.by). Marker set just north of the crossing on the Belarus side (30.97E, 52.08N). The Kyiv marker stands for Kyiv and Kyiv region: the one death was in Brovary, about 20 km east of the city (Kyiv Independent; AP: 'in the Kyiv region'). OVERVIEW note anchor sits on land in Belarus (about 10 km west of Barysaw, 28.35E 54.2N), placed there so the note box fits the phone screen; it says it is not a location.",
+  "Weapons: Ukraine's air force, as reported by the Kyiv Independent and ABC News: 15 ballistic missiles, 40 cruise missiles, 350 drones (280 jet-powered) launched; 2 ballistic, 38 cruise and 310 drones downed or jammed. Reuters (Zelenskiy): 'around 55 missiles and nearly 350 drones'. Text says 55 missiles and 350 drones, credited to Ukraine's air force.",
+  "Russia's claims: ABC News: Defense Ministry said it struck military, industrial and energy targets in Kyiv and Lviv. AP: Russia's Defense Ministry called the attack 'massive' and said it hit drone assembly and storage sites and drone-operator training facilities in Kyiv.",
+  "Truce timing: Kyiv Post (Dec 28): 11:01 pm Kyiv time Dec 30 to 11:01 pm Jan 1. Kyiv Independent: begins 11:01 pm Kyiv time Dec 30. Trump (Kyiv Post, The National): 12:01 am Moscow time Dec 31 (the same moment). ABC News: 48-hour ceasefire due to start at 11 pm local time Wednesday. AP gives 'Thursday to January 2'; the third truce dates differ (Kyiv Post Jan 5-7, AP Jan 6-8), so the third truce is not mentioned.",
+  "Casualties: Kyiv Independent (11:56 am): 8 killed, 56 injured across Ukraine in the past day per local authorities (Kyiv city 4 injured; Kyiv Oblast/Boryspil 1 killed, 1 injured; Zaporizhzhia 5 killed; Donetsk 2 killed). The death near Kyiv: KI's first story said Brovary; KI's later story, RFE/RL and Al Jazeera say Boryspil. Text says 'Kyiv region'/'near Kyiv'. ABC News: Kyiv at least four injured; region one killed, one injured. RFE/RL: Kyiv five injured; Ukrinform seven; NV six. Text: 'at least five' in Kyiv and the region.",
+  "Kryvyi Rih: city-wide blackout; 223 miners underground (Vilkul, via Ukrainska Pravda, NV, Kyiv Independent). Rescue: NV 8:48 am 77 out; AP via CBS (7:49 am EST): 'Officials confirmed rescuers brought them all safely to the surface'; ABC News: all later rescued (Vilkul); Euronews (Italian): all 223 per local authorities, nearly eight hours; state mine rescue service gave 231 (not used).",
+  "Lgov (Kursk region, Russia): Governor Alexander Khinshtein: 10 killed (AP via CBS: 10 killed, 27 wounded; eight at a grocery store, two police officers at a police station). The Moscow Times: at least 10 killed, more than two dozen wounded, toll rose from three; it relies on Khinshtein's posts. RFE/RL earlier: at least three. Attributed to the governor everywhere; no Ukrainian comment found.",
+  "Swap: AP via CBS: Wednesday's phase began on the Ukraine-Belarus border with about 350 prisoners from each side, according to Belarusian and Russian state media; 700 from each side over Wednesday and Thursday. TASS: Russian Defense Ministry says 350 returned for 350. Interfax-Ukraine (BelTA): talks began in Nova Huta. Kyiv Post (Dec 28): the Dec 16 stage was at the Nova Huta border crossing. NBC (10:19 UTC): Kyiv had not yet confirmed; UNN (2:19 pm Kyiv time): Zelensky says Ukraine brought back 350 defenders (third stage of the exchange). Text credits Russia's MoD and Zelensky separately. Trump's 'LARGEST Prisoner Exchange' claim not used.",
+  "Left out: Kharkiv blackout (Euronews IT), the grid-wide failure at 2:55 (h.ua, no named official), Odesa outages (AP), Russia's ship strike claim off Odesa, Zaporizhzhia's 5 killed (single source; in the 8 total), nuclear plants lowering output (Kyiv Independent), Ukrainian drone attacks on other Russian regions (RFE/RL, unconfirmed).",
+  "Nova Huta as the exchange point: UA.NEWS (citing BelTA): prisoners were bused from Gomel airport to the 'Nova Huta' border crossing, 'where the exchange procedures are to take place'; Reform.news (BelTA): the exchange 'has begun at the Novaya Huta border crossing'."
+ ],
+ "post": {
+  "title": "Before the New Year truce: Russian strikes black out Kryvyi Rih, trapping 223 miners; swap begins",
+  "caption": "Overnight into Dec 30, Ukraine's air force says Russia fired 55 missiles and 350 drones. In Kryvyi Rih the whole city lost power and 223 miners were stuck underground; officials say all were brought up. One person was killed near Kyiv. Russia says it hit military, industrial and energy targets; its Kursk governor says a Ukrainian strike killed 10 in Lgov. Russia's defence ministry says 350 prisoners from each side were swapped; Zelensky says 350 Ukrainians came back. A 48-hour truce is due to start at 11:01 pm Kyiv time Dec 30. Tap any marker for the sources.",
+  "countries": [
+   "Ukraine",
+   "Russia",
+   "Belarus"
+  ]
+ },
+ "places": {
+  "KYIV": [
+   30.5147,
+   50.4353
+  ],
+  "KRYVYI": [
+   33.345,
+   47.9283
+  ],
+  "NOVAHUTA": [
+   30.97,
+   52.08
+  ],
+  "OVERVIEW": [
+   28.35,
+   54.2
+  ],
+  "LGOV": [
+   35.2744,
+   51.6948
+  ]
+ },
+ "map": {
+  "pins": {
+   "ki": {
+    "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+    "headline": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+    "source": "The Kyiv Independent",
+    "date": "Dec 30, 2026"
+   },
+   "abc": {
+    "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
+    "headline": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire",
+    "source": "ABC News",
+    "date": "Dec 30, 2026"
+   },
+   "reuters": {
+    "url": "https://www.yahoo.com/news/articles/russia-launches-around-55-missiles-095413839.html",
+    "headline": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+    "source": "Reuters, via Yahoo News",
+    "date": "Dec 30, 2026"
+   },
+   "up": {
+    "url": "https://www.yahoo.com/news/world/articles/kryvyi-rih-left-without-electricity-025000770.html",
+    "headline": "Kryvyi Rih left without electricity after Russian attack: 223 miners trapped underground",
+    "source": "Ukrainska Pravda, via Yahoo News",
+    "date": "Dec 30, 2026"
+   },
+   "nv": {
+    "url": "https://english.nv.ua/nation/kryvyi-rih-loses-power-after-strike-on-energy-grid-50671910.html",
+    "headline": "Total blackout hits Kryvyi Rih as Russian attacks halt transit and trap 223 miners underground",
+    "source": "NV (The New Voice of Ukraine)",
+    "date": "Dec 30, 2026"
+   },
+   "euronews": {
+    "url": "https://it.euronews.com/2026/12/30/kryvyi-rih-blackout-dopo-attacco-russo-salvati-oltre-200-minatori-rimasti-intrappolati",
+    "headline": "Kryvyi Rih, blackout dopo attacco russo: salvati oltre 200 minatori rimasti intrappolati",
+    "source": "Euronews (Italian)",
+    "date": "Dec 30, 2026"
+   },
+   "kp28": {
+    "url": "https://www.kyivpost.com/post/94121",
+    "headline": "700 Ukrainian POWs to Return Home on Dec. 30 as Swap Lists Agreed",
+    "source": "Kyiv Post",
+    "date": "Dec 28, 2026"
+   },
+   "cbs": {
+    "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+    "headline": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
+    "source": "CBS News, with AP",
+    "date": "Dec 30, 2026"
+   },
+   "mt": {
+    "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+    "headline": "At Least 10 Killed in Ukrainian Strike on Kursk Region",
+    "source": "The Moscow Times",
+    "date": "Dec 30, 2026"
+   },
+   "tass": {
+    "url": "https://tass.com/politics/2243493",
+    "headline": "Russia, Ukraine each exchange 350 prisoners of war",
+    "source": "TASS",
+    "date": "Dec 30, 2026"
+   },
+   "ki8": {
+    "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+    "headline": "Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+    "source": "The Kyiv Independent",
+    "date": "Dec 30, 2026"
+   },
+   "unn": {
+    "url": "https://unn.ua/en/news/ukraine-has-brought-back-another-350-defenders-from-russian-captivity-zelenskyy",
+    "headline": "Ukraine has brought back another 350 defenders from Russian captivity — Zelenskyy",
+    "source": "UNN (Ukrainian National News)",
+    "date": "Dec 30, 2026"
+   },
+   "nbc": {
+    "url": "https://www.yahoo.com/news/world/articles/massive-prisoner-swap-begins-russia-101931690.html",
+    "headline": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+    "source": "NBC News, via Yahoo News",
+    "date": "Dec 30, 2026"
+   },
+   "uanews": {
+    "url": "https://ua.news/en/ukraine/pid-chas-tretogo-etapu-obminu-polonenimi-povernuto-350-ukrayinskikh-zakhisnikiv-zelenskii",
+    "headline": "During the third phase of the prisoner exchange, 350 Ukrainian defenders were returned — Zelenskyy",
+    "source": "UA.NEWS",
+    "date": "Dec 30, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "KYIV",
+    "color": "red",
+    "label": "Kyiv area: 1 dead, 5+ injured",
+    "pins": [
+     "ki8",
+     "abc",
+     "cbs",
+     "nbc"
+    ]
+   },
+   {
+    "place": "KRYVYI",
+    "color": "orange",
+    "label": "Kryvyi Rih: 223 miners freed",
+    "pins": [
+     "up",
+     "nv",
+     "cbs",
+     "euronews"
+    ]
+   },
+   {
+    "place": "LGOV",
+    "color": "red",
+    "label": "Lgov: governor says 10 killed",
+    "pins": [
+     "mt",
+     "cbs"
+    ]
+   },
+   {
+    "place": "NOVAHUTA",
+    "color": "blue",
+    "label": "Nova Huta: swap",
+    "pins": [
+     "uanews",
+     "cbs",
+     "tass",
+     "unn"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location): Overnight into Dec 30, Ukraine's air force says Russia fired 15 ballistic and 40 cruise missiles and 350 drones; 2 ballistic, 38 cruise and 310 drones were downed or jammed. Russia says it hit military, industrial and energy targets. Local officials say Russian attacks killed 8 across Ukraine in the past day. A 48-hour truce is due to start at 11:01 pm Kyiv time Dec 30.",
+    "pins": [
+     "ki",
+     "abc",
+     "reuters",
+     "ki8",
+     "kp28"
+    ]
+   }
+  ],
+  "view": [
+   35.2,
+   50.38,
+   4.3
+  ],
+  "tap": "KRYVYI"
+ },
+ "video": {
+  "date": "DEC 30, 2026",
+  "theme": "auto",
+  "bases": {
+   "europe": {
+    "bounds": [
+     8.0,
+     50.0,
+     38.0,
+     62.0
+    ],
+    "scale": 110,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UKRAINE",
+      31.5,
+      48.6,
+      34,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      36.5,
+      55.5,
+      36,
+      "country"
+     ],
+     [
+      "POLAND",
+      19.3,
+      52.0,
+      30,
+      "country"
+     ],
+     [
+      "Black Sea",
+      34.0,
+      43.3,
+      30,
+      "sea"
+     ]
+    ]
+   },
+   "ukraine": {
+    "bounds": [
+     20.0,
+     47.0,
+     43.0,
+     57.0
+    ],
+    "scale": 230,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "UKRAINE",
+      28.2,
+      48.7,
+      32,
+      "country"
+     ],
+     [
+      "BELARUS",
+      25.2,
+      52.3,
+      30,
+      "country"
+     ],
+     [
+      "RUSSIA",
+      37.8,
+      51.1,
+      32,
+      "country"
+     ],
+     [
+      "Black Sea",
+      32.0,
+      45.2,
+      30,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.6,
+   "from": [
+    "europe",
+    [
+     26.0,
+     50.5,
+     30.0
+    ]
+   ],
+   "to": [
+    "ukraine",
+    [
+     31.5,
+     50.4,
+     17.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "KRYVYI",
+     "color": "orange",
+     "label": "Kryvyi Rih",
+     "label_on": "ukraine",
+     "at": 0.2
+    }
+   ],
+   "title": "223 miners trapped as Russian strikes cut power",
+   "sub": "Ukraine's Kryvyi Rih. Officials say all got out."
+  },
+  "timeline": {
+   "title": "BEFORE THE NEW YEAR TRUCE",
+   "sub": "Dec 30 · Ukraine and Russia",
+   "base": "ukraine",
+   "view": [
+    32.2,
+    50.85,
+    21.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "OVERNIGHT · DEC 29-30",
+     "color": "red",
+     "duration": 6.4,
+     "text": "Ukraine's air force says Russia fired 55 missiles and 350 drones. One person was killed near Kyiv.",
+     "source": "Kyiv Independent · ABC News",
+     "show": [
+      {
+       "place": "KYIV",
+       "color": "red",
+       "label": "Kyiv area:\n1 killed, 5+ injured",
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "chip": "KRYVYI RIH · 223 MINERS",
+     "color": "orange",
+     "duration": 6.2,
+     "text": "The whole city lost power. 223 miners were stuck underground; officials say all were brought up.",
+     "source": "Ukrainska Pravda · AP · Euronews",
+     "show": [
+      {
+       "place": "KRYVYI",
+       "color": "orange",
+       "label": "Kryvyi Rih: blackout,\n223 miners stuck",
+       "dy": -80
+      }
+     ]
+    },
+    {
+     "chip": "WHO SAYS WHAT",
+     "color": "orange",
+     "duration": 7.4,
+     "text": "Russia says it hit military, industrial and energy targets. Russia's Kursk governor says a Ukrainian strike killed 10 in Lgov.",
+     "source": "ABC News · AP · The Moscow Times",
+     "show": [
+      {
+       "place": "LGOV",
+       "color": "red",
+       "label": "Lgov, Russia:\n10 killed (governor)",
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "chip": "WED, DEC 30 · THE SWAP",
+     "color": "blue",
+     "duration": 6.8,
+     "text": "Russia's defence ministry says 350 prisoners from each side were swapped. Zelensky says 350 Ukrainians came back.",
+     "source": "TASS · NBC News · UNN",
+     "show": [
+      {
+       "place": "NOVAHUTA",
+       "color": "blue",
+       "label": "Swap"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 7.0,
+   "chip": "WED, DEC 30 · 11:01 PM KYIV TIME",
+   "color": "white",
+   "text": "A 48-hour New Year truce is due to begin. The swap is set to finish Thursday: 700 from each side.",
+   "source": "Kyiv Post (truce) · AP (swap)",
+   "show": [
+    {
+     "place": "NOVAHUTA",
+     "color": "blue",
+     "label": "Nova Huta crossing",
+     "side": "right"
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    975,
+    1040
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "Kryvyi Rih miners trapped: Russian strikes blacked out the Ukrainian city overnight, leaving 223 miners stuck underground. Officials say all were brought up. It came hours before a New Year truce.",
+  "timeline": [
+   "Overnight into Wed, Dec 30: Ukraine's air force says Russia fired 15 ballistic and 40 cruise missiles and 350 drones, and that 2 ballistic, 38 cruise and 310 drones were downed or jammed (Kyiv Independent, ABC News). One person was killed in the Kyiv region, and at least five were injured in Kyiv and the region (Kyiv Independent, ABC News). Across Ukraine, local officials say Russian attacks killed 8 people in the past day (Kyiv Independent)",
+   "Kryvyi Rih: the whole city lost power after strikes on Ukraine's energy system, and 223 miners were stuck underground in mines without power, said Oleksandr Vilkul, head of the city's defence council (Ukrainska Pravda, NV). Officials say rescuers brought them all to the surface (AP, Euronews)",
+   "Russia's defence ministry says it hit military, industrial and energy targets in Kyiv and Lviv (ABC News). Zelensky said: \"Just as this deprives people of electricity, heat, and water, it also deprives the results of diplomacy of any real meaning\" (Reuters). In Russia, Kursk Governor Alexander Khinshtein says a Ukrainian strike on the town of Lgov killed 10 people (AP, The Moscow Times)",
+   "Wed, Dec 30: Wednesday's phase of the swap began on the Ukraine-Belarus border (AP). Russia's defence ministry says 350 were exchanged for 350 (TASS, NBC News), and Zelensky says Ukraine brought back 350 defenders (UNN). 700 from each side are due to be swapped over Wednesday and Thursday (AP)"
+  ],
+  "closing": "The New Year truce is due to run 48 hours, from 11:01 pm Kyiv time on Wed, Dec 30 to 11:01 pm on Jan 1 (Kyiv Post).",
+  "youtube_title": "223 miners trapped, then rescued, in Kryvyi Rih as Russia strikes Ukraine before New Year truce",
+  "x": "Before the truce:\nUkraine's air force: Russia fired 55 missiles, 350 drones; 40 missiles, 310 drones downed/jammed.\nKryvyi Rih: 223 miners stuck, all out (officials).\nKursk governor: Ukrainian strike killed 10 in Lgov.\nSwap: 350 for 350, Russia says.\n\n{LINK}",
+  "bluesky": "Before the New Year truce, Ukraine's air force says Russia fired 55 missiles and 350 drones. In Kryvyi Rih 223 miners were trapped; officials say all got out. Russia's Kursk governor says a Ukrainian strike killed 10.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Ukraine",
+    "#Україна",
+    "#KryvyiRih",
+    "#news",
+    "#geopolitics"
+   ],
+   "instagram": [
+    "#Ukraine",
+    "#Україна",
+    "#KryvyiRih",
+    "#ceasefire",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Ukraine",
+    "#KryvyiRih",
+    "#ceasefire"
+   ],
+   "x": [],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Before the New Year truce: Kryvyi Rih blackout traps 223 miners, all freed; 700-for-700 swap begins",
+  "body": "**What happened**\n- Overnight into Dec 30: Ukraine's air force says Russia fired 15 ballistic and 40 cruise missiles and 350 drones; 2 ballistic, 38 cruise and 310 drones were downed or jammed (Kyiv Independent, ABC News). One person was killed in the Kyiv region, and at least five were injured in Kyiv and the region (Kyiv Independent, ABC News). Local officials say Russian attacks killed 8 across Ukraine in the past day (Kyiv Independent).\n- Kryvyi Rih lost power city-wide and 223 miners were stuck underground (Ukrainska Pravda, NV). Officials say rescuers brought them all up (AP, Euronews).\n- Russia's defence ministry says it hit military, industrial and energy targets in Kyiv and Lviv (ABC News). Zelensky: the strikes deprive \"the results of diplomacy of any real meaning\" (Reuters).\n- In Russia, Kursk Governor Alexander Khinshtein says a Ukrainian strike on Lgov killed 10 people (AP, The Moscow Times).\n- Wednesday's phase of the swap began on the Ukraine-Belarus border (AP). Russia's defence ministry says 350 were swapped for 350 (TASS); Zelensky says Ukraine brought back 350 (UNN). 700 from each side are due by Dec 31 (AP).\n- The 48-hour truce is due to run from 11:01 pm Kyiv time Dec 30 to 11:01 pm Jan 1 (Kyiv Post).\n\n**My take** (opinion)\nOnly 2 of 15 ballistic missiles were stopped, by Ukraine's own count, and the power grid took the hit. A truce that starts hours after a night like this doesn't undo the damage: the cold and the dark don't pause at 11:01 pm.\n\n**What I'm watching**\n- Whether the second 350 on each side cross by Dec 31\n- Whether long-range strikes stop while the truce runs\n\n**Sources**\nThe Kyiv Independent, ABC News, AP, Reuters, Ukrainska Pravda, NV, Euronews, The Moscow Times, TASS, UNN, Kyiv Post (each one linked on the map)\n\nMap with every source: {LINK}"
+ }
+}
