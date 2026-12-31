@@ -60,6 +60,8 @@ bash daily/setup.sh && bash daily/setup.sh serve
   step: the read-time rule stays. Pick the 3-4 steps that carry the story; facts that don't fit go in the map note,
   captions and Discord. Never drop a qualifier or the other side's response to save time.
   The template has 6 steps and a closing: copy its structure, not its length. `render.py stills` fails above 45 s.
+  Only exception: when a PICKED.md from Jango asks for a longer video (Dec 31 explainer, up to 2 min), set
+  `video.max_seconds` (120 at most) in that story.json. Never on a normal day.
   Read time (Jango's rule, about 3 words per second): a 5.2 s step holds ~14 words. Need more? Set that step's `"duration"`,
   keeping the whole video <= 45 s. `render.py stills` checks this, the safe area and marker labels for you (below). `theme` "auto" (rotates tension/briefing/frontline/signal by date) unless the mood clearly calls for one.
 - Look (Jango, Dec 21: "change the look of the videos to match that aesthetic. Lets try that for the week"): videos dated

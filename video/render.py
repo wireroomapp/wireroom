@@ -246,6 +246,9 @@ def labels(panel, base_name, box, alpha=1.0):
             d.text((x - tw / 2, ly), ln, font=f, fill=col)
 
 MAX_LEN = 45.0      # longest allowed video, s (was 58 until Dec 20)
+# Jango, Dec 30: a story can allow a longer video only when its PICKED.md says Jango asked for it (the Dec 31 US-Cuba-Iran
+# explainer: "not more than 2 minutes"). Set video.max_seconds in that story.json; never above 120, never on a normal day.
+if V.get("max_seconds"): MAX_LEN = min(120.0, float(V["max_seconds"]))
 HEADER_H = 162      # the timeline header covers the top of the map panel
 # Site address shown on every map scene (Jango, Dec 20: optimize for Wire Room traffic). Most viewers leave before
 # the end card, and links in TikTok captions and Shorts descriptions can't be tapped, so the address has to be ON the
@@ -558,7 +561,7 @@ def read_checks():
     if "e2" in D: SCENE[0] = "e2"; read_check("e2", EC.get("title_b", "Tap any marker to read the sources behind it."), 0.35, D["e2"])
     total = sum(D.values())
     # Jango, Dec 20: shorter videos, optimized for growth and Wire Room traffic. Target 35-45 s.
-    if total > MAX_LEN + 0.05: SCENE[0] = "video"; warn(f"video is {total:.1f} s; keep it 35-{MAX_LEN:.0f} s: use 3-4 steps, drop the closing or shorten scenes")
+    if total > MAX_LEN + 0.05: SCENE[0] = "video"; warn(f"video is {total:.1f} s; keep it <= {MAX_LEN:.0f} s: use fewer steps, drop the closing or shorten scenes")
 
 def safe_overlay(im):
     """Draw the platform-safe area on a copy of a frame (for the readability check)."""
