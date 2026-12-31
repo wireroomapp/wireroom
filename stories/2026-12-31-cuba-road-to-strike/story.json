@@ -1,0 +1,474 @@
+{
+ "slug": "cuba-road-to-strike",
+ "date": "2026-12-31",
+ "notes": [
+  "Jango's live request (Dec 31, after the morning explainer was held): 'make a post that covers everything that lead up to the cuba conflict from the beginning motivations and statements to last night's military action'. Asked (AskUserQuestion): end on the Dec 28 strike + aftermath (no US military action against Cuba was reported after Dec 28: Antigua News live blog to 31 Dec 2:09 am, Miami Herald Dec 30 'no new strikes'), normal 35-45 s, start in January 2026. Replaces the held explainer as today's post (one post per story per day; nothing posted yet today).",
+  "PLACES: CARACAS -66.9144, 10.5061 (Wikipedia infobox 10°30'22\"N 66°54'52\"W). GTMO -75.15, 19.9 (Guantanamo Bay Naval Base; same point QC'd Dec 22). HAVANA -82.3409, 23.1425 (Casablanca, Regla, the strike site per Cuba's government; QC'd Dec 28). OVERVIEW on land in central Florida (-81.9, 28.45), moved north of the Dec 22/28 spot so the note clears the Havana label.",
+  "Dates, 2 outlets: Maduro captured early January (AP Jan 11 'last weekend'; Al Jazeera Jan 30 'early January'). Tariff order signed Thu Jan 29 (AP, URL dated Jan 29, 'on Thursday'; Al Jazeera Jan 30, 'on Thursday'). Trump's 'failed nation' at the G20 in Miami on Tue Dec 15 (Al Jazeera Dec 16 'On Tuesday'). Drills: SOUTHCOM 'maritime and amphibious training events' (Miami Herald Dec 22). Strike Dec 28 (AP, Reuters). 'phase one' Monday Dec 28 (Miami Herald Dec 30). NBC: a US official said no additional strikes were planned (Dec 30).",
+  "Stated reasons, attributed: Trump's Jan post (AP); the Jan 29 order's 'unusual and extraordinary threat' and its list of 'hostile countries' (Al Jazeera); 'failed nation' (Al Jazeera); 'direct threat' (AP, 'without evidence'); 'We want to see a free Cuba' (Miami Herald). Cuba's side in the same scene: 'brutal act of aggression' (Rodríguez, Al Jazeera), 'a responsible dialogue' / 'hell on earth for any invader' (Díaz-Canel, Miami Herald), denial of offensive weapons (AP).",
+  "Left out on purpose: the Iran-Cuba drone reports (Reuters exclusive vs. Axios/State Department; failed the morning check), CBS's 'four warehouses', casualty claims, the 1959-2025 history (Jango chose January 2026 as the start).",
+  "QC check 1 (FAIL, 1 blocker + 3 fixes): Discord's 'Dec 15' bullet mixed dates (speech Dec 19 per Al Jazeera, drills confirmed Dec 22): now 'December' with only Trump's remark dated; 'Trump calls the strike phase one' (not 'it'); video 'Cuba denies having offensive weapons'; note moved to 28.45N so the Draw button no longer clips it. Nits: December order now remark, Cuba's reply, drills; the truncated 'Something's going to happen...' quote deleted rather than extended.",
+  "QC check 2 (FAIL, 1 fix): the Pentagon 'routine part of maintaining military readiness' quote was tied to the reported Guantanamo troop moves, which the official would neither confirm nor deny: deleted. Nits not applied (optional): later 'consider leaving' advice (one source), drone images, May sanctions, Caracas pin.",
+  "QC check 3: PASS (6 nits). Applied after the PASS: the ap_jan29 pin headline now matches the page in full. Not applied: 'consider sheltering' softening, 'policies' wording, Díaz-Canel's January reply, CBS/CIA aftermath (new facts would need a new check)."
+ ],
+ "post": {
+  "title": "How the US got to strikes on Cuba: January 2026 to the Dec 28 Havana strike",
+  "caption": "From January, when Venezuelan oil to Cuba stopped after US forces captured Maduro and Trump said Cuba should \"make a deal\" (AP), to a tariff threat against Cuba's oil suppliers (Jan 29), Trump calling Cuba a \"failed nation\" and drills near Guantánamo (December), to the Dec 28 strike on a Havana shipyard. Trump calls Cuba's drone and missile program a \"direct threat\"; AP says he gave no evidence; Cuba denies having offensive weapons and cut its last diplomatic ties. Tap any marker for the sources.",
+  "countries": [
+   "Cuba",
+   "United States",
+   "Venezuela"
+  ]
+ },
+ "places": {
+  "CARACAS": [
+   -66.9144,
+   10.5061
+  ],
+  "GTMO": [
+   -75.15,
+   19.9
+  ],
+  "HAVANA": [
+   -82.3409,
+   23.1425
+  ],
+  "OVERVIEW": [
+   -81.9,
+   28.45
+  ]
+ },
+ "map": {
+  "pins": {
+   "ap_jan11": {
+    "url": "https://www.pbs.org/newshour/world/after-maduros-ouster-trump-warns-cuba-to-make-a-deal-before-its-too-late",
+    "headline": "After Maduro's ouster, Trump warns Cuba to 'make a deal' before it's too late",
+    "source": "AP, via PBS NewsHour",
+    "date": "Jan 11, 2026"
+   },
+   "ap_jan29": {
+    "url": "https://www.local10.com/business/2026/01/29/trump-threatens-tariffs-on-any-country-selling-oil-to-cuba-a-move-that-puts-pressure-on-mexico/",
+    "headline": "Trump threatens tariffs on any country selling oil to Cuba, a move that puts pressure on Mexico",
+    "source": "AP, via WPLG Local 10",
+    "date": "Jan 29, 2026"
+   },
+   "aj_jan30": {
+    "url": "https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil",
+    "headline": "Trump threatens tariffs on countries supplying Cuba with much-needed oil",
+    "source": "Al Jazeera",
+    "date": "Jan 30, 2026"
+   },
+   "aj_dec16": {
+    "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+    "headline": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+    "source": "Al Jazeera",
+    "date": "Dec 16, 2026"
+   },
+   "herald_dec22": {
+    "url": "https://www.spokesman.com/stories/2026/dec/22/us-military-holds-drills-near-guantanamo-pushback-/",
+    "headline": "U.S. military holds drills near Guantánamo; pushback against Cuba action grows",
+    "source": "Miami Herald, via The Spokesman-Review",
+    "date": "Dec 22, 2026"
+   },
+   "ap_dec28": {
+    "url": "https://abcnews.com/Politics/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+    "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "source": "AP, via ABC News",
+    "date": "Dec 28, 2026"
+   },
+   "reuters_dec28": {
+    "url": "https://www.khaleejtimes.com/americas/trump-says-us-is-not-finished-in-cuba-warns-against-retaliation",
+    "headline": "Trump says US is not 'finished' in Cuba, warns against retaliation",
+    "source": "Reuters, via Khaleej Times",
+    "date": "Dec 28, 2026"
+   },
+   "herald_dec30": {
+    "url": "https://www.spokesman.com/stories/2026/dec/30/americans-in-cuba-told-to-shelter-in-place-as-trum/",
+    "headline": "Americans in Cuba told to shelter in place as Trump vows a 'free Cuba'",
+    "source": "Miami Herald, via The Spokesman-Review",
+    "date": "Dec 30, 2026"
+   },
+   "nbc_letter": {
+    "url": "https://www.nbcwashington.com/news/national-international/trump-notifies-congress-u-s-military-strikes-cuba/4201314/",
+    "headline": "Trump formally notifies Congress of U.S. military strikes in Cuba",
+    "source": "NBC4 Washington (letter obtained by NBC News)",
+    "date": "Dec 30, 2026"
+   },
+   "hill_jeffries": {
+    "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/amp/",
+    "headline": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
+    "source": "The Hill",
+    "date": "Dec 28, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "CARACAS",
+    "color": "orange",
+    "label": "Maduro captured, Jan",
+    "pins": [
+     "ap_jan11",
+     "aj_jan30",
+     "ap_jan29"
+    ]
+   },
+   {
+    "place": "GTMO",
+    "color": "blue",
+    "label": "Guantánamo: US drills, Dec",
+    "pins": [
+     "herald_dec22",
+     "aj_dec16"
+    ]
+   },
+   {
+    "place": "HAVANA",
+    "color": "red",
+    "label": "US strike on Havana, Dec 28",
+    "pins": [
+     "ap_dec28",
+     "reuters_dec28",
+     "herald_dec30",
+     "nbc_letter",
+     "hill_jeffries"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location):\nJan 29: Trump threatens\ntariffs on countries selling\nCuba oil. Dec 28: he says\nCuba's drones were a \"direct\nthreat\"; AP: no evidence.\nCuba denies having\noffensive weapons.",
+    "pins": [
+     "ap_jan29",
+     "aj_jan30",
+     "ap_dec28"
+    ]
+   }
+  ],
+  "view": [
+   -70.2,
+   16.75,
+   3.3
+  ],
+  "tap": "HAVANA"
+ },
+ "video": {
+  "date": "DEC 31, 2026",
+  "theme": "auto",
+  "bases": {
+   "carib": {
+    "bounds": [
+     -104,
+     -46,
+     0,
+     38
+    ],
+    "scale": 40,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "CUBA",
+      -79,
+      21.4,
+      26,
+      "country"
+     ],
+     [
+      "VENEZUELA",
+      -65.5,
+      7.0,
+      26,
+      "country"
+     ],
+     [
+      "Caribbean Sea",
+      -74,
+      15,
+      24,
+      "sea"
+     ],
+     [
+      "Gulf of Mexico",
+      -90,
+      25.2,
+      24,
+      "sea"
+     ],
+     [
+      "FLORIDA",
+      -81.5,
+      28.3,
+      24,
+      "country"
+     ]
+    ]
+   },
+   "cuba": {
+    "bounds": [
+     -88,
+     -71,
+     16,
+     29
+    ],
+    "scale": 110,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "CUBA",
+      -79.6,
+      21.9,
+      30,
+      "country"
+     ],
+     [
+      "FLORIDA",
+      -81.4,
+      27.4,
+      26,
+      "country"
+     ],
+     [
+      "Caribbean Sea",
+      -79.0,
+      18.3,
+      26,
+      "sea"
+     ],
+     [
+      "HAITI",
+      -72.6,
+      19.0,
+      24,
+      "country"
+     ]
+    ]
+   },
+   "havana": {
+    "bounds": [
+     -86.0,
+     -78.5,
+     20.6,
+     26.6
+    ],
+    "scale": 330,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "CUBA",
+      -80.6,
+      22.45,
+      30,
+      "country"
+     ],
+     [
+      "FLORIDA",
+      -81.0,
+      25.9,
+      26,
+      "country"
+     ],
+     [
+      "Gulf of Mexico",
+      -83.6,
+      24.0,
+      26,
+      "sea"
+     ],
+     [
+      "Straits of Florida",
+      -80.9,
+      23.75,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.6,
+   "from": [
+    "carib",
+    [
+     -75.0,
+     20.0,
+     46.0
+    ]
+   ],
+   "to": [
+    "carib",
+    [
+     -75.0,
+     19.4,
+     40.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "HAVANA",
+     "color": "red",
+     "label": "Havana",
+     "at": -1
+    }
+   ],
+   "title": "From an oil cutoff to airstrikes: the US vs. Cuba",
+   "sub": "Trump's words, Cuba's replies, and the Dec 28 strike."
+  },
+  "timeline": {
+   "title": "HOW THE US GOT TO STRIKES ON CUBA",
+   "sub": "January to December 2026",
+   "base": "carib",
+   "view": [
+    -74.0,
+    19.4,
+    44.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "JANUARY · VENEZUELA",
+     "color": "orange",
+     "duration": 5.4,
+     "text": "US forces capture Venezuela's president. Venezuelan oil to Cuba stops. Trump: “make a deal.”",
+     "source": "AP",
+     "show": [
+      {
+       "place": "CARACAS",
+       "color": "orange",
+       "label": "Caracas"
+      }
+     ]
+    },
+    {
+     "chip": "JAN 29 · OIL",
+     "color": "orange",
+     "duration": 6.6,
+     "text": "Trump threatens tariffs on countries that sell Cuba oil, calling its government a threat. Cuba: “brutal act of aggression.”",
+     "source": "AP, Al Jazeera",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana"
+      }
+     ]
+    },
+    {
+     "chip": "DECEMBER",
+     "color": "blue",
+     "duration": 7.4,
+     "base": "cuba",
+     "view": [
+      -78.5,
+      22.2,
+      13.0
+     ],
+     "text": "Trump calls Cuba a “failed nation.” Cuba offers dialogue, vows “hell on earth for any invader.” US forces drill near Guantánamo.",
+     "source": "Al Jazeera, Miami Herald",
+     "show": [
+      {
+       "place": "GTMO",
+       "color": "blue",
+       "label": "Guantánamo",
+       "dy": -50
+      }
+     ]
+    },
+    {
+     "chip": "DEC 28 · STRIKE",
+     "color": "red",
+     "duration": 8.0,
+     "base": "havana",
+     "view": [
+      -82.0,
+      23.4,
+      5.0
+     ],
+     "text": "US F-35s strike a Havana shipyard. Trump: Cuba's drones and missiles were a “direct threat.” AP: no evidence. Cuba denies having offensive weapons.",
+     "source": "AP",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 7.4,
+   "chip": "SINCE THEN",
+   "color": "white",
+   "base": "havana",
+   "view": [
+    -82.0,
+    23.4,
+    5.0
+   ],
+   "text": "Cuba cuts its remaining diplomatic ties. Trump calls the strike “phase one.” A US official: no more strikes were planned.",
+   "source": "AP, Miami Herald, NBC4 Washington",
+   "show": [
+    {
+     "place": "HAVANA",
+     "color": "red",
+     "label": "Havana shipyard"
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    905,
+    1080
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "US strike on Cuba explained: from the Venezuela oil cutoff in January to the Dec 28 airstrike on Havana.",
+  "timeline": [
+   "January: after a US operation captured Venezuela's president, Nicolás Maduro, Venezuelan oil shipments to Cuba stopped. Trump posted \"THERE WILL BE NO MORE OIL OR MONEY GOING TO CUBA - ZERO!\" and said Cuba should \"make a deal, BEFORE IT IS TOO LATE\" (AP).",
+   "Jan 29: Trump signed an order threatening tariffs on goods from countries that sell or provide oil to Cuba (AP). The order calls Cuba's government an \"unusual and extraordinary threat\" to US national security; Cuba's foreign minister, Bruno Rodríguez, called it a \"brutal act of aggression\" (Al Jazeera).",
+   "December: at the G20 in Miami on Dec 15, Trump called Cuba a \"failed nation\" (Al Jazeera). Cuba's president, Miguel Díaz-Canel, offered \"a responsible dialogue\" but vowed a \"hell on earth for any invader\" (Miami Herald). US forces held maritime and amphibious training near Guantánamo (Miami Herald).",
+   "Dec 28: US F-35 jets struck a naval shipyard in Havana before dawn (AP). Trump says Cuba's drone and missile program was a \"direct threat\" to the US; AP says he gave no evidence. Díaz-Canel denies Cuba has acquired or developed offensive weapons (AP)."
+  ],
+  "closing": "Since then: Cuba cut its last diplomatic ties with the US (AP). Trump called the strike \"phase one\" (Miami Herald) and said \"We're not finished\" (Reuters); a US official told NBC News no more strikes were planned (NBC4 Washington, Dec 30). The State Department told Americans in Cuba to shelter in place (Miami Herald). Democratic leader Hakeem Jeffries says House Democrats will advance a Cuba war powers resolution (The Hill, Dec 28); Democrats take control of Congress on Jan 3 (NBC4 Washington).",
+  "youtube_title": "US strike on Cuba explained: from the Venezuela oil cutoff to the Havana airstrike",
+  "x": "The road to US strikes on Cuba, mapped:\nJan: Cuba loses Venezuelan oil. Trump: \"make a deal\".\nJan 29: tariff threat to Cuba's oil sellers.\nDec: drills near Guantánamo.\nDec 28: Havana strike. Trump: a \"direct threat\". AP: no evidence. Cuba denies it.\n{LINK}",
+  "bluesky": "The road to US strikes on Cuba:\nJan: Cuba loses Venezuelan oil. Trump: \"make a deal\".\nJan 29: tariff threat to Cuba's oil suppliers.\nDec 28: Havana strike. Trump: a \"direct threat\". AP: no evidence. Cuba denies it.\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Cuba",
+    "#Havana",
+    "#USA",
+    "#EEUU",
+    "#news"
+   ],
+   "instagram": [
+    "#Cuba",
+    "#Havana",
+    "#USA",
+    "#EEUU",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Cuba",
+    "#Havana",
+    "#news"
+   ],
+   "x": [
+    "#Cuba"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "How the US got to strikes on Cuba: January to Dec 28, in each side's words",
+  "body": "**What happened**\n- January: after US forces captured Venezuela's president, Nicolás Maduro, Venezuelan oil to Cuba stopped. Trump: \"THERE WILL BE NO MORE OIL OR MONEY GOING TO CUBA - ZERO!\" and Cuba should \"make a deal\" (AP).\n- Jan 29: Trump signed an order threatening tariffs on countries that sell Cuba oil (AP); the order calls Cuba's government an \"unusual and extraordinary threat\". Cuba's foreign minister: a \"brutal act of aggression\" (Al Jazeera).\n- December: Trump called Cuba a \"failed nation\" on Dec 15 (Al Jazeera). Díaz-Canel offered \"a responsible dialogue\" but vowed a \"hell on earth for any invader\" (Miami Herald). US forces held training near Guantánamo (Miami Herald).\n- Dec 28: US F-35s struck a Havana naval shipyard (AP). Trump: Cuba's drone and missile program was a \"direct threat\"; AP says he gave no evidence. Cuba denies having offensive weapons and cut its last diplomatic ties (AP).\n- Since: Trump called the strike \"phase one\" (Miami Herald); a US official told NBC News no more strikes were planned (NBC4 Washington). Democrats plan a Cuba war powers resolution (The Hill).\n\n**My take** (opinion)\nThe stated reason shifted over the year: a \"deal\" in January, a security \"threat\" in the oil order, a \"direct threat\" from drones on Dec 28. Until independent evidence of that threat emerges, the strike's rationale rests on Washington's word.\n\n**What I'm watching**\n- Whether a second strike follows \"phase one\"\n- The war powers vote after Democrats take over Congress on Jan 3\n\n**Sources**\nAP, Reuters, Al Jazeera, Miami Herald, NBC4 Washington, The Hill (all on the map)\n\nMap: {LINK}"
+ }
+}

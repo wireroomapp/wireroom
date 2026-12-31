@@ -302,3 +302,11 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
 - Wire Room: the "+ Add a country" list has no Belarus; the post went up tagged Ukraine and Russia.
 - Instagram: javascript_tool blocks reel hrefs as "Base64"; return the reel code with its characters spaced out, then rebuild it.
 - A browser_batch of about 24 ten-second waits timed out while YouTube's checks ran. Use shorter batches (the checks finished with no issues).
+
+## Page changes seen Dec 31 (posting helper)
+- Wire Room: the "+ Add a country" list has no Venezuela; the Cuba lead-up post went up tagged Cuba and United States.
+- YouTube Studio: the dashboard's upload arrow opened the "Upload videos" dialog only on the second click.
+- X: with the post ending in #Cuba, clicking the first line didn't close the hashtag suggestion list (the list covered it);
+  clicking the blank dialog header did.
+- Chrome tools: two batches on the YouTube tab, run right after acting on another tab, were refused with "repeat the identical
+  call once"; repeating them worked.
