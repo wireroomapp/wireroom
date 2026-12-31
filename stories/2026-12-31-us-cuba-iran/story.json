@@ -1,0 +1,834 @@
+{
+ "slug": "us-cuba-iran",
+ "date": "2026-12-31",
+ "notes": [
+  "Jango's pick (PICKED.md, Dec 30): one explainer on both US conflicts, up to 120 s. Four parts in order: Iran (how/now), Cuba (how/now), Americans, economy + world.",
+  "PLACES: HAVANA -82.3409, 23.1425 = Casablanca, Regla (strike site per Cuba's government; QC'd Dec 28). CARACAS -66.9144, 10.5061 (Wikipedia infobox, 10°30'22\"N 66°54'52\"W). TEHRAN 51.389, 35.689 (Wikipedia infobox). HORMUZ 56.25, 26.57 (Strait of Hormuz, Wikipedia 26°34'N 56°15'E). UN -73.968, 40.749 (UN Headquarters, Wikipedia). CAPITOL -77.009, 38.890 (US Capitol; video only). OVERVIEW on land on the Greenland ice sheet (-34, 68.5), the only land area at the wide phone view where the note box clears every marker and label.",
+  "Key dates, 2 outlets each: war began Feb 28 (Axios Feb 28, AP Feb 28, Reuters Dec 23 and Dec 31). Khamenei killed (Reuters Dec 31; Iranian state media confirmed, dpa Mar 1). June deal: AP Jul 14 (blockade lifted mid-June a day after an interim deal), Al Jazeera Jul 8 (MoU, link slug June 17). Collapse: Reuters Dec 31 ('fell apart within weeks'), Al Jazeera Jul 8 (Trump: ceasefire 'over'), AP Jul 14 (blockade reimposed). Maduro seized early January: AP Jan 11 ('last weekend'), Al Jazeera Jan 30/Dec 23. Havana strike Dec 28: AP, Reuters. Democrats take control Jan 3: AP (PBS Dec 29), NBC Dec 30.",
+  "Status of the Iran war (PICKED: check before 'fighting'): Reuters Dec 31 calls it a ~10-month conflict in stalemate (ports blockaded, tankers hit); Trump is weighing whether to RESUME major strikes (Axios: 'He hasn't made a decision yet'). So the text says 'war', never 'fighting now'.",
+  "Numbers that move: 25 US service members dead in connection with the Iran war: 11 hostile + 14 others (11 nonhostile, 3 pending), Pentagon casualty figures via Stars and Stripes (Dec 23); NewsNation (data to Dec 16) also counts 25. Oil: about $72 pre-war (Al Jazeera, for oil prices generally); Brent 'topping $88' on Dec 31 (Al Jazeera; $87.87 at 07:30 GMT), so the text says 'topped $88', never 'above'. Fuel: 'highest December fuel prices in more than 25 years' (Reuters lede; AAA data).",
+  "Iran-Cuba drone link (Reuters exclusive, Dec 29-30) REMOVED after QC check 2: reporting conflicts (Reuters: two people say US intelligence hasn't corroborated the Israeli report; Axios May 17: US intelligence says Cuba bought drones from Russia and Iran; a July State Dept report cited by Reuters) and the post can't balance it in the time. The post no longer implies any link between the two conflicts.",
+  "Left out: the Minab school strike and Iranian tolls (sensitive and contested), Hormuz shipping volumes (UKMTO via Turkish/Iranian outlets says 80% below pre-war; Bloomberg Dec 23 says oil flows near pre-war: conflicting), Iran's claims of 7-13 tankers hitting mines (unverified), CBS's 'four warehouses', casualty claims in Havana (AP's newest copy has none), the Warner/Himes line (unclear in the fetched copy).",
+  "QC check 1 (FAIL, 1 blocker + 7 fixes): Reuters' 'two other people' (caption fixed); troop toll now credited to Pentagon figures via Stars and Stripes with scope and date; oil wording 'about $72 before the war; Brent topped $88'; April 7 ceasefire added (AP Jun 14); Cuba now: US official to NBC 'no additional strikes were planned'; collapse framed as both sides trading attacks, Iran's accusation and Reuters' 'dispute about its terms'; war-powers move attributed to Jeffries, Dec 28. Nits: drone AND missile program; NBC4 credit; world-base US label dropped. Not added: Schumer (not verified by this run), a Havana site pin.",
+  "QC check 2 (FAIL, 3 fixes): Iran-link step removed everywhere (see above); troop-deaths scene shows no city marker; nits applied: 'at least 11', 'were planned', note wording 'troop deaths linked to the Iran war', Discord names Jeffries and Iran's foreign minister, X leads with the map, YouTube 'how each started', Caracas coordinates, phone view moved 1.7 deg west so the Havana ring clears the edge.",
+  "QC check 3 (FAIL, 2 fixes) = HOLD. After check 3 (NOT re-checked): Cuba's denial added to the Wire Room caption, X and Bluesky (AP: Diaz-Canel denied Cuba 'has acquired or developed offensive weapons'); Jeffries date in captions/Discord; Discord says who Maduro is. story_as_checked_qc3.json keeps the version check 3 saw. Not applied: 'some US allies' at the UN (would add a fact), clearing dim dots in the troops scene."
+ ],
+ "post": {
+  "title": "The US, Iran and Cuba: how each conflict began and where it stands (Dec 31)",
+  "caption": "Two US conflicts on one map. Iran: the war began with US and Israeli strikes on Feb 28; a June deal collapsed within weeks, and Trump is now weighing new strikes (Axios, Reuters). Cuba: after months of US pressure, US jets struck a Havana shipyard on Dec 28; Trump calls Cuba's drone and missile program a \"direct threat\", AP says he gave no evidence, and Cuba denies having offensive weapons and cut its last diplomatic ties. Plus what it means for Americans, oil and the UN. Tap any marker for the sources.",
+  "countries": [
+   "United States",
+   "Iran",
+   "Cuba"
+  ]
+ },
+ "places": {
+  "HAVANA": [
+   -82.3409,
+   23.1425
+  ],
+  "CARACAS": [
+   -66.9144,
+   10.5061
+  ],
+  "TEHRAN": [
+   51.389,
+   35.689
+  ],
+  "HORMUZ": [
+   56.25,
+   26.57
+  ],
+  "UN": [
+   -73.968,
+   40.749
+  ],
+  "CAPITOL": [
+   -77.009,
+   38.89
+  ],
+  "OVERVIEW": [
+   -34.0,
+   68.5
+  ]
+ },
+ "map": {
+  "pins": {
+   "axios_feb28": {
+    "url": "https://www.axios.com/2026/02/28/iran-attack-trump-us-israel-strikes",
+    "headline": "U.S. and Israel begin \"major combat operations\" in Iran",
+    "source": "Axios",
+    "date": "Feb 28, 2026"
+   },
+   "ap_feb28": {
+    "url": "https://www.pbs.org/newshour/world/what-to-know-about-the-u-s-israel-attacks-on-iran",
+    "headline": "What to know about the U.S.-Israel attacks on Iran",
+    "source": "AP, via PBS NewsHour",
+    "date": "Feb 28, 2026"
+   },
+   "dpa_mar1": {
+    "url": "https://www.thestar.com.my/news/nation/2026/03/01/iran-confirms-the-death-of-supreme-leader-khamenei",
+    "headline": "Iran confirms the death of Supreme Leader Khamenei",
+    "source": "dpa, via The Star",
+    "date": "Mar 1, 2026"
+   },
+   "reuters31": {
+    "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+    "headline": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+    "source": "Reuters, via gCaptain",
+    "date": "Dec 31, 2026"
+   },
+   "aj_jul8": {
+    "url": "https://www.aljazeera.com/news/2026/7/8/trump-says-ceasefire-over-after-us-iran-trade-attacks",
+    "headline": "Trump says ceasefire 'over', re-ups threats after US and Iran trade attacks",
+    "source": "Al Jazeera",
+    "date": "Jul 8, 2026"
+   },
+   "ap_jul14": {
+    "url": "https://www.kptv.com/2026/07/14/trump-backs-away-plan-charge-fees-strait-hormuz-attacks-intensify/?outputType=amp",
+    "headline": "US reimposes its blockade on Iran after Tehran's attacks on ships in the Strait of Hormuz",
+    "source": "AP, via KPTV",
+    "date": "Jul 14, 2026"
+   },
+   "axios30": {
+    "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+    "headline": "Trump convenes Iran meeting as he considers fresh strikes",
+    "source": "Axios",
+    "date": "Dec 30, 2026"
+   },
+   "ap_jan11": {
+    "url": "https://www.pbs.org/newshour/world/after-maduros-ouster-trump-warns-cuba-to-make-a-deal-before-its-too-late",
+    "headline": "After Maduro's ouster, Trump warns Cuba to 'make a deal' before it's too late",
+    "source": "AP, via PBS NewsHour",
+    "date": "Jan 11, 2026"
+   },
+   "aj_jan30": {
+    "url": "https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil",
+    "headline": "Trump threatens tariffs on countries supplying Cuba with much-needed oil",
+    "source": "Al Jazeera",
+    "date": "Jan 30, 2026"
+   },
+   "ap_dec28": {
+    "url": "https://abcnews.com/Politics/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+    "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "source": "AP, via ABC News",
+    "date": "Dec 28, 2026"
+   },
+   "reuters_dec28": {
+    "url": "https://www.khaleejtimes.com/americas/trump-says-us-is-not-finished-in-cuba-warns-against-retaliation",
+    "headline": "Trump says US is not 'finished' in Cuba, warns against retaliation",
+    "source": "Reuters, via Khaleej Times",
+    "date": "Dec 28, 2026"
+   },
+   "ap_pbs29": {
+    "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+    "headline": "The latest on U.S. strikes on Cuba",
+    "source": "AP, via PBS NewsHour",
+    "date": "Dec 29, 2026"
+   },
+   "abc13_un": {
+    "url": "https://abc13.com/post/security-council-meet-us-strikes-cuba/20204161/",
+    "headline": "UN Security Council meets over US strikes on Cuba",
+    "source": "ABC13",
+    "date": "Dec 29, 2026"
+   },
+   "hill_travel": {
+    "url": "https://www.yahoo.com/news/us/articles/state-department-heightens-travel-warning-192731874.html",
+    "headline": "State Department heightens travel warning for Cuba after US strikes",
+    "source": "The Hill, via Yahoo News",
+    "date": "Dec 29, 2026"
+   },
+   "indep_caution": {
+    "url": "https://www.aol.com/news/state-department-warns-americans-across-135857097.html",
+    "headline": "State Department warns Americans across globe to 'exercise increased caution'",
+    "source": "The Independent, via AOL",
+    "date": "Mar 2026"
+   },
+   "newsnation": {
+    "url": "https://www.yahoo.com/news/us/articles/data-shows-25-us-members-023852637.html",
+    "headline": "Data shows 25 US service members have died since Iran war started",
+    "source": "NewsNation, via Yahoo News",
+    "date": "Dec 17, 2026 (US time)"
+   },
+   "reuters_fuel": {
+    "url": "https://www.spokesman.com/stories/2026/dec/23/us-drivers-face-highest-pre-christmas-fuel-prices-/",
+    "headline": "U.S. drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+    "source": "Reuters, via The Spokesman-Review",
+    "date": "Dec 23, 2026"
+   },
+   "aj_oil": {
+    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+    "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "source": "Al Jazeera",
+    "date": "Dec 31, 2026"
+   },
+   "hill_jeffries": {
+    "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/amp/",
+    "headline": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
+    "source": "The Hill",
+    "date": "Dec 28, 2026"
+   },
+   "nbc_letter": {
+    "url": "https://www.nbcwashington.com/news/national-international/trump-notifies-congress-u-s-military-strikes-cuba/4201314/",
+    "headline": "Trump formally notifies Congress of U.S. military strikes in Cuba",
+    "source": "NBC4 Washington (letter obtained by NBC News)",
+    "date": "Dec 30, 2026"
+   },
+   "scripps_mar23": {
+    "url": "https://www.scrippsnews.com/us-news/iran-war/state-department-urges-worldwide-caution-as-iran-conflict-continues",
+    "headline": "State Department urges 'worldwide caution' as Iran conflict continues",
+    "source": "Scripps News",
+    "date": "Mar 23, 2026"
+   },
+   "defpost31": {
+    "url": "https://thedefensepost.com/2026/12/31/trump-aides-iran-strikes/",
+    "headline": "Trump Meets Top Aides on Whether to Resume Major Iran Strikes: Report",
+    "source": "The Defense Post (citing Axios)",
+    "date": "Dec 31, 2026"
+   },
+   "ap_jun14": {
+    "url": "https://www.pbs.org/newshour/world/deal-is-reached-to-end-iran-war-and-trump-orders-stop-to-us-naval-blockade",
+    "headline": "Deal is reached to end Iran war and Trump orders stop to U.S. naval blockade",
+    "source": "AP, via PBS NewsHour",
+    "date": "Jun 14, 2026"
+   },
+   "stripes": {
+    "url": "https://www.stripes.com/theaters/us/2026-12-23/remembering-fallen-combat-troops-23814913.html",
+    "headline": "Remembering America's fallen in deadliest year of combat since Afghanistan",
+    "source": "Stars and Stripes",
+    "date": "Dec 23, 2026"
+   }
+  },
+  "markers": [
+   {
+    "place": "TEHRAN",
+    "color": "red",
+    "label": "Iran, Feb 28",
+    "pins": [
+     "axios_feb28",
+     "ap_feb28",
+     "dpa_mar1",
+     "reuters31",
+     "axios30",
+     "defpost31"
+    ]
+   },
+   {
+    "place": "HORMUZ",
+    "color": "orange",
+    "label": "Hormuz",
+    "pins": [
+     "ap_jun14",
+     "aj_jul8",
+     "ap_jul14",
+     "reuters31"
+    ]
+   },
+   {
+    "place": "CARACAS",
+    "color": "orange",
+    "label": "Caracas: Maduro seized, Jan",
+    "pins": [
+     "ap_jan11",
+     "aj_jan30"
+    ]
+   },
+   {
+    "place": "HAVANA",
+    "color": "red",
+    "label": "US strike on Havana, Dec 28",
+    "pins": [
+     "ap_dec28",
+     "reuters_dec28",
+     "hill_jeffries",
+     "nbc_letter"
+    ]
+   },
+   {
+    "place": "UN",
+    "color": "blue",
+    "label": "UN Security Council, Dec 29",
+    "pins": [
+     "abc13_un",
+     "ap_pbs29"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location):\nUS: \"reconsider travel\"\nto Cuba. In March, a\nworldwide caution for\nAmericans. 25 US troop\ndeaths linked to the Iran\nwar by Dec 23 (Pentagon\nfigures). US December fuel\nprices: highest in 25+\nyears. Oil: about $72 before\nthe war; Brent topped $88\non Dec 31.",
+    "pins": [
+     "hill_travel",
+     "indep_caution",
+     "scripps_mar23",
+     "stripes",
+     "newsnation",
+     "reuters_fuel",
+     "aj_oil"
+    ]
+   }
+  ],
+  "view": [
+   2.5,
+   15.0,
+   0.6
+  ],
+  "tap": "HAVANA"
+ },
+ "video": {
+  "date": "DEC 31, 2026",
+  "theme": "auto",
+  "max_seconds": 120,
+  "bases": {
+   "world": {
+    "bounds": [
+     -115,
+     82,
+     -38,
+     68
+    ],
+    "scale": 7,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "CUBA",
+      -79,
+      21.2,
+      20,
+      "country"
+     ],
+     [
+      "IRAN",
+      54,
+      32.5,
+      24,
+      "country"
+     ],
+     [
+      "Atlantic Ocean",
+      -40,
+      30,
+      22,
+      "sea"
+     ]
+    ]
+   },
+   "iran": {
+    "bounds": [
+     30,
+     76,
+     12,
+     48
+    ],
+    "scale": 60,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "IRAN",
+      54.5,
+      31.5,
+      34,
+      "country"
+     ],
+     [
+      "IRAQ",
+      43.5,
+      32.8,
+      28,
+      "country"
+     ],
+     [
+      "SAUDI ARABIA",
+      45.5,
+      24.0,
+      28,
+      "country"
+     ],
+     [
+      "Persian\nGulf",
+      50.8,
+      27.4,
+      26,
+      "sea"
+     ],
+     [
+      "OMAN",
+      57.5,
+      21.5,
+      26,
+      "country"
+     ]
+    ]
+   },
+   "carib": {
+    "bounds": [
+     -116,
+     -46,
+     0,
+     56
+    ],
+    "scale": 40,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "UNITED STATES",
+      -90,
+      34,
+      28,
+      "country"
+     ],
+     [
+      "CUBA",
+      -79,
+      21.4,
+      26,
+      "country"
+     ],
+     [
+      "VENEZUELA",
+      -65.5,
+      7.0,
+      26,
+      "country"
+     ],
+     [
+      "Caribbean Sea",
+      -74,
+      15,
+      24,
+      "sea"
+     ],
+     [
+      "Gulf of Mexico",
+      -90,
+      25.2,
+      24,
+      "sea"
+     ]
+    ]
+   },
+   "havana": {
+    "bounds": [
+     -86.0,
+     -78.5,
+     20.6,
+     26.6
+    ],
+    "scale": 330,
+    "roads": 0,
+    "urban": true,
+    "labels": [
+     [
+      "CUBA",
+      -80.6,
+      22.45,
+      30,
+      "country"
+     ],
+     [
+      "FLORIDA",
+      -81.0,
+      25.9,
+      26,
+      "country"
+     ],
+     [
+      "Gulf of Mexico",
+      -83.6,
+      24.0,
+      26,
+      "sea"
+     ],
+     [
+      "Straits of Florida",
+      -80.9,
+      23.75,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 5.8,
+   "from": [
+    "world",
+    [
+     -15.0,
+     28.0,
+     175.0
+    ]
+   ],
+   "to": [
+    "world",
+    [
+     -15.0,
+     27.0,
+     160.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "HAVANA",
+     "color": "red",
+     "label": "Cuba",
+     "at": -1
+    },
+    {
+     "place": "TEHRAN",
+     "color": "red",
+     "label": "Iran",
+     "at": -1
+    }
+   ],
+   "title": "Iran and Cuba: how did the US get here?",
+   "sub": "A 10-month war with Iran. US strikes on Cuba."
+  },
+  "timeline": {
+   "title": "THE US, IRAN AND CUBA",
+   "sub": "How each began · where it stands, Dec 31",
+   "base": "iran",
+   "view": [
+    52.0,
+    33.9,
+    36.0
+   ],
+   "step_duration": 6.0,
+   "keep_lines": false,
+   "steps": [
+    {
+     "chip": "IRAN · FEB 28",
+     "color": "red",
+     "duration": 5.8,
+     "text": "The US and Israel launch strikes on Iran. Iran's Supreme Leader, Ali Khamenei, is killed.",
+     "source": "AP, Reuters, dpa",
+     "show": [
+      {
+       "place": "TEHRAN",
+       "color": "red",
+       "label": "Tehran"
+      }
+     ]
+    },
+    {
+     "chip": "WHY, BY EACH SIDE'S ACCOUNT",
+     "color": "orange",
+     "duration": 7.4,
+     "text": "Trump: destroy Iran's missiles and navy, and stop it getting a nuclear weapon. Iran says its nuclear program is peaceful.",
+     "source": "Axios, AP",
+     "show": [
+      {
+       "place": "TEHRAN",
+       "color": "red",
+       "label": "Tehran"
+      }
+     ]
+    },
+    {
+     "chip": "IRAN · APRIL-JULY",
+     "color": "white",
+     "duration": 8.0,
+     "text": "After an April 7 ceasefire, a June deal to end the war lifted a US blockade. It collapsed in July; the blockade returned.",
+     "source": "AP, Al Jazeera, Reuters",
+     "show": [
+      {
+       "place": "HORMUZ",
+       "color": "orange",
+       "label": "Strait of Hormuz",
+       "dy": -45
+      }
+     ]
+    },
+    {
+     "chip": "IRAN · NOW",
+     "color": "orange",
+     "duration": 6.0,
+     "text": "Trump weighs new strikes, with no decision yet. Iran's foreign minister: “We are ready for war.”",
+     "source": "Axios, Reuters",
+     "show": [
+      {
+       "place": "TEHRAN",
+       "color": "red",
+       "label": "Tehran"
+      },
+      {
+       "place": "HORMUZ",
+       "color": "orange",
+       "label": "Strait of Hormuz",
+       "dy": -45
+      }
+     ]
+    },
+    {
+     "chip": "CUBA · JANUARY",
+     "color": "orange",
+     "duration": 6.4,
+     "base": "carib",
+     "view": [
+      -74.0,
+      19.4,
+      44.0
+     ],
+     "text": "US forces seize Venezuela's president, Nicolás Maduro. Venezuelan oil to Cuba stops. Trump: “make a deal.”",
+     "source": "AP",
+     "show": [
+      {
+       "place": "CARACAS",
+       "color": "orange",
+       "label": "Caracas"
+      },
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana"
+      }
+     ]
+    },
+    {
+     "chip": "CUBA · DEC 28",
+     "color": "red",
+     "duration": 8.0,
+     "base": "havana",
+     "view": [
+      -82.0,
+      23.4,
+      5.0
+     ],
+     "text": "US F-35 jets strike a Havana naval shipyard. Trump: Cuba's drone and missile program was a “direct threat.” AP: he gave no evidence.",
+     "source": "AP",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    },
+    {
+     "chip": "CUBA'S SIDE",
+     "color": "blue",
+     "duration": 6.2,
+     "base": "havana",
+     "view": [
+      -82.0,
+      23.4,
+      5.0
+     ],
+     "text": "Cuba denies having offensive weapons and cuts its last diplomatic ties with the US.",
+     "source": "AP",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    },
+    {
+     "chip": "CUBA · NOW",
+     "color": "orange",
+     "duration": 5.8,
+     "base": "havana",
+     "view": [
+      -82.0,
+      23.4,
+      5.0
+     ],
+     "text": "Trump: “We're not finished.” A US official told NBC News no more strikes were planned.",
+     "source": "AP, Reuters, NBC4 Washington",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana shipyard"
+      }
+     ]
+    },
+    {
+     "chip": "CONGRESS · DEC 28",
+     "color": "blue",
+     "duration": 7.4,
+     "base": "carib",
+     "view": [
+      -80.0,
+      34.8,
+      60.0
+     ],
+     "text": "Democratic leader Hakeem Jeffries says Democrats will move to bar hostilities against Cuba. They take over Congress Jan 3.",
+     "source": "The Hill, AP",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Havana"
+      },
+      {
+       "place": "CAPITOL",
+       "color": "blue",
+       "label": "Congress"
+      }
+     ]
+    },
+    {
+     "chip": "AMERICANS ABROAD",
+     "color": "blue",
+     "duration": 6.0,
+     "base": "world",
+     "view": [
+      -15.0,
+      27.0,
+      160.0
+     ],
+     "text": "The US says “reconsider travel” to Cuba. In March, it urged Americans worldwide to “exercise increased caution.”",
+     "source": "The Hill, The Independent, Scripps",
+     "show": [
+      {
+       "place": "HAVANA",
+       "color": "red",
+       "label": "Cuba"
+      },
+      {
+       "place": "TEHRAN",
+       "color": "red",
+       "label": "Iran"
+      }
+     ]
+    },
+    {
+     "chip": "US TROOPS",
+     "color": "red",
+     "duration": 7.4,
+     "base": "world",
+     "view": [
+      -15.0,
+      27.0,
+      160.0
+     ],
+     "text": "25 US service members have died in connection with the Iran war, at least 11 by hostile action, Pentagon figures show.",
+     "source": "Stars and Stripes (Dec 23), NewsNation",
+     "show": []
+    },
+    {
+     "chip": "FUEL AND OIL",
+     "color": "orange",
+     "duration": 7.6,
+     "base": "iran",
+     "view": [
+      52.0,
+      33.9,
+      36.0
+     ],
+     "text": "US December fuel prices are the highest in 25+ years. Oil: about $72 before the war. Brent topped $88 on Dec 31.",
+     "source": "Reuters, Al Jazeera",
+     "show": [
+      {
+       "place": "HORMUZ",
+       "color": "orange",
+       "label": "Strait of Hormuz",
+       "dy": -45
+      }
+     ]
+    },
+    {
+     "chip": "THE WORLD",
+     "color": "white",
+     "duration": 6.2,
+     "base": "world",
+     "view": [
+      -15.0,
+      27.0,
+      160.0
+     ],
+     "text": "UN chief: the Cuba strike violated international law. Russia and China condemned it at the UN.",
+     "source": "AP, ABC13",
+     "show": [
+      {
+       "place": "UN",
+       "color": "blue",
+       "label": "UN"
+      }
+     ]
+    },
+    {
+     "chip": "SOUTH AMERICA",
+     "color": "teal",
+     "duration": 7.2,
+     "base": "world",
+     "view": [
+      -15.0,
+      27.0,
+      160.0
+     ],
+     "text": "Brazil's UN envoy: the US explanation “strikes us … as fiction.” Colombia's: “The sound of freedom is approaching.”",
+     "source": "AP",
+     "show": [
+      {
+       "place": "UN",
+       "color": "blue",
+       "label": "UN"
+      }
+     ]
+    }
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    790,
+    960
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "US war with Iran, strikes on Cuba, explained: how each began and where it stands.",
+  "timeline": [
+   "IRAN. Feb 28: US and Israeli strikes began the war (AP); Supreme Leader Ali Khamenei was killed (Reuters, dpa).",
+   "Trump's stated aims: destroy Iran's missiles and navy, stop a nuclear weapon (Axios). Iran says its program is peaceful (AP).",
+   "After an April 7 ceasefire, a June deal lifted the US blockade (AP); it fell apart within weeks over a dispute about its terms (Reuters). In July they traded attacks, Iran accused the US of violating the deal, and Trump called the ceasefire \"over\" (Al Jazeera).",
+   "Now: Trump weighs new strikes; a US official: \"He hasn't made a decision yet\" (Axios). Iran's foreign minister: \"We are ready for war\" (Reuters).",
+   "CUBA. In January, after US forces seized Venezuela's president, Nicolás Maduro, Venezuelan oil to Cuba stopped; Trump urged Cuba to \"make a deal\" (AP).",
+   "Dec 28: US F-35s struck a Havana naval shipyard (AP). Trump: Cuba's drone and missile program was a \"direct threat\"; AP: he gave no evidence. Cuba denies having offensive weapons and cut its last diplomatic ties (AP).",
+   "Trump: \"We're not finished\" (AP). A US official told NBC News no more strikes were planned (Dec 30). Democratic leader Hakeem Jeffries says House Democrats will advance a Cuba war powers resolution (The Hill, Dec 28); they run Congress from Jan 3 (AP).",
+   "Americans: the State Department says \"reconsider travel\" to Cuba (The Hill). 25 US service members have died in connection with the Iran war, at least 11 by hostile action (Pentagon figures, Stars and Stripes, Dec 23). December fuel prices: highest in 25+ years (Reuters).",
+   "Oil: about $72 before the war; Brent topped $88 Dec 31 (Al Jazeera). UN chief: the Cuba strike broke international law (AP). Brazil's UN envoy: the US explanation \"strikes us, to say the least, as fiction\"; Colombia's: \"The sound of freedom is approaching\" (AP)."
+  ],
+  "youtube_title": "US war with Iran and strikes on Cuba, explained: how each started and what it means",
+  "x": "Two US conflicts, one map; each marker opens its sources.\n\nIran: war since US-Israeli strikes Feb 28; Trump weighs new strikes (Axios).\n\n#Cuba: US strike on Havana, Dec 28. Trump: a \"direct threat\". AP: no evidence. Cuba denies having such weapons.\n\n{LINK}",
+  "bluesky": "Two US conflicts, one map.\n\nIran: war since Feb 28; Trump weighs new strikes (Axios).\nCuba: US strike on Havana, Dec 28. Trump: a \"direct threat\". AP: no evidence. Cuba denies having such weapons.\n\nEach marker opens its sources.\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Iran",
+    "#Cuba",
+    "#USA",
+    "#EEUU",
+    "#news"
+   ],
+   "instagram": [
+    "#Iran",
+    "#Cuba",
+    "#USA",
+    "#EEUU",
+    "#worldnews"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Iran",
+    "#Cuba",
+    "#news"
+   ],
+   "x": [
+    "#Iran"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "The US vs. Iran and Cuba: how each began, what's confirmed, what's claimed (Dec 31)",
+  "body": "**What happened**\n- Iran: the war began Feb 28 with US and Israeli strikes (AP); Supreme Leader Ali Khamenei was killed (Reuters, dpa). Trump's stated aims: destroy Iran's missiles and navy, stop a nuclear weapon (Axios). Iran says its nuclear program is peaceful (AP).\n- After an April 7 ceasefire, a June deal lifted the US blockade (AP). It fell apart within weeks over a dispute about its terms (Reuters); in July the two traded attacks and Trump called the ceasefire \"over\", while Iran accused the US of violating the deal (Al Jazeera).\n- Now: Trump weighs new strikes; a US official: \"He hasn't made a decision yet\" (Axios). Iran's foreign minister: \"We are ready for war\" (Reuters).\n- Cuba: in January, after US forces seized Venezuela's president, Nicolás Maduro, Venezuelan oil to Cuba stopped (AP). Dec 28: US F-35s struck a Havana naval shipyard (AP). Trump: Cuba's drone and missile program was a \"direct threat\"; AP: he gave no evidence. Cuba denies having offensive weapons and cut its last diplomatic ties (AP).\n- Trump: \"We're not finished\" (AP). A US official told NBC News no more strikes were planned (Dec 30). House Democratic leader Hakeem Jeffries says House Democrats will advance a Cuba war powers resolution (The Hill, Dec 28).\n- Americans: \"reconsider travel\" to Cuba (The Hill). 25 US service members have died in connection with the Iran war, at least 11 by hostile action, Pentagon figures (Stars and Stripes, Dec 23). Brent topped $88 on Dec 31 (Al Jazeera). The UN chief says the Cuba strike violated international law (AP).\n\n**My take** (opinion)\nIn both conflicts, the stated threat is the hardest part to check from public reporting.\n\n**What I'm watching**\n- Whether Trump resumes major strikes on Iran\n- The Cuba war powers vote after Jan 3\n\n**Sources**\nAP, Reuters, Axios, Al Jazeera, dpa, The Hill, NBC4 Washington, Stars and Stripes (all on the map)\n\nMap: {LINK}"
+ }
+}
