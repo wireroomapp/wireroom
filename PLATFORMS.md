@@ -310,3 +310,10 @@ The video is posted unchanged everywhere, so the strictest app wins. video/rende
   clicking the blank dialog header did.
 - Chrome tools: two batches on the YouTube tab, run right after acting on another tab, were refused with "repeat the identical
   call once"; repeating them worked.
+
+## Page changes seen Jan 1 (posting helper)
+- Wire Room: the "+ Add a country" list offers Iran, United States and Israel.
+- X: with the post ending in a hashtag, clicking the blank dialog header (about 600,53) closed the suggestion list; one Post click
+  by ref then worked.
+- YouTube: paste exact text into `#title-textarea #textbox` and `#description-textarea #textbox` inside `ytcp-uploads-dialog`
+  (text obtained with the temporary file-input trick).
