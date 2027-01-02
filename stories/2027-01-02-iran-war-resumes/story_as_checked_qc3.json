@@ -1,0 +1,489 @@
+{
+ "slug": "iran-war-resumes",
+ "date": "2027-01-02",
+ "notes": [
+  "Coordinates: Natural Earth populated places (capture/ne_10m_populated_places_simple.geojson): Mashhad 59.5681E 36.2720N; Tehran 51.4224E 35.6739N; Riyadh 46.7205E 24.6345N; Kuwait City 47.9764E 29.3717N; Dubai 55.2869E 25.2149N; Tel Aviv 34.7681E 32.0819N. Natanz enrichment facility: Wikipedia 'Natanz Nuclear Facility', about 33.7245N 51.7275E. The Tel Aviv marker stands for Israel as a whole (Iran fired at Israel; no single impact site is used). The OVERVIEW note anchor sits on land in Saudi Arabia (see places); it says it is not a location.",
+  "Timing: AP: the US and Israel 'launched new joint strikes against Iran on Saturday' (Jan 2). The Jerusalem Post (via Yahoo, Jan 1 10:28 pm UTC): a senior US official said joint strikes began early Saturday. Text says Jan 2 / Saturday.",
+  "Khamenei: AP: 'The Israeli military said the supreme leader was targeted'; the fate of Supreme Leader Mojtaba Khamenei 'was not immediately known'; Trump (NYT phone interview) 'confirmed that strikes targeted a meeting between Khamenei and the head of the Islamic Revolutionary Guard Corps'; 'The younger Khamenei was wounded and was named his father's replacement, but has not been seen in public since.' Trump's '50-50, maybe 70-30' and 'We'll know maybe within 24 or 48 hours' are as quoted by CBS News and ABC News (Australia). Reuters: 'Ahmad Vahidi, the Islamic Revolutionary Guard Corps commander said to have been targeted along with Khamenei, later emerged in an interview with state television where he denied the leader had been killed.' Other outlets say Vahidi spoke by phone to state TV; text says 'told state TV'.",
+  "Mashhad as the target: The Jerusalem Post (Yahoo): Israeli sources confirmed Khamenei was the target of the Mashhad strikes; Reuters: Mashhad is where 'some of Saturday's strikes were focused'; Al Jazeera: Fars says two killed and 20 injured in Mashhad. The label says 'reported target'.",
+  "Tolls: Iran's health ministry: 'At least 97 people have been killed and 389 wounded' (AP via KTAR, headline 'Nearly 100 people killed...'); CBS News (6:40 am EST): nearly 100 killed and 389 wounded; France 24 and The New Arab agree. Earlier figures (at least 37, CNN via ABC Australia) are older. Riyadh: Saudi civil defense: 12 killed, 13 injured by debris from two intercepted Iranian missiles, in southern Riyadh (Saudi Gazette, Xinhua, CBS). AP's headline says 'drone debris'; Saudi's own statement (Saudi Gazette, Xinhua) says missiles, so the text credits Saudi civil defense and says missiles. Kuwait: three killed by falling debris, per Kuwait's military (CBS: all Egyptian nationals; Iran International). Dubai: one killed by debris from an interception (AP; CBS: an Indian national; Iran International: Dubai authorities). Casualties in Israel: Al Jazeera (Magen David Adom): 40 treated, 17 taken to hospital with minor injuries; not used in the short texts. UPDATE after check 2: Reuters factbox (Devdiscourse, 20:05 IST): 'At least 161 people were killed in US-Israeli attacks across Iran on Saturday, Iranian state media said'; health ministry: more than 380 wounded. The text now uses 161 (Iranian state media, Reuters). Reuters factbox also: Saudi 12 killed (civil defense), Kuwait at least 3 (health ministry), Dubai 1 killed, 12 injured; Iraq 42 killed (not used).",
+  "US embassy in Riyadh: AP: hit at least twice, two officials said; one said it was on fire; casualties unclear. Saudi Ministry of Defense (CBS, Xinhua): two drones launched from Iran hit it, minor damage/limited fire, no casualties. Text gives both.",
+  "Natanz: CBS and ABC Australia: the Israeli army said it was 'conducting an extensive strike' on Natanz. Fordo: AP (Iran's atomic energy organization says it was struck); not on the map to keep the phone view clear.",
+  "Tankers: AP: 'Iran's Revolutionary Guard said it would not allow oil tankers to dock at terminals in the Persian Gulf' and the Gulf of Oman. Al Jazeera: ban effective 13:30 GMT Saturday.",
+  "Left out: Trump's claim that the strikes killed Saeed Jalili (Iranian media, unverified), the GBU-43 island (Fox names Farsi Island; CENTCOM did not name it), Iraq's PMF casualties, the Baghdad embassy drones, oil price forecasts, Araghchi's reported message to regional leaders (Guardian, via Khaama; not opened directly).",
+  "Fresh look before QC (about 14:10 UTC): AP's update (KTAR) gives at least 97 killed, 389 wounded (health ministry) and says Israel's military is striking Natanz; no new Iranian proof-of-life; NV (citing The Guardian) says Iranian authorities told regional leaders Khamenei is alive, with no details or independent confirmation (not used). AP's update had not yet reported the Riyadh deaths; Saudi civil defense (Saudi Gazette, Xinhua, CBS) is credited for them.",
+  "After check 1 (FAIL, 3 fixes): Reuters and Jerusalem Post pin headlines updated to the live H1s (Reuters retitled; its Vahidi sentence is unchanged). Mashhad is now 'reported target' in the t2 chip and hook label, credited to AP and The Jerusalem Post. Nits applied: X/Bluesky say Trump's odds were for both men; 'without providing evidence' (AP's words); t4 attributes the targets to Iran's Guard; timeline title 'THE IRAN WAR RESUMES'. Not added (RUNBOOK item 9): Araghchi's statement that Khamenei is alive, and Iran's confirmation of Jalili's and Bagheri Kani's deaths.",
+  "After check 2 (FAIL, 1 blocker + 4 fixes): toll updated to at least 161 (Iranian state media, via Reuters; pinned). Vahidi's denial attributed to Reuters in the title, hook, hook caption and t3; AP (post-gazette copy) says he did not address Khamenei's fate, now noted in the long captions and Discord. CBS pin retitled by CBS ('Iran launches deadly retaliation after U.S. and Israel resume major attacks'); CBS dropped from the Riyadh marker (its intro says 13) in favour of the Reuters factbox. Video: hook Mashhad label left of the dot, Natanz label right, Riyadh label raised (dy -56). Nits: aptoll date Jan 1 (page byline), 'last February', Discord JPost wording and My take wording."
+ ],
+ "post": {
+  "title": "Iran war resumes: Trump puts the odds Iran's supreme leader and Guard chief were killed at \"50-50, maybe 70-30\"; the Guard chief denies it, Reuters reports",
+  "caption": "The US and Israel struck Iran again on Saturday, Jan 2, targeting top officials and military and nuclear sites (AP). Iranian state media say at least 161 were killed in Iran (Reuters). Israel says it targeted Supreme Leader Mojtaba Khamenei; Trump says the strikes targeted his meeting with the Revolutionary Guard commander, and told The New York Times there's a \"50-50, maybe 70-30\" chance both were killed. The Guard commander, Ahmad Vahidi, told state TV the leader wasn't killed (Reuters). Iran fired back: Saudi civil defense says debris from intercepted missiles killed 12 in Riyadh. Tap any marker for the sources.",
+  "countries": [
+   "Iran",
+   "United States",
+   "Israel"
+  ]
+ },
+ "places": {
+  "MASHHAD": [
+   59.5681,
+   36.272
+  ],
+  "TEHRAN": [
+   51.4224,
+   35.6739
+  ],
+  "NATANZ": [
+   51.7275,
+   33.7245
+  ],
+  "RIYADH": [
+   46.7205,
+   24.6345
+  ],
+  "KUWAIT": [
+   47.9764,
+   29.3717
+  ],
+  "DUBAI": [
+   55.2869,
+   25.2149
+  ],
+  "TELAVIV": [
+   34.7681,
+   32.0819
+  ],
+  "HORMUZ": [
+   56.25,
+   26.57
+  ],
+  "OVERVIEW": [
+   46.3,
+   19.6
+  ]
+ },
+ "map": {
+  "pins": {
+   "ap": {
+    "url": "https://www.wbtv.com/2027/01/02/iran-war-reignited-with-overnight-strikes-us-israel/",
+    "headline": "Iran war reignited with overnight strikes from US, Israel",
+    "source": "AP, via WBTV",
+    "date": "Jan 2, 2027"
+   },
+   "apemb": {
+    "url": "https://www.itv.com/news/2027-01-02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say",
+    "headline": "The US embassy in the Saudi capital is on fire after being struck in attack, 2 officials say",
+    "source": "AP, via ITV News",
+    "date": "Jan 2, 2027"
+   },
+   "reuters": {
+    "url": "https://www.newsbreak.com/reuters-555486/5103277342441-us-israeli-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader",
+    "headline": "Exclusive-Iran's security chiefs poised to steer war as Khamenei's fate unclear",
+    "source": "Reuters, via NewsBreak",
+    "date": "Jan 2, 2027"
+   },
+   "cbs": {
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "headline": "Iran launches deadly retaliation after U.S. and Israel resume major attacks",
+    "source": "CBS News",
+    "date": "Jan 2, 2027"
+   },
+   "aj": {
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+    "headline": "US and Israel attack Iran again: What we know so far",
+    "source": "Al Jazeera",
+    "date": "Jan 2, 2027"
+   },
+   "abcau": {
+    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "headline": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
+    "source": "ABC News (Australia)",
+    "date": "Jan 2, 2027"
+   },
+   "jpost": {
+    "url": "https://www.yahoo.com/news/world/articles/us-israel-carrying-joint-strikes-222839842.html",
+    "headline": "Mojtaba Khamenei targeted in Mashhad as US, Israeli joint strikes rock Iran",
+    "source": "The Jerusalem Post, via Yahoo News",
+    "date": "Jan 1, 2027"
+   },
+   "sg": {
+    "url": "https://saudigazette.com.sa/article/667401/saudi-arabia/12-killed-13-injured-by-debris-from-intercepted-iranian-missiles-in-riyadh",
+    "headline": "12 killed, 13 injured by debris from intercepted Iranian missiles in Riyadh",
+    "source": "Saudi Gazette",
+    "date": "Jan 2, 2027"
+   },
+   "xinhua": {
+    "url": "https://english.news.cn/20270102/1290eb16029643f689ce4e2ba745a2c8/c.html",
+    "headline": "12 killed, 13 injured by debris from intercepted Iranian missiles in Riyadh: Saudi civil defense",
+    "source": "Xinhua",
+    "date": "Jan 2, 2027"
+   },
+   "iranintl": {
+    "url": "https://www.iranintl.com/en/liveblog/202701023937",
+    "headline": "Live - US drops 'mother of all bombs', Iran threatens ports and undersea cables",
+    "source": "Iran International",
+    "date": "Jan 2, 2027"
+   },
+   "aptoll": {
+    "url": "https://ktar.com/national-news/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday-health-ministry-says",
+    "headline": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says",
+    "source": "AP, via KTAR",
+    "date": "Jan 1, 2027"
+   },
+   "rfact": {
+    "url": "https://www.devdiscourse.com/article/international/4027869-factbox-how-many-people-have-been-killed-in-the-renewed-iran-war",
+    "headline": "FACTBOX-How many people have been killed in the renewed Iran war?",
+    "source": "Reuters, via Devdiscourse",
+    "date": "Jan 2, 2027"
+   }
+  },
+  "markers": [
+   {
+    "place": "MASHHAD",
+    "color": "red",
+    "label": "Mashhad: reported target",
+    "pins": [
+     "jpost",
+     "reuters",
+     "aj"
+    ]
+   },
+   {
+    "place": "NATANZ",
+    "color": "red",
+    "label": "Natanz: Israel says it struck",
+    "pins": [
+     "aptoll",
+     "cbs",
+     "abcau"
+    ]
+   },
+   {
+    "place": "KUWAIT",
+    "color": "red",
+    "label": "Kuwait: 3 killed by debris",
+    "pins": [
+     "cbs",
+     "rfact",
+     "iranintl"
+    ]
+   },
+   {
+    "place": "RIYADH",
+    "color": "red",
+    "label": "Riyadh: 12 killed by debris",
+    "pins": [
+     "sg",
+     "xinhua",
+     "rfact",
+     "apemb"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "at": "OVERVIEW",
+    "text": "Overview (not a location):\nThe US and Israel struck\nIran again on Jan 2 (AP).\nIranian state media say\nat least 161 were killed\nin Iran (Reuters).",
+    "pins": [
+     "ap",
+     "rfact",
+     "aptoll"
+    ]
+   }
+  ],
+  "view": [
+   58.2,
+   25.5,
+   3.3
+  ],
+  "tap": "KUWAIT"
+ },
+ "video": {
+  "date": "JAN 2, 2027",
+  "theme": "auto",
+  "bases": {
+   "mideast": {
+    "bounds": [
+     20,
+     86,
+     0,
+     50
+    ],
+    "scale": 40,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "IRAN",
+      54.5,
+      32.0,
+      28,
+      "country"
+     ],
+     [
+      "IRAQ",
+      43.5,
+      33.0,
+      24,
+      "country"
+     ],
+     [
+      "SAUDI ARABIA",
+      45.0,
+      23.5,
+      24,
+      "country"
+     ],
+     [
+      "Persian\nGulf",
+      50.3,
+      28.3,
+      22,
+      "sea"
+     ]
+    ]
+   },
+   "region": {
+    "bounds": [
+     28,
+     68,
+     14,
+     44
+    ],
+    "scale": 70,
+    "roads": 0,
+    "urban": false,
+    "labels": [
+     [
+      "IRAN",
+      55.0,
+      32.6,
+      34,
+      "country"
+     ],
+     [
+      "IRAQ",
+      43.2,
+      33.4,
+      26,
+      "country"
+     ],
+     [
+      "SAUDI ARABIA",
+      44.5,
+      22.0,
+      28,
+      "country"
+     ],
+     [
+      "Persian\nGulf",
+      51.0,
+      27.2,
+      24,
+      "sea"
+     ]
+    ]
+   }
+  },
+  "hook": {
+   "duration": 6.3,
+   "from": [
+    "mideast",
+    [
+     53.0,
+     31.0,
+     56.0
+    ]
+   ],
+   "to": [
+    "region",
+    [
+     55.5,
+     34.5,
+     22.0
+    ]
+   ],
+   "show": [
+    {
+     "place": "MASHHAD",
+     "color": "red",
+     "label": "Mashhad: reported target",
+     "label_on": "region",
+     "at": 0.2,
+     "side": "left"
+    }
+   ],
+   "title": "Is Iran's supreme leader dead? Trump: “50-50”",
+   "sub": "He added “maybe 70-30.” Reuters: Iran's Guard chief denies it."
+  },
+  "timeline": {
+   "title": "THE IRAN WAR RESUMES",
+   "sub": "Jan 2 · Iran, Israel and the Gulf",
+   "base": "region",
+   "view": [
+    54.5,
+    34.5,
+    24.0
+   ],
+   "step_duration": 6.4,
+   "keep_lines": true,
+   "steps": [
+    {
+     "chip": "SAT, JAN 2 · STRIKES",
+     "color": "red",
+     "duration": 7.3,
+     "text": "US and Israeli strikes on Iran resume, targeting top officials, military and nuclear sites. Iranian state media: at least 161 killed.",
+     "source": "AP · Reuters",
+     "show": [
+      {
+       "place": "TEHRAN",
+       "color": "red",
+       "label": "Tehran",
+       "side": "left"
+      },
+      {
+       "place": "NATANZ",
+       "color": "red",
+       "label": "Natanz nuclear site",
+       "side": "right"
+      }
+     ]
+    },
+    {
+     "chip": "MASHHAD · REPORTED TARGET",
+     "color": "orange",
+     "duration": 6.8,
+     "text": "Israel says it targeted Supreme Leader Mojtaba Khamenei. Trump says the strikes targeted his meeting with the Guard commander.",
+     "source": "AP · Jerusalem Post",
+     "show": [
+      {
+       "place": "MASHHAD",
+       "color": "red",
+       "label": "Mashhad",
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "chip": "IRAN'S ANSWER",
+     "color": "orange",
+     "duration": 7.9,
+     "text": "Reuters: the Guard commander, also a reported target, told state TV the leader wasn't killed. Khamenei hasn't been seen publicly since taking over.",
+     "source": "Reuters · AP",
+     "show": [
+      {
+       "place": "TEHRAN",
+       "color": "red",
+       "label": "Tehran",
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "chip": "IRAN FIRES BACK",
+     "color": "red",
+     "duration": 7.4,
+     "text": "Iran's Guard says it's firing missiles and drones at US and Israeli targets. Saudi civil defense: debris killed 12 in Riyadh.",
+     "source": "AP · Saudi Gazette · Reuters",
+     "show": [
+      {
+       "place": "KUWAIT",
+       "color": "red",
+       "label": "Kuwait: 3 killed",
+       "side": "right"
+      },
+      {
+       "place": "RIYADH",
+       "color": "red",
+       "label": "Riyadh: 12 killed",
+       "side": "left",
+       "dy": -56
+      },
+      {
+       "place": "DUBAI",
+       "color": "red",
+       "label": "Dubai: 1 killed",
+       "side": "left"
+      }
+     ],
+     "view": [
+      50.5,
+      27.5,
+      24.0
+     ]
+    }
+   ]
+  },
+  "closing": {
+   "duration": 5.2,
+   "chip": "OIL",
+   "color": "white",
+   "text": "Iran's Revolutionary Guard says oil tankers won't be allowed to dock at Persian Gulf terminals.",
+   "source": "AP",
+   "show": [
+    {
+     "place": "HORMUZ",
+     "color": "orange",
+     "label": "Strait of Hormuz",
+     "side": "right"
+    }
+   ],
+   "view": [
+    54.0,
+    28.0,
+    24.0
+   ]
+  },
+  "endcard": {
+   "focus_a": [
+    540,
+    1052,
+    1080
+   ],
+   "title_a": "Every claim and its source, on one map."
+  }
+ },
+ "captions": {
+  "hook": "Is Iran's supreme leader Mojtaba Khamenei dead? The US and Israel struck Iran again on Saturday, Jan 2. Trump told The New York Times there's a \"50-50, maybe 70-30\" chance that Khamenei and the Revolutionary Guard commander were killed. The commander told Iranian state TV the leader wasn't killed, Reuters reported.",
+  "timeline": [
+   "Sat, Jan 2: the US and Israel launched new joint strikes on Iran, targeting top officials and military and nuclear sites (AP). Iranian state media say at least 161 people were killed in Iran; the health ministry says more than 380 were wounded (Reuters). The Israeli army says it is carrying out an \"extensive strike\" on the Natanz nuclear site (CBS News, ABC News Australia)",
+   "The target: the Israeli military says Supreme Leader Mojtaba Khamenei was targeted, and Trump says the strikes targeted a meeting between Khamenei and the head of the Revolutionary Guard (AP). Trump says they'll know \"maybe within 24 or 48 hours\" (ABC News Australia, CBS News). Khamenei was named leader after his father was killed last February, and hasn't been seen in public since (AP)",
+   "Iran's answer: Revolutionary Guard commander Ahmad Vahidi, said to have been targeted along with Khamenei, told state TV the leader had not been killed (Reuters). AP's account of the interview says he didn't address Khamenei's fate. The Guard says it is firing missiles and drones at US and Israeli targets (AP)",
+   "Across the Gulf: Saudi civil defense says debris from two intercepted Iranian missiles killed 12 people and injured 13 in southern Riyadh (Saudi Gazette, Xinhua). The US embassy in Riyadh was hit (AP); Saudi Arabia's defense ministry says two drones from Iran caused minor damage and no casualties (CBS News). Kuwait's military says falling debris killed three (CBS News); in Dubai, debris from an interception killed one person (AP)"
+  ],
+  "closing": "Oil: Iran's Revolutionary Guard says tankers won't be allowed to dock at Persian Gulf and Gulf of Oman terminals (AP).",
+  "youtube_title": "Is Iran's supreme leader dead? Trump: \"50-50, maybe 70-30\" as US and Israel strike Iran again",
+  "x": "US, Israel strike Iran again (AP).\nIsrael: it targeted leader Mojtaba Khamenei. Trump to NYT: \"50-50, maybe 70-30\" he and Guard chief Vahidi died.\nVahidi on state TV: leader wasn't killed (Reuters).\nRiyadh: 12 killed by missile debris (Saudi).\n\n{LINK}",
+  "bluesky": "Israel says it targeted Iran's leader, Mojtaba Khamenei. Trump: \"50-50, maybe 70-30\" he and Guard chief Vahidi were killed. Vahidi told state TV the leader wasn't (Reuters).\nSaudi: missile debris killed 12 in Riyadh.\n\n{LINK}",
+  "hashtags": {
+   "tiktok": [
+    "#Iran",
+    "#Khamenei",
+    "#ایران",
+    "#news",
+    "#geopolitics"
+   ],
+   "instagram": [
+    "#Iran",
+    "#Khamenei",
+    "#ایران",
+    "#worldnews",
+    "#geopolitics"
+   ],
+   "youtube": [
+    "#Shorts",
+    "#Iran",
+    "#Khamenei",
+    "#news"
+   ],
+   "x": [
+    "#Iran"
+   ],
+   "bluesky": []
+  }
+ },
+ "discord": {
+  "title": "Iran war resumes: Khamenei targeted, fate unknown; Trump \"50-50\"; Iran hits back across the Gulf",
+  "body": "**What happened**\n- Sat, Jan 2: the US and Israel launched new joint strikes on Iran, targeting top officials and military and nuclear sites (AP). Iranian state media say at least 161 were killed in Iran; the health ministry says more than 380 were wounded (Reuters).\n- The Israeli military says Supreme Leader Mojtaba Khamenei was targeted. Trump says the strikes targeted his meeting with the Revolutionary Guard's head, and told The New York Times there's a \"50-50, maybe 70-30\" chance both were killed; they'll know \"maybe within 24 or 48 hours\" (AP, CBS News, ABC News Australia). Israeli sources confirmed the Mashhad strikes targeted him, The Jerusalem Post reported.\n- Guard commander Ahmad Vahidi, said to have been targeted with Khamenei, told state TV the leader hadn't been killed (Reuters); AP's account says he didn't address Khamenei's fate. Khamenei hasn't been seen in public since he was named leader (AP).\n- The Guard says it is firing missiles and drones at US and Israeli targets (AP). Saudi civil defense: debris from two intercepted Iranian missiles killed 12 in southern Riyadh (Saudi Gazette, Xinhua). The US embassy in Riyadh was hit (AP); Saudi Arabia's defense ministry says two drones caused minor damage, no casualties (CBS News). Kuwait's military: 3 killed by debris (CBS News). Dubai: 1 killed (AP).\n- The Guard says tankers won't be allowed to dock at Gulf terminals (AP).\n\n**My take** (opinion)\nNobody outside Iran's leadership can yet show whether Khamenei is alive. What the map already shows: people across the Gulf are being killed by debris from intercepted Iranian missiles and drones.\n\n**What I'm watching**\n- Proof of life, or not, in the 24-48 hours Trump named\n- Whether the tanker ban holds\n\n**Sources**\nAP, Reuters, CBS News, Al Jazeera, ABC News Australia, The Jerusalem Post, Saudi Gazette, Xinhua, Iran International (each linked on the map)\n\nMap, every source: {LINK}"
+ }
+}
