@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:53:35.562Z",
+  "generatedAt": "2027-01-02T01:18:16.565Z",
   "countries": {
     "us": {
       "official": [
@@ -4812,6 +4812,19 @@
       ],
       "independent": [
         {
+          "id": "us-independent-8bb504f481dfeeb1",
+          "countryId": "us",
+          "sourceType": "independent",
+          "source": "CBS News",
+          "headline": "Man charged in NYC truck explosion that injured 8, sources say",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:10 AM",
+          "publishedAt": "2027-01-02T01:10:06.000Z",
+          "dateOnly": false,
+          "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+          "importance": 2
+        },
+        {
           "id": "us-independent-a01465857f3d4a52",
           "countryId": "us",
           "sourceType": "independent",
@@ -4822,19 +4835,6 @@
           "publishedAt": "2027-01-02T00:41:18.000Z",
           "dateOnly": false,
           "url": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/",
-          "importance": 2
-        },
-        {
-          "id": "us-independent-8bb504f481dfeeb1",
-          "countryId": "us",
-          "sourceType": "independent",
-          "source": "CBS News",
-          "headline": "8 injured in NYC truck explosion; mayor says blast appears accidental",
-          "summary": "",
-          "date": "Jan 2, 2027 · 12:33 AM",
-          "publishedAt": "2027-01-02T00:33:01.000Z",
-          "dateOnly": false,
-          "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
           "importance": 2
         },
         {
@@ -11314,7 +11314,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:26.942Z",
+      "officialLastOkAt": "2027-01-02T01:16:10.748Z",
       "officialLastError": null
     },
     "ca": {
@@ -20580,7 +20580,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:31.562Z",
+      "officialLastOkAt": "2027-01-02T01:16:15.302Z",
       "officialLastError": null
     },
     "mx": {
@@ -28528,6 +28528,71 @@
       ],
       "independent": [
         {
+          "id": "mx-independent-8ddbab2d63f91b71",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "Embajador Johnson presume disminución de 97% del tráfico marítimo de drogas; \"contribuye a salvar vidas\", afirma",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:11 AM",
+          "publishedAt": "2027-01-02T01:11:22.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/nacion/embajador-johnson-presume-disminucion-de-97-del-trafico-maritimo-de-drogas-contribuye-a-salvar-vidas-afirma/",
+          "importance": 2
+        },
+        {
+          "id": "mx-independent-b9c71b825ba81bc1",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "Embajada de México en Israel llama a connacionales a seguir indicaciones ante ataques a Irán; país activa restricciones",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:02 AM",
+          "publishedAt": "2027-01-02T01:02:22.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/nacion/embajada-de-mexico-en-israel-llama-a-connacionales-a-seguir-indicaciones-ante-ataques-a-iran-pais-activa-restricciones/",
+          "importance": 2
+        },
+        {
+          "id": "mx-independent-3fe92f57e03cd918",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "Nuevo año y nuevas vidas; ellos son algunos de los primeros nacidos en 2027 alrededor del país",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:58 AM",
+          "publishedAt": "2027-01-02T00:58:29.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/metropoli/nuevo-ano-y-nuevas-vidas-ellos-son-algunos-de-los-primeros-nacidos-en-2027-alrededor-del-pais/",
+          "importance": 2
+        },
+        {
+          "id": "mx-independent-754360b491ba0c75",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "¿Cuándo será el primer eclipse lunar del 2027?; todo lo que debes saber sobre el fenómeno astronómico",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:57 AM",
+          "publishedAt": "2027-01-02T00:57:07.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/tendencias/cuando-sera-el-primer-eclipse-lunar-del-2027-todo-lo-que-debes-saber-sobre-el-fenomeno-astronomico/",
+          "importance": 2
+        },
+        {
+          "id": "mx-independent-2a8d69623de5129b",
+          "countryId": "mx",
+          "sourceType": "independent",
+          "source": "El Universal",
+          "headline": "Alimentos para Año Nuevo; qué ingredientes simbolizan la abundancia",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:54 AM",
+          "publishedAt": "2027-01-02T00:54:06.000Z",
+          "dateOnly": false,
+          "url": "https://www.eluniversal.com.mx/menu/alimentos-para-ano-nuevo-que-ingredientes-simbolizan-la-abundancia/",
+          "importance": 2
+        },
+        {
           "id": "mx-independent-08cea564f7a6f8fd",
           "countryId": "mx",
           "sourceType": "independent",
@@ -34961,76 +35026,11 @@
           "dateOnly": false,
           "url": "https://www.eluniversal.com.mx/cultura/chichen-itza-la-zona-arqueologica-mas-visitada-de-2026-pero-no-supera-las-cifras-de-2024/",
           "importance": 2
-        },
-        {
-          "id": "mx-independent-8b196cdfe48419c4",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "Frío paraliza al sector pesquero en Yucatán; cierre de puertos limita captura de langosta y mero",
-          "summary": "",
-          "date": "Dec 29, 2026 · 11:23 PM",
-          "publishedAt": "2026-12-29T23:23:32.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/estados/frio-paraliza-al-sector-pesquero-en-yucatan-cierre-de-puertos-limita-captura-de-langosta-y-mero/",
-          "importance": 2
-        },
-        {
-          "id": "mx-independent-d21174974d864fb6",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "Vinculan a proceso a gerente de negocio en Sonora por fraude de 8 mdp; detectan depósitos irregulares a su cuenta personal",
-          "summary": "",
-          "date": "Dec 29, 2026 · 11:18 PM",
-          "publishedAt": "2026-12-29T23:18:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/estados/vinculan-a-proceso-a-gerente-de-negocio-en-sonora-por-fraude-de-8-mdp-detectan-depositos-irregulares-a-su-cuenta-personal/",
-          "importance": 2
-        },
-        {
-          "id": "mx-independent-601b5e43fab2bf0e",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "Dos Cazas F-16 se incendian tras colisionar en aeropuerto de Arizona; pilotos logran salvarse",
-          "summary": "",
-          "date": "Dec 29, 2026 · 11:10 PM",
-          "publishedAt": "2026-12-29T23:10:25.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/mundo/dos-cazas-f-16-se-incendian-tras-colisionar-en-aeropuerto-de-arizona-pilotos-logran-salvarse/",
-          "importance": 2
-        },
-        {
-          "id": "mx-independent-b3d141abb7a2ddd0",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "CDMX recibirá el 2027 con música en Reforma; conoce los horarios y artistas",
-          "summary": "",
-          "date": "Dec 29, 2026 · 11:09 PM",
-          "publishedAt": "2026-12-29T23:09:06.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/espectaculos/cdmx-recibira-el-2027-con-musica-en-reforma-conoce-los-horarios-y-artistas/",
-          "importance": 2
-        },
-        {
-          "id": "mx-independent-24960e6a6f4f0f52",
-          "countryId": "mx",
-          "sourceType": "independent",
-          "source": "El Universal",
-          "headline": "Gobierno de CDMX alista protocolo para regular uso de pirotecnia; Brugada prevé implementarlo a inicios de 2027",
-          "summary": "",
-          "date": "Dec 29, 2026 · 10:59 PM",
-          "publishedAt": "2026-12-29T22:59:51.000Z",
-          "dateOnly": false,
-          "url": "https://www.eluniversal.com.mx/metropoli/gobierno-de-cdmx-alista-protocolo-para-regular-uso-de-pirotecnia-brugada-preve-implementarlo-a-inicios-de-2027/",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:37.217Z",
+      "officialLastOkAt": "2027-01-02T01:16:20.970Z",
       "officialLastError": null
     },
     "br": {
@@ -41923,6 +41923,97 @@
       ],
       "independent": [
         {
+          "id": "br-independent-d8b427c687f40ed8",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Réveillon em Copacabana reúne 2,6 milhões de pessoas com shows, fogos e espetáculo de drones",
+          "summary": "",
+          "date": "Jan 1, 2027 · 10:07 PM",
+          "publishedAt": "2027-01-02T01:07:07.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-em-copacabana-reune-26-milhoes-de-pessoas-com-shows-fogos-e-espetaculo-de-drones.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-29c3f7e802e52139",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Réveillon na Avenida Paulista tem 14 horas de shows e 16 minutos de queima de fogos",
+          "summary": "",
+          "date": "Jan 1, 2027 · 10:00 PM",
+          "publishedAt": "2027-01-02T01:00:00.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-na-avenida-paulista-tem-14-horas-de-shows-e-16-minutos-de-queima-de-fogos.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-234eaa5e2389d97d",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
+          "summary": "",
+          "date": "Jan 1, 2027 · 9:54 PM",
+          "publishedAt": "2027-01-02T00:54:40.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/papa-leao-xiv-apelo-paz-condena-culto-ao-poder.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-7b46b36b54c1ec03",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sexta-feira, 1º de janeiro de 2027",
+          "summary": "",
+          "date": "Jan 1, 2027 · 9:54 PM",
+          "publishedAt": "2027-01-02T00:54:33.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sexta-feira-1-de-janeiro-de-2027.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-aafd8f466fa91309",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "VÍDEOS: Jornal do Acre 2ª edição desta sexta-feira, 1º de janeiro de 2027",
+          "summary": "",
+          "date": "Jan 1, 2027 · 9:54 PM",
+          "publishedAt": "2027-01-02T00:54:32.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-1-de-janeiro-de-2027.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-82bb35a71fde644d",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+          "summary": "",
+          "date": "Jan 1, 2027 · 9:50 PM",
+          "publishedAt": "2027-01-02T00:50:54.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/licenca-paternidade-passa-de-cinco-para-dez-dias-a-partir-desta-sexta.ghtml",
+          "importance": 2
+        },
+        {
+          "id": "br-independent-0d90ef65c43bcebe",
+          "countryId": "br",
+          "sourceType": "independent",
+          "source": "G1",
+          "headline": "Pai e filho de 15 anos morrem afogados em barragem, em Quixeramobim",
+          "summary": "",
+          "date": "Jan 1, 2027 · 9:50 PM",
+          "publishedAt": "2027-01-02T00:50:06.000Z",
+          "dateOnly": false,
+          "url": "https://g1.globo.com/ce/ceara/noticia/2027/01/01/pai-e-filho-de-15-anos-morrem-afogados-quixeramobim.ghtml",
+          "importance": 2
+        },
+        {
           "id": "br-independent-eb345e1fcc4bfd8d",
           "countryId": "br",
           "sourceType": "independent",
@@ -48334,102 +48425,11 @@
           "dateOnly": false,
           "url": "https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-amparo-pb-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
           "importance": 2
-        },
-        {
-          "id": "br-independent-4e97caf6cac9b464",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para São José do Campestre (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:22 AM",
-          "publishedAt": "2026-12-31T04:22:07.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-jose-do-campestre-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-36f4c054d092fec3",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para Alagoa Nova (PB): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:22 AM",
-          "publishedAt": "2026-12-31T04:22:05.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-alagoa-nova-pb-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-60ef2bfe81fb7403",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para Viçosa (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:22 AM",
-          "publishedAt": "2026-12-31T04:22:01.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-vicosa-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-becbf9a809360fea",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para Tenente Laurentino Cruz (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:22 AM",
-          "publishedAt": "2026-12-31T04:22:01.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tenente-laurentino-cruz-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-903a107c3eb8a053",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para Timbaúba dos Batistas (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:21 AM",
-          "publishedAt": "2026-12-31T04:21:57.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-timbauba-dos-batistas-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-ae3f3c24a7b67e2c",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para Touros (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:21 AM",
-          "publishedAt": "2026-12-31T04:21:54.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-touros-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
-        },
-        {
-          "id": "br-independent-e0be6dc3e3881502",
-          "countryId": "br",
-          "sourceType": "independent",
-          "source": "G1",
-          "headline": "Previsão do tempo hoje para Riachuelo (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:21 AM",
-          "publishedAt": "2026-12-31T04:21:52.000Z",
-          "dateOnly": false,
-          "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-riachuelo-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:42.385Z",
+      "officialLastOkAt": "2027-01-02T01:16:26.140Z",
       "officialLastError": null
     },
     "ar": {
@@ -50172,10 +50172,36 @@
           "source": "La Nacion",
           "headline": "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán",
           "summary": "",
-          "date": "Jan 2, 2027 · 12:49 AM",
-          "publishedAt": "2027-01-02T00:49:06.000Z",
+          "date": "Jan 2, 2027 · 1:13 AM",
+          "publishedAt": "2027-01-02T01:13:12.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-5dcccae4f8c18139",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "Quién es Gadi Eisenkot, el sucesor de Netanyahu que enfrenta su primera gran prueba con Irán",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:12 AM",
+          "publishedAt": "2027-01-02T01:12:58.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/el-mundo/quien-es-gadi-eisenkot-el-sucesor-de-netanyahu-que-enfrenta-su-primera-gran-prueba-con-iran-nid01012027/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-c9d1387c051eeb3f",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "La Nacion",
+          "headline": "El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva contra Irán",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:12 AM",
+          "publishedAt": "2027-01-02T01:12:22.000Z",
+          "dateOnly": false,
+          "url": "https://www.lanacion.com.ar/el-mundo/el-mensaje-del-primer-ministro-de-israel-gadi-eisenkot-tras-la-nueva-ofensiva-contra-iran-nid01012027/",
           "importance": 2
         },
         {
@@ -50185,8 +50211,8 @@
           "source": "La Nacion",
           "headline": "Ataque de Estados Unidos e Israel a Irán, EN VIVO: reporte de explosiones en plena tensión y las últimas noticias de la guerra",
           "summary": "",
-          "date": "Jan 2, 2027 · 12:48 AM",
-          "publishedAt": "2027-01-02T00:48:00.000Z",
+          "date": "Jan 2, 2027 · 1:09 AM",
+          "publishedAt": "2027-01-02T01:09:27.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/",
           "importance": 2
@@ -50202,6 +50228,19 @@
           "publishedAt": "2027-01-02T00:45:00.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-65550549b5c87ba6",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "Clarin",
+          "headline": "Daphna Shohamy, neurocientífica de Columbia, explica por qué estudiar la memoria es uno de los grandes desafíos: \"Eso es lo que sucede cuando tenemos que usar el cerebro para estudiar el cerebro\"",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:44 AM",
+          "publishedAt": "2027-01-02T00:44:11.000Z",
+          "dateOnly": false,
+          "url": "https://www.clarin.com/estados-unidos/daphna-shohamy-neurocientifica-columbia-explica-estudiar-memoria-grandes-desafios-sucede-usar-cerebro-estudiar-cerebro_0_SWJJlYW6o2.html",
           "importance": 2
         },
         {
@@ -50228,6 +50267,19 @@
           "publishedAt": "2027-01-02T00:31:59.000Z",
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/espectaculos/personajes/mirtha-legrand-de-los-festejos-por-ano-nuevo-a-su-visita-a-las-hijas-en-mar-del-plata-nid01012027/",
+          "importance": 2
+        },
+        {
+          "id": "ar-independent-3ae49d33e1b551c0",
+          "countryId": "ar",
+          "sourceType": "independent",
+          "source": "Clarin",
+          "headline": "Jennifer Aniston, actriz estadounidense, sobre lo que aprendió al protagonizar The Morning Show: \"Tengo el máximo respeto por los periodistas\"",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:26 AM",
+          "publishedAt": "2027-01-02T00:26:11.000Z",
+          "dateOnly": false,
+          "url": "https://www.clarin.com/estados-unidos/jennifer-aniston-actriz-estadounidense-aprendio-protagonizar-the-morning-show-maximo-respeto-periodistas_0_GX6QX8JtE1.html",
           "importance": 2
         },
         {
@@ -50521,7 +50573,7 @@
           "countryId": "ar",
           "sourceType": "independent",
           "source": "Clarin",
-          "headline": "Guerra en Irán, EN VIVO: EE.UU. e Israel lanzaron un ataque contra Teherán y varias ciudades, tras la amenaza de Trump",
+          "headline": "Guerra en Irán, EN VIVO: EE.UU. e Israel lanzaron un fuerte ataque contra Teherán y varias ciudades, tras la amenaza de Trump",
           "summary": "",
           "date": "Jan 1, 2027 · 10:31 PM",
           "publishedAt": "2027-01-01T22:31:58.000Z",
@@ -56612,63 +56664,11 @@
           "dateOnly": false,
           "url": "https://www.lanacion.com.ar/opinion/carta-de-lectores/cartas-de-lectores-todos-juntos-ano-nuevo-dictadura-nid31122026/",
           "importance": 2
-        },
-        {
-          "id": "ar-independent-799a6da0b98486bf",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Chile y la contaminación del río Mapocho: una advertencia a la explotación minera argentina",
-          "summary": "",
-          "date": "Dec 31, 2026 · 3:05 AM",
-          "publishedAt": "2026-12-31T03:05:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/opinion/chile-y-la-contaminacion-del-rio-mapocho-una-advertencia-a-la-explotacion-minera-argentina-nid31122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-36f5135a838216bc",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Jessica Trosman, la elegida por Tini y Rodrigo de Paul para diseñar el altar de su boda: “Conocer lo que pasaron le dio otro sentido a mi obra”",
-          "summary": "",
-          "date": "Dec 31, 2026 · 3:02 AM",
-          "publishedAt": "2026-12-31T03:02:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/sabado/jessica-trosman-la-elegida-por-tini-stoessel-y-rodrigo-de-paul-para-disenar-el-altar-de-su-boda-nid31122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-5981aab836a51e9d",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "La Nacion",
-          "headline": "Cuba",
-          "summary": "",
-          "date": "Dec 31, 2026 · 3:02 AM",
-          "publishedAt": "2026-12-31T03:02:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.lanacion.com.ar/opinion/cuba-nid31122026/",
-          "importance": 2
-        },
-        {
-          "id": "ar-independent-f850e488b58f263b",
-          "countryId": "ar",
-          "sourceType": "independent",
-          "source": "Clarin",
-          "headline": "“Innovación y creatividad argentina, más cerca del mundo”",
-          "summary": "",
-          "date": "Dec 31, 2026 · 3:01 AM",
-          "publishedAt": "2026-12-31T03:01:41.000Z",
-          "dateOnly": false,
-          "url": "https://www.clarin.com/cartas-al-pais/innovacion-creatividad-argentina-cerca-mundo_0_KrxLUcRXCd.html",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:47.303Z",
+      "officialLastOkAt": "2027-01-02T01:16:29.678Z",
       "officialLastError": null
     },
     "gb": {
@@ -59134,6 +59134,19 @@
         }
       ],
       "independent": [
+        {
+          "id": "gb-independent-57f2356e44b07a71",
+          "countryId": "gb",
+          "sourceType": "independent",
+          "source": "BBC",
+          "headline": "I kept my new year's resolution all year - here's how I did it",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:12 AM",
+          "publishedAt": "2027-01-02T01:12:28.000Z",
+          "dateOnly": false,
+          "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+          "importance": 2
+        },
         {
           "id": "gb-independent-7f441396a3400aa7",
           "countryId": "gb",
@@ -65620,24 +65633,11 @@
           "dateOnly": false,
           "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
           "importance": 2
-        },
-        {
-          "id": "gb-independent-559bdfd8a54af26f",
-          "countryId": "gb",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Britain pauses power grid connection beyond 2030 to reform the process - Reuters",
-          "summary": "Britain pauses power grid connection beyond 2030 to reform the process Reuters",
-          "date": "Dec 18, 2026 · 3:11 PM",
-          "publishedAt": "2026-12-18T15:11:20.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVBtY3RoaUZwWFg1NUp6OGtVY1kyeEhqYl9vNmszdUxrM3dnSTMwQjlLcFdMQnlGd0RBNmdwWE1FckpKZEIzMGNsYXFZMEdRcXVoOEhOVTBZdmdLQmFidzZLT0g5elVqSGVOM1I1STI2ZlZGS2gtdVdTcEktTDNVU3BVXzFZOVpydXVudHJIcUFyT3J0amtPQWlFeGl3MFVMZHVnSDIzY19SaUxGZk1JYkVXSUVxZw?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:49.643Z",
+      "officialLastOkAt": "2027-01-02T01:16:32.328Z",
       "officialLastError": null
     },
     "fr": {
@@ -74683,7 +74683,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:53.905Z",
+      "officialLastOkAt": "2027-01-02T01:16:36.765Z",
       "officialLastError": null
     },
     "de": {
@@ -81847,7 +81847,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:51:56.706Z",
+      "officialLastOkAt": "2027-01-02T01:16:39.376Z",
       "officialLastError": null
     },
     "it": {
@@ -91582,7 +91582,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:52:01.484Z",
+      "officialLastOkAt": "2027-01-02T01:16:43.909Z",
       "officialLastError": null
     },
     "es": {
@@ -94527,6 +94527,19 @@
         }
       ],
       "independent": [
+        {
+          "id": "es-independent-01d5eb1dfbe51cef",
+          "countryId": "es",
+          "sourceType": "independent",
+          "source": "El Mundo",
+          "headline": "El mapa del ya diezmado poder territorial que el PSOE defenderá el 23-M: \"Nos jugamos la palanca con la que levantar al partido\"",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:53 AM",
+          "publishedAt": "2027-01-02T00:53:12.000Z",
+          "dateOnly": false,
+          "url": "https://www.elmundo.es/espana/2027/01/02/6b21674a21efa0c4028b459d.html",
+          "importance": 2
+        },
         {
           "id": "es-independent-34647a96fa22d29c",
           "countryId": "es",
@@ -101000,24 +101013,11 @@
           "dateOnly": false,
           "url": "https://www.elmundo.es/espana/2026/12/14/6b1fca1ee9cf4a92788b4589.html",
           "importance": 2
-        },
-        {
-          "id": "es-independent-6d789aa5a16aa318",
-          "countryId": "es",
-          "sourceType": "independent",
-          "source": "El Mundo",
-          "headline": "\"Tengo una relación correcta y respetuosa con Feijóo\", señala Pradales que quiere un trato \"normalizado\" con el Gobierno",
-          "summary": "",
-          "date": "Dec 14, 2026 · 10:36 AM",
-          "publishedAt": "2026-12-14T10:36:23.000Z",
-          "dateOnly": false,
-          "url": "https://www.elmundo.es/pais-vasco/2026/12/14/6b1fc228e9cf4a00698b4595.html",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:52:06.465Z",
+      "officialLastOkAt": "2027-01-02T01:16:48.997Z",
       "officialLastError": null
     },
     "pl": {
@@ -104915,7 +104915,7 @@
           "countryId": "pl",
           "sourceType": "independent",
           "source": "TVN24",
-          "headline": "Eksplozje w Iranie, alarm przeciwrakietowy w Izraelu",
+          "headline": "Ajzenkot: operacja w Iranie może być \"długotrwałym przedsięwzięciem\"",
           "summary": "",
           "date": "Jan 2, 2027 · 12:24 AM",
           "publishedAt": "2027-01-02T00:24:06.000Z",
@@ -104928,7 +104928,7 @@
           "countryId": "pl",
           "sourceType": "independent",
           "source": "TVN24",
-          "headline": "USA i Izrael ponownie zaatakowały Iran. Trump mów",
+          "headline": "Donald Trump: Iran \"planował zamachy\" i chciał \"rozpylać fentanyl\"",
           "summary": "",
           "date": "Jan 1, 2027 · 11:14 PM",
           "publishedAt": "2027-01-01T23:14:10.000Z",
@@ -125463,7 +125463,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:52:15.568Z",
+      "officialLastOkAt": "2027-01-02T01:16:57.808Z",
       "officialLastError": null
     },
     "ru": {
@@ -138543,7 +138543,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:52:21.592Z",
+      "officialLastOkAt": "2027-01-02T01:17:04.077Z",
       "officialLastError": null
     },
     "tr": {
@@ -145529,7 +145529,7 @@
           "id": "il-official-e9f68b68b3c5d9b8",
           "countryId": "il",
           "sourceType": "official",
-          "source": "Ministry of Foreign Affairs",
+          "source": "Ministry of Defense",
           "headline": "New Tomer plant inaugurated by Israel MOD Director General Baram Ministry of Foreign Affairs - GOV.IL",
           "summary": "New Tomer plant inaugurated by Israel MOD Director General Baram Ministry of Foreign Affairs GOV.IL",
           "date": "Dec 22, 2026 · 8:00 AM",
@@ -149922,6 +149922,32 @@
       ],
       "independent": [
         {
+          "id": "il-independent-2efff79b69a1ef3e",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "US and Israel launch new joint strikes against Iran, in photos - AP News",
+          "summary": "US and Israel launch new joint strikes against Iran, in photos AP News",
+          "date": "Jan 2, 2027 · 1:05 AM",
+          "publishedAt": "2027-01-02T01:05:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDBTVlUwQzBzbk80dG9vNXNkVzViTm82aGdYZGVzMk9XZTMtWkVFcmZJN1hPa2RBN3phQ1F5U1JIR0tDc3FRU2x0TXd6VXBnOEhyNVh6TjFCYzhHUXJvNHI1THNkRTNENnc3WGVCM3VHaTh1aGVHazFyQWloZTZVREYxekswVGpPZTlOMWJDZW0tSnQ2TUFSLUVOZDFLdVIzQjdTNE8zUm5Ra2E5RUJwX0oxYUZ2djBw?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "il-independent-d65aa5a85398f5ea",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "The Jerusalem Post",
+          "headline": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:56 AM",
+          "publishedAt": "2027-01-02T00:56:54.000Z",
+          "dateOnly": false,
+          "url": "https://www.jpost.com/israel-news/defense-news/article-920076",
+          "importance": 2
+        },
+        {
           "id": "il-independent-06f16eaaf9372277",
           "countryId": "il",
           "sourceType": "independent",
@@ -149971,6 +149997,19 @@
           "publishedAt": "2027-01-02T00:05:06.000Z",
           "dateOnly": false,
           "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920073",
+          "importance": 2
+        },
+        {
+          "id": "il-independent-b81048fd93b8c1ef",
+          "countryId": "il",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news - AP News",
+          "summary": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news AP News",
+          "date": "Jan 1, 2027 · 11:56 PM",
+          "publishedAt": "2027-01-01T23:56:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
           "importance": 2
         },
         {
@@ -150188,8 +150227,8 @@
           "source": "The Times of Israel",
           "headline": "Report: Trump has made up his mind in favor of ordering strikes on Iran - The Times of Israel",
           "summary": "Report: Trump has made up his mind in favor of ordering strikes on Iran The Times of Israel",
-          "date": "Jan 1, 2027 · 9:46 PM",
-          "publishedAt": "2027-01-01T21:46:27.000Z",
+          "date": "Jan 1, 2027 · 9:45 PM",
+          "publishedAt": "2027-01-01T21:45:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXJoSzdPaGFyam9SR0RLWmFQRURNYWZfb0RqRXZRcWVQalY2UEtLV2xXNVVCeFRWMGc0VnI2SjlEUHE0Uk9rbzV2M2RMWmY0Qk9DeVhla0dVQUhEYWVhTlhYRFEzQzk5cURQSmxfZTBXRVVMU1BZSjRQUUdmcFgtamRNcGNHX0ZXWEVxZ0x3Q3FMVVZLVWdFMjliaWN4RnUtU1hyU3doNW9VVVZQLUh6S05YWlkwbXc?oc=5",
           "importance": 2
@@ -150199,8 +150238,8 @@
           "countryId": "il",
           "sourceType": "independent",
           "source": "The Times of Israel",
-          "headline": "Israel said on ‘maximal alert’ as Trump poised to greenlight new Iran strikes - The Times of Israel",
-          "summary": "Israel said on ‘maximal alert’ as Trump poised to greenlight new Iran strikes The Times of Israel",
+          "headline": "Israel on ‘maximal alert,’ with Trump poised to greenlight new Iran strikes - The Times of Israel",
+          "summary": "Israel on ‘maximal alert,’ with Trump poised to greenlight new Iran strikes The Times of Israel",
           "date": "Jan 1, 2027 · 9:35 PM",
           "publishedAt": "2027-01-01T21:35:00.000Z",
           "dateOnly": false,
@@ -150504,19 +150543,6 @@
           "publishedAt": "2027-01-01T12:54:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUVFRndFeHczWXNJR3pxT1BEV3pfdmt5T2gzVzJSMjNoeXpNdzRMMTYzcnFueVE5MFZaVEdzeXBmdFo3SW1mbWR4ZHZ0bnZmV2U0dTZtN3BlZlhRMkFtR21GWTR0anJqV1JGUENrNjdmbVFrUDM4UXFvWVJVYjBYcGhCNzcwbTV2N1JQLU1NWWY4WUl3SnV0UnZnRXVsYllKcDBSRFlMVGJxMFJDN19waFJZONIBuAFBVV95cUxONUFPZjlKVmZENnMtUVdCUXhCUFZ4YmNfSmxSRG5ZMG9zZ21FcHAtWHZOU3hvRXlIS0pqUUlRQm5RaHhQX1JoMVY5OUFvamtwWmlyQTd0WjJiaE9qSjBwaUdGMjJfT0hpRHhVVGVUSm1WWTVSbHFRZ0JLQmxzWVZTQVRXbjZGR1hCdm1SVUNvVFlGN0tOcGdnQjYwSnFFdVU2VnlZX19nbndQa0NINmdodUxMNlk1R3g4?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "il-independent-b81048fd93b8c1ef",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Israeli strikes kill 14 Palestinians, and other Mideast news - AP News",
-          "summary": "Israeli strikes kill 14 Palestinians, and other Mideast news AP News",
-          "date": "Jan 1, 2027 · 12:07 PM",
-          "publishedAt": "2027-01-01T12:07:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
           "importance": 2
         },
         {
@@ -156394,42 +156420,42 @@
           "dateOnly": false,
           "url": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/in-israel-court-gossip-still-reigns-supreme/000001a2-2c8c-d839-a9bf-2eacf1700000",
           "importance": 2
-        },
-        {
-          "id": "il-independent-868cb54f7207004f",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "The Times of Israel",
-          "headline": "Morocco’s chief medical officer visits Israel, meets IDF medical personnel - The Times of Israel",
-          "summary": "Morocco’s chief medical officer visits Israel, meets IDF medical personnel The Times of Israel",
-          "date": "Dec 27, 2026 · 1:45 PM",
-          "publishedAt": "2026-12-27T13:45:03.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTNLQVVsZ3BTUVlqbnlmVWJZZy1wNE9EMXVMV3ItMW9CUEFOVEdHT1ZNOEI3QndpVFJCTHJTc2xPNl83Ym80Wng2R09KcXpWQXpRWU9GUDRxcmhINV9PZFNvZFZjTzF6S0pBTXZxR184a2xuczQ1eEE1LTVjSGllYmp4dzRuOUU3dTBmeEhiMlhDclR2V0d2MkVZY0oxOXlzTG1Wa1dWY00zbzMxSjFJTU1nWTlEcnpoeHc?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "il-independent-e05603b24958830d",
-          "countryId": "il",
-          "sourceType": "independent",
-          "source": "The Times of Israel",
-          "headline": "In Krakow’s ‘Jewish Disneyland,’ a subversive Jewish culture fights to take root - The Times of Israel",
-          "summary": "In Krakow’s ‘Jewish Disneyland,’ a subversive Jewish culture fights to take root The Times of Israel",
-          "date": "Dec 27, 2026 · 1:26 PM",
-          "publishedAt": "2026-12-27T13:26:43.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWhSUFM3UDgzVzVLSExVZzVFN1RiOUlJMUNFYXNNYU1rSXNIRXNpQ3Q2aG41LVJkVlNMQ01oU09sV1VmZ2ZrSzJoNHFSMmJjLWtBVTZqU3Vlb0lEc1RHdkFqRGl5NG91YVprYVl5N1I0aGVlQ2lBc0Yyb1FCTnFvbEVqZTZBUFVYN2podmx0Z1FteHhaUGdwTUpNY2FfSUVOX3Z5dDFra0FaMVU?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:52:32.326Z",
+      "officialLastOkAt": "2027-01-02T01:17:14.731Z",
       "officialLastError": null
     },
     "ir": {
       "official": [],
       "independent": [
+        {
+          "id": "ir-independent-2efff79b69a1ef3e",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "US and Israel launch new joint strikes against Iran, in photos - AP News",
+          "summary": "US and Israel launch new joint strikes against Iran, in photos AP News",
+          "date": "Jan 2, 2027 · 1:05 AM",
+          "publishedAt": "2027-01-02T01:05:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDBTVlUwQzBzbk80dG9vNXNkVzViTm82aGdYZGVzMk9XZTMtWkVFcmZJN1hPa2RBN3phQ1F5U1JIR0tDc3FRU2x0TXd6VXBnOEhyNVh6TjFCYzhHUXJvNHI1THNkRTNENnc3WGVCM3VHaTh1aGVHazFyQWloZTZVREYxekswVGpPZTlOMWJDZW0tSnQ2TUFSLUVOZDFLdVIzQjdTNE8zUm5Ra2E5RUJwX0oxYUZ2djBw?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-d4d8897d04521e41",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
+          "summary": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard AP News",
+          "date": "Jan 2, 2027 · 12:49 AM",
+          "publishedAt": "2027-01-02T00:49:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+          "importance": 2
+        },
         {
           "id": "ir-independent-06f16eaaf9372277",
           "countryId": "ir",
@@ -156457,19 +156483,6 @@
           "importance": 2
         },
         {
-          "id": "ir-independent-d4d8897d04521e41",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
-          "summary": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard AP News",
-          "date": "Jan 2, 2027 · 12:31 AM",
-          "publishedAt": "2027-01-02T00:31:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-          "importance": 2
-        },
-        {
           "id": "ir-independent-b66063ef195ff620",
           "countryId": "ir",
           "sourceType": "independent",
@@ -156480,6 +156493,19 @@
           "publishedAt": "2027-01-02T00:00:00.000Z",
           "dateOnly": false,
           "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-b81048fd93b8c1ef",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news - AP News",
+          "summary": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news AP News",
+          "date": "Jan 1, 2027 · 11:56 PM",
+          "publishedAt": "2027-01-01T23:56:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
           "importance": 2
         },
         {
@@ -156652,6 +156678,19 @@
           "importance": 2
         },
         {
+          "id": "ir-independent-305851a2094af261",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP semifinals - AP News",
+          "summary": "Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP semifinals AP News",
+          "date": "Jan 1, 2027 · 10:41 PM",
+          "publishedAt": "2027-01-01T22:41:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZLVWpOaWZYa25yTEVZLVY3S2pKRzhZaFVQUHZJYjljS253Z3lGWnNjM1B5NnZSam9TY0VDQUxUT21tZW8xTVJjMWo2WVlvTU5WZHFYS0t6dUJPNm1kTjQ5YjFzV0ZyV0N5aGNpeWNPSTQ1UnpzbDdBZHBsY2twM0JVV25YT0NIMnJYLTBzX25rQjZKeWJ1LVJIXzY3Zw?oc=5",
+          "importance": 2
+        },
+        {
           "id": "ir-independent-debe8cc48d5856d8",
           "countryId": "ir",
           "sourceType": "independent",
@@ -156730,16 +156769,16 @@
           "importance": 2
         },
         {
-          "id": "ir-independent-6ed7cfc8c2da2f72",
+          "id": "ir-independent-90ce3b511d56b693",
           "countryId": "ir",
           "sourceType": "independent",
           "source": "AP",
-          "headline": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 - AP News",
-          "summary": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 AP News",
-          "date": "Jan 1, 2027 · 9:08 PM",
-          "publishedAt": "2027-01-01T21:08:00.000Z",
+          "headline": "Rams are still clinging to slim playoff hopes entering Sunday’s game at Tampa Bay - AP News",
+          "summary": "Rams are still clinging to slim playoff hopes entering Sunday’s game at Tampa Bay AP News",
+          "date": "Jan 1, 2027 · 9:05 PM",
+          "publishedAt": "2027-01-01T21:05:00.000Z",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFdBQkllOXkxaHFsWEk0UkpsQ2F6X0RGNlBOeENoTXp2VUliWHZ0Ym9oUlJoWTlVb3dxRVhYOXNhck1RWWFiZFAtb0xaV01TZzBiem1SY0xoeFdSZkJSTHJuanRKTVBuTUs2S1o2NVB0M3hoM3NfQXVLWDVEdnFSMm9XdjFDWHZ4Yzkw?oc=5",
           "importance": 2
         },
         {
@@ -156756,16 +156795,29 @@
           "importance": 2
         },
         {
-          "id": "ir-independent-b81048fd93b8c1ef",
+          "id": "ir-independent-732ce59f35685f2f",
           "countryId": "ir",
           "sourceType": "independent",
           "source": "AP",
-          "headline": "Iran warns against new attacks as tensions with the US rise, and other Mideast developments - AP News",
-          "summary": "Iran warns against new attacks as tensions with the US rise, and other Mideast developments AP News",
-          "date": "Jan 1, 2027 · 8:58 PM",
-          "publishedAt": "2027-01-01T20:58:00.000Z",
+          "headline": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey - AP News",
+          "summary": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey AP News",
+          "date": "Jan 1, 2027 · 8:43 PM",
+          "publishedAt": "2027-01-01T20:43:00.000Z",
           "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-6ed7cfc8c2da2f72",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 - AP News",
+          "summary": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 AP News",
+          "date": "Jan 1, 2027 · 8:20 PM",
+          "publishedAt": "2027-01-01T20:20:20.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5",
           "importance": 2
         },
         {
@@ -156805,19 +156857,6 @@
           "publishedAt": "2027-01-01T19:30:21.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXBzWmZjNk53NzJRbjR4Wmc2NFNlMW1TZlZZcS1EZHMxUFBsaUpncWctblROTTJ4ZDFKQWFPTEVvWExra09KWDcxQ3hGbzFReHVJc3Z5UmJSNnp6VmlxRTQzQzJ5WDhEeVR6elF2cUJ4blhuRVBVZWJ6V2FMZTZvYzhpY3NWZDduOGJhS2FLbllwNW5uaHJlaDhRZTNrVmN3Z2VSVWJTM1Nic24taDdCWjRfSW91Z9IBuwFBVV95cUxQbURaZ1BrT0cyOEtmSXo0Z1VoTWZ5SG52bHJvUjNhUnZoQWhmdXpiRDRvQmVpdUJvYTQzeGczVnpDWnhuZklKVnNwTlpiR19iQk9xTHpXSnhIMnBsUjJnbV9zak9MS1lBbjQ0Q3gtekpzVzRNSXQ1SUdPbmRIM2tWNDZET2tBWUw3OHRNQzNSTmpEN0FpRS1UWkVGVjFuQUp6NnR4UUVmV2Fod190aVR6bGpOVUZzRnpQYXJr?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-732ce59f35685f2f",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey - AP News",
-          "summary": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey AP News",
-          "date": "Jan 1, 2027 · 7:08 PM",
-          "publishedAt": "2027-01-01T19:08:53.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
           "importance": 2
         },
         {
@@ -157744,6 +157783,19 @@
           "importance": 2
         },
         {
+          "id": "ir-independent-f3f4d374c97e7066",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Victims of devastating Swiss bar fire gather to remember dead, one year on - Reuters",
+          "summary": "Victims of devastating Swiss bar fire gather to remember dead, one year on Reuters",
+          "date": "Dec 31, 2026 · 11:04 PM",
+          "publishedAt": "2026-12-31T23:04:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA?oc=5",
+          "importance": 2
+        },
+        {
           "id": "ir-independent-2ac34b4e8d8835ef",
           "countryId": "ir",
           "sourceType": "independent",
@@ -157754,6 +157806,19 @@
           "publishedAt": "2026-12-31T22:51:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "ir-independent-3b8cbebe1e7f96c5",
+          "countryId": "ir",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "New York sued over children's online safety law - Reuters",
+          "summary": "New York sued over children's online safety law Reuters",
+          "date": "Dec 31, 2026 · 10:33 PM",
+          "publishedAt": "2026-12-31T22:33:43.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGgwX3dqTjNYVzFuMnZ2N1ZYUl9GRzlpdUFYZnIyOHByN3RuWFFsRTdhcllDU2ZuWDlsVGdkSEJZaU14OGlEMjFjcXJmakVaN2hmZHhhOHVSTDk0T2E5ZEgyUEF4WWVHajlPa3BVdWhZWVhSU1JjUEZQUFdOdGVXZW1SRWlTMS1KY2ZNWmF1ZXQ0UQ?oc=5",
           "importance": 2
         },
         {
@@ -162864,71 +162929,6 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDlCTFk4QjA1VkFnT1pRY0lrZHdqUFR2WXJxaXVpTFQ0d19Lc2lFWnZOMDZ1cXFxYTRIVENWMUthVUFNZmVQamROeDRWV0FLenZCMXJTTDdEZGcwM0FGVlVjREI0eXJUMjU0MVZLMGM3eG9fakdoekJabGYyRmpic1lXQVpiUmQ0cWswcE1HNTQ0TXR1RVZab0R0T0Y3RUlPTkg2dktmdS1WZWFxd0lGTlR5anhkbkRNNkZXdVp2S1hSd0hBWTUwVzZR?oc=5",
           "importance": 2
-        },
-        {
-          "id": "ir-independent-4012c6927343e3e1",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "DNA evidence leads to murder charges 56 years after Colorado teen’s killing - AP News",
-          "summary": "DNA evidence leads to murder charges 56 years after Colorado teen’s killing AP News",
-          "date": "Dec 28, 2026 · 10:52 PM",
-          "publishedAt": "2026-12-28T22:52:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWlRMHlXenh1OHZFc2plZDhjbDdkeDE1NTdzR3N0Zll2cGh3RlRPODUyRTVFY2Z5RFRUbUpHdXJXVUZFRTBGNW9jYXBMOEY1Y0RpNGllM1RjNm1WeDFHN2RmTjktRi1iaEVsX0oxQlNOa2J5MEZyd093VFBpazhLOWx0ZWhqanZfNkh4aXhKWHBhNUlZdWx2bmVHd3AxSTNXSzJR?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-620a51e925ee1d23",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
-          "summary": "US stock bull market under pressure as 2027 kicks off Reuters",
-          "date": "Dec 28, 2026 · 10:43 PM",
-          "publishedAt": "2026-12-28T22:43:11.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-6912c24793ce9ea9",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
-          "summary": "One dead, five wounded, after shooting at Sikh temple in California Reuters",
-          "date": "Dec 28, 2026 · 10:20 PM",
-          "publishedAt": "2026-12-28T22:20:42.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-fe1d0b1b3bb8e64b",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Al Jazeera",
-          "headline": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba - Al Jazeera",
-          "summary": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba Al Jazeera",
-          "date": "Dec 28, 2026 · 10:07 PM",
-          "publishedAt": "2026-12-28T22:07:30.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWFYazEyOW1qZmpkeUlZanRmWUdFYUpVWVF4Y0h6MUlycnlpb3VabjNfMThMWFo0S0YyOEVpX19Ca1RzajB5RDFoTWpPNEJoVGNaMVhCV3VsMkRjdDNZNV96akVmY2xqU2ZDYTUyRkVXQ1RFTzVVd2lRM3VmaFNQMmNCVno5VkJZWmd0cHFkcHdiVjBHdTRRZXRqbm12SUNPb0dGdDI5NE1iYXlWMWpUVFZaYVh2QdIBuwFBVV95cUxNZ2FtY3lsbkFEWGQzMG5wcVpFdkpEMWtyYXBMamhFVU1MSmlkRy0xejZ5ZXVoeHpxdHlodUNFTVBGaDAyUVBSWXFYbEdBZHo3QWNrb1NYNFE1Tkl4YW83QkJYV2MzOW11U2FPU19kNGVKZjgwSlZQNW1kVng1MENVZnh4LVFqNnVkRk1tVDVnRVJ4MlVOd0pDaml2dnQxdkh4ZGJYa2M1Z0gtUW1fdWJSM29qd1R1T0RGVlRz?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ir-independent-e0827d5708f76f3a",
-          "countryId": "ir",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-          "summary": "World stocks under pressure, dollar gains after US strike on Cuba Reuters",
-          "date": "Dec 28, 2026 · 9:58 PM",
-          "publishedAt": "2026-12-28T21:58:25.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -162939,6 +162939,71 @@
     "sa": {
       "official": [],
       "independent": [
+        {
+          "id": "sa-independent-1c86546f229cafa2",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Iraq says four sites, including PMF headquarters in Baghdad, targeted in attacks",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:11 AM",
+          "publishedAt": "2027-01-02T01:11:04.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/middle-east/iraq-says-four-sites-including-pmf-headquarters-in-baghdad-targeted-in-attacks-3018539",
+          "importance": 2
+        },
+        {
+          "id": "sa-independent-12ec092ea58a7dd8",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Democrats to introduce Trump impeachment articles on January 3 over Iran war, Rep. Khanna says",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:07 AM",
+          "publishedAt": "2027-01-02T01:07:50.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/world/democrats-to-introduce-trump-impeachment-articles-on-january-3-over-iran-war-rep-khanna-says-3018537",
+          "importance": 2
+        },
+        {
+          "id": "sa-independent-1985f5bdfae57188",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Iran experiencing ‘near-total internet blackout’: Netblocks monitor",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:04 AM",
+          "publishedAt": "2027-01-02T01:04:36.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/middle-east/iran-experiencing-near-total-internet-blackout-netblocks-monitor-3018538",
+          "importance": 2
+        },
+        {
+          "id": "sa-independent-d48a816749b63c2a",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:00 AM",
+          "publishedAt": "2027-01-02T01:00:57.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/middle-east/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change-3018536",
+          "importance": 2
+        },
+        {
+          "id": "sa-independent-ea833ae587612187",
+          "countryId": "sa",
+          "sourceType": "independent",
+          "source": "Arab News",
+          "headline": "Trump says Iran planning ‘assassination campaign’ on US officials",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:58 AM",
+          "publishedAt": "2027-01-02T00:58:52.000Z",
+          "dateOnly": false,
+          "url": "https://www.arabnews.com/world/trump-says-iran-planning-assassination-campaign-on-us-officials-3018535",
+          "importance": 2
+        },
         {
           "id": "sa-independent-237c3070b9f57b6e",
           "countryId": "sa",
@@ -169360,71 +169425,6 @@
           "dateOnly": false,
           "url": "https://www.arabnews.com/world/iran-condemns-us-military-aggression-against-cuba-3018008",
           "importance": 2
-        },
-        {
-          "id": "sa-independent-f0003eaa7bbcf403",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Musetti, Zverev advance to 2026 Six Kings Slam semifinals in Riyadh",
-          "summary": "",
-          "date": "Dec 28, 2026 · 7:45 AM",
-          "publishedAt": "2026-12-28T07:45:10.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/sport/musetti-zverev-advance-to-2026-six-kings-slam-semifinals-in-riyadh-3018012",
-          "importance": 2
-        },
-        {
-          "id": "sa-independent-ef31290e4245d56f",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Iraq’s factions face a test of survival: Arms or power?",
-          "summary": "",
-          "date": "Dec 28, 2026 · 7:45 AM",
-          "publishedAt": "2026-12-28T07:45:02.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/middle-east/iraqs-factions-face-a-test-of-survival-arms-or-power-3018010",
-          "importance": 2
-        },
-        {
-          "id": "sa-independent-8b56eed894bd8e07",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Nora Fatehi caps World Cup year with busy December",
-          "summary": "",
-          "date": "Dec 28, 2026 · 7:39 AM",
-          "publishedAt": "2026-12-28T07:39:50.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/lifestyle/nora-fatehi-caps-world-cup-year-with-busy-december-3018002",
-          "importance": 2
-        },
-        {
-          "id": "sa-independent-58b26e19dbe51794",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Ousted prime minister Hasina says denied entry into Bangladesh",
-          "summary": "",
-          "date": "Dec 28, 2026 · 7:36 AM",
-          "publishedAt": "2026-12-28T07:36:45.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/world/ousted-prime-minister-hasina-says-denied-entry-into-bangladesh-3017980",
-          "importance": 2
-        },
-        {
-          "id": "sa-independent-a28784c61bd68eb9",
-          "countryId": "sa",
-          "sourceType": "independent",
-          "source": "Arab News",
-          "headline": "Houthi siege cuts off Mount Sabir produce from Taiz markets",
-          "summary": "",
-          "date": "Dec 28, 2026 · 7:32 AM",
-          "publishedAt": "2026-12-28T07:32:35.000Z",
-          "dateOnly": false,
-          "url": "https://www.arabnews.com/middle-east/houthi-siege-cuts-off-mount-sabir-produce-from-taiz-markets-3018007",
-          "importance": 2
         }
       ],
       "officialVerified": false,
@@ -169435,6 +169435,19 @@
     "ae": {
       "official": [],
       "independent": [
+        {
+          "id": "ae-independent-013ead6c2d8c74f6",
+          "countryId": "ae",
+          "sourceType": "independent",
+          "source": "Khaleej Times",
+          "headline": "UAE issues missile alert after 137 days as US, Israel trade fresh blows with Iran",
+          "summary": "",
+          "date": "Jan 2, 2027 · 1:06 AM",
+          "publishedAt": "2027-01-02T01:06:39.000Z",
+          "dateOnly": false,
+          "url": "https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities",
+          "importance": 2
+        },
         {
           "id": "ae-independent-90cd63b0ef4670cd",
           "countryId": "ae",
@@ -175907,19 +175920,6 @@
           "publishedAt": "2026-11-30T12:22:05.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91QVhRY0x2V2FyZjRhUlhJSzlRa2ZmNUpkVTJDR0tCTGZVOGlpU2d2QUowSHhJMlpqLWQyaE1ta1RubDRpZ0JXZEtMOWJIV0FfX1NDSGJoSlA1TXFKWU1Ibw?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "ae-independent-0c6342ea4b2cc67e",
-          "countryId": "ae",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - AP News",
-          "summary": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions AP News",
-          "date": "Nov 28, 2026 · 8:00 AM",
-          "publishedAt": "2026-11-28T08:00:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMl9sTjJOSms0eXJ2WG9rQzNHRW1kME9JclV6N3gyWF9vcF9mZ1ItYmhEZFRmcXlUWEdpSnJyZmlpb3VmeGd6R3FQbjRxWHpGMEVDakQxZnlnQTBkM0lrdHVvQW51bUJGRElSOFhld2lXS2JzaWJLTFIwa2czZFFlRXRRWDM?oc=5",
           "importance": 2
         }
       ],
@@ -201661,6 +201661,19 @@
       ],
       "independent": [
         {
+          "id": "in-independent-93523a53f9512527",
+          "countryId": "in",
+          "sourceType": "independent",
+          "source": "Scroll",
+          "headline": "‘Freebies’ for India Inc have led to gravity-defying wealth accumulation at the top",
+          "summary": "",
+          "date": "Jan 2, 2027 · 6:30 AM",
+          "publishedAt": "2027-01-02T01:00:00.000Z",
+          "dateOnly": false,
+          "url": "https://scroll.in/article/1097922/freebies-for-india-inc-have-led-to-gravity-defying-wealth-accumulation-at-the-top?utm_source=rss&utm_medium=public",
+          "importance": 2
+        },
+        {
           "id": "in-independent-6d2d9f1980c7358b",
           "countryId": "in",
           "sourceType": "independent",
@@ -208146,24 +208159,11 @@
           "dateOnly": false,
           "url": "https://www.hindustantimes.com/india-news/onduty-crpf-head-constable-hit-by-moving-train-in-delhi-dies-in-hospital-101798702067780.html",
           "importance": 2
-        },
-        {
-          "id": "in-independent-2f7f755e349caf96",
-          "countryId": "in",
-          "sourceType": "independent",
-          "source": "The Hindu",
-          "headline": "When Fort Kochi’s viral Christmas tree glows blue with more than 200,000 lights",
-          "summary": "",
-          "date": "Dec 31, 2026 · 1:05 PM",
-          "publishedAt": "2026-12-31T07:35:12.000Z",
-          "dateOnly": false,
-          "url": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:53:00.235Z",
+      "officialLastOkAt": "2027-01-02T01:17:43.026Z",
       "officialLastError": null
     },
     "pk": {
@@ -218112,6 +218112,32 @@
       ],
       "independent": [
         {
+          "id": "cn-independent-4699543d88a2ef03",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "Caixin Global",
+          "headline": "Art Review: Yin Zhaoyang’s Long Road Into the Mountains - Caixin Global",
+          "summary": "Art Review: Yin Zhaoyang’s Long Road Into the Mountains Caixin Global",
+          "date": "Jan 2, 2027 · 1:00 AM",
+          "publishedAt": "2027-01-02T01:00:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlBQc1liSFZVdEhIWjFFelBJQmtuVkdyLVJxa25HZUV0VlJkMEJmSE42bHI3T0gzVGFvWnlLeTZrQng5NGJwZ1YxZFJnam4xSlJkRnF5UVhDWmJ1R1Z6dmRLRmNyclVXUW83X2RZVHVPTXdFTmlOLWg5WUNTRHpLWnZHaFdRaUwtQW8tUzlpYVBLdFlNcUVDdjJMYmg3eHhpM3g2b1lYYU9MWkdW?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-d4d8897d04521e41",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
+          "summary": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard AP News",
+          "date": "Jan 2, 2027 · 12:49 AM",
+          "publishedAt": "2027-01-02T00:49:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+          "importance": 2
+        },
+        {
           "id": "cn-independent-06f16eaaf9372277",
           "countryId": "cn",
           "sourceType": "independent",
@@ -218138,19 +218164,6 @@
           "importance": 2
         },
         {
-          "id": "cn-independent-d4d8897d04521e41",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
-          "summary": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard AP News",
-          "date": "Jan 2, 2027 · 12:31 AM",
-          "publishedAt": "2027-01-02T00:31:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-          "importance": 2
-        },
-        {
           "id": "cn-independent-67383dfa45a8f019",
           "countryId": "cn",
           "sourceType": "independent",
@@ -218161,6 +218174,19 @@
           "publishedAt": "2027-01-02T00:00:00.000Z",
           "dateOnly": false,
           "url": "https://hongkongfp.com/2027/01/02/explainer-hong-kongs-national-security-crackdown-month-78/",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-b81048fd93b8c1ef",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news - AP News",
+          "summary": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news AP News",
+          "date": "Jan 1, 2027 · 11:56 PM",
+          "publishedAt": "2027-01-01T23:56:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
           "importance": 2
         },
         {
@@ -218242,42 +218268,29 @@
           "importance": 2
         },
         {
-          "id": "cn-independent-6ed7cfc8c2da2f72",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 - AP News",
-          "summary": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 AP News",
-          "date": "Jan 1, 2027 · 9:08 PM",
-          "publishedAt": "2027-01-01T21:08:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5",
-          "importance": 2
-        },
-        {
-          "id": "cn-independent-b81048fd93b8c1ef",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "AP",
-          "headline": "Iran warns against new attacks as tensions with the US rise, and other Mideast developments - AP News",
-          "summary": "Iran warns against new attacks as tensions with the US rise, and other Mideast developments AP News",
-          "date": "Jan 1, 2027 · 8:58 PM",
-          "publishedAt": "2027-01-01T20:58:00.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-          "importance": 2
-        },
-        {
           "id": "cn-independent-732ce59f35685f2f",
           "countryId": "cn",
           "sourceType": "independent",
           "source": "AP",
           "headline": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey - AP News",
           "summary": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey AP News",
-          "date": "Jan 1, 2027 · 7:08 PM",
-          "publishedAt": "2027-01-01T19:08:53.000Z",
+          "date": "Jan 1, 2027 · 8:43 PM",
+          "publishedAt": "2027-01-01T20:43:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-6ed7cfc8c2da2f72",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 - AP News",
+          "summary": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 AP News",
+          "date": "Jan 1, 2027 · 8:20 PM",
+          "publishedAt": "2027-01-01T20:20:20.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5",
           "importance": 2
         },
         {
@@ -219321,19 +219334,6 @@
           "importance": 2
         },
         {
-          "id": "cn-independent-fd6badb6a13f3ec7",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "Reuters",
-          "headline": "Trump hits refined copper imports with 15% tariff - Reuters",
-          "summary": "Trump hits refined copper imports with 15% tariff Reuters",
-          "date": "Dec 31, 2026 · 6:51 PM",
-          "publishedAt": "2026-12-31T18:51:58.000Z",
-          "dateOnly": false,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-          "importance": 2
-        },
-        {
           "id": "cn-independent-5a01f411146b2f64",
           "countryId": "cn",
           "sourceType": "independent",
@@ -219422,6 +219422,19 @@
           "publishedAt": "2026-12-31T17:22:00.000Z",
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSk90TjJIaS13aUMxOGpIbFFmeW5fUzBTaFhTSVlZcGU1b1ppRUM4eEJORG9UOVhTQnU0UWtDNEZYVU9NaGNBRjZQX3NTeDZLalQ1OFJkcDdUM2ZLaHphbUFnaVd0d3dVSnlPRTRJak9YTGpJNkNrUl9XbFUyLUtSRmYyNnNpSXhlaldyb3lvUnE1a0RzTW5mc0hJRUxiblNZZ3hIX0pHaXhBZVNBR096ajQwXzhONUNXRXl1XzFSbjlUUQ?oc=5",
+          "importance": 2
+        },
+        {
+          "id": "cn-independent-fd6badb6a13f3ec7",
+          "countryId": "cn",
+          "sourceType": "independent",
+          "source": "Reuters",
+          "headline": "Trump hits refined copper imports with 15% tariff - Reuters",
+          "summary": "Trump hits refined copper imports with 15% tariff Reuters",
+          "date": "Dec 31, 2026 · 4:52 PM",
+          "publishedAt": "2026-12-31T16:52:46.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
           "importance": 2
         },
         {
@@ -224597,24 +224610,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
           "importance": 2
-        },
-        {
-          "id": "cn-independent-68a7303a6d4c3d8e",
-          "countryId": "cn",
-          "sourceType": "independent",
-          "source": "South China Morning Post",
-          "headline": "Cuban president vows to ‘repel any aggression’ after US strikes Havana sites",
-          "summary": "",
-          "date": "Dec 28, 2026 · 7:24 AM",
-          "publishedAt": "2026-12-28T07:24:35.000Z",
-          "dateOnly": false,
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:53:12.507Z",
+      "officialLastOkAt": "2027-01-02T01:17:53.453Z",
       "officialLastError": null
     },
     "jp": {
@@ -227239,6 +227239,19 @@
         }
       ],
       "independent": [
+        {
+          "id": "jp-independent-c2c307712be7123d",
+          "countryId": "jp",
+          "sourceType": "independent",
+          "source": "The Japan Times",
+          "headline": "NISA program for children to promote early asset building",
+          "summary": "",
+          "date": "Jan 2, 2027 · 12:14 AM",
+          "publishedAt": "2027-01-02T00:14:00.000Z",
+          "dateOnly": false,
+          "url": "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/",
+          "importance": 2
+        },
         {
           "id": "jp-independent-57e8c4d1eab75604",
           "countryId": "jp",
@@ -233725,24 +233738,11 @@
           "dateOnly": false,
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrak1TTVdUZlhDWEpybWFMWm1OMDRqUER4M1kwUm9IRk9Yck5abjJkcWR4ektSaFdqczZfR0o2d25PWndpXzhydG42ZXhTZnNQcWZOZkJwU1cwWm5xQzZLQzM3QQ?oc=5",
           "importance": 2
-        },
-        {
-          "id": "jp-independent-b3e7b8061b9d5580",
-          "countryId": "jp",
-          "sourceType": "independent",
-          "source": "The Japan Times",
-          "headline": "Japan’s Supreme Court dismisses appeal by former inmate seeking voting rights",
-          "summary": "",
-          "date": "Dec 21, 2026 · 8:41 AM",
-          "publishedAt": "2026-12-21T08:41:00.000Z",
-          "dateOnly": false,
-          "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/supreme-court-overturn-voting-ban-ruling/",
-          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:53:18.269Z",
+      "officialLastOkAt": "2027-01-02T01:17:58.843Z",
       "officialLastError": null
     },
     "kr": {
@@ -243479,11 +243479,24 @@
           "dateOnly": false,
           "url": "https://www.koreaherald.com/article/10981633",
           "importance": 2
+        },
+        {
+          "id": "kr-independent-7194ff820f458e62",
+          "countryId": "kr",
+          "sourceType": "independent",
+          "source": "AP",
+          "headline": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved - AP News",
+          "summary": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved AP News",
+          "date": "Dec 26, 2026 · 10:15 AM",
+          "publishedAt": "2026-12-26T10:15:00.000Z",
+          "dateOnly": false,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWJWWmZ1YVl2b3p0VHh4U3ZxS1RIR0tmaGlVblh6V05UQnJtSko0RklCb3FTYWowejZidldoSV9BaHh5eU9USmFETUZNSjdmN0VUMEoyektTMzlTaW45eUVfWlpiTTV6TjZlRzZoUVFuZy1wbjY4NmZma3ZlXzJONWt5ZHlRZTUwVmNOWTZwbkpkUjdxSTU0TVRSbG1iUQ?oc=5",
+          "importance": 2
         }
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:53:20.973Z",
+      "officialLastOkAt": "2027-01-02T01:18:01.817Z",
       "officialLastError": null
     },
     "tw": {
@@ -250643,7 +250656,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:53:24.841Z",
+      "officialLastOkAt": "2027-01-02T01:18:05.725Z",
       "officialLastError": null
     },
     "id": {
@@ -259699,7 +259712,7 @@
           "countryId": "au",
           "sourceType": "independent",
           "source": "ABC News Australia",
-          "headline": "Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
+          "headline": "Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
           "summary": "",
           "date": "Jan 1, 2027 · 11:08 PM",
           "publishedAt": "2027-01-01T23:08:27.000Z",
@@ -266119,7 +266132,7 @@
       ],
       "officialVerified": true,
       "officialStatus": "ok",
-      "officialLastOkAt": "2027-01-02T00:53:31.568Z",
+      "officialLastOkAt": "2027-01-02T01:18:12.170Z",
       "officialLastError": null
     }
   },
@@ -266275,8 +266288,8 @@
         "source": "BBC",
         "headline": "Cyber-crime - BBC",
         "summary": "Cyber-crime BBC",
-        "date": "Jan 1, 2027 · 7:59 AM",
-        "publishedAt": "2027-01-01T07:59:08.000Z",
+        "date": "Jan 1, 2027 · 7:58 AM",
+        "publishedAt": "2027-01-01T07:58:02.000Z",
         "dateOnly": false,
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6U1l0bVAwTV9VN05zekVtQnQ0b0hjaHVReUJ4ckZTVjdQbUxiekR2Z3E2TlVUby1IYjlET0MyN3ZhQTdweksxV2xVYVNfZGtyREU1YXl1RQ?oc=5",
         "importance": 2
@@ -272626,6 +272639,6 @@
         "importance": 2
       }
     ],
-    "fetchedAt": "2027-01-02T00:53:35.561Z"
+    "fetchedAt": "2027-01-02T01:18:16.565Z"
   }
 }
